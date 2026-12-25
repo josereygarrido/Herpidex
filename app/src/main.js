@@ -102,7 +102,7 @@ async function geology() {
 /* ---------- tab 1 ---------- */
 const local = () => S.res ? S.res.list.map(x => ({ ...DB.by.get(x.n), st: x.st, share: x.share })).filter(s => s.n && (S.aq || !s.aq) && (S.poss || s.st !== 1)).sort((a, b) => GR.indexOf(a.g) - GR.indexOf(b.g) || a.n.localeCompare(b.n)) : [];
 const pickBtn = s => `<button class="pick" data-pick="${esc(s.n)}" aria-pressed="${S.sel.has(s.n)}" aria-label="Pick ${esc(s.c)}"><span>${icon('check')}</span></button>`;
-const status = s => s.st === 1 ? 'Possible, at the edge of its range' : s.st === 3 || s.al ? 'Introduced here' : S.res.area && s.share < .12 ? 'Only in a small part of this area' : '';
+const status = s => s.st === 1 ? 'Possible, not confirmed here' : s.st === 3 || s.al ? 'Introduced here' : S.res.area && s.share < .12 ? 'Only in a small part of this area' : '';
 const row = s => `<li><a href="${link(s.n)}">${thumb(s)}<span class="nm"><b>${esc(s.c)}</b><i>${esc(s.n)}</i>${status(s) ? `<small>${status(s)}</small>` : ''}</span></a>${pickBtn(s)}</li>`;
 function byPlace(L) {
   const { lat, lng, by } = S.res, m = new Map(); for (const s of L) if (s.x && s.st !== 1) { const k = s.g + s.x; if (!m.has(k)) m.set(k, []); m.get(k).push(s); }
@@ -205,7 +205,7 @@ function step(L, chars) {
   const opt = ([st, b]) => { const p = pic(k.g, best.ch, st, b), dg = diagram(k.g, best.ch, st); return `<button class="opt" data-ans="${esc(st)}" data-ch="${best.ch}"><span class="pic">${p ? `<img src="${p.url}" alt="">` : dg ? '' : animal(k.g)}${dg}</span><span class="tx"><b>${esc(K.label(best.def, st))}</b><small>${b.length} species${p ? `. Shown: ${esc(short(p.n))}, photo ${esc(p.by)}, ${p.lic}` : ''}</small></span></button>`; };
   return `${trail}<h2 class="q">${esc(best.def.q)}</h2><div class="opts">${o.map(opt).join('')}</div><p style="margin-top:14px"><button class="btn" data-skip="${best.ch}">I can’t see that</button></p><h3 style="margin-top:24px">Still possible: ${C.length} of ${L.length}</h3>${m ? `<p class="soft">Their last shared ancestor: ${D.ageText(m)}.</p>` : ''}<div class="left">${C.map(s => `<a href="${link(s.n)}">${thumb(s)}${esc(s.c)}</a>`).join('')}</div>`;
 }
-function whereText(s) { if (!S.res) return ''; const r = S.res.by.get(s.n); if (r) return r.st === 1 ? 'Possible here, at the edge of its range.' : r.st === 3 ? 'Introduced here.' : 'Mapped here.'; const d = D.nearestRange(s.n, S.res.lat, S.res.lng); return d ? `Not mapped here. Nearest range is ${mi(d.km)} ${D.compass(d.b)}.` : 'No wild range is mapped.'; }
+function whereText(s) { if (!S.res) return ''; const r = S.res.by.get(s.n); if (r) return r.st === 1 ? 'Possible here. The range sources disagree, or this is the edge of its range.' : r.st === 3 ? 'Introduced here.' : 'Mapped here.'; const d = D.nearestRange(s.n, S.res.lat, S.res.lng); return d ? `Not mapped here. Nearest range is ${mi(d.km)} ${D.compass(d.b)}.` : 'No wild range is mapped.'; }
 function end(C) {
   if (!C.length) return `<div class="end"><h2>No species fits all those answers</h2><p>Undo one answer above, or start over.</p></div>`;
   const one = C.length === 1, m = one ? null : D.mrca(C.map(s => s.n));

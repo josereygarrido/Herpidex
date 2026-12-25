@@ -41,13 +41,18 @@ rows = collections.defaultdict(list)
 for f in ('amphibians', 'reptiles'):
     for r in csv.DictReader(open(ROOT/f'data/raw/gap/{f}.txt')):
         if r['intGapPres'] != '4': rows[r['strUC'].strip()].append((r['strHUC12RNG'].zfill(12), r['intGapOrigin']))
+# About 4,000 current watersheds carry numbers GAP never lists, so no species could match them. Give their cells the GAP answer of the nearest listed cell.
+LISTED = np.unique([h for v in rows.values() for h, _ in v]); GAPLESS = {str(h) for h in np.unique(HUC[LAND])} - set(LISTED.tolist())
+HOLE = np.isin(HUC, list(GAPLESS)) & LAND; NR, NC = distance_transform_edt(HOLE | ~LAND, sampling=(KMY, KMX), return_distances=False, return_indices=True); NR, NC = NR[HOLE], NC[HOLE]
+print('cells filled from the nearest watershed GAP lists:', int(HOLE.sum()), flush=True)
+def fill(m): m = m.copy(); m[HOLE] = m[NR, NC]; return m
 cache = {}
 def gap(names, origin='1'):
     m = np.zeros((NY, NX), bool)
     for n in names:
         if (n, origin) not in cache:
             c = [h for h, o in rows.get(idx.get(n, ''), []) if o == origin]
-            cache[n, origin] = cells(c) if c else np.zeros((NY, NX), bool)
+            cache[n, origin] = fill(cells(c)) if c else np.zeros((NY, NX), bool)
         m |= cache[n, origin]
     return m
 # --- iNat
