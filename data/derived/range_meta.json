@@ -1,0 +1,8434 @@
+{
+"Anaxyrus americanus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 104934,
+"n1": 22144,
+"n3": 0
+},
+"Anaxyrus baxteri": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 70,
+"n1": 0,
+"n3": 0
+},
+"Anaxyrus boreas": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 67278,
+"n1": 0,
+"n3": 0
+},
+"Anaxyrus californicus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1185,
+"n1": 963,
+"n3": 0
+},
+"Anaxyrus canorus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 495,
+"n1": 291,
+"n3": 0
+},
+"Anaxyrus cognatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 79951,
+"n1": 27220,
+"n3": 0
+},
+"Anaxyrus debilis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 27525,
+"n1": 8411,
+"n3": 0
+},
+"Anaxyrus exsul": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 40,
+"n1": 44,
+"n3": 0
+},
+"Anaxyrus fowleri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 71354,
+"n1": 18590,
+"n3": 0
+},
+"Anaxyrus hemiophrys": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 11348,
+"n1": 5733,
+"n3": 0
+},
+"Anaxyrus houstonensis": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 913,
+"n1": 0,
+"n3": 0
+},
+"Anaxyrus microscaphus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6604,
+"n1": 4330,
+"n3": 0
+},
+"Anaxyrus monfontanus": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Gordon et al. 2020",
+"n2": 10,
+"n1": 0,
+"n3": 0
+},
+"Anaxyrus nelsoni": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 25,
+"n1": 30,
+"n3": 0
+},
+"Anaxyrus nevadensis": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Gordon et al. 2020",
+"n2": 20,
+"n1": 0,
+"n3": 0
+},
+"Anaxyrus punctatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 49927,
+"n1": 12017,
+"n3": 0
+},
+"Anaxyrus quercicus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 13354,
+"n1": 5927,
+"n3": 0
+},
+"Anaxyrus retiformis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 731,
+"n1": 734,
+"n3": 0
+},
+"Anaxyrus speciosus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 18905,
+"n1": 10128,
+"n3": 0
+},
+"Anaxyrus terrestris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 20399,
+"n1": 6660,
+"n3": 0
+},
+"Anaxyrus williamsi": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Gordon et al. 2017",
+"n2": 10,
+"n1": 0,
+"n3": 0
+},
+"Anaxyrus woodhousii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 103103,
+"n1": 38814,
+"n3": 0
+},
+"Incilius alvarius": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6171,
+"n1": 1963,
+"n3": 0
+},
+"Incilius nebulifer": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 17022,
+"n1": 6544,
+"n3": 0
+},
+"Rhinella horribilis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 885,
+"n1": 0,
+"n3": 0
+},
+"Craugastor augusti": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3735,
+"n1": 6098,
+"n3": 0
+},
+"Eleutherodactylus campi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 5921,
+"n1": 0,
+"n3": 0
+},
+"Eleutherodactylus guttilatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 856,
+"n1": 0,
+"n3": 0
+},
+"Eleutherodactylus marnockii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4040,
+"n1": 1844,
+"n3": 0
+},
+"Acris blanchardi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 82468,
+"n1": 0,
+"n3": 0
+},
+"Acris crepitans": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 41075,
+"n1": 0,
+"n3": 0
+},
+"Acris gryllus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 23239,
+"n1": 5859,
+"n3": 0
+},
+"Dryophytes andersonii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1072,
+"n1": 2328,
+"n3": 0
+},
+"Dryophytes arenicolor": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 16142,
+"n1": 8488,
+"n3": 0
+},
+"Dryophytes avivoca": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 18373,
+"n1": 10197,
+"n3": 0
+},
+"Dryophytes chrysoscelis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 115903,
+"n1": 35654,
+"n3": 0
+},
+"Dryophytes cinereus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 48829,
+"n1": 12850,
+"n3": 347
+},
+"Dryophytes femoralis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 16542,
+"n1": 5180,
+"n3": 0
+},
+"Dryophytes gratiosus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 21781,
+"n1": 8674,
+"n3": 0
+},
+"Dryophytes squirellus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 29899,
+"n1": 11644,
+"n3": 0
+},
+"Dryophytes versicolor": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 78286,
+"n1": 20756,
+"n3": 0
+},
+"Dryophytes wrightorum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3452,
+"n1": 2572,
+"n3": 0
+},
+"Pseudacris brachyphona": {
+"src": [
+"GAP (parent), clipped",
+"iNaturalist"
+],
+"note": null,
+"cite": "Ospina et al. 2020",
+"n2": 10814,
+"n1": 47,
+"n3": 0
+},
+"Pseudacris brimleyi": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 5727,
+"n1": 0,
+"n3": 0
+},
+"Pseudacris cadaverina": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1981,
+"n1": 1143,
+"n3": 0
+},
+"Pseudacris clarkii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 21610,
+"n1": 8505,
+"n3": 0
+},
+"Pseudacris collinsorum": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Ospina et al. 2020",
+"n2": 3602,
+"n1": 0,
+"n3": 0
+},
+"Pseudacris crucifer": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 114201,
+"n1": 14034,
+"n3": 0
+},
+"Pseudacris feriarum": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 31429,
+"n1": 0,
+"n3": 0
+},
+"Pseudacris fouquettei": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 3682,
+"n1": 0,
+"n3": 0
+},
+"Pseudacris hypochondriaca": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 8416,
+"n1": 0,
+"n3": 0
+},
+"Pseudacris illinoensis": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 1416,
+"n1": 0,
+"n3": 0
+},
+"Pseudacris kalmi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1173,
+"n1": 893,
+"n3": 0
+},
+"Pseudacris maculata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 100341,
+"n1": 33405,
+"n3": 0
+},
+"Pseudacris nigrita": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 13763,
+"n1": 2949,
+"n3": 0
+},
+"Pseudacris ocularis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 9670,
+"n1": 3046,
+"n3": 0
+},
+"Pseudacris ornata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6784,
+"n1": 7112,
+"n3": 0
+},
+"Pseudacris regilla": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8215,
+"n1": 3400,
+"n3": 0
+},
+"Pseudacris sierra": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 39489,
+"n1": 0,
+"n3": 0
+},
+"Pseudacris streckeri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 15505,
+"n1": 11057,
+"n3": 0
+},
+"Pseudacris triseriata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 16011,
+"n1": 0,
+"n3": 0
+},
+"Smilisca baudinii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 262,
+"n1": 503,
+"n3": 0
+},
+"Smilisca fodiens": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 514,
+"n1": 752,
+"n3": 0
+},
+"Ascaphus montanus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5466,
+"n1": 3786,
+"n3": 0
+},
+"Ascaphus truei": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8186,
+"n1": 2745,
+"n3": 0
+},
+"Leptodactylus fragilis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 240,
+"n1": 156,
+"n3": 0
+},
+"Gastrophryne carolinensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 53461,
+"n1": 14448,
+"n3": 0
+},
+"Gastrophryne mazatlanensis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 1448,
+"n1": 0,
+"n3": 0
+},
+"Gastrophryne olivacea": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 38807,
+"n1": 0,
+"n3": 0
+},
+"Hypopachus variolosus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1272,
+"n1": 1443,
+"n3": 0
+},
+"Lithobates areolatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 14475,
+"n1": 17833,
+"n3": 0
+},
+"Lithobates berlandieri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 11295,
+"n1": 5110,
+"n3": 0
+},
+"Lithobates blairi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 53003,
+"n1": 12437,
+"n3": 0
+},
+"Lithobates capito": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 10437,
+"n1": 4883,
+"n3": 0
+},
+"Lithobates catesbeianus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 173877,
+"n1": 24043,
+"n3": 64001
+},
+"Lithobates chiricahuensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5282,
+"n1": 2038,
+"n3": 0
+},
+"Lithobates clamitans": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 114963,
+"n1": 15632,
+"n3": 362
+},
+"Lithobates fisheri": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Hekkala et al. 2011 (Mogollon Rim lineage)",
+"n2": 1641,
+"n1": 0,
+"n3": 0
+},
+"Lithobates grylio": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 10147,
+"n1": 5345,
+"n3": 0
+},
+"Lithobates heckscheri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4101,
+"n1": 5458,
+"n3": 0
+},
+"Lithobates kauffeldi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 5210,
+"n1": 0,
+"n3": 0
+},
+"Lithobates okaloosae": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 307,
+"n1": 0,
+"n3": 0
+},
+"Lithobates onca": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 505,
+"n1": 655,
+"n3": 0
+},
+"Lithobates palustris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 75833,
+"n1": 29026,
+"n3": 0
+},
+"Lithobates pipiens": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 136378,
+"n1": 0,
+"n3": 0
+},
+"Lithobates septentrionalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 11843,
+"n1": 6125,
+"n3": 0
+},
+"Lithobates sevosus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 51,
+"n1": 0,
+"n3": 0
+},
+"Lithobates sphenocephalus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 75906,
+"n1": 0,
+"n3": 0
+},
+"Lithobates sylvaticus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 62260,
+"n1": 20595,
+"n3": 0
+},
+"Lithobates tarahumarae": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "AZGFD reintroduction, Santa Rita Mts",
+"n2": 12,
+"n1": 0,
+"n3": 0
+},
+"Lithobates virgatipes": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5070,
+"n1": 2720,
+"n3": 0
+},
+"Lithobates yavapaiensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6279,
+"n1": 4182,
+"n3": 0
+},
+"Rana aurora": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6177,
+"n1": 2435,
+"n3": 0
+},
+"Rana boylii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7071,
+"n1": 4980,
+"n3": 0
+},
+"Rana cascadae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4849,
+"n1": 3410,
+"n3": 0
+},
+"Rana draytonii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3374,
+"n1": 3862,
+"n3": 0
+},
+"Rana luteiventris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 24856,
+"n1": 15769,
+"n3": 0
+},
+"Rana muscosa": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 99,
+"n1": 159,
+"n3": 0
+},
+"Rana pretiosa": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 517,
+"n1": 1065,
+"n3": 0
+},
+"Rana sierrae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 169,
+"n1": 190,
+"n3": 0
+},
+"Rhinophrynus dorsalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 76,
+"n1": 0,
+"n3": 0
+},
+"Scaphiopus couchii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 31807,
+"n1": 14395,
+"n3": 0
+},
+"Scaphiopus holbrookii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 40219,
+"n1": 15749,
+"n3": 0
+},
+"Scaphiopus hurterii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 18796,
+"n1": 6697,
+"n3": 0
+},
+"Spea bombifrons": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 72130,
+"n1": 30884,
+"n3": 0
+},
+"Spea hammondii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4851,
+"n1": 2569,
+"n3": 0
+},
+"Spea intermontana": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 36682,
+"n1": 13866,
+"n3": 0
+},
+"Spea multiplicata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 33386,
+"n1": 13451,
+"n3": 0
+},
+"Ambystoma annulatum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5935,
+"n1": 2618,
+"n3": 0
+},
+"Ambystoma barbouri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2780,
+"n1": 2859,
+"n3": 0
+},
+"Ambystoma bishopi": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 1190,
+"n1": 0,
+"n3": 0
+},
+"Ambystoma californiense": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1387,
+"n1": 2319,
+"n3": 0
+},
+"Ambystoma cingulatum": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 4470,
+"n1": 0,
+"n3": 0
+},
+"Ambystoma gracile": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8449,
+"n1": 2548,
+"n3": 0
+},
+"Ambystoma jeffersonianum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 20228,
+"n1": 9087,
+"n3": 0
+},
+"Ambystoma laterale": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 27908,
+"n1": 11092,
+"n3": 0
+},
+"Ambystoma mabeei": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3237,
+"n1": 1862,
+"n3": 0
+},
+"Ambystoma macrodactylum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 27155,
+"n1": 6339,
+"n3": 0
+},
+"Ambystoma maculatum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 82272,
+"n1": 19669,
+"n3": 0
+},
+"Ambystoma mavortium": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 103089,
+"n1": 24109,
+"n3": 0
+},
+"Ambystoma opacum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 59005,
+"n1": 16588,
+"n3": 0
+},
+"Ambystoma talpoideum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 26849,
+"n1": 14129,
+"n3": 0
+},
+"Ambystoma texanum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 41249,
+"n1": 20968,
+"n3": 0
+},
+"Ambystoma tigrinum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 54329,
+"n1": 26394,
+"n3": 0
+},
+"Dicamptodon aterrimus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1019,
+"n1": 2424,
+"n3": 0
+},
+"Dicamptodon copei": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1209,
+"n1": 1195,
+"n3": 0
+},
+"Dicamptodon ensatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 426,
+"n1": 544,
+"n3": 0
+},
+"Dicamptodon tenebrosus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7722,
+"n1": 2558,
+"n3": 0
+},
+"Amphiuma means": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 16842,
+"n1": 4236,
+"n3": 0
+},
+"Amphiuma pholeter": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 2215,
+"n1": 0,
+"n3": 0
+},
+"Amphiuma tridactylum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 15373,
+"n1": 5138,
+"n3": 0
+},
+"Cryptobranchus alleganiensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6696,
+"n1": 14994,
+"n3": 0
+},
+"Aneides aeneus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 11132,
+"n1": 0,
+"n3": 0
+},
+"Aneides caryaensis": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Patton et al. 2019",
+"n2": 31,
+"n1": 0,
+"n3": 0
+},
+"Aneides ferreus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2658,
+"n1": 1320,
+"n3": 0
+},
+"Aneides flavipunctatus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 994,
+"n1": 0,
+"n3": 0
+},
+"Aneides hardii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 155,
+"n1": 492,
+"n3": 0
+},
+"Aneides iecanus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 837,
+"n1": 0,
+"n3": 0
+},
+"Aneides klamathensis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 2087,
+"n1": 0,
+"n3": 0
+},
+"Aneides lugubris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4993,
+"n1": 2258,
+"n3": 0
+},
+"Aneides niger": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 576,
+"n1": 0,
+"n3": 0
+},
+"Aneides vagrans": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 616,
+"n1": 570,
+"n3": 0
+},
+"Batrachoseps altasierrae": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Jockusch et al. 2012",
+"n2": 3,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps attenuatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2830,
+"n1": 1246,
+"n3": 0
+},
+"Batrachoseps bramei": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Jockusch et al. 2012",
+"n2": 22,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps campi": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 46,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps diabolicus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 417,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps gabrieli": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 81,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps gavilanensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 454,
+"n1": 598,
+"n3": 0
+},
+"Batrachoseps gregarius": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 668,
+"n1": 730,
+"n3": 0
+},
+"Batrachoseps incognitus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 88,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps kawia": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 91,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps luciae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 121,
+"n1": 106,
+"n3": 0
+},
+"Batrachoseps major": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 911,
+"n1": 700,
+"n3": 12
+},
+"Batrachoseps minor": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 98,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps nigriventris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 900,
+"n1": 943,
+"n3": 0
+},
+"Batrachoseps pacificus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 31,
+"n1": 18,
+"n3": 0
+},
+"Batrachoseps regius": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 144,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps relictus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 15,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps robustus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 195,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps simatus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 38,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps stebbinsi": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 142,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps wakei": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Sweet and Jockusch 2021",
+"n2": 4,
+"n1": 0,
+"n3": 0
+},
+"Batrachoseps wrighti": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 890,
+"n1": 847,
+"n3": 0
+},
+"Desmognathus abditus": {
+"src": [
+"31 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 464,
+"n1": 417,
+"n3": 0
+},
+"Desmognathus adatsihi": {
+"src": [
+"5 museum records",
+"9 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 191,
+"n1": 218,
+"n3": 0
+},
+"Desmognathus aeneus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1124,
+"n1": 1766,
+"n3": 0
+},
+"Desmognathus amphileucus": {
+"src": [
+"1 Pyron & Beamer voucher localities",
+"440 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 1161,
+"n1": 866,
+"n3": 0
+},
+"Desmognathus anicetus": {
+"src": [
+"12 Pyron & Beamer voucher localities",
+"19 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 338,
+"n1": 286,
+"n3": 0
+},
+"Desmognathus apalachicolae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 480,
+"n1": 1165,
+"n3": 0
+},
+"Desmognathus aureatus": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Pyron and Beamer 2022 (Pisgah shovel-nosed revision); Chattahoochee, Chattooga and Tallulah headwaters",
+"n2": 63,
+"n1": 62,
+"n3": 0
+},
+"Desmognathus auriculatus": {
+"src": [
+"23 Pyron & Beamer voucher localities",
+"1 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 984,
+"n1": 1041,
+"n3": 0
+},
+"Desmognathus bairdi": {
+"src": [
+"6 Pyron & Beamer voucher localities",
+"332 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 1224,
+"n1": 1175,
+"n3": 0
+},
+"Desmognathus balsameus": {
+"src": [
+"5 museum records",
+"122 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 181,
+"n1": 298,
+"n3": 0
+},
+"Desmognathus brimleyorum": {
+"src": [
+"13 Pyron & Beamer voucher localities",
+"348 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 1123,
+"n1": 1195,
+"n3": 0
+},
+"Desmognathus campi": {
+"src": [
+"17 Pyron & Beamer voucher localities",
+"225 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 1201,
+"n1": 1899,
+"n3": 0
+},
+"Desmognathus carolinensis": {
+"src": [
+"25 Pyron & Beamer voucher localities",
+"325 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 560,
+"n1": 530,
+"n3": 0
+},
+"Desmognathus catahoula": {
+"src": [
+"16 Pyron & Beamer voucher localities",
+"74 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 970,
+"n1": 925,
+"n3": 0
+},
+"Desmognathus cheaha": {
+"src": [
+"232 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 1009,
+"n1": 1205,
+"n3": 0
+},
+"Desmognathus conanti": {
+"src": [
+"117 Pyron & Beamer voucher localities",
+"431 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 13040,
+"n1": 1572,
+"n3": 0
+},
+"Desmognathus folkertsi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 29,
+"n1": 132,
+"n3": 0
+},
+"Desmognathus fuscus": {
+"src": [
+"48 Pyron & Beamer voucher localities",
+"428 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 27615,
+"n1": 1420,
+"n3": 0
+},
+"Desmognathus gvnigeusgwotli": {
+"src": [
+"1 Pyron & Beamer voucher localities",
+"483 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 244,
+"n1": 329,
+"n3": 0
+},
+"Desmognathus imitator": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 139,
+"n1": 87,
+"n3": 0
+},
+"Desmognathus intermedius": {
+"src": [
+"17 Pyron & Beamer voucher localities",
+"2 museum records",
+"43 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 779,
+"n1": 422,
+"n3": 0
+},
+"Desmognathus kanawha": {
+"src": [
+"27 Pyron & Beamer voucher localities",
+"331 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 1090,
+"n1": 1053,
+"n3": 0
+},
+"Desmognathus lycos": {
+"src": [
+"13 Pyron & Beamer voucher localities",
+"443 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 2158,
+"n1": 2345,
+"n3": 0
+},
+"Desmognathus marmoratus": {
+"src": [
+"21 Pyron & Beamer voucher localities",
+"72 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 910,
+"n1": 622,
+"n3": 0
+},
+"Desmognathus mavrokoilius": {
+"src": [
+"37 Pyron & Beamer voucher localities",
+"433 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 848,
+"n1": 626,
+"n3": 0
+},
+"Desmognathus monticola": {
+"src": [
+"412 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 8045,
+"n1": 1082,
+"n3": 0
+},
+"Desmognathus ochrophaeus": {
+"src": [
+"463 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 10669,
+"n1": 907,
+"n3": 0
+},
+"Desmognathus ocoee": {
+"src": [
+"361 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 652,
+"n1": 542,
+"n3": 0
+},
+"Desmognathus orestes": {
+"src": [
+"GAP",
+"152 current-name observations"
+],
+"note": null,
+"cite": "Tilley and Mahoney 1996 concept (GAP) plus current records",
+"n2": 637,
+"n1": 186,
+"n3": 0
+},
+"Desmognathus organi": {
+"src": [
+"87 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 334,
+"n1": 228,
+"n3": 0
+},
+"Desmognathus pascagoula": {
+"src": [
+"8 Pyron & Beamer voucher localities"
+],
+"note": null,
+"cite": null,
+"n2": 426,
+"n1": 336,
+"n3": 0
+},
+"Desmognathus perlapsus": {
+"src": [
+"1 museum records",
+"236 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 648,
+"n1": 766,
+"n3": 0
+},
+"Desmognathus planiceps": {
+"src": [
+"130 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 261,
+"n1": 341,
+"n3": 0
+},
+"Desmognathus santeetlah": {
+"src": [
+"14 Pyron & Beamer voucher localities"
+],
+"note": null,
+"cite": null,
+"n2": 457,
+"n1": 361,
+"n3": 0
+},
+"Desmognathus tilleyi": {
+"src": [
+"10 Pyron & Beamer voucher localities",
+"7 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 200,
+"n1": 210,
+"n3": 0
+},
+"Desmognathus valentinei": {
+"src": [
+"16 Pyron & Beamer voucher localities",
+"37 museum records",
+"6 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 1041,
+"n1": 1098,
+"n3": 0
+},
+"Desmognathus valtos": {
+"src": [
+"12 Pyron & Beamer voucher localities",
+"4 museum records",
+"39 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 1770,
+"n1": 1357,
+"n3": 0
+},
+"Desmognathus welteri": {
+"src": [
+"56 current-name observations"
+],
+"note": null,
+"cite": null,
+"n2": 438,
+"n1": 346,
+"n3": 0
+},
+"Desmognathus wrighti": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 662,
+"n1": 0,
+"n3": 0
+},
+"Ensatina eschscholtzii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 15851,
+"n1": 4979,
+"n3": 0
+},
+"Eurycea aquatica": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 658,
+"n1": 1963,
+"n3": 0
+},
+"Eurycea arenicola": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 816,
+"n1": 0,
+"n3": 0
+},
+"Eurycea bislineata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 19794,
+"n1": 5102,
+"n3": 0
+},
+"Eurycea braggi": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Phillips et al. 2017",
+"n2": 1108,
+"n1": 0,
+"n3": 0
+},
+"Eurycea chamberlaini": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3142,
+"n1": 1873,
+"n3": 0
+},
+"Eurycea chisholmensis": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 22,
+"n1": 0,
+"n3": 0
+},
+"Eurycea cirrigera": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 44969,
+"n1": 0,
+"n3": 0
+},
+"Eurycea guttolineata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 25577,
+"n1": 7242,
+"n3": 0
+},
+"Eurycea hillisi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 6258,
+"n1": 0,
+"n3": 0
+},
+"Eurycea junaluska": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 207,
+"n1": 0,
+"n3": 0
+},
+"Eurycea latitans": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 145,
+"n1": 161,
+"n3": 0
+},
+"Eurycea longicauda": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 25335,
+"n1": 12330,
+"n3": 0
+},
+"Eurycea lucifuga": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 14283,
+"n1": 7027,
+"n3": 0
+},
+"Eurycea multiplicata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 3788,
+"n1": 0,
+"n3": 0
+},
+"Eurycea nana": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 23,
+"n1": 0,
+"n3": 0
+},
+"Eurycea naufragia": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 45,
+"n1": 0,
+"n3": 0
+},
+"Eurycea neotenes": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 69,
+"n1": 73,
+"n3": 0
+},
+"Eurycea nerea": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 3014,
+"n1": 0,
+"n3": 0
+},
+"Eurycea paludicola": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 11893,
+"n1": 0,
+"n3": 0
+},
+"Eurycea pterophila": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 129,
+"n1": 0,
+"n3": 0
+},
+"Eurycea quadridigitata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 11408,
+"n1": 0,
+"n3": 0
+},
+"Eurycea rathbuni": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 19,
+"n1": 0,
+"n3": 0
+},
+"Eurycea robusta": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 16,
+"n1": 0,
+"n3": 0
+},
+"Eurycea sosorum": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 17,
+"n1": 0,
+"n3": 0
+},
+"Eurycea spelaea": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 3373,
+"n1": 0,
+"n3": 0
+},
+"Eurycea sphagnicola": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Wray et al. 2017",
+"n2": 1425,
+"n1": 0,
+"n3": 0
+},
+"Eurycea subfluvicola": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Steffen et al. 2014",
+"n2": 9,
+"n1": 0,
+"n3": 0
+},
+"Eurycea tonkawae": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 76,
+"n1": 0,
+"n3": 0
+},
+"Eurycea tridentifera": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 53,
+"n1": 0,
+"n3": 0
+},
+"Eurycea troglodytes": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 211,
+"n1": 181,
+"n3": 0
+},
+"Eurycea tynerensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 390,
+"n1": 446,
+"n3": 0
+},
+"Eurycea wallacei": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 598,
+"n1": 0,
+"n3": 0
+},
+"Eurycea waterlooensis": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 4,
+"n1": 0,
+"n3": 0
+},
+"Eurycea wilderae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2123,
+"n1": 1811,
+"n3": 0
+},
+"Gyrinophilus gulolineatus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 12,
+"n1": 0,
+"n3": 0
+},
+"Gyrinophilus palleucus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1245,
+"n1": 1391,
+"n3": 0
+},
+"Gyrinophilus porphyriticus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 24828,
+"n1": 8343,
+"n3": 0
+},
+"Gyrinophilus subterraneus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 12,
+"n1": 0,
+"n3": 0
+},
+"Hemidactylium scutatum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 57418,
+"n1": 31916,
+"n3": 0
+},
+"Hydromantes brunus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 46,
+"n1": 0,
+"n3": 0
+},
+"Hydromantes platycephalus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1129,
+"n1": 987,
+"n3": 0
+},
+"Hydromantes samweli": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 278,
+"n1": 0,
+"n3": 0
+},
+"Hydromantes shastae": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 63,
+"n1": 0,
+"n3": 0
+},
+"Hydromantes wintu": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Bingham et al. 2018",
+"n2": 12,
+"n1": 0,
+"n3": 0
+},
+"Phaeognathus hubrichti": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 95,
+"n1": 0,
+"n3": 0
+},
+"Plethodon ainsworthi": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Lazell 1998; possibly extinct",
+"n2": 8,
+"n1": 0,
+"n3": 0
+},
+"Plethodon albagula": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6802,
+"n1": 2812,
+"n3": 0
+},
+"Plethodon amplus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 75,
+"n1": 59,
+"n3": 0
+},
+"Plethodon angusticlavius": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1936,
+"n1": 809,
+"n3": 0
+},
+"Plethodon asupak": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 64,
+"n1": 0,
+"n3": 0
+},
+"Plethodon aureolus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 84,
+"n1": 64,
+"n3": 0
+},
+"Plethodon caddoensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 94,
+"n1": 104,
+"n3": 0
+},
+"Plethodon chattahoochee": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 326,
+"n1": 323,
+"n3": 0
+},
+"Plethodon cheoah": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 16,
+"n1": 17,
+"n3": 0
+},
+"Plethodon chlorobryonis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4382,
+"n1": 2524,
+"n3": 0
+},
+"Plethodon cinereus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 45601,
+"n1": 11444,
+"n3": 0
+},
+"Plethodon cylindraceus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6796,
+"n1": 3274,
+"n3": 0
+},
+"Plethodon dixi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 67,
+"n1": 0,
+"n3": 0
+},
+"Plethodon dorsalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5374,
+"n1": 2856,
+"n3": 0
+},
+"Plethodon dunni": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3108,
+"n1": 1545,
+"n3": 0
+},
+"Plethodon electromorphus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3860,
+"n1": 1839,
+"n3": 0
+},
+"Plethodon elongatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 502,
+"n1": 643,
+"n3": 0
+},
+"Plethodon fourchensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 49,
+"n1": 41,
+"n3": 0
+},
+"Plethodon glutinosus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 29136,
+"n1": 9522,
+"n3": 0
+},
+"Plethodon grobmani": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5786,
+"n1": 3204,
+"n3": 0
+},
+"Plethodon hoffmani": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2979,
+"n1": 2129,
+"n3": 0
+},
+"Plethodon hubrichti": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 38,
+"n1": 35,
+"n3": 0
+},
+"Plethodon idahoensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3005,
+"n1": 2735,
+"n3": 0
+},
+"Plethodon jacksoni": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 326,
+"n1": 0,
+"n3": 0
+},
+"Plethodon jordani": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 119,
+"n1": 88,
+"n3": 0
+},
+"Plethodon kentucki": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1070,
+"n1": 1255,
+"n3": 0
+},
+"Plethodon kiamichi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 74,
+"n1": 49,
+"n3": 0
+},
+"Plethodon kisatchie": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 839,
+"n1": 0,
+"n3": 0
+},
+"Plethodon larselli": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 576,
+"n1": 926,
+"n3": 0
+},
+"Plethodon meridianus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 41,
+"n1": 0,
+"n3": 0
+},
+"Plethodon metcalfi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 382,
+"n1": 358,
+"n3": 0
+},
+"Plethodon mississippi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8158,
+"n1": 3566,
+"n3": 0
+},
+"Plethodon montanus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 580,
+"n1": 443,
+"n3": 0
+},
+"Plethodon neomexicanus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 246,
+"n1": 0,
+"n3": 0
+},
+"Plethodon nettingi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 138,
+"n1": 122,
+"n3": 0
+},
+"Plethodon ocmulgee": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 494,
+"n1": 1684,
+"n3": 0
+},
+"Plethodon ouachitae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 127,
+"n1": 102,
+"n3": 0
+},
+"Plethodon pauleyi": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Felix et al. 2019",
+"n2": 611,
+"n1": 0,
+"n3": 0
+},
+"Plethodon petraeus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6,
+"n1": 10,
+"n3": 0
+},
+"Plethodon punctatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 28,
+"n1": 300,
+"n3": 0
+},
+"Plethodon richmondi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3583,
+"n1": 1858,
+"n3": 0
+},
+"Plethodon savannah": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 89,
+"n1": 0,
+"n3": 0
+},
+"Plethodon sequoyah": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 37,
+"n1": 73,
+"n3": 0
+},
+"Plethodon serratus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6078,
+"n1": 5553,
+"n3": 0
+},
+"Plethodon shenandoah": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 27,
+"n1": 29,
+"n3": 0
+},
+"Plethodon sherando": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 18,
+"n1": 17,
+"n3": 0
+},
+"Plethodon shermani": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 114,
+"n1": 156,
+"n3": 0
+},
+"Plethodon stormi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 69,
+"n1": 71,
+"n3": 0
+},
+"Plethodon teyahalee": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 659,
+"n1": 709,
+"n3": 0
+},
+"Plethodon vandykei": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1199,
+"n1": 1230,
+"n3": 0
+},
+"Plethodon variolatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 746,
+"n1": 712,
+"n3": 0
+},
+"Plethodon vehiculum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5202,
+"n1": 1723,
+"n3": 0
+},
+"Plethodon ventralis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4427,
+"n1": 3127,
+"n3": 0
+},
+"Plethodon virginia": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 27,
+"n1": 0,
+"n3": 0
+},
+"Plethodon websteri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1611,
+"n1": 3476,
+"n3": 0
+},
+"Plethodon wehrlei": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 4565,
+"n1": 0,
+"n3": 0
+},
+"Plethodon welleri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 312,
+"n1": 249,
+"n3": 0
+},
+"Plethodon yonahlossee": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 760,
+"n1": 833,
+"n3": 0
+},
+"Pseudotriton montanus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 11574,
+"n1": 20616,
+"n3": 0
+},
+"Pseudotriton ruber": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 36621,
+"n1": 10811,
+"n3": 0
+},
+"Stereochilus marginatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3375,
+"n1": 2806,
+"n3": 0
+},
+"Urspelerpes brucei": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Camp et al. 2009",
+"n2": 21,
+"n1": 0,
+"n3": 0
+},
+"Necturus alabamensis": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 600,
+"n1": 0,
+"n3": 0
+},
+"Necturus beyeri": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 8675,
+"n1": 0,
+"n3": 0
+},
+"Necturus lewisi": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 984,
+"n1": 0,
+"n3": 0
+},
+"Necturus louisianensis": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Chabarria et al. 2018",
+"n2": 12217,
+"n1": 0,
+"n3": 0
+},
+"Necturus maculosus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 64501,
+"n1": 0,
+"n3": 0
+},
+"Necturus moleri": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Guyer et al. 2020",
+"n2": 1690,
+"n1": 222,
+"n3": 0
+},
+"Necturus mounti": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 1627,
+"n1": 0,
+"n3": 0
+},
+"Necturus punctatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2825,
+"n1": 5391,
+"n3": 0
+},
+"Rhyacotriton cascadae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1400,
+"n1": 1123,
+"n3": 0
+},
+"Rhyacotriton kezeri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 712,
+"n1": 541,
+"n3": 0
+},
+"Rhyacotriton olympicus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 650,
+"n1": 430,
+"n3": 0
+},
+"Rhyacotriton variegatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1985,
+"n1": 1835,
+"n3": 0
+},
+"Notophthalmus meridionalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 794,
+"n1": 822,
+"n3": 0
+},
+"Notophthalmus perstriatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4638,
+"n1": 1670,
+"n3": 0
+},
+"Notophthalmus viridescens": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 102929,
+"n1": 22769,
+"n3": 0
+},
+"Taricha granulosa": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 9675,
+"n1": 3175,
+"n3": 18
+},
+"Taricha rivularis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 780,
+"n1": 566,
+"n3": 0
+},
+"Taricha sierrae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2738,
+"n1": 3094,
+"n3": 0
+},
+"Taricha torosa": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2581,
+"n1": 2927,
+"n3": 0
+},
+"Pseudobranchus axanthus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 3399,
+"n1": 0,
+"n3": 0
+},
+"Pseudobranchus striatus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 7578,
+"n1": 0,
+"n3": 0
+},
+"Siren intermedia": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 13841,
+"n1": 0,
+"n3": 0
+},
+"Siren lacertina": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 16110,
+"n1": 0,
+"n3": 0
+},
+"Siren nettingi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 27746,
+"n1": 0,
+"n3": 0
+},
+"Siren reticulata": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Graham et al. 2018",
+"n2": 889,
+"n1": 0,
+"n3": 0
+},
+"Siren sphagnicola": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Fedler et al. 2023",
+"n2": 2067,
+"n1": 0,
+"n3": 0
+},
+"Caretta caretta": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3797,
+"n1": 6774,
+"n3": 0
+},
+"Chelonia mydas": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3098,
+"n1": 5964,
+"n3": 0
+},
+"Eretmochelys imbricata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 588,
+"n1": 4627,
+"n3": 0
+},
+"Lepidochelys kempii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2701,
+"n1": 4073,
+"n3": 0
+},
+"Lepidochelys olivacea": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 401,
+"n1": 451,
+"n3": 0
+},
+"Chelydra serpentina": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 190031,
+"n1": 26036,
+"n3": 4035
+},
+"Macrochelys suwanniensis": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Thomas et al. 2014",
+"n2": 1287,
+"n1": 0,
+"n3": 0
+},
+"Macrochelys temminckii": {
+"src": [
+"GAP (parent), clipped",
+"iNaturalist"
+],
+"note": null,
+"cite": "Thomas et al. 2014",
+"n2": 40219,
+"n1": 899,
+"n3": 0
+},
+"Dermochelys coriacea": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5789,
+"n1": 9,
+"n3": 0
+},
+"Actinemys marmorata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 14623,
+"n1": 0,
+"n3": 0
+},
+"Actinemys pallida": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 4172,
+"n1": 0,
+"n3": 0
+},
+"Chrysemys dorsalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 13562,
+"n1": 5756,
+"n3": 0
+},
+"Chrysemys picta": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 151627,
+"n1": 38799,
+"n3": 2895
+},
+"Clemmys guttata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 20590,
+"n1": 15153,
+"n3": 0
+},
+"Deirochelys reticularia": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 24426,
+"n1": 14938,
+"n3": 0
+},
+"Emydoidea blandingii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 28871,
+"n1": 10100,
+"n3": 0
+},
+"Glyptemys insculpta": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 24997,
+"n1": 8602,
+"n3": 0
+},
+"Glyptemys muhlenbergii": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 2627,
+"n1": 0,
+"n3": 0
+},
+"Graptemys barbouri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1645,
+"n1": 1624,
+"n3": 0
+},
+"Graptemys caglei": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 695,
+"n1": 745,
+"n3": 0
+},
+"Graptemys ernsti": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 474,
+"n1": 740,
+"n3": 0
+},
+"Graptemys flavimaculata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 485,
+"n1": 946,
+"n3": 0
+},
+"Graptemys geographica": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 41663,
+"n1": 19458,
+"n3": 0
+},
+"Graptemys gibbonsi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 1562,
+"n1": 0,
+"n3": 0
+},
+"Graptemys nigrinoda": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1913,
+"n1": 2230,
+"n3": 0
+},
+"Graptemys oculifera": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 857,
+"n1": 1475,
+"n3": 0
+},
+"Graptemys ouachitensis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 49506,
+"n1": 0,
+"n3": 0
+},
+"Graptemys pearlensis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 2190,
+"n1": 0,
+"n3": 0
+},
+"Graptemys pseudogeographica": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 73338,
+"n1": 0,
+"n3": 0
+},
+"Graptemys pulchra": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2898,
+"n1": 2709,
+"n3": 0
+},
+"Graptemys sabinensis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 2506,
+"n1": 0,
+"n3": 0
+},
+"Graptemys versa": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1376,
+"n1": 2251,
+"n3": 0
+},
+"Malaclemys terrapin": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8175,
+"n1": 7994,
+"n3": 0
+},
+"Pseudemys alabamensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 61,
+"n1": 173,
+"n3": 0
+},
+"Pseudemys concinna": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 61543,
+"n1": 0,
+"n3": 0
+},
+"Pseudemys floridana": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 13771,
+"n1": 0,
+"n3": 0
+},
+"Pseudemys gorzugi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2846,
+"n1": 3659,
+"n3": 0
+},
+"Pseudemys nelsoni": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4332,
+"n1": 1988,
+"n3": 0
+},
+"Pseudemys peninsularis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3727,
+"n1": 1018,
+"n3": 0
+},
+"Pseudemys rubriventris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4586,
+"n1": 3150,
+"n3": 0
+},
+"Pseudemys texana": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8480,
+"n1": 3835,
+"n3": 0
+},
+"Terrapene carolina": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 70400,
+"n1": 0,
+"n3": 0
+},
+"Terrapene ornata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 72777,
+"n1": 18187,
+"n3": 0
+},
+"Terrapene triunguis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 50674,
+"n1": 0,
+"n3": 0
+},
+"Trachemys gaigeae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 887,
+"n1": 2590,
+"n3": 0
+},
+"Trachemys scripta": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 94480,
+"n1": 19096,
+"n3": 12005
+},
+"Kinosternon baurii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 11825,
+"n1": 3665,
+"n3": 0
+},
+"Kinosternon flavescens": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 37506,
+"n1": 15339,
+"n3": 0
+},
+"Kinosternon hippocrepis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 30856,
+"n1": 0,
+"n3": 0
+},
+"Kinosternon hirtipes": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 225,
+"n1": 271,
+"n3": 0
+},
+"Kinosternon sonoriense": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4959,
+"n1": 2919,
+"n3": 0
+},
+"Kinosternon steindachneri": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 4143,
+"n1": 0,
+"n3": 0
+},
+"Kinosternon stejnegeri": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 390,
+"n1": 0,
+"n3": 0
+},
+"Kinosternon subrubrum": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 32093,
+"n1": 0,
+"n3": 0
+},
+"Sternotherus carinatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 14333,
+"n1": 5237,
+"n3": 0
+},
+"Sternotherus depressus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 571,
+"n1": 0,
+"n3": 0
+},
+"Sternotherus intermedius": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 1346,
+"n1": 0,
+"n3": 0
+},
+"Sternotherus minor": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 9141,
+"n1": 0,
+"n3": 0
+},
+"Sternotherus odoratus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 97685,
+"n1": 17771,
+"n3": 0
+},
+"Sternotherus peltifer": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 8131,
+"n1": 0,
+"n3": 0
+},
+"Gopherus agassizii": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 8824,
+"n1": 0,
+"n3": 0
+},
+"Gopherus berlandieri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3846,
+"n1": 2388,
+"n3": 0
+},
+"Gopherus flavomarginatus": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Reintroduction, Armendaris Ranch NM",
+"n2": 28,
+"n1": 0,
+"n3": 0
+},
+"Gopherus morafkai": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 5373,
+"n1": 0,
+"n3": 0
+},
+"Gopherus polyphemus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 9980,
+"n1": 3496,
+"n3": 0
+},
+"Apalone ferox": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8785,
+"n1": 3089,
+"n3": 0
+},
+"Apalone mutica": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 49308,
+"n1": 31842,
+"n3": 0
+},
+"Apalone spinifera": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 118122,
+"n1": 48473,
+"n3": 125
+},
+"Alligator mississippiensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 31999,
+"n1": 8507,
+"n3": 0
+},
+"Crocodylus acutus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 702,
+"n1": 572,
+"n3": 0
+},
+"Charina bottae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 51759,
+"n1": 16533,
+"n3": 0
+},
+"Lichanura orcutti": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 8321,
+"n1": 0,
+"n3": 0
+},
+"Lichanura trivirgata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 1076,
+"n1": 0,
+"n3": 0
+},
+"Arizona elegans": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 39550,
+"n1": 0,
+"n3": 0
+},
+"Arizona occidentalis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 16210,
+"n1": 0,
+"n3": 0
+},
+"Bogertophis rosaliae": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 77,
+"n1": 0,
+"n3": 0
+},
+"Bogertophis subocularis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5848,
+"n1": 2740,
+"n3": 0
+},
+"Cemophora coccinea": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 40306,
+"n1": 0,
+"n3": 0
+},
+"Cemophora lineri": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Weinell and Austin 2017",
+"n2": 644,
+"n1": 0,
+"n3": 0
+},
+"Coluber constrictor": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 214875,
+"n1": 40202,
+"n3": 0
+},
+"Drymarchon couperi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7020,
+"n1": 2297,
+"n3": 0
+},
+"Drymarchon melanurus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3374,
+"n1": 1810,
+"n3": 0
+},
+"Drymobius margaritiferus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 10,
+"n1": 168,
+"n3": 0
+},
+"Ficimia streckeri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1498,
+"n1": 1444,
+"n3": 0
+},
+"Gyalopion canum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 13065,
+"n1": 4791,
+"n3": 0
+},
+"Gyalopion quadrangulare": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 345,
+"n1": 298,
+"n3": 0
+},
+"Lampropeltis alterna": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 5448,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis annulata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 4161,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis californiae": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 29190,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis calligaster": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 52540,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis elapsoides": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 25567,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis extenuata": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 1265,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis floridana": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Krysko et al. 2017",
+"n2": 2704,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis gentilis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 76757,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis getula": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 24338,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis holbrooki": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 58796,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis knoblochi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 1063,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis meansi": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Krysko et al. 2017",
+"n2": 181,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis multifasciata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 1971,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis nigra": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 16651,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis nigrita": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Pyron and Burbrink 2009",
+"n2": 886,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis occipitolineata": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "McKelvy and Burbrink 2017",
+"n2": 179,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis pyromelana": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 11871,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis rhombomaculata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 20576,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis splendida": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 25019,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis triangulum": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 74327,
+"n1": 0,
+"n3": 0
+},
+"Lampropeltis zonata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 9900,
+"n1": 0,
+"n3": 0
+},
+"Masticophis bilineatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5316,
+"n1": 2007,
+"n3": 0
+},
+"Masticophis flagellum": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 84652,
+"n1": 0,
+"n3": 0
+},
+"Masticophis fuliginosus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 160,
+"n1": 0,
+"n3": 0
+},
+"Masticophis lateralis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6837,
+"n1": 2874,
+"n3": 0
+},
+"Masticophis piceus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 19942,
+"n1": 0,
+"n3": 0
+},
+"Masticophis schotti": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3452,
+"n1": 1848,
+"n3": 0
+},
+"Masticophis taeniatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 56113,
+"n1": 14007,
+"n3": 0
+},
+"Opheodrys aestivus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 89341,
+"n1": 0,
+"n3": 0
+},
+"Opheodrys carinatus": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Grobman 1984",
+"n2": 3169,
+"n1": 0,
+"n3": 0
+},
+"Opheodrys vernalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 54047,
+"n1": 35098,
+"n3": 0
+},
+"Oxybelis microphthalmus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 164,
+"n1": 353,
+"n3": 0
+},
+"Pantherophis alleghaniensis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 21659,
+"n1": 0,
+"n3": 0
+},
+"Pantherophis bairdi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3295,
+"n1": 1414,
+"n3": 0
+},
+"Pantherophis emoryi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 53549,
+"n1": 0,
+"n3": 0
+},
+"Pantherophis guttatus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 41917,
+"n1": 0,
+"n3": 0
+},
+"Pantherophis obsoletus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 44216,
+"n1": 0,
+"n3": 0
+},
+"Pantherophis quadrivittatus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 14763,
+"n1": 0,
+"n3": 0
+},
+"Pantherophis ramspotti": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 15196,
+"n1": 0,
+"n3": 0
+},
+"Pantherophis slowinskii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5997,
+"n1": 2413,
+"n3": 0
+},
+"Pantherophis vulpinus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 19334,
+"n1": 0,
+"n3": 0
+},
+"Phyllorhynchus browni": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2255,
+"n1": 1253,
+"n3": 0
+},
+"Phyllorhynchus decurtatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 9315,
+"n1": 3162,
+"n3": 0
+},
+"Pituophis catenifer": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 174679,
+"n1": 29871,
+"n3": 0
+},
+"Pituophis melanoleucus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 15635,
+"n1": 10214,
+"n3": 0
+},
+"Pituophis ruthveni": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 3146,
+"n1": 0,
+"n3": 0
+},
+"Rhinocheilus lecontei": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 48011,
+"n1": 17646,
+"n3": 0
+},
+"Salvadora deserticola": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 6834,
+"n1": 0,
+"n3": 0
+},
+"Salvadora grahamiae": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 14142,
+"n1": 0,
+"n3": 0
+},
+"Salvadora hexalepis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 22589,
+"n1": 0,
+"n3": 0
+},
+"Salvadora lineata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 10006,
+"n1": 0,
+"n3": 0
+},
+"Senticolis triaspis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1334,
+"n1": 824,
+"n3": 0
+},
+"Sonora annulata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 3396,
+"n1": 0,
+"n3": 0
+},
+"Sonora cincta": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2503,
+"n1": 1117,
+"n3": 0
+},
+"Sonora episcopa": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 36493,
+"n1": 0,
+"n3": 0
+},
+"Sonora occipitalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5182,
+"n1": 6444,
+"n3": 0
+},
+"Sonora palarostris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 143,
+"n1": 131,
+"n3": 0
+},
+"Sonora semiannulata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 34717,
+"n1": 0,
+"n3": 0
+},
+"Sonora taylori": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 3338,
+"n1": 0,
+"n3": 0
+},
+"Tantilla atriceps": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 329,
+"n1": 0,
+"n3": 0
+},
+"Tantilla coronata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 20499,
+"n1": 10877,
+"n3": 0
+},
+"Tantilla cucullata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1937,
+"n1": 1211,
+"n3": 0
+},
+"Tantilla gracilis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 33217,
+"n1": 8668,
+"n3": 0
+},
+"Tantilla hobartsmithi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 18786,
+"n1": 11545,
+"n3": 0
+},
+"Tantilla nigriceps": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 39426,
+"n1": 11185,
+"n3": 0
+},
+"Tantilla oolitica": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 442,
+"n1": 0,
+"n3": 0
+},
+"Tantilla planiceps": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2230,
+"n1": 1853,
+"n3": 0
+},
+"Tantilla relicta": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2122,
+"n1": 1757,
+"n3": 0
+},
+"Tantilla wilcoxi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 335,
+"n1": 708,
+"n3": 0
+},
+"Tantilla yaquia": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1633,
+"n1": 1345,
+"n3": 0
+},
+"Trimorphodon lambda": {
+"src": [
+"GAP (parent), clipped",
+"iNaturalist"
+],
+"note": null,
+"cite": "DeVitt et al. 2008",
+"n2": 14261,
+"n1": 0,
+"n3": 0
+},
+"Trimorphodon lyrophanes": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 8054,
+"n1": 0,
+"n3": 0
+},
+"Trimorphodon vilkinsonii": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 3251,
+"n1": 0,
+"n3": 0
+},
+"Agkistrodon conanti": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 8570,
+"n1": 0,
+"n3": 0
+},
+"Agkistrodon contortrix": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 79561,
+"n1": 0,
+"n3": 0
+},
+"Agkistrodon laticinctus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 18873,
+"n1": 0,
+"n3": 0
+},
+"Agkistrodon piscivorus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 47838,
+"n1": 0,
+"n3": 0
+},
+"Crotalus adamanteus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 11478,
+"n1": 3955,
+"n3": 0
+},
+"Crotalus atrox": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 40699,
+"n1": 10472,
+"n3": 0
+},
+"Crotalus cerastes": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 9167,
+"n1": 4701,
+"n3": 0
+},
+"Crotalus cerberus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4983,
+"n1": 1819,
+"n3": 0
+},
+"Crotalus horridus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 68562,
+"n1": 26620,
+"n3": 0
+},
+"Crotalus lepidus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8152,
+"n1": 3271,
+"n3": 0
+},
+"Crotalus molossus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 10440,
+"n1": 0,
+"n3": 0
+},
+"Crotalus oreganus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 50037,
+"n1": 13948,
+"n3": 0
+},
+"Crotalus ornatus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 11391,
+"n1": 0,
+"n3": 0
+},
+"Crotalus pricei": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 305,
+"n1": 1257,
+"n3": 0
+},
+"Crotalus pyrrhus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 11083,
+"n1": 0,
+"n3": 0
+},
+"Crotalus ruber": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 863,
+"n1": 720,
+"n3": 0
+},
+"Crotalus scutulatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 13894,
+"n1": 6098,
+"n3": 0
+},
+"Crotalus stephensi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 3902,
+"n1": 0,
+"n3": 0
+},
+"Crotalus tigris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2291,
+"n1": 1821,
+"n3": 0
+},
+"Crotalus viridis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 68713,
+"n1": 19020,
+"n3": 0
+},
+"Crotalus willardi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 699,
+"n1": 934,
+"n3": 0
+},
+"Sistrurus catenatus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 2454,
+"n1": 0,
+"n3": 0
+},
+"Sistrurus miliarius": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 30289,
+"n1": 18448,
+"n3": 0
+},
+"Sistrurus tergeminus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 29423,
+"n1": 0,
+"n3": 0
+},
+"Carphophis amoenus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 38802,
+"n1": 12045,
+"n3": 0
+},
+"Carphophis vermis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 12948,
+"n1": 8073,
+"n3": 0
+},
+"Coniophanes imperialis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 235,
+"n1": 118,
+"n3": 0
+},
+"Contia longicauda": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 4033,
+"n1": 0,
+"n3": 0
+},
+"Contia tenuis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 7169,
+"n1": 0,
+"n3": 0
+},
+"Diadophis punctatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 173896,
+"n1": 38225,
+"n3": 0
+},
+"Farancia abacura": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 35591,
+"n1": 7833,
+"n3": 0
+},
+"Farancia erytrogramma": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 11124,
+"n1": 8100,
+"n3": 0
+},
+"Heterodon kennerlyi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7424,
+"n1": 4578,
+"n3": 0
+},
+"Heterodon nasicus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 54856,
+"n1": 27894,
+"n3": 0
+},
+"Heterodon platirhinos": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 120519,
+"n1": 22948,
+"n3": 0
+},
+"Heterodon simus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8567,
+"n1": 4605,
+"n3": 0
+},
+"Hypsiglena chlorophaea": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 42339,
+"n1": 9111,
+"n3": 0
+},
+"Hypsiglena jani": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 35737,
+"n1": 8786,
+"n3": 0
+},
+"Hypsiglena ochrorhyncha": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 6090,
+"n1": 0,
+"n3": 0
+},
+"Leptodeira septentrionalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 365,
+"n1": 360,
+"n3": 0
+},
+"Rhadinaea flavilata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7139,
+"n1": 4937,
+"n3": 0
+},
+"Micruroides euryxanthus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5233,
+"n1": 1947,
+"n3": 0
+},
+"Micrurus fulvius": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8768,
+"n1": 6591,
+"n3": 0
+},
+"Micrurus tener": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 14030,
+"n1": 3830,
+"n3": 0
+},
+"Hydrophis platurus": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Accidental strandings, southern California",
+"n2": 10,
+"n1": 0,
+"n3": 0
+},
+"Rena dulcis": {
+"src": [
+"GAP (parent), clipped",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 30917,
+"n1": 0,
+"n3": 0
+},
+"Rena humilis": {
+"src": [
+"GAP (parent), clipped",
+"iNaturalist"
+],
+"note": null,
+"cite": "Adalsteinsson et al. 2009",
+"n2": 13868,
+"n1": 530,
+"n3": 0
+},
+"Rena segrega": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Adalsteinsson et al. 2009",
+"n2": 7723,
+"n1": 0,
+"n3": 0
+},
+"Clonophis kirtlandii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 10188,
+"n1": 5131,
+"n3": 0
+},
+"Liodytes alleni": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4334,
+"n1": 1452,
+"n3": 0
+},
+"Liodytes rigida": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 23241,
+"n1": 7943,
+"n3": 0
+},
+"Nerodia clarkii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2944,
+"n1": 4083,
+"n3": 0
+},
+"Nerodia cyclopion": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8522,
+"n1": 5386,
+"n3": 0
+},
+"Nerodia erythrogaster": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 65368,
+"n1": 18161,
+"n3": 0
+},
+"Nerodia fasciata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 30830,
+"n1": 8768,
+"n3": 0
+},
+"Nerodia floridana": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4799,
+"n1": 3006,
+"n3": 0
+},
+"Nerodia harteri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 745,
+"n1": 1567,
+"n3": 0
+},
+"Nerodia paucimaculata": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 1086,
+"n1": 0,
+"n3": 0
+},
+"Nerodia rhombifer": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 45339,
+"n1": 10893,
+"n3": 0
+},
+"Nerodia sipedon": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 96226,
+"n1": 25097,
+"n3": 0
+},
+"Nerodia taxispilota": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 16378,
+"n1": 3866,
+"n3": 0
+},
+"Regina grahamii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 31818,
+"n1": 17313,
+"n3": 0
+},
+"Regina septemvittata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 30841,
+"n1": 17061,
+"n3": 0
+},
+"Seminatrix pygaea": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7386,
+"n1": 3789,
+"n3": 0
+},
+"Storeria dekayi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 119207,
+"n1": 20329,
+"n3": 0
+},
+"Storeria occipitomaculata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 103793,
+"n1": 30196,
+"n3": 0
+},
+"Storeria victa": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3575,
+"n1": 1643,
+"n3": 0
+},
+"Thamnophis atratus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3976,
+"n1": 1974,
+"n3": 0
+},
+"Thamnophis brachystoma": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1536,
+"n1": 1334,
+"n3": 179
+},
+"Thamnophis butleri": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2706,
+"n1": 5718,
+"n3": 0
+},
+"Thamnophis couchii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3364,
+"n1": 2307,
+"n3": 0
+},
+"Thamnophis cyrtopsis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 22103,
+"n1": 10004,
+"n3": 0
+},
+"Thamnophis elegans": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 96480,
+"n1": 18011,
+"n3": 0
+},
+"Thamnophis eques": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 208,
+"n1": 2737,
+"n3": 0
+},
+"Thamnophis gigas": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 766,
+"n1": 1084,
+"n3": 0
+},
+"Thamnophis hammondii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2150,
+"n1": 1192,
+"n3": 0
+},
+"Thamnophis marcianus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 35447,
+"n1": 9623,
+"n3": 0
+},
+"Thamnophis ordinoides": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6650,
+"n1": 2007,
+"n3": 0
+},
+"Thamnophis proximus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 52296,
+"n1": 19621,
+"n3": 0
+},
+"Thamnophis radix": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 66242,
+"n1": 13009,
+"n3": 0
+},
+"Thamnophis rufipunctatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2177,
+"n1": 1989,
+"n3": 0
+},
+"Thamnophis saurita": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 58818,
+"n1": 15778,
+"n3": 0
+},
+"Thamnophis sirtalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 211909,
+"n1": 38370,
+"n3": 0
+},
+"Tropidoclonion lineatum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 31432,
+"n1": 17355,
+"n3": 0
+},
+"Virginia striatula": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 46797,
+"n1": 13537,
+"n3": 0
+},
+"Virginia valeriae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 57196,
+"n1": 20423,
+"n3": 0
+},
+"Elgaria coerulea": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 19251,
+"n1": 7366,
+"n3": 0
+},
+"Elgaria kingii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5464,
+"n1": 3892,
+"n3": 0
+},
+"Elgaria multicarinata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 13934,
+"n1": 5435,
+"n3": 0
+},
+"Elgaria panamintina": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 891,
+"n1": 0,
+"n3": 0
+},
+"Gerrhonotus infernalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2558,
+"n1": 1420,
+"n3": 0
+},
+"Ophisaurus attenuatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 56387,
+"n1": 29266,
+"n3": 0
+},
+"Ophisaurus compressus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4805,
+"n1": 2206,
+"n3": 0
+},
+"Ophisaurus mimicus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 9080,
+"n1": 0,
+"n3": 0
+},
+"Ophisaurus ventralis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 15622,
+"n1": 6888,
+"n3": 0
+},
+"Anniella alexanderae": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Papenfuss and Parham 2013",
+"n2": 110,
+"n1": 44,
+"n3": 0
+},
+"Anniella campi": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Papenfuss and Parham 2013",
+"n2": 87,
+"n1": 57,
+"n3": 0
+},
+"Anniella grinnelli": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Papenfuss and Parham 2013",
+"n2": 607,
+"n1": 273,
+"n3": 0
+},
+"Anniella pulchra": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 2238,
+"n1": 0,
+"n3": 0
+},
+"Anniella stebbinsi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 1786,
+"n1": 0,
+"n3": 0
+},
+"Anolis carolinensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 46415,
+"n1": 10187,
+"n3": 28
+},
+"Anolis distichus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2848,
+"n1": 0,
+"n3": 0
+},
+"Crotaphytus bicinctores": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 26445,
+"n1": 7314,
+"n3": 0
+},
+"Crotaphytus collaris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 58339,
+"n1": 11033,
+"n3": 0
+},
+"Crotaphytus nebrius": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1273,
+"n1": 620,
+"n3": 0
+},
+"Crotaphytus reticulatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1149,
+"n1": 970,
+"n3": 0
+},
+"Crotaphytus vestigium": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 702,
+"n1": 939,
+"n3": 0
+},
+"Gambelia copeii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 37,
+"n1": 95,
+"n3": 0
+},
+"Gambelia sila": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 714,
+"n1": 812,
+"n3": 0
+},
+"Gambelia wislizenii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 41744,
+"n1": 14834,
+"n3": 0
+},
+"Coleonyx brevis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 6312,
+"n1": 3683,
+"n3": 0
+},
+"Coleonyx reticulatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 182,
+"n1": 194,
+"n3": 0
+},
+"Coleonyx switaki": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 141,
+"n1": 0,
+"n3": 0
+},
+"Coleonyx variegatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 14662,
+"n1": 4356,
+"n3": 0
+},
+"Heloderma suspectum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7352,
+"n1": 3437,
+"n3": 0
+},
+"Dipsosaurus dorsalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 9033,
+"n1": 3357,
+"n3": 0
+},
+"Sauromalus ater": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 9715,
+"n1": 5141,
+"n3": 0
+},
+"Callisaurus draconoides": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 15345,
+"n1": 6704,
+"n3": 0
+},
+"Cophosaurus texanus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 20085,
+"n1": 10706,
+"n3": 0
+},
+"Holbrookia elegans": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1219,
+"n1": 975,
+"n3": 0
+},
+"Holbrookia lacerata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 2862,
+"n1": 0,
+"n3": 0
+},
+"Holbrookia maculata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 45255,
+"n1": 14943,
+"n3": 0
+},
+"Holbrookia propinqua": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2063,
+"n1": 1495,
+"n3": 0
+},
+"Holbrookia subcaudalis": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 2139,
+"n1": 0,
+"n3": 0
+},
+"Petrosaurus mearnsi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 335,
+"n1": 617,
+"n3": 0
+},
+"Phrynosoma blainvillii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3604,
+"n1": 2998,
+"n3": 0
+},
+"Phrynosoma cornutum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 37049,
+"n1": 17428,
+"n3": 0
+},
+"Phrynosoma douglasii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 12211,
+"n1": 7099,
+"n3": 0
+},
+"Phrynosoma goodei": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 895,
+"n1": 1027,
+"n3": 0
+},
+"Phrynosoma hernandesi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 63104,
+"n1": 18815,
+"n3": 0
+},
+"Phrynosoma mcallii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 957,
+"n1": 702,
+"n3": 0
+},
+"Phrynosoma modestum": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 12430,
+"n1": 7281,
+"n3": 0
+},
+"Phrynosoma ornatissimum": {
+"src": [
+"GAP (parent), clipped"
+],
+"note": null,
+"cite": "Montanucci 2015",
+"n2": 4088,
+"n1": 0,
+"n3": 0
+},
+"Phrynosoma platyrhinos": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 27600,
+"n1": 10334,
+"n3": 0
+},
+"Phrynosoma solare": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4989,
+"n1": 2533,
+"n3": 0
+},
+"Sceloporus arenicolus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1043,
+"n1": 1470,
+"n3": 0
+},
+"Sceloporus becki": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Wiens and Reeder 1997",
+"n2": 39,
+"n1": 0,
+"n3": 0
+},
+"Sceloporus bimaculosus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8556,
+"n1": 3944,
+"n3": 0
+},
+"Sceloporus clarkii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7455,
+"n1": 2692,
+"n3": 0
+},
+"Sceloporus consobrinus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 79623,
+"n1": 0,
+"n3": 0
+},
+"Sceloporus cowlesi": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 17829,
+"n1": 0,
+"n3": 0
+},
+"Sceloporus cyanogenys": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5807,
+"n1": 0,
+"n3": 0
+},
+"Sceloporus graciosus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 62076,
+"n1": 23131,
+"n3": 0
+},
+"Sceloporus grammicus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 414,
+"n1": 657,
+"n3": 0
+},
+"Sceloporus jarrovii": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1892,
+"n1": 1193,
+"n3": 0
+},
+"Sceloporus magister": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 18107,
+"n1": 7453,
+"n3": 0
+},
+"Sceloporus marmoratus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 3135,
+"n1": 0,
+"n3": 0
+},
+"Sceloporus merriami": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2691,
+"n1": 1465,
+"n3": 0
+},
+"Sceloporus occidentalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 40695,
+"n1": 10078,
+"n3": 0
+},
+"Sceloporus olivaceus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 14489,
+"n1": 3828,
+"n3": 0
+},
+"Sceloporus orcutti": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 671,
+"n1": 731,
+"n3": 0
+},
+"Sceloporus poinsettii": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 12413,
+"n1": 0,
+"n3": 0
+},
+"Sceloporus slevini": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 616,
+"n1": 571,
+"n3": 0
+},
+"Sceloporus tristichus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 17816,
+"n1": 9023,
+"n3": 0
+},
+"Sceloporus undulatus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 55310,
+"n1": 0,
+"n3": 0
+},
+"Sceloporus virgatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 313,
+"n1": 295,
+"n3": 0
+},
+"Sceloporus woodi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1960,
+"n1": 1385,
+"n3": 0
+},
+"Uma inornata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 75,
+"n1": 129,
+"n3": 0
+},
+"Uma notata": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 522,
+"n1": 787,
+"n3": 0
+},
+"Uma rufopunctata": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 127,
+"n1": 0,
+"n3": 0
+},
+"Uma scoparia": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1736,
+"n1": 1460,
+"n3": 0
+},
+"Uma thurmanae": {
+"src": [
+"curated points"
+],
+"note": null,
+"cite": "Derycke et al. 2020",
+"n2": 28,
+"n1": 0,
+"n3": 0
+},
+"Urosaurus graciosus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5142,
+"n1": 2918,
+"n3": 0
+},
+"Urosaurus microscutatus": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 214,
+"n1": 0,
+"n3": 0
+},
+"Urosaurus ornatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 36496,
+"n1": 8556,
+"n3": 0
+},
+"Uta stansburiana": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 62153,
+"n1": 16681,
+"n3": 0
+},
+"Phyllodactylus nocticolus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 198,
+"n1": 383,
+"n3": 0
+},
+"Rhineura floridana": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1862,
+"n1": 1515,
+"n3": 0
+},
+"Plestiodon anthracinus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 20599,
+"n1": 18459,
+"n3": 0
+},
+"Plestiodon callicephalus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 758,
+"n1": 638,
+"n3": 0
+},
+"Plestiodon egregius": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8521,
+"n1": 3857,
+"n3": 0
+},
+"Plestiodon fasciatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 92978,
+"n1": 15431,
+"n3": 0
+},
+"Plestiodon gilberti": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 11669,
+"n1": 5706,
+"n3": 0
+},
+"Plestiodon inexpectatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 29572,
+"n1": 8231,
+"n3": 0
+},
+"Plestiodon laticeps": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 69493,
+"n1": 10098,
+"n3": 0
+},
+"Plestiodon multivirgatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 19601,
+"n1": 19844,
+"n3": 0
+},
+"Plestiodon obsoletus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 46476,
+"n1": 11603,
+"n3": 0
+},
+"Plestiodon reynoldsi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 910,
+"n1": 1231,
+"n3": 0
+},
+"Plestiodon septentrionalis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 25588,
+"n1": 19540,
+"n3": 0
+},
+"Plestiodon skiltonianus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 45312,
+"n1": 15111,
+"n3": 0
+},
+"Plestiodon tetragrammus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": "GAP layer for this name maps the Arizona Mountain Skink, not Texas; iNaturalist open range used",
+"n2": 16540,
+"n1": 0,
+"n3": 0
+},
+"Scincella lateralis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 76859,
+"n1": 12532,
+"n3": 0
+},
+"Sphaerodactylus notatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 243,
+"n1": 194,
+"n3": 0
+},
+"Aspidoscelis arizonae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 406,
+"n1": 941,
+"n3": 0
+},
+"Aspidoscelis burti": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 2303,
+"n1": 0,
+"n3": 0
+},
+"Aspidoscelis exsanguis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 10577,
+"n1": 4429,
+"n3": 0
+},
+"Aspidoscelis gularis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 21255,
+"n1": 5574,
+"n3": 0
+},
+"Aspidoscelis hyperythrus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 642,
+"n1": 335,
+"n3": 0
+},
+"Aspidoscelis laredoensis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 496,
+"n1": 1076,
+"n3": 0
+},
+"Aspidoscelis marmoratus": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 10530,
+"n1": 0,
+"n3": 0
+},
+"Aspidoscelis neavesi": {
+"src": [],
+"note": "Laboratory-origin species; not known in the wild.",
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Aspidoscelis neomexicanus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5428,
+"n1": 3426,
+"n3": 0
+},
+"Aspidoscelis neotesselatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 914,
+"n1": 1207,
+"n3": 0
+},
+"Aspidoscelis priscillae": {
+"src": [],
+"note": "Laboratory-origin species; not known in the wild.",
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Aspidoscelis scalaris": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 519,
+"n1": 835,
+"n3": 0
+},
+"Aspidoscelis sexlineatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 102696,
+"n1": 20343,
+"n3": 0
+},
+"Aspidoscelis sonorae": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3176,
+"n1": 1579,
+"n3": 0
+},
+"Aspidoscelis tesselatus": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 13495,
+"n1": 5507,
+"n3": 0
+},
+"Aspidoscelis tigris": {
+"src": [
+"iNaturalist",
+"GAP (pre-split fence)"
+],
+"note": null,
+"cite": null,
+"n2": 45467,
+"n1": 0,
+"n3": 0
+},
+"Aspidoscelis townsendae": {
+"src": [],
+"note": "Laboratory-origin species; not known in the wild.",
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Aspidoscelis uniparens": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 8693,
+"n1": 4485,
+"n3": 0
+},
+"Aspidoscelis velox": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 15866,
+"n1": 5370,
+"n3": 64
+},
+"Xantusia arizonae": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 427,
+"n1": 0,
+"n3": 0
+},
+"Xantusia bezyi": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 548,
+"n1": 0,
+"n3": 0
+},
+"Xantusia gracilis": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 21,
+"n1": 0,
+"n3": 0
+},
+"Xantusia henshawi": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 586,
+"n1": 534,
+"n3": 0
+},
+"Xantusia riversiana": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 31,
+"n1": 8,
+"n3": 0
+},
+"Xantusia sierrae": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 129,
+"n1": 0,
+"n3": 0
+},
+"Xantusia vigilis": {
+"src": [
+"GAP",
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7849,
+"n1": 4911,
+"n3": 0
+},
+"Xantusia wigginsi": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 145,
+"n1": 0,
+"n3": 0
+},
+"Rhinella marina": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3846,
+"n1": 0,
+"n3": 0
+},
+"Dendrobates auratus": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Eleutherodactylus coqui": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 185,
+"n1": 0,
+"n3": 0
+},
+"Eleutherodactylus planirostris": {
+"src": [
+"iNaturalist",
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 11746,
+"n1": 10793,
+"n3": 0
+},
+"Osteopilus septentrionalis": {
+"src": [
+"iNaturalist",
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 5958,
+"n1": 10725,
+"n3": 0
+},
+"Xenopus laevis": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2218,
+"n1": 0,
+"n3": 0
+},
+"Xenopus tropicalis": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Glandirana rugosa": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Typhlonectes natans": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 150,
+"n1": 0,
+"n3": 0
+},
+"Caiman crocodilus": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Agama picticauda": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4734,
+"n1": 0,
+"n3": 0
+},
+"Calotes versicolor": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Leiolepis belliana": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Leiolepis rubritaeniata": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Anolis allisoni": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Anolis chlorocyanus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Anolis cristatellus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2706,
+"n1": 0,
+"n3": 0
+},
+"Anolis cybotes": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 98,
+"n1": 0,
+"n3": 0
+},
+"Anolis dominicensis": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Anolis equestris": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3147,
+"n1": 0,
+"n3": 0
+},
+"Anolis garmani": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Anolis porcatus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Anolis sagrei": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 37092,
+"n1": 27225,
+"n3": 0
+},
+"Anolis trinitatis": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Chamaeleo calyptratus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 16528,
+"n1": 0,
+"n3": 0
+},
+"Furcifer oustaleti": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Furcifer pardalis": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Trioceros jacksonii": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Basiliscus vittatus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3430,
+"n1": 0,
+"n3": 0
+},
+"Cyrtopodion scabrum": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 392,
+"n1": 0,
+"n3": 0
+},
+"Gehyra mutilata": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Gekko badenii": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Gekko gecko": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2374,
+"n1": 0,
+"n3": 0
+},
+"Hemidactylus frenatus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3666,
+"n1": 0,
+"n3": 0
+},
+"Hemidactylus garnotii": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 7661,
+"n1": 0,
+"n3": 0
+},
+"Hemidactylus mabouia": {
+"src": [
+"iNaturalist",
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 4716,
+"n1": 0,
+"n3": 0
+},
+"Hemidactylus parvimaculatus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4669,
+"n1": 0,
+"n3": 0
+},
+"Hemidactylus platyurus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 3627,
+"n1": 0,
+"n3": 0
+},
+"Hemidactylus turcicus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 64881,
+"n1": 33089,
+"n3": 0
+},
+"Hemiphyllodactylus typus": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Lepidodactylus lugubris": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 524,
+"n1": 0,
+"n3": 0
+},
+"Phelsuma grandis": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 831,
+"n1": 0,
+"n3": 0
+},
+"Phelsuma guimbeaui": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Phelsuma laticauda": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 5958,
+"n1": 0,
+"n3": 0
+},
+"Ctenosaura conspicuosa": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Ctenosaura macrolopha": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 27,
+"n1": 0,
+"n3": 0
+},
+"Ctenosaura pectinata": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Ctenosaura similis": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2966,
+"n1": 0,
+"n3": 0
+},
+"Iguana iguana": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4481,
+"n1": 0,
+"n3": 0
+},
+"Acanthodactylus boskianus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Lacerta bilineata": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Podarcis muralis": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2037,
+"n1": 0,
+"n3": 0
+},
+"Podarcis siculus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4736,
+"n1": 0,
+"n3": 0
+},
+"Leiocephalus carinatus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 4460,
+"n1": 0,
+"n3": 0
+},
+"Leiocephalus schreibersii": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Ptyodactylus hasselquistii": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Tarentola annularis": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Tarentola mauritanica": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 834,
+"n1": 0,
+"n3": 0
+},
+"Chalcides ocellatus": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Cryptoblepharus poecilopleurus": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Emoia cyanura": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Emoia impar": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Eutropis multifasciata": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Lampropholis delicata": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Ornithuroscincus noctua": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Trachylepis quinquetaeniata": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Gonatodes albogularis": {
+"src": [
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 208,
+"n1": 0,
+"n3": 0
+},
+"Sphaerodactylus argus": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Sphaerodactylus elegans": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1236,
+"n1": 0,
+"n3": 0
+},
+"Ameiva ameiva": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1786,
+"n1": 0,
+"n3": 0
+},
+"Ameiva praesignis": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Aspidoscelis motaguae": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 367,
+"n1": 0,
+"n3": 0
+},
+"Cnemidophorus lemniscatus": {
+"src": [
+"iNaturalist",
+"GAP"
+],
+"note": null,
+"cite": null,
+"n2": 1268,
+"n1": 0,
+"n3": 0
+},
+"Salvator merianae": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 1154,
+"n1": 0,
+"n3": 0
+},
+"Tupinambis teguixin": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Varanus niloticus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Acrochordus javanicus": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Boa constrictor": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Epicrates cenchria": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Python bivittatus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 2461,
+"n1": 0,
+"n3": 0
+},
+"Python sebae": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Indotyphlops braminus": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 17387,
+"n1": 9742,
+"n3": 0
+},
+"Staurotypus salvinii": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Palea steindachneri": {
+"src": [],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Pelodiscus maackii": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+},
+"Pelodiscus sinensis": {
+"src": [
+"iNaturalist"
+],
+"note": null,
+"cite": null,
+"n2": 0,
+"n1": 0,
+"n3": 0
+}
+}

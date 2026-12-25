@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"species": "Batrachoseps altasierrae", "status": "expected", "sources": ["GAP (parent), clipped"], "citation": "Jockusch et al. 2012"},"geometry":{"type":"Polygon","coordinates":[[[-118.65,35.55],[-118.65,35.6],[-118.6,35.6],[-118.6,35.65],[-118.55,35.65],[-118.55,35.6],[-118.55,35.55],[-118.65,35.55]]]}}]}

@@ -1,0 +1,11 @@
+numpy
+scipy
+shapely
+pyogrio
+pyproj
+rasterio
+pyshp
+pypdf
+pillow
+requests
+mwparserfromhell

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Herpidex</string>
+    <string name="title_activity_main">Herpidex</string>
+    <string name="package_name">org.herpidex.app</string>
+    <string name="custom_url_scheme">org.herpidex.app</string>
+</resources>

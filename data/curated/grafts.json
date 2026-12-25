@@ -1,0 +1,266 @@
+{
+ "_about": "Species missing from the dated trees. sister = attach on that tip's branch (halfway; age is NOT an estimate). mrca = attach as an unresolved branch at the common ancestor of the listed tips. Ages of grafted nodes are shown in the app as 'not dated; younger than X'.",
+ "rename": {
+  "Eleutherodactylus campi": "Eleutherodactylus cystignathoides",
+  "Oxybelis microphthalmus": "Oxybelis aeneus",
+  "Sonora cincta": "Chilomeniscus stramineus"
+ },
+ "sister": {
+  "Anaxyrus monfontanus": "Anaxyrus boreas",
+  "Anaxyrus nevadensis": "Anaxyrus boreas",
+  "Anaxyrus williamsi": "Anaxyrus boreas",
+  "Rhinella horribilis": "Rhinella marina",
+  "Pseudacris collinsorum": "Pseudacris brachyphona",
+  "Pseudacris hypochondriaca": "Pseudacris regilla",
+  "Pseudacris sierra": "Pseudacris regilla",
+  "Aneides caryaensis": "Aneides aeneus",
+  "Aneides iecanus": "Aneides flavipunctatus",
+  "Aneides niger": "Aneides flavipunctatus",
+  "Aneides klamathensis": "Aneides flavipunctatus",
+  "Eurycea arenicola": "Eurycea cirrigera",
+  "Eurycea hillisi": "Eurycea chamberlaini",
+  "Eurycea paludicola": "Eurycea quadridigitata",
+  "Eurycea sphagnicola": "Eurycea quadridigitata",
+  "Eurycea braggi": "Eurycea spelaea",
+  "Eurycea nerea": "Eurycea spelaea",
+  "Eurycea subfluvicola": "Eurycea multiplicata",
+  "Hydromantes samweli": "Hydromantes shastae",
+  "Hydromantes wintu": "Hydromantes shastae",
+  "Plethodon dixi": "Plethodon wehrlei",
+  "Plethodon jacksoni": "Plethodon wehrlei",
+  "Plethodon pauleyi": "Plethodon wehrlei",
+  "Necturus louisianensis": "Necturus maculosus",
+  "Necturus moleri": "Necturus beyeri",
+  "Necturus mounti": "Necturus beyeri",
+  "Siren nettingi": "Siren intermedia",
+  "Siren sphagnicola": "Siren intermedia",
+  "Macrochelys suwanniensis": "Macrochelys temminckii",
+  "Graptemys sabinensis": "Graptemys ouachitensis",
+  "Terrapene triunguis": "Terrapene carolina",
+  "Kinosternon hippocrepis": "Kinosternon subrubrum",
+  "Kinosternon steindachneri": "Kinosternon subrubrum",
+  "Sternotherus intermedius": "Sternotherus minor",
+  "Sternotherus peltifer": "Sternotherus minor",
+  "Lichanura orcutti": "Lichanura trivirgata",
+  "Arizona occidentalis": "Arizona elegans",
+  "Cemophora lineri": "Cemophora coccinea",
+  "Drymarchon melanurus": "Drymarchon couperi",
+  "Gyalopion quadrangulare": "Gyalopion canum",
+  "Lampropeltis floridana": "Lampropeltis getula",
+  "Lampropeltis meansi": "Lampropeltis getula",
+  "Lampropeltis multifasciata": "Lampropeltis zonata",
+  "Lampropeltis nigrita": "Lampropeltis splendida",
+  "Lampropeltis rhombomaculata": "Lampropeltis calligaster",
+  "Lampropeltis occipitolineata": "Lampropeltis rhombomaculata",
+  "Masticophis piceus": "Masticophis flagellum",
+  "Masticophis fuliginosus": "Masticophis flagellum",
+  "Opheodrys carinatus": "Opheodrys aestivus",
+  "Pantherophis quadrivittatus": "Pantherophis alleghaniensis",
+  "Salvadora deserticola": "Salvadora hexalepis",
+  "Salvadora lineata": "Salvadora grahamiae",
+  "Sonora annulata": "Sonora occipitalis",
+  "Sonora episcopa": "Sonora semiannulata",
+  "Sonora taylori": "Sonora semiannulata",
+  "Agkistrodon conanti": "Agkistrodon piscivorus",
+  "Agkistrodon laticinctus": "Agkistrodon contortrix",
+  "Crotalus ornatus": "Crotalus molossus",
+  "Crotalus pyrrhus": "Crotalus mitchellii",
+  "Crotalus stephensi": "Crotalus mitchellii",
+  "Sistrurus tergeminus": "Sistrurus catenatus",
+  "Contia longicauda": "Contia tenuis",
+  "Heterodon kennerlyi": "Heterodon nasicus",
+  "Rena segrega": "Rena humilis",
+  "Storeria victa": "Storeria dekayi",
+  "Tantilla oolitica": "Tantilla relicta",
+  "Anniella alexanderae": "Anniella pulchra",
+  "Anniella campi": "Anniella pulchra",
+  "Anniella grinnelli": "Anniella pulchra",
+  "Anniella stebbinsi": "Anniella pulchra",
+  "Holbrookia subcaudalis": "Holbrookia lacerata",
+  "Phrynosoma ornatissimum": "Phrynosoma hernandesi",
+  "Sceloporus becki": "Sceloporus occidentalis",
+  "Sceloporus bimaculosus": "Sceloporus magister",
+  "Sceloporus marmoratus": "Sceloporus variabilis",
+  "Uma thurmanae": "Uma rufopunctata",
+  "Urosaurus microscutatus": "Urosaurus nigricaudus",
+  "Eretmochelys imbricata": "Caretta caretta",
+  "Coniophanes imperialis": "Rhadinaea flavilata",
+  "Agama picticauda": "Chamaeleo calyptratus"
+ },
+ "mrca": {
+  "Lithobates kauffeldi": [
+   "Lithobates sphenocephalus",
+   "Lithobates pipiens",
+   "Lithobates palustris"
+  ],
+  "Batrachoseps wakei": [
+   "Batrachoseps minor",
+   "Batrachoseps pacificus"
+  ],
+  "Siren reticulata": [
+   "Siren intermedia",
+   "Siren lacertina"
+  ],
+  "Ophisaurus compressus": [
+   "Ophisaurus attenuatus",
+   "Ophisaurus ventralis"
+  ],
+  "Ophisaurus mimicus": [
+   "Ophisaurus attenuatus",
+   "Ophisaurus ventralis"
+  ],
+  "Coleonyx reticulatus": [
+   "Coleonyx brevis",
+   "Coleonyx variegatus"
+  ],
+  "Coleonyx switaki": [
+   "Coleonyx brevis",
+   "Coleonyx variegatus"
+  ],
+  "Tantilla atriceps": [
+   "Tantilla hobartsmithi",
+   "Tantilla gracilis",
+   "Tantilla planiceps"
+  ],
+  "Tantilla cucullata": [
+   "Tantilla hobartsmithi",
+   "Tantilla gracilis",
+   "Tantilla coronata"
+  ],
+  "Tantilla wilcoxi": [
+   "Tantilla hobartsmithi",
+   "Tantilla gracilis",
+   "Tantilla coronata"
+  ],
+  "Tantilla yaquia": [
+   "Tantilla hobartsmithi",
+   "Tantilla gracilis",
+   "Tantilla planiceps"
+  ],
+  "Deirochelys reticularia": [
+   "Chrysemys picta",
+   "Graptemys geographica",
+   "Trachemys scripta"
+  ]
+ },
+ "hybrid": {
+  "Aspidoscelis arizonae": "Aspidoscelis inornatus",
+  "Aspidoscelis exsanguis": "Aspidoscelis burti",
+  "Aspidoscelis sonorae": "Aspidoscelis burti",
+  "Aspidoscelis neomexicanus": "Aspidoscelis tigris",
+  "Aspidoscelis tesselatus": "Aspidoscelis tigris",
+  "Aspidoscelis neotesselatus": "Aspidoscelis tigris",
+  "Aspidoscelis neavesi": "Aspidoscelis exsanguis",
+  "Aspidoscelis priscillae": "Aspidoscelis exsanguis",
+  "Aspidoscelis townsendae": "Aspidoscelis exsanguis"
+ },
+ "notHybrid": [
+  "Aspidoscelis arizonae"
+ ],
+ "desmognathus": {
+  "src": "Topology: clades of Pyron et al. 2022 (Ecol. Evol. 12:e8574); names per Pyron and Beamer 2022-2023. Reticulate history; deep branches unresolved. Crown age: Jetz and Pyron 2018.",
+  "tree": [
+   [
+    "wrighti",
+    "organi"
+   ],
+   [
+    [
+     [
+      "folkertsi",
+      "aureatus"
+     ],
+     [
+      "amphileucus",
+      "gvnigeusgwotli"
+     ]
+    ],
+    [
+     "aeneus",
+     [
+      "imitator",
+      [
+       [
+        "kanawha",
+        "mavrokoilius",
+        [
+         "marmoratus"
+        ],
+        [
+         "intermedius"
+        ]
+       ],
+       [
+        [
+         "ochrophaeus",
+         "orestes"
+        ],
+        [
+         "abditus",
+         "welteri",
+         [
+          [
+           "planiceps",
+           "fuscus"
+          ],
+          [
+           [
+            "auriculatus",
+            [
+             "valtos",
+             [
+              "lycos",
+              "bairdi"
+             ]
+            ]
+           ],
+           [
+            [
+             "brimleyorum",
+             [
+              "valentinei",
+              "pascagoula"
+             ]
+            ],
+            [
+             [
+              [
+               "monticola",
+               "cheaha"
+              ],
+              [
+               "ocoee",
+               "apalachicolae",
+               "perlapsus"
+              ]
+             ],
+             [
+              [
+               "adatsihi",
+               "balsameus"
+              ],
+              [
+               "campi",
+               "santeetlah",
+               "tilleyi",
+               "catahoula",
+               [
+                "conanti",
+                "anicetus",
+                "carolinensis"
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ }
+}

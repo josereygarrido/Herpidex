@@ -1,0 +1,20 @@
+# Raw downloads and anything that must not be published
+data/raw/
+.venv/
+node_modules/
+dist/
+*.apk
+*.aab
+.DS_Store
+app/android/.gradle/
+app/android/**/build/
+app/android/local.properties
+
+# Point localities: rebuilt by the pipeline, never published
+data/derived/desmog_points.json
+
+# Your own source files stay on your computer; only the folder guide is shared
+data/source/**
+!data/source/
+!data/source/README.md
+__pycache__/

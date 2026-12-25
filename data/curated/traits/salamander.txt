@@ -1,0 +1,254 @@
+# Lines: @Genus ; traits ; eggs ; larvae     then     epithet ; total length cm ; traits (override genus) ; diagnostic note
+# cx=NAME marks species that are not reliably separable by eye from others with the same NAME: use range. aq=1 lives entirely in water.
+@Ambystoma;feet=5 gill=n groove=n jaw=n tail=keel build=rob hab=pond;Jelly masses or small clusters in ponds, attached to stems (marbled and ringed differ, see species).;Pond type: bushy gills, tall tail fin reaching the shoulders.
+annulatum;14-23;dors=bands dcol=brown vent=pale;Narrow pale yellow rings on a slender dark brown body, with a pale lower side line. Small head. Eggs in autumn, loose clusters.
+barbouri;11-17;dors=mottle dcol=grey vent=dark cx=texanum;Small blunt head, grey lichen-like frosting. Same look as A. texanum; tooth shape separates them in the hand lens. Breeds in streams and sticks eggs singly under flat rocks.
+bishopi;8-13;dors=net dcol=black vent=salt cx=flatwoods;Slender, black with fine silver-grey net or frosting. Same look as A. cingulatum; the two are divided by the Apalachicola River (this one west). Eggs laid singly on dry pond floor in autumn. Larvae boldly striped tan and black.
+californiense;15-22;dors=spots dcol=black vent=dark;Glossy black with rounded cream or yellow spots; broad blunt snout, small eyes. Central California grassland pools.
+cingulatum;9-13;dors=net dcol=black vent=salt cx=flatwoods;Slender, black with fine silver-grey net or bands. East of the Apalachicola River. Eggs laid singly on dry pond floor; larvae boldly striped.
+gracile;14-22;dors=plain/flecks dcol=brown vent=brown;Uniform chocolate brown with thick swollen glands behind the eyes and a rough glandular ridge on the tail. Eggs in firm, orange-sized masses.
+jeffersonianum;11-21;dors=flecks dcol=grey vent=pale cx=unisexual;Long toes and wide snout, brownish grey, few blue flecks. All-female hybrid (unisexual) animals look intermediate with laterale; range or genetics needed.
+laterale;8-14;dors=flecks dcol=black vent=blk cx=unisexual;Small, blue-black with many blue-white flecks on sides, like old enamelware. Black around the vent. Unisexual hybrids look intermediate.
+mabeei;8-11;dors=flecks dcol=brown vent=dark;Small narrow head, long toes, pale silvery flecks thickest along the sides. Atlantic Coastal Plain.
+macrodactylum;10-17;dors=stripe dcol=black vent=dark;Dark with a yellow, green or tan back stripe, often broken into blotches; very long fourth hind toe.
+maculatum;15-24;dors=spots dcol=black vent=grey;Two irregular rows of round yellow (front ones often orange) spots. Plain grey belly. Eggs in firm jelly masses, clear, milky or green with algae.
+mavortium;15-33;dors=bands/blotch/spots dcol=black/olive vent=dark/mott;Large, small eyes, bold yellow bars or blotches in the plains; dark or netted forms west. Belly usually dark. Large gilled adults (axolotls) common.
+opacum;8-12;dors=bands dcol=black vent=blk;Stout, black with white (male) or silver (female) crossbands that often join. Breeds in autumn; female coils around single eggs in a dry pool bed.
+talpoideum;8-12;dors=flecks dcol=grey vent=grey;Short and stocky with an oversized flat head and large feet; bluish-white flecks. Pale stripe down the belly in young. Often gilled as an adult.
+texanum;11-18;dors=mottle dcol=grey vent=blk cx=texanum;Tiny head and short snout with overhanging upper jaw; grey lichen-like blotches fading with age. Pond breeder; eggs in small loose clusters.
+tigrinum;17-33;dors=spots/blotch dcol=black vent=mott/yel;Large, small eyes, irregular olive-yellow blotches that extend low on the sides. Belly olive-yellow marbled with black.
+@Dicamptodon;feet=5 gill=n groove=n jaw=n tail=keel build=rob hab=stream dors=mottle dcol=brown vent=pale;Single white eggs under rocks deep in streams, guarded by the female.;Stream type: short bushy red gills, dark tail tip, pale stripe behind the eye, four stubby toes that overlap when pressed.
+aterrimus;17-33;cx=Dicamptodon;Dark, finely marbled. The only giant salamander in the Rocky Mountains (Idaho and extreme Montana). Often stays gilled.
+copei;11-20;gill=y/n aq=1;Usually stays gilled for life. Slender head, short limbs (toes do not meet), tan granules in yellow-brown patches. Olympic Peninsula to N Oregon.
+ensatus;17-30;cx=Dicamptodon;Coarse copper marbling; marbling often on throat and under limbs. San Francisco Bay to Mendocino.
+tenebrosus;17-34;cx=Dicamptodon;Fine to coarse tan marbling on dark brown; throat usually clean. NW California to British Columbia.
+@Amphiuma;feet=tiny gill=n groove=n jaw=n tail=keel build=worm hab=swamp aq=1 dors=plain dcol=grey;Bead-like strings under logs in mud, guarded by the coiled female.;Hatchlings about 5 cm with short pale gills that are lost soon after hatching.
+means;37-116;vent=dark;Eel-like with four tiny useless legs, each with two toes. Belly dark grey, little contrast with back.
+pholeter;13-33;vent=dark;Small eel-like body, four minute legs with one toe each. Deep liquid muck, eastern Gulf Coast.
+tridactylum;46-106;vent=pale;Eel-like with four tiny legs, three toes each. Belly pale, contrasting with dark back; dark throat patch.
+@Cryptobranchus;feet=5 gill=n groove=n jaw=n tail=fin build=flat hab=river aq=1;Long strings of pea-sized yellowish eggs under big flat rocks, guarded by the male.;Gilled to about 18 months, 10-13 cm.
+alleganiensis;29-74;dors=plain/blotch dcol=brown vent=pale;Huge, flat, wrinkled skin folds down the sides, tiny eyes. Ozark animals have larger dark blotches and dark-mottled chin.
+@Aneides;feet=5 gill=n groove=y jaw=n tail=rnd build=slim hab=rock;Grape-like cluster hung by single stalks from the roof of a crevice or log, guarded by the female.;None: hatches as a tiny adult.
+aeneus;8-14;dors=net dcol=green vent=pale cx=greensal;Flat, long legs, square-tipped toes, yellow-green lichen-like patches on black. In rock crevices and on trees.
+caryaensis;8-13;dors=net dcol=green vent=pale cx=greensal;Hickory Nut Gorge, NC only. Like A. aeneus, but narrower head and green pattern more broken. Range is the practical character.
+ferreus;8-13;dors=mottle dcol=brown vent=dark;Mottled, clouded brown-grey with brassy frosting; square toe tips; long limbs. N of Smith River, Oregon coast ranges.
+flavipunctatus;10-17;dors=flecks/plain dcol=black vent=blk hab=forest cx=blacksal;Black, often plain or with tiny white or yellow flecks, triangular head in males. Mendocino and Sonoma counties.
+hardii;8-13;dors=mottle dcol=brown vent=pale hab=forest;Slender, faded brown with bronze mottling; toes barely expanded. Mountains of S New Mexico only.
+iecanus;10-16;dors=flecks dcol=black vent=blk hab=forest cx=blacksal;Black with many fine whitish flecks. Shasta County, California.
+klamathensis;10-15;dors=mottle dcol=green vent=dark hab=forest cx=blacksal;Heavy green-grey frosting that covers the black. Klamath region.
+lugubris;11-18;dors=spots dcol=brown vent=pale;Brown with small yellow spots, massive head with bulging jaw muscles, square toe tips, prehensile tail. Climbs oaks.
+niger;11-17;dors=plain dcol=black vent=blk hab=forest cx=blacksal;Adults solid black. Santa Cruz Mountains only.
+vagrans;8-13;dors=mottle dcol=brown vent=dark;Clouded grey-brown frosting, square toe tips. California north coast, S of Smith River.
+@Batrachoseps;feet=4 gill=n groove=y jaw=n tail=rnd build=worm hab=forest dors=stripe/plain dcol=brown vent=dark;Small clusters of single eggs under damp cover, sometimes communal, laid in winter rains.;None: hatches as a tiny adult.
+altasierrae;8-12;cx=slender;Greenhorn Mountains. Worm-like with four hind toes. Separated from its neighbours by range and genetics.
+attenuatus;8-14;cx=slender;Very worm-like, minute limbs, often a brick-red to tan stripe. San Francisco Bay area and north coast.
+bramei;8-11;cx=slender;Upper Kern Canyon west side. Rather broad head, long limbs for the group.
+campi;7-11;build=slim dors=blotch/plain dcol=grey;Inyo Mountains. Robust, wide head, brown with silvery grey patches, no stripe.
+diabolicus;7-12;cx=slender;Hell Hollow area, lower Merced to American rivers, Sierra foothills. Slim, narrow head.
+gabrieli;8-11;cx=slender;San Gabriel and W San Bernardino Mountains talus. Coppery stripe or patches on neck, long limbs.
+gavilanensis;9-14;cx=slender;Gabilan and nearby ranges. Very worm-like with a tan stripe.
+gregarius;8-14;cx=slender;W Sierra foothills south of Yosemite. Tiny head and limbs; communal nests.
+incognitus;8-12;cx=slender;Santa Lucia Range, San Simeon area.
+kawia;8-11;cx=slender;Kaweah River drainage, Tulare County.
+luciae;8-12;cx=slender;N Santa Lucia Range, Monterey County.
+major;10-16;cx=slender vent=pale;Large, pale grey-brown, pale belly. Lowland S California gardens and washes.
+minor;8-10;cx=slender;Tiny; Santa Lucia Range near Paso Robles. Occurs with B. incognitus.
+nigriventris;8-13;cx=slender vent=blk;Dark, often black belly, tiny limbs. Tehachapi and Transverse ranges, Channel Islands (Santa Cruz).
+pacificus;10-14;cx=slender vent=pale;Largest and stockiest of the coastal group; pinkish brown, white belly. Northern Channel Islands only.
+regius;7-10;cx=slender;Kings River drainage.
+relictus;7-11;cx=slender;Lower Kern River Canyon and Breckenridge Mountain, at seeps.
+robustus;9-13;build=slim dors=blotch dcol=grey;Kern Plateau. Robust, broad head, mottled reddish brown, no clear stripe.
+simatus;9-14;cx=slender;Lower Kern River Canyon. Long, flat head, long limbs for a slender salamander.
+stebbinsi;9-13;build=slim;Tehachapi Mountains. Broad head, large feet, tan or reddish light patches.
+wakei;8-12;cx=slender;Arguello area, W Santa Barbara County.
+wrighti;8-12;dors=spots vent=blk;Oregon Cascades. Black belly with large white flecks; four hind toes.
+@Desmognathus;feet=5 gill=n groove=y jaw=y tail=keel build=rob hab=stream;Grape-like cluster in a cavity under rock, moss or log by water, guarded by the female (July to October).;Short glistening white gills, pale spots in pairs down the back, larval period from weeks to 3 or more years by species.
+abditus;7-10;tail=rnd dors=stripe/blotch dcol=brown vent=dark hab=forest build=slim cx=mtn-dusky;Cumberland Plateau, Tennessee. No tail keel and no keratin toe tips (D. ocoee has both). Often a short row of red-brown spots on the back.
+adatsihi;5-11;tail=rnd dors=stripe dcol=brown vent=dark hab=forest build=slim cx=mtn-dusky src=lit;High Smokies and Plott Balsams, mostly above 1,200 m. 23-50 mm SVL, round tail with no keel (D. santeetlah is keeled). Often a straight, plain back stripe. No red cheeks (D. imitator often has them).
+aeneus;4-6;tail=rnd dors=stripe dcol=brown vent=salt hab=forest build=slim larva=none;Tiny, bronze to reddish wavy or straight stripe with a Y on the head, heart-shaped tongue rear; seepages and leaf litter. Eggs in moss; larvae barely feed.
+amphileucus;12-21;dors=blotch/plain dcol=brown vent=blk cx=blackbelly;Southern black-bellied. Stout, sharp-keeled tail, jet-black belly in adults, two rows of pale side dots. Blue Ridge of Georgia, South Carolina and adjacent North Carolina.
+anicetus;6-12;dors=blotch dcol=brown vent=mott cx=dusky;Foothills of the Blue Ridge escarpment, Polk and Henderson counties NC and adjacent SC. Range is the practical character.
+apalachicolae;8-10;tail=rnd dors=blotch dcol=brown vent=pale build=slim;Round tail drawn to a filament; pale belly; ravines of the Apalachicola and Chattahoochee.
+aureatus;8-14;tail=fin dors=blotch dcol=brown vent=pale/mott build=flat hab=river aq=1 cx=shovelnose src=lit;Shovel-nosed. 34-73 mm SVL. No vomerine teeth in either sex; paired golden blotches; pale or mottled belly. NE Georgia, NW South Carolina and adjacent NC.
+auriculatus;8-16;dors=plain dcol=black vent=blk hab=swamp cx=swampdusky;Dark brown to black, rows of pale portholes on sides, belly black with white flecks. Blackwater swamps, SE Georgia to the Florida Panhandle.
+bairdi;6-12;dors=blotch/stripe dcol=brown vent=mott cx=dusky;Piedmont and inner Coastal Plain of central North Carolina and south-central Virginia. Range is the practical character.
+balsameus;4-10;tail=rnd dors=stripe dcol=brown vent=dark hab=forest build=slim cx=mtn-dusky src=lit;Great Balsam Mountains above about 1,000 m. 19-47 mm SVL. Wavy-edged stripe; darkens early with age; round tail.
+brimleyorum;8-18;dors=plain dcol=brown vent=pale;Ouachita Mountains only. Large, plain brown, pale unmarked belly, single row of faint side dots.
+campi;4-11;tail=rnd dors=blotch dcol=brown vent=mott build=slim cx=dusky;Piedmont of Georgia and South Carolina to the NC escarpment, mostly below 900 m. Slender, 17-57 mm SVL, 6-8 pairs of often diamond-shaped blotches.
+carolinensis;7-11;tail=rnd dors=stripe/blotch dcol=brown vent=dark hab=forest build=slim cx=mtn-dusky;Blue Ridge from the Pigeon River NE to about Linville Falls. Very variable, round tail. Told from D. orestes and D. ocoee by range.
+catahoula;6-12;dors=blotch dcol=brown vent=mott cx=dusky;Louisiana west of the Mississippi and extreme E Texas. The only dusky in most of its range.
+cheaha;8-15;dors=mottle dcol=brown vent=pale cx=seal;Talladega Mountains and Alabama-Georgia Piedmont. Like D. monticola with plain, well-mixed pattern. Range is the practical character.
+conanti;6-13;dors=blotch dcol=brown vent=mott cx=dusky;6-8 pairs of golden or reddish round blotches, yellow-gold eye-jaw line, keeled tail. Tennessee Valley to the Gulf Coast.
+folkertsi;9-15;dors=blotch dcol=brown vent=blk;Dwarf black-bellied. Black belly but only about two-thirds the size of black-bellied species beside it; more zigzag back pattern. Nottely River area, N Georgia.
+fuscus;6-14;dors=blotch/stripe dcol=brown vent=mott cx=dusky;Keeled, triangular tail; belly lightly mottled; base of tail blotched or banded. Piedmont, Ridge and Valley and north to Canada.
+gvnigeusgwotli;12-21;dors=blotch/plain dcol=brown vent=blk cx=blackbelly;Cherokee black-bellied. Little Tennessee and Hiwassee drainages including the Smokies. Range is the practical character.
+imitator;7-11;tail=rnd dors=stripe/plain dcol=brown vent=dark hab=forest build=slim;Often yellow, orange or red cheeks, copying Plethodon jordani. Wavy stripe or plain black. Smokies and Balsams above 900 m.
+intermedius;8-15;tail=fin dors=mottle dcol=brown vent=grey build=flat hab=river aq=1 cx=shovelnose src=lit;Shovel-nosed. To 85 mm SVL. Vomerine teeth in both sexes, scattered pattern, long trunk. French Broad drainage and west.
+kanawha;12-21;dors=blotch/plain dcol=brown vent=blk cx=blackbelly;Kanawha black-bellied. New River drainage of NC, Virginia and West Virginia. Range is the practical character.
+lycos;6-12;dors=blotch dcol=brown vent=mott cx=dusky;Wolf dusky. Foothills of NC to Coastal Plain of SC, N to SE Virginia. Range is the practical character.
+marmoratus;8-15;tail=fin dors=mottle dcol=brown vent=grey build=flat hab=river aq=1 cx=shovelnose src=lit;Shovel-nosed. 30-75 mm SVL. Slit-like internal nostrils, fin-like tail, shorter head. NW North Carolina, SW Virginia, plus an isolated site in the New River Gorge.
+mavrokoilius;12-21;dors=blotch/plain dcol=brown vent=blk cx=blackbelly;Pisgah black-bellied. French Broad, Catawba, Watauga and Yadkin headwaters. Range is the practical character.
+monticola;8-15;dors=mottle/spots dcol=brown vent=pale cx=seal;Pale belly, strong dark worm-like or round marks on a buff back, compressed keeled tail tip, no pale tail-base patch.
+ochrophaeus;7-11;tail=rnd dors=stripe dcol=brown vent=dark hab=forest build=slim cx=mtn-dusky;Straight-edged stripe with dark chevrons down the middle; round tail. The only mountain dusky north of SW Virginia.
+ocoee;5-11;tail=rnd dors=blotch/stripe dcol=brown vent=dark hab=forest build=slim cx=mtn-dusky src=lit;15-54 mm SVL. Slight keel near tail tip and dark hard toe tips (D. abditus has neither); usually no solid stripe. Nantahala and Unicoi mountains, Cumberland Plateau of S Tennessee and NE Alabama.
+orestes;7-11;tail=rnd dors=stripe dcol=brown vent=dark hab=forest build=slim cx=mtn-dusky;Blue Ridge from about Linville Falls N to Floyd County, Virginia. Stripe usually straight. Range is the practical character.
+organi;4-6;tail=rnd dors=stripe dcol=red vent=pale hab=forest build=slim larva=none cx=pygmy;Pygmy: tiny, coppery stripe with herringbone marks, wrinkled eyelids and snout, silver-white side. NE of the French Broad River.
+pascagoula;7-12;tail=fin dors=stripe dcol=brown vent=dark hab=swamp build=slim cx=swampdusky src=lit;32-56 mm SVL. Long slender trunk, blunt snout, jagged portholes in up to three rows, bright orange stripe behind the eye, angular chevrons along the back stripe. Lower Pascagoula, Escatawpa and Mobile drainages.
+perlapsus;6-11;tail=rnd dors=blotch/stripe dcol=brown vent=dark hab=stream build=slim cx=mtn-dusky;Alarka and Cowee mountains through the Chattahoochee drainage to the Fall Line. Wet rock faces. Range is the practical character.
+planiceps;7-13;dors=mottle dcol=brown vent=mott cx=dusky;Flat-headed. Blue Ridge and Piedmont of SW Virginia near the Dan and Roanoke headwaters. Wide flat snout.
+santeetlah;6-10;tail=keel dors=blotch dcol=olive vent=yel;High-elevation seeps of the Unicoi, Smoky and Great Balsam mountains. Plain greenish brown, weakly keeled tail, yellow wash on belly and limbs.
+tilleyi;6-11;dors=blotch dcol=brown vent=mott cx=dusky;Max Patch dusky. Bald Mountains near Max Patch, NC and Tennessee, only. Range is the practical character.
+valentinei;8-15;tail=fin dors=plain dcol=brown vent=dark hab=swamp cx=swampdusky;Pearl River to Pascagoula swamps, E Louisiana to SW Alabama. Rounded scallops along the stripe, regular orange-ringed portholes. Larger than D. pascagoula.
+valtos;8-15;dors=plain dcol=black vent=blk hab=swamp cx=swampdusky;Carolina swamp dusky. Coastal Plain from E Georgia to SE Virginia. Range is the practical character.
+welteri;8-17;dors=mottle dcol=brown vent=mott;Black Mountain. Dark-tipped toes, strongly keeled tail, faint speckled belly. E Kentucky, SW Virginia, NE Tennessee.
+wrighti;4-6;tail=rnd dors=stripe dcol=red vent=pale hab=forest build=slim larva=none cx=pygmy;Pygmy: tiny, coppery stripe with herringbone marks, wrinkled eyelids and snout. SW of the French Broad River.
+@Ensatina;feet=5 gill=n groove=y jaw=n tail=cons build=rob hab=forest;Small grape-like cluster under bark or logs, guarded by the female.;None: hatches as a tiny adult.
+eschscholtzii;8-15;dors=plain/spots/blotch/bands dcol=brown/orange/black vent=pale;Tail pinched at the base, long legs, base of limbs yellow or orange. Very variable by subspecies: plain, painted, yellow-eyed, or black with large orange or cream blotches.
+@Eurycea;feet=5 gill=n groove=y jaw=n tail=keel build=slim hab=stream;Single layer of white eggs stuck under a submerged rock.;Stream type: feathery red gills, slim body, tail fin stops at the hips.
+aquatica;8-13;dors=stripe dcol=brown vent=yel hab=spring build=rob;Dark, chunky two-lined type with broad head, short tail and black sides. Big springs, N Alabama, Georgia and S Tennessee.
+arenicola;5-9;dors=stripe dcol=orange vent=yel cx=twolined;Sandhills of North Carolina. Small, orange to red-brown, weak side stripes with dark flecks.
+bislineata;6-12;dors=stripe dcol=yellow vent=yel cx=twolined;Two dark side lines breaking up behind the hips; 15-16 costal grooves. North of about central Virginia and Ohio.
+braggi;7-13;feet=5 dors=plain dcol=pale vent=pale hab=cave cx=grotto;Grotto type: pale, reduced eyes as adult. Arkansas (southern Ozarks). Larvae pigmented with eyes.
+chamberlaini;5-9;feet=4 dors=stripe dcol=yellow vent=yel hab=swamp cx=dwarf;Dwarf: four hind toes. Plain bright yellow belly, bronze back. Seepages, Carolinas to Alabama.
+chisholmensis;3-5;gill=y aq=1 dors=mottle dcol=yellow vent=pale hab=spring cx=txspring;Salado Springs, Bell County. Gilled for life; large head, reduced eyes.
+cirrigera;6-11;dors=stripe dcol=yellow vent=yel cx=twolined;Two dark side lines run well down the tail; 14 costal grooves; males often have cirri. South of central Virginia and Ohio.
+guttolineata;10-20;dors=stripe dcol=yellow vent=mott;Three dark stripes on tan-yellow, very long tail, belly mottled greenish grey.
+hillisi;5-9;feet=4 dors=stripe dcol=brown vent=yel hab=swamp cx=dwarf;Dwarf: four hind toes. Interior Alabama and Georgia, uplands near the Chattahoochee.
+junaluska;7-10;dors=flecks dcol=brown vent=yel;Short tail, long limbs, wavy broken side lines; large streams near the Cheoah River and W Smokies.
+latitans;3-10;gill=y aq=1 dors=mottle dcol=yellow vent=pale hab=cave cx=txspring;Cascade Caverns area, Texas Hill Country.
+longicauda;10-20;dors=spots dcol=yellow/orange vent=pale;Tail much longer than body with dark herringbone bars on its sides. Dark-sided form in the Midwest.
+lucifuga;10-20;dors=spots dcol=orange/red vent=pale hab=cave;Orange-red with scattered round black spots, wide flat head, long prehensile tail. No herringbone on the tail.
+multiplicata;5-10;dors=stripe dcol=brown vent=yel cx=ozark;Many-ribbed: 19-20 costal grooves, dull. Ouachita Mountains.
+nana;4-6;gill=y aq=1 dors=spots dcol=brown vent=yel hab=spring;San Marcos Springs only. Row of yellow flecks down each side, dark ring around the eye.
+naufragia;3-6;gill=y aq=1 dors=mottle dcol=brown vent=pale hab=spring cx=txspring;Springs of the San Gabriel River, Williamson County.
+neotenes;5-10;gill=y aq=1 dors=mottle dcol=yellow vent=pale hab=spring cx=txspring;Bexar and Kendall County springs, Texas.
+nerea;7-13;dors=plain dcol=pale vent=pale hab=cave cx=grotto;Grotto type. N Ozarks of Missouri, Arkansas, Kansas and Oklahoma.
+paludicola;5-9;feet=4 dors=stripe dcol=brown vent=yel hab=swamp cx=dwarf;Dwarf: four hind toes. W Gulf Coastal Plain, Mississippi to E Texas.
+pterophila;5-10;gill=y aq=1 dors=mottle dcol=brown vent=pale hab=spring cx=txspring;Fern Bank and Blanco River springs, Texas.
+quadridigitata;5-9;feet=4 dors=stripe dcol=brown vent=yel/salt hab=swamp cx=dwarf;Dwarf: four hind toes. Row of pale dots along the dark side; lower Coastal Plain, North Carolina to Florida.
+rathbuni;9-14;gill=y aq=1 dors=plain dcol=pale vent=pale hab=cave;White, no visible eyes, spatula-shaped snout, toothpick legs. Aquifer under San Marcos, Texas.
+robusta;8-11;gill=y aq=1 dors=plain dcol=pale vent=pale hab=cave;Known from four animals from beneath the Blanco River, 1951. Like E. rathbuni, stockier with shorter legs.
+sosorum;4-8;gill=y aq=1 dors=mottle dcol=brown vent=pale hab=spring;Barton Springs, Austin. Mottled salt-and-pepper to purplish; squared snout, orange-topped tail.
+spelaea;7-13;dors=plain dcol=pale vent=pale hab=cave cx=grotto;Grotto: pale pinkish adult with eyelids partly fused. Central Ozarks of Missouri and Arkansas.
+sphagnicola;4-7;feet=4 dors=stripe dcol=brown vent=yel hab=swamp cx=dwarf;Dwarf: four hind toes. Sphagnum seeps of the Gulf Coast, Florida Panhandle to Mississippi.
+subfluvicola;4-7;gill=y aq=1 dors=mottle dcol=brown vent=pale hab=stream;Gravel of Slunger Creek, Lake Catherine area, Arkansas. Gilled for life.
+tonkawae;4-6;gill=y aq=1 dors=mottle dcol=brown vent=pale hab=spring cx=txspring;Jollyville Plateau springs, Austin. Three dark spots on the head, wide yellowish tail fin.
+tridentifera;4-8;gill=y aq=1 dors=plain dcol=pale vent=pale hab=cave cx=txspring;Comal blind: pale, tiny eyes, abruptly flattened snout. Honey Creek area, Texas.
+troglodytes;4-8;gill=y aq=1 dors=mottle dcol=yellow vent=pale hab=spring cx=txspring;Valdina Farms and W Edwards Plateau springs.
+tynerensis;5-10;gill=y/n dors=stripe/mottle dcol=grey vent=pale cx=ozark;Oklahoma salamander. Ozark Plateau; either gilled, small and mottled grey in gravel creeks, or transformed with a stripe.
+wallacei;5-8;gill=y aq=1 dors=plain dcol=pale vent=pale hab=cave;Georgia blind. White-pink, no eyes, long gills, broad flat snout. Deep aquifer, SW Georgia and Florida Panhandle.
+waterlooensis;3-5;gill=y aq=1 dors=plain dcol=pale vent=pale hab=cave;Austin blind. Barton Springs. Pearly, eyespots only, long flat snout, weak tail fin.
+wilderae;7-12;dors=stripe dcol=orange/yellow vent=yel cx=twolined;Blue Ridge two-lined. Brighter orange-yellow, side lines breaking into dots past mid-tail; males with cirri. Southern Appalachians.
+@Gyrinophilus;feet=5 gill=n groove=y jaw=n tail=keel build=rob hab=spring;Single white eggs in one layer under a rock in a spring, guarded.;Large, pale, flat-snouted, with small eyes and pinkish gills; larval life 3-4 years.
+gulolineatus;10-23;gill=y aq=1 dors=flecks dcol=brown vent=pale hab=cave;Berry Cave. Upper Tennessee River caves. Dark stripe on the throat, wide spatulate snout.
+palleucus;8-23;gill=y aq=1 dors=plain/spots dcol=pale vent=pale hab=cave;Tennessee Cave. Flesh-pink to brown, bright red gills, tiny eyes, flat snout.
+porphyriticus;12-23;dors=flecks/mottle dcol=orange/red vent=pale;Spring. Salmon to orange-brown, pale line edged in grey or black from eye to nostril (canthus rostralis).
+subterraneus;10-18;gill=y/n dors=net dcol=pale vent=pale hab=cave;General Davis Cave, West Virginia only. Pale with faint net pattern and tiny eyes.
+@Hemidactylium;feet=4 gill=n groove=y jaw=n tail=cons build=slim hab=forest;Clusters in sphagnum moss over water, often many females in one nest.;Pond type, tiny, tail fin reaching the shoulders, four hind toes.
+scutatum;5-10;dors=mottle dcol=brown vent=salt;Enamel-white belly with bold black dots, four hind toes, and a clear pinch at the tail base.
+@Hydromantes;feet=5 gill=n groove=y jaw=n tail=rnd build=flat hab=rock;Few large eggs in deep damp crevices, seldom seen.;None: hatches as a tiny adult.
+brunus;7-11;dors=plain/mottle dcol=olive vent=grey;Limestone. Merced River canyon, California. Uniform greenish grey to brown as adult; toes webbed.
+platycephalus;7-11;dors=mottle dcol=grey vent=mott;Mount Lyell. Flat, granite-patterned, webbed toes, short blunt tail used as a brace. High Sierra Nevada.
+samweli;8-11;dors=mottle dcol=brown vent=mott cx=websh;Samwel. Shasta Lake area limestone.
+shastae;8-11;dors=mottle dcol=brown vent=mott cx=websh;Shasta. Webbed toes, yellow tail. E Shasta Lake limestone.
+wintu;8-11;dors=mottle dcol=brown vent=mott cx=websh;Wintu. McCloud River arm, Shasta Lake.
+@Phaeognathus;feet=5 gill=n groove=y jaw=n tail=rnd build=rob hab=forest;Eggs in the burrow, seldom seen.;None: hatches as a tiny adult.
+hubrichti;10-26;dors=plain dcol=brown vent=brown;Red Hills. Long, plain dark brown, tiny legs, 20-22 costal grooves. Burrows in ravine slopes, S Alabama.
+@Plethodon;feet=5 gill=n groove=y jaw=n tail=rnd build=slim hab=forest;Small cluster hung in a damp cavity in a log or underground, guarded by the female.;None: hatches as a tiny adult.
+ainsworthi;8-11;dors=plain dcol=brown vent=pale;Bay Springs, Mississippi. Known from two museum animals from 1964. Very slender.
+albagula;11-20;build=rob dors=spots dcol=black vent=dark cx=slimy;W slimy. Ozarks to Texas. Black with white or silver spots. Range is the practical character.
+amplus;10-18;build=rob dors=plain dcol=grey vent=pale cx=jordani;Blue Ridge Gray-cheeked. Hickory Nut Gorge area, NC. Slate with pale belly.
+angusticlavius;6-10;dors=stripe dcol=red vent=salt;Ozark zigzag. Narrow back stripe, often straight. Ozarks.
+asupak;7-9;dors=plain/stripe dcol=brown vent=pale;Scott Bar. Klamath River at the Scott River. Long limbs, 17 costal grooves.
+aureolus;10-15;build=rob dors=flecks dcol=black vent=dark;Tellico. Brassy spots on back, yellow to white on sides. Unicoi foothills of Tennessee and NC.
+caddoensis;9-11;dors=flecks dcol=black vent=dark/mott;Caddo Mountain. Slender, black, tiny white spots and brassy flecks, pale throat. W Arkansas.
+chattahoochee;11-18;build=rob dors=spots dcol=black vent=dark cx=slimy;Chattahoochee slimy. N Georgia mountains. Range is the practical character.
+cheoah;9-13;build=rob dors=plain dcol=grey vent=grey;Cheoah Bald. Red legs, grey belly, weak brassy flecks. Cheoah Bald, NC only.
+chlorobryonis;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;Atlantic Coast slimy. Coastal Plain, SE Virginia to NE Georgia.
+cinereus;6-12;dors=stripe/plain dcol=red/grey vent=salt cx=redback;Red-backed. Straight-edged red stripe to the tail, or all grey (leadback). Salt-and-pepper belly, 18-20 costal grooves.
+cylindraceus;11-20;build=rob dors=spots dcol=black vent=dark cx=slimy;White-spotted slimy. Virginia and Carolina Piedmont and Blue Ridge. Pale throat, large white side spots.
+dixi;8-13;dors=flecks dcol=brown vent=grey cx=wehrlei;Dixie Caverns. Roanoke area caves, Virginia. Purplish with brassy and white flecks.
+dorsalis;6-11;dors=stripe dcol=red vent=mott cx=zigzag;N zigzag. Wavy-edged red stripe, orange in belly mottling. Indiana to N Alabama.
+dunni;10-15;build=rob dors=stripe dcol=yellow vent=grey;Dunn's. Greenish-yellow stripe that stops short of the tail tip. Wet rocks, W Oregon.
+electromorphus;8-13;dors=plain dcol=grey vent=dark cx=ravine;N ravine. Worm-like, tiny legs, silvery flecks. Ohio, N Kentucky, W Pennsylvania.
+elongatus;9-15;dors=plain/stripe dcol=brown vent=grey;Del Norte. Long body, short legs, partly webbed toes, reddish stripe fading to dark.
+fourchensis;13-18;build=rob dors=spots dcol=black vent=dark;Fourche Mountain. Two irregular rows of large white spots, brassy flecks. W Arkansas ridges.
+glutinosus;11-20;build=rob dors=spots dcol=black vent=dark cx=slimy;N slimy. Black with brassy and white spots, dark throat. Appalachians N of the Tennessee Valley to New York and Illinois.
+grobmani;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;SE slimy. S Georgia, Florida, S Alabama.
+hoffmani;9-13;dors=plain dcol=brown vent=dark;Valley and Ridge. White throat against dark belly. Virginia to Pennsylvania.
+hubrichti;8-13;dors=flecks dcol=black vent=blk;Peaks of Otter. Dark with many brassy flecks. Peaks of Otter, Virginia only.
+idahoensis;8-13;dors=stripe dcol=black vent=dark;Coeur d'Alene. Narrow yellow-orange stripe, pale throat, short webbed toes. N Idaho, W Montana.
+jacksoni;8-13;dors=flecks dcol=brown vent=grey cx=wehrlei;Blacksburg. Montgomery County area, Virginia.
+jordani;9-18;build=rob dors=plain dcol=black vent=dark;Red-cheeked. Plain black with red or orange cheeks. High Smokies only.
+kentucki;10-17;build=rob dors=flecks dcol=black vent=dark;Cumberland Plateau. Like slimy, but smaller, sparser spots, lighter chin, large round chin gland in males.
+kiamichi;12-19;build=rob dors=spots dcol=black vent=dark cx=slimy;Kiamichi slimy. Kiamichi and Round mountains, Oklahoma and Arkansas.
+kisatchie;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;Louisiana slimy. N-central Louisiana and S Arkansas.
+larselli;8-11;dors=stripe dcol=red vent=red;Larch Mountain. Red to salmon belly, reddish stripe with specks. Columbia Gorge and Washington Cascades.
+meridianus;11-18;build=rob dors=plain dcol=grey vent=grey cx=jordani;South Mountain gray-cheeked. South Mountains, NC only.
+metcalfi;9-17;build=rob dors=plain dcol=grey vent=pale cx=jordani;S gray-cheeked. Balsam, Blue Ridge S of Asheville to Highlands. Slate, pale cheeks and belly.
+mississippi;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;Mississippi slimy. Mississippi, W Alabama, W Tennessee.
+montanus;9-18;build=rob dors=plain dcol=grey vent=dark cx=jordani;N gray-cheeked. Mountains N of the French Broad to Virginia. Plain slate, darker belly than metcalfi.
+neomexicanus;9-14;feet=4/5 dors=flecks dcol=brown vent=dark;Jemez Mountains. Worm-like, fifth toe tiny or missing, brassy stippling.
+nettingi;8-12;dors=flecks dcol=black vent=blk;Cheat Mountain. Black with brassy flecks, dark belly and throat. High spruce, West Virginia.
+ocmulgee;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;Ocmulgee slimy. Ocmulgee drainage, central Georgia.
+ouachitae;10-16;build=rob dors=flecks/plain dcol=black/red vent=dark;Rich Mountain. Often chestnut red on the back, many small white flecks. Ouachita ridges.
+pauleyi;8-14;dors=spots dcol=brown vent=grey;Yellow-spotted woodland. Paired yellow spots. Cumberland Plateau of West Virginia and Kentucky.
+petraeus;11-18;build=rob dors=stripe dcol=red vent=blk hab=rock;Pigeon Mountain. Red-brown back, expanded webbed toe tips, black belly. NW Georgia only.
+punctatus;10-17;build=slim dors=spots dcol=brown vent=grey;White-spotted (Cow Knob). Large white or yellowish side spots, no brassy flecks, pale throat, webbed toes. Shenandoah and North mountains.
+richmondi;8-14;dors=plain dcol=brown vent=dark cx=ravine;S ravine. Worm-like, 19-22 costal grooves, tiny legs. E Kentucky, SW Virginia, NW NC.
+savannah;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;Savannah slimy. Burke, Jefferson and Richmond counties, Georgia.
+sequoyah;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;Sequoyah slimy. SE Oklahoma, SW Arkansas.
+serratus;6-10;dors=stripe/plain dcol=red vent=salt cx=redback;S red-backed. Saw-toothed stripe edges matching the costal grooves. Four separate areas, Georgia to Louisiana and Missouri.
+shenandoah;7-11;dors=stripe/plain dcol=black vent=blk;Shenandoah. Very dark belly (cinereus is salt-and-pepper); narrow red stripe or none. Three talus peaks, Virginia.
+sherando;7-10;dors=stripe/plain dcol=red vent=salt cx=redback;Big Levels. Longer limbs and wider head than cinereus. Augusta County, Virginia.
+shermani;9-18;build=rob dors=plain dcol=black vent=grey;Red-legged. Bright red on the legs. Nantahala Mountains.
+stormi;8-14;dors=flecks dcol=brown vent=pale;Siskiyou Mountains. Brown with light speckling, 17 costal grooves.
+teyahalee;12-21;build=rob dors=flecks dcol=black vent=grey cx=slimy;S Appalachian. Large, tiny white flecks, often small red spots on legs, pale throat. SW NC, SE Tennessee.
+vandykei;8-12;dors=stripe dcol=yellow vent=dark;Van Dyke's. Yellow, tan or rose stripe, pale yellow throat, short toes. W Washington.
+variolatus;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;S Carolina slimy. Lower Coastal Plain of South Carolina.
+vehiculum;6-11;dors=stripe dcol=red vent=mott;W red-backed. Even-edged stripe of red, tan or yellow running to the tail tip; 16 costal grooves. Pacific Northwest.
+ventralis;6-11;dors=stripe/plain dcol=red vent=mott cx=zigzag;S zigzag. Wavy red stripe with orange in the belly. E Tennessee to Alabama and Mississippi.
+virginia;8-13;dors=flecks dcol=black vent=dark;Shenandoah Mountain. Brassy flecks, longer and thinner than nettingi. Virginia and West Virginia border.
+websteri;6-9;dors=stripe/plain dcol=red vent=mott cx=zigzag;Webster's. Wavy red stripe. Scattered colonies, South Carolina to Mississippi and Louisiana.
+wehrlei;10-17;dors=flecks dcol=brown vent=grey cx=wehrlei;Wehrle's. Bluish-white side spots, webbed hind toes, white throat blotches; small red spots in the south.
+welleri;6-9;dors=blotch dcol=black vent=blk;Weller's. Small, black with golden to silvery metallic blotches. High spruce, NE Tennessee, NW NC, SW Virginia.
+yonahlossee;11-22;build=rob dors=stripe dcol=red vent=dark;Yonahlossee. Very large, wide chestnut-red back, grey-white side band. Blue Ridge N of the French Broad.
+@Pseudotriton;feet=5 gill=n groove=y jaw=n tail=keel build=rob hab=spring;Eggs singly attached under rocks or roots in seeps in autumn.;Stout, pale brown, mottled, with staghorn gills; larval life 2-3 years.
+montanus;8-20;dors=spots dcol=brown/red vent=pale/spot;Mud. Brown (dark) eyes, short snout, few round separate black spots. Mucky low-elevation seeps.
+ruber;10-18;dors=spots dcol=red/orange vent=spot;Red. Yellow (gold) eyes, longer snout, many irregular black spots that run together in old animals.
+@Stereochilus;feet=5 gill=n groove=y jaw=n tail=keel build=slim hab=swamp;Eggs singly on water moss.;Slim, small-headed, with pale-dark streaked sides.
+marginatus;6-11;dors=stripe dcol=yellow/brown vent=yel aq=1;Many-lined. Small pointed head with pale pores, short tail, several thin dark side lines. Swamps, Virginia to N Florida.
+@Urspelerpes;feet=5 gill=n groove=y jaw=n tail=rnd build=slim hab=stream;Eggs seldom seen; female carries few.;Small, brown, stream type.
+brucei;4-6;dors=stripe/plain dcol=yellow vent=pale;Patch-nosed. Tiny, yellow patch on snout; males with two dark side stripes, females plain. Tugaloo headwaters, Georgia and South Carolina.
+@Necturus;feet=4 gill=y groove=n jaw=n tail=fin build=rob hab=river aq=1;Pea-sized eggs hung singly beneath a submerged slab, guarded.;Small versions of the adult; stripes or spots by species.
+alabamensis;15-22;dors=plain dcol=brown vent=pale;Black Warrior. White unspotted belly; few or no spots on the back. Upper Black Warrior River.
+beyeri;16-25;dors=spots dcol=brown vent=spot cx=gulfwd;W Gulf. Tan with many small spots and net pattern, spotted belly. Louisiana, E Texas, S Mississippi.
+lewisi;16-28;dors=spots dcol=brown vent=spot;Neuse River. Strong round dark spots above and below; hatchlings dark-sided, not lined. Neuse and Tar rivers, NC.
+louisianensis;19-35;dors=spots/stripe dcol=yellow vent=pale;Red River. Light yellow-brown, stripe on each side of a wide tan back, central belly clear. Arkansas and Red river drainages.
+maculosus;20-49;dors=spots dcol=brown vent=mott/pale;Common. Very large, rusty brown, scattered blue-black blotches, dark bar through the eye, red gills. Hatchlings striped.
+moleri;14-22;dors=spots dcol=brown vent=spot cx=gulfwd;Apalachicola. Ochlockonee, Apalachicola-Flint to Choctawhatchee drainages.
+mounti;13-20;dors=plain/spots dcol=brown vent=pale cx=gulfwd;Escambia. Unspotted belly centre. Perdido to Choctawhatchee drainages, Alabama and Florida.
+punctatus;11-19;dors=plain dcol=brown vent=pale;Dwarf. Small, plain slate brown, clean bluish-white belly. Atlantic drainages, Virginia to Georgia.
+@Rhyacotriton;feet=5 gill=n groove=n jaw=n tail=keel build=slim hab=stream;Single large pale eggs loose in cracks of cold springs.;Stream type with very short gills and fins.
+cascadae;7-11;dors=spots dcol=brown vent=yel cx=torrent;Cascade. Heavy dark blotches along a crisp side line. W Cascades.
+kezeri;7-11;dors=plain dcol=brown vent=orange cx=torrent;Columbia. Few or no spots, yellow-orange belly. SW Washington, NW Oregon coast.
+olympicus;7-11;dors=flecks dcol=brown vent=orange cx=torrent;Olympic. Plain brown, white side flecks, bold dark blotches on orange belly. Olympic Peninsula.
+variegatus;7-11;dors=spots dcol=olive vent=yel cx=torrent;S. Greenish-yellow belly, heavy spotting above and below. Oregon coast to N California.
+@Notophthalmus;feet=5 gill=n groove=n jaw=n tail=fin build=slim hab=pond;Single eggs wrapped in leaves of water plants.;Pond type, dark line through the eye, slim.
+meridionalis;7-11;dors=spots dcol=olive vent=orange;Black-spotted. Large black spots above and below, no red spots, wavy yellow side line. S Texas.
+perstriatus;5-10;dors=stripe dcol=olive vent=yel;Striped. Continuous red line down each side from head to tail. N Florida, S Georgia.
+viridescens;6-14;dors=spots dcol=olive/orange vent=yel;Eastern. Aquatic adult olive with red spots or broken line and black-dotted yellow belly. Land eft orange-red and rough.
+@Taricha;feet=5 gill=n groove=n jaw=n tail=keel build=rob hab=pond dors=plain dcol=brown;Firm, round jelly mass (or single eggs in granulosa) on plants or under stones.;Pond type (stream type in rivularis).
+granulosa;13-22;vent=orange;Rough-skinned. Dark lower eyelid, small eyes that do not reach the head outline from above; brown sharply cut from orange. Eggs laid singly.
+rivularis;14-20;vent=red hab=stream;Red-bellied. Dark eyes with no yellow, tomato-red belly, wide dark band across the vent in males. N California coast.
+sierrae;13-20;vent=orange cx=Taricha;Sierra. Light lower eyelids and snout, large eyes, burnt-orange belly. Sierra Nevada.
+torosa;13-20;vent=yel/orange cx=Taricha;California. Light lower eyelids, large eyes reaching the head outline. Coast ranges.
+@Pseudobranchus;feet=3fr gill=y groove=n jaw=n tail=keel build=worm hab=swamp aq=1 dors=stripe dcol=brown;Single eggs on water plants.;Like tiny adults.
+axanthus;12-25;vent=grey;S dwarf siren. Dull stripes with weak edges. Peninsular Florida.
+striatus;10-22;vent=mott;N dwarf siren. Broad dark mid-stripe, bold yellow or buff side stripes; three toes on each front foot, no hind legs. S Carolina to N Florida.
+@Siren;feet=4fr gill=y groove=n jaw=n tail=keel build=worm hab=swamp aq=1;Clusters of several hundred eggs in muddy burrows or plants.;Tiny, with a red or yellow band across the snout and a fin along the whole back.
+intermedia;18-50;dors=flecks dcol=grey vent=dark cx=lessersiren;E lesser. 31-35 costal grooves. Atlantic and E Gulf Coastal Plain.
+lacertina;50-98;dors=flecks dcol=olive vent=grey;Greater. Large, 36-40 costal grooves, sides lighter with faint yellow-green dashes.
+nettingi;18-65;dors=spots dcol=grey vent=dark cx=lessersiren;W lesser. 34-37 costal grooves, small dark spots, belly with pale flecks. Mississippi Valley and W Gulf.
+reticulata;40-60;dors=net dcol=olive vent=yel;Reticulated. Leopard-like dark net or spots, small head, over 40 costal grooves. S Alabama and Florida Panhandle.
+sphagnicola;10-22;dors=stripe dcol=brown vent=dark;Seepage. Very small, with pale side and head stripes. Sphagnum seeps, Mississippi to Florida Panhandle.

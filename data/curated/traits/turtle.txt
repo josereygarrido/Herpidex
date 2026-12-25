@@ -1,0 +1,91 @@
+# epithet ; shell length cm ; traits ; note
+@Caretta;shell=hard limb=flip keel=1 head=plain plas=plain dcol=brown hab=sea aq=1;About 100-125 round, ping-pong-ball-sized eggs on ocean beaches.;Hatchling dark brown with three keels.
+caretta;80-115;;Loggerhead. Huge block head, reddish-brown shell, 5 or more pairs of side scutes with the first touching the neck scute.
+@Chelonia;shell=hard limb=flip keel=0 head=net plas=plain dcol=olive hab=sea aq=1;About 110-130 round eggs on ocean beaches.;Hatchling black above, pure white below.
+mydas;80-120;;Green. Four pairs of side scutes, one pair of scales between the eyes, small blunt head.
+@Eretmochelys;shell=hard limb=flip keel=1 head=net plas=plain dcol=brown hab=sea aq=1;About 130-160 round eggs.;Hatchling brown above and below.
+imbricata;60-90;;Hawksbill. Overlapping scutes, narrow hooked beak, two pairs of scales between the eyes, saw-toothed rear edge.
+@Lepidochelys;shell=hard limb=flip keel=1 head=plain plas=plain dcol=grey hab=sea aq=1;About 100-110 round eggs; mass daytime nesting in kempii.;Hatchling dark grey.
+kempii;55-75;;Kemp's ridley. Small round grey shell nearly as wide as long, 5 pairs of side scutes, pores on the bridge. Gulf and Atlantic.
+olivacea;55-75;dcol=olive;Olive ridley. 6-9 pairs of side scutes, often uneven. Pacific.
+@Dermochelys;shell=leather limb=flip keel=5+ head=spots plas=plain dcol=black hab=sea aq=1;About 80 large eggs plus small yolkless ones.;Hatchling black with white bead lines on the ridges.
+coriacea;130-180;;Leatherback. No scutes; seven long ridges in rubbery black skin; no claws.
+@Chelydra;shell=hard limb=web hinge=0 keel=3 head=plain plas=small dcol=brown hab=pond;20-50 round, hard, ping-pong-like eggs.;Hatchling dark, very rough, with long tail and pale dots along the edge.
+serpentina;20-49;;Common snapper. Saw-toothed tail nearly as long as the shell, tiny cross-shaped plastron, eyes visible from above.
+@Macrochelys;shell=hard limb=web hinge=0 keel=3 head=plain plas=small dcol=brown hab=river aq=1;15-50 round eggs near the water.;Hatchling very rough with long tail and pink lure.
+suwanniensis;38-70;cx=allig;Suwannee alligator snapper. Wide crescent notch at the rear of the shell. Suwannee drainage only.
+temminckii;38-80;cx=allig;Alligator snapper. Hooked beak, three high ridges, extra row of scutes above the edge, eyes ringed with star-like skin points, tongue lure.
+@Actinemys;shell=hard limb=web hinge=0 keel=0 head=spots plas=dark dcol=olive hab=pond;1-13 hard oval eggs on open slopes.;Hatchling with long tail and dark central plastron mark.
+marmorata;12-22;cx=pondt;Northwestern pond. Usually has triangular inguinal scutes; pale throat. N of San Francisco Bay and Sierra foothills.
+pallida;12-20;cx=pondt;Southwestern pond. Inguinal scutes small or missing; throat same shade as neck. S of San Francisco Bay.
+@Chrysemys;shell=hard limb=web hinge=0 keel=0 head=stripes plas=plain/dark dcol=olive hab=pond;2-20 oval, soft-white eggs.;Hatchling with a keel and bright red edge marks.
+dorsalis;10-20;dors=stripe plas=plain;Southern painted. Broad red or orange stripe down the back; plain yellow plastron.
+picta;10-25;plas=plain/dark;Painted. Smooth flat shell with red on the edge, yellow head stripes and spots, no notch at the rear. Plastron plain east, large branching figure west.
+@Clemmys;shell=hard limb=web hinge=0 keel=0 head=spots plas=blotch dcol=black hab=swamp;2-8 oval eggs in moss or tussocks.;Hatchling with one yellow dot per scute.
+guttata;8-14;dors=spots;Spotted. Small black shell with round yellow dots; orange or yellow head patches.
+@Deirochelys;shell=hard limb=web hinge=0 keel=0 head=stripes plas=plain dcol=olive hab=pond;5-15 oval eggs, laid autumn to spring.;Hatchling with net pattern.
+reticularia;10-25;dors=net;Chicken. Very long striped neck, yellow net on a pear-shaped shell, vertical stripes on the rump, wide yellow front-leg stripe.
+@Emydoidea;shell=hard limb=web hinge=1 keel=0 head=spots plas=blotch dcol=black hab=swamp;6-21 oval eggs.;Hatchling with long tail and dark plastron.
+blandingii;12-28;dors=spots;Blanding's. Bright yellow chin and throat, helmet-shaped shell with pale flecks, hinged plastron.
+@Glyptemys;shell=hard limb=web hinge=0 keel=1 head=plain plas=blotch dcol=brown hab=stream;Small clutch of oval eggs.;Hatchling dull brown with long tail.
+insculpta;14-24;;Wood. Rough shell of raised pyramids, orange on neck and legs, black blotches on yellow plastron.
+muhlenbergii;8-11;head=patch hab=swamp;Bog. Tiny; big orange or yellow patch behind each eye.
+@Graptemys;shell=hard limb=web hinge=0 keel=knob head=stripes plas=dark/plain dcol=olive hab=river aq=1;3-15 oval eggs on sandbars.;Hatchling boldly patterned, often with sharp keel knobs.
+barbouri;9-33;head=mask cx=broadhead;Barbour's. Broad pale mask behind the eye not joined to the snout blotch; curved bar under the chin. Apalachicola drainage. Females have huge heads.
+caglei;7-21;;Cagle's. Cream bar across the chin, V on top of head. Guadalupe drainage, Texas.
+ernsti;9-29;head=mask cx=broadhead;Escambia. Three-part snout blotch separate from the eye blotches. Escambia and Yellow rivers.
+flavimaculata;7-18;dors=blotch;Yellow-blotched. Solid yellow blotch filling most of each side scute, black spiky knobs. Pascagoula drainage.
+geographica;9-27;keel=1;Northern. Small, isolated yellow triangle behind the eye; map-like thin lines; low keel; plain plastron.
+gibbonsi;9-30;head=mask cx=broadhead;Pascagoula. Broad head, wide yellow bars on edge scutes. Pascagoula drainage.
+nigrinoda;7-19;dors=net;Black-knobbed. Round black knobs on the keel, narrow yellow rings on the side scutes. Mobile Basin.
+oculifera;7-22;dors=net;Ringed. Broad yellow ring on each side scute, yellow bar on lower jaw. Pearl River.
+ouachitensis;9-24;cx=falsemap;Ouachita. Square or oblong block behind the eye and spots under the eye and on the chin.
+pearlensis;9-30;head=mask cx=broadhead;Pearl. Black line unbroken down the midline of the shell. Pearl River.
+pseudogeographica;9-27;cx=falsemap;False map. Thin yellow crescent (or L) behind the eye; more leg stripes. White eye in the Mississippi form.
+pulchra;9-29;head=mask cx=broadhead;Alabama. Broad head; snout and eye blotches joined in one mask. Mobile Basin.
+sabinensis;7-16;cx=falsemap;Sabine. Oval spot behind the eye, 5-9 neck stripes reaching the eye, thin chin lines. Sabine and nearby rivers.
+versa;7-21;;Texas. J-shaped or horizontal orange line behind the eye, chin spots, bumpy front scutes. Colorado River, Texas.
+@Malaclemys;shell=hard limb=web hinge=0 keel=knob head=spots plas=plain/dark dcol=grey hab=saltmarsh;4-18 oval pinkish-white eggs above high tide.;Hatchling with bold rings.
+terrapin;10-23;dors=rings;Diamondback terrapin. Rings on each scute, pale grey skin with black spots or squiggles, pale lips. Salt marsh only.
+@Pseudemys;shell=hard limb=web hinge=0 keel=0 head=stripes plas=plain dcol=olive hab=river aq=1;8-25 oval eggs, sometimes with side nests.;Hatchling green, patterned, with light keel.
+alabamensis;20-33;plas=dark cx=redbelly;Alabama red-bellied. Notched upper jaw with cusps, arrow stripe on the snout, reddish plastron. Mobile Bay.
+concinna;20-40;dors=C cx=cooter;River. Backward-facing C on the second side scute, dark marks on the hinge line of the plastron.
+floridana;20-38;cx=cooter;Coastal plain. Plain yellow plastron, vertical light bar on second side scute, no hairpins on the head.
+gorzugi;18-37;dors=C;Rio Grande. Four rings on second side scute. Rio Grande and Pecos.
+nelsoni;20-37;plas=plain cx=redbelly;Florida red-bellied. Arrow on the snout, few head stripes, wide red bar on the side, reddish plastron.
+peninsularis;20-38;head=hairpin cx=cooter;Peninsula. Pair of yellow hairpins on top of the head, plain plastron. Florida.
+rubriventris;20-40;plas=dark cx=redbelly;Northern red-bellied. Arrow on the snout, notched jaw, reddish bars on dark sides. Mid-Atlantic, Massachusetts.
+texana;18-33;dors=C;Texas. Notched and cusped jaw, broad broken head stripes, thin dark lines on plastron. Central Texas.
+@Terrapene;shell=hard limb=stump hinge=1 keel=1 head=blotch plas=plain/dark dcol=brown hab=forest dome=high;2-8 oval, soft-white eggs.;Hatchling flat, brown, one pale spot per scute.
+carolina;11-20;dors=blotch cx=boxt;Eastern box. High dome with yellow-orange marks, closing plastron, usually four hind toes.
+ornata;10-15;dors=stripe plas=stripe hab=open;Ornate box. Flat-topped with radiating yellow lines on both shell and plastron, no keel.
+triunguis;11-18;dors=plain cx=boxt;Three-toed box. Usually three hind toes, plain olive to tan shell, orange or red spots on the head.
+@Trachemys;shell=hard limb=web hinge=0 keel=1 head=blotch plas=dark/blotch dcol=olive hab=pond;2-25 oval eggs.;Hatchling green with bold yellow lines.
+gaigeae;13-25;;Mexican Plateau (Big Bend) slider. Large black-edged orange spot well behind the eye and a small one touching it. Rio Grande.
+scripta;12-29;;Pond slider. Red stripe or yellow patch behind the eye, rounded lower jaw, notched rear shell, dark smudges on yellow plastron.
+@Kinosternon;shell=hard limb=web hinge=2 keel=0 head=plain plas=plain dcol=brown hab=pond;1-9 hard, brittle, oval eggs.;Hatchling with rough dark shell and orange-marked plastron.
+baurii;8-13;head=stripes dors=stripe;Striped mud. Three pale shell stripes, two pale lines on each side of the head.
+flavescens;9-16;dcol=olive;Yellow mud. Ninth edge scute (and tenth) much higher than the eighth; plain yellow jaws. Plains.
+hippocrepis;8-12;head=stripes cx=mudt;Mississippi mud. Two clear pale lines on each side of the head. Lower Mississippi Valley and W Gulf.
+hirtipes;10-18;head=net keel=3;Rough-footed mud. Net pattern on head, low keels. One creek in Presidio County, Texas.
+sonoriense;10-17;head=stripes keel=3 aq=1;Sonora mud. Mottled head stripes, long throat barbels, ninth edge scute not raised. Arizona and New Mexico.
+steindachneri;8-12;cx=mudt;Florida mud. Very small plastron with narrow bridge, enlarged head in old males. Peninsular Florida.
+stejnegeri;9-18;dcol=olive;Arizona mud. Ninth edge scute raised, long first central scute. S-central Arizona.
+subrubrum;7-12;head=spots cx=mudt;Eastern mud. Smooth oval shell, two plastron hinges, triangular pectoral scutes, head spotted or streaked.
+@Sternotherus;shell=hard limb=web hinge=1 keel=1 head=spots plas=small dcol=brown hab=river aq=1;1-9 hard, brittle, off-white eggs.;Hatchling with sharp keel.
+carinatus;10-17;;Razor-backed musk. Steep, tent-shaped shell; no gular scute; barbels on the chin only.
+depressus;7-12;head=net;Flattened musk. Very flat, wide shell. Upper Black Warrior River, Alabama.
+intermedius;8-14;cx=loggermusk;Intermediate musk. Spots and stripes mixed on the head. Choctawhatchee to Escambia drainages.
+minor;8-14;cx=loggermusk;Loggerhead musk. Dark spots on a pale head, three keels when young. Springs and rivers of Georgia and Florida.
+odoratus;7-14;head=stripes;Eastern musk (stinkpot). Two pale stripes on each side of a pointed head, barbels on chin and throat.
+peltifer;7-12;cx=loggermusk;Stripe-necked musk. Dark stripes on head and neck, single keel. Mobile and Tennessee drainages.
+@Gopherus;shell=hard limb=stump hinge=0 keel=0 head=plain plas=plain dcol=brown hab=open dome=high;2-15 round, hard, ping-pong-like eggs at the burrow mouth.;Hatchling yellow-orange, soft shelled.
+agassizii;20-38;cx=desertt;Mojave desert tortoise. High dome, elephant-like hind legs, wide box-shaped front. W and N of the Colorado River.
+berlandieri;12-22;;Texas tortoise. Small, nearly as wide as long, wedge-shaped head, often a doubled armpit scute. S Texas.
+flavomarginatus;28-39;;Bolson tortoise. Largest; pale edges; two enlarged spurs per thigh. Native to Mexico, reintroduced in New Mexico.
+morafkai;20-37;cx=desertt;Sonoran desert tortoise. Slightly pear-shaped, flatter shell, rocky slopes. S and E of the Colorado River.
+polyphemus;20-38;;Gopher tortoise. Wide flat shovel-like front legs, plastron projecting in front. Sandy pinelands of the Southeast.
+@Apalone;shell=soft limb=web hinge=0 keel=0 head=stripes plas=plain dcol=olive hab=river aq=1;4-33 round, hard, thin-shelled eggs on sandbars.;Hatchling round, patterned with dots or rings.
+ferox;15-60;;Florida softshell. Blunt bumps in several rows at the front of the shell, dark brown, orange-yellow lines on young.
+mutica;12-36;;Smooth softshell. No bumps on the front edge, plain feet, round nostrils with no ridge.
+spinifera;12-54;dors=spots;Spiny softshell. Spines along the front edge, dark rings on shell, streaked feet, C-shaped ridge in each nostril.

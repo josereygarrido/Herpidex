@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"species": "Eurycea waterlooensis", "status": "expected", "sources": ["GAP"], "citation": null},"geometry":{"type":"Polygon","coordinates":[[[-97.9,30.25],[-97.9,30.3],[-97.8,30.3],[-97.8,30.35],[-97.75,30.35],[-97.75,30.3],[-97.75,30.25],[-97.9,30.25]]]}}]}

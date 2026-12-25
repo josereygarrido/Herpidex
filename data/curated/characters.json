@@ -1,0 +1,684 @@
+{
+ "salamander": {
+  "chars": {
+   "gill": {
+    "q": "Outside gills on an adult?",
+    "w": 4,
+    "states": {
+     "y": "Feathery gills behind the head",
+     "n": "No outside gills"
+    }
+   },
+   "feet": {
+    "q": "How many legs and hind toes?",
+    "w": 5,
+    "states": {
+     "5": "Four legs, 5 hind toes",
+     "4": "Four legs, 4 hind toes",
+     "tiny": "Eel body, 4 minute legs",
+     "3fr": "Front legs only, 3 toes",
+     "4fr": "Front legs only, 4 toes"
+    }
+   },
+   "groove": {
+    "q": "Fine groove from nostril to lip? (hand lens)",
+    "w": 2,
+    "states": {
+     "y": "Groove present (lungless family)",
+     "n": "No groove"
+    }
+   },
+   "jaw": {
+    "q": "Pale line from eye to jaw corner, hind legs stouter than front?",
+    "w": 4,
+    "states": {
+     "y": "Pale eye-to-jaw line",
+     "n": "No eye-to-jaw line"
+    }
+   },
+   "tail": {
+    "q": "Tail shape in cross-section?",
+    "w": 4,
+    "states": {
+     "rnd": "Round, no keel",
+     "keel": "Flattened or keeled above",
+     "fin": "Paddle or blade-like fin",
+     "cons": "Pinched at the base"
+    }
+   },
+   "build": {
+    "q": "Body build?",
+    "w": 2,
+    "states": {
+     "rob": "Stout",
+     "slim": "Slender",
+     "worm": "Worm- or eel-like",
+     "flat": "Flattened"
+    }
+   },
+   "dors": {
+    "q": "Pattern on the back?",
+    "w": 3,
+    "states": {
+     "plain": "Plain, unmarked",
+     "spots": "Round spots",
+     "bands": "Crossbands",
+     "stripe": "Stripe down the back",
+     "blotch": "Paired blotches",
+     "mottle": "Mottled or marbled",
+     "flecks": "Fine flecks",
+     "net": "Net or lichen pattern"
+    }
+   },
+   "dcol": {
+    "q": "Main back colour?",
+    "w": 1.5,
+    "states": {
+     "black": "Black",
+     "brown": "Brown",
+     "red": "Red or chestnut",
+     "orange": "Orange",
+     "yellow": "Yellow or tan",
+     "grey": "Grey",
+     "olive": "Olive",
+     "green": "Green",
+     "pale": "Pinkish white"
+    }
+   },
+   "vent": {
+    "q": "Belly colour?",
+    "w": 3,
+    "states": {
+     "pale": "Pale, unmarked",
+     "dark": "Dark grey to brown",
+     "blk": "Black",
+     "grey": "Grey",
+     "brown": "Brown",
+     "salt": "Salt-and-pepper",
+     "mott": "Mottled",
+     "spot": "Pale with dark spots",
+     "yel": "Yellow",
+     "orange": "Orange",
+     "red": "Red"
+    }
+   },
+   "hab": {
+    "q": "Where was it?",
+    "w": 0.6,
+    "soft": 1,
+    "states": {
+     "stream": "Stream or its edge",
+     "spring": "Spring or seep",
+     "cave": "Cave or aquifer",
+     "forest": "Forest floor",
+     "pond": "Pond or near it",
+     "rock": "Rock crevice",
+     "swamp": "Swamp or muck",
+     "river": "River bed"
+    }
+   }
+  }
+ },
+ "frog": {
+  "chars": {
+   "pupil": {
+    "q": "Pupil shape in bright light?",
+    "w": 4,
+    "states": {
+     "horiz": "Horizontal",
+     "vert": "Vertical, cat-like",
+     "round": "Round"
+    }
+   },
+   "skin": {
+    "q": "Skin texture?",
+    "w": 3,
+    "states": {
+     "warty": "Warty and dry",
+     "smooth": "Smooth",
+     "rough": "Finely rough",
+     "granular": "Pebbled"
+    }
+   },
+   "par": {
+    "q": "Glands (parotoids) behind the eyes?",
+    "w": 4,
+    "states": {
+     "none": "None",
+     "oval": "Oval",
+     "round": "Round",
+     "kidney": "Kidney-shaped",
+     "triang": "Triangular",
+     "large": "Very large, set wide",
+     "huge": "Huge, down the sides"
+    }
+   },
+   "crest": {
+    "q": "Bony crests between and behind the eyes?",
+    "w": 4,
+    "states": {
+     "none": "No crests",
+     "weak": "Weak",
+     "strong": "Strong ridges",
+     "boss": "Raised lump (boss)"
+    }
+   },
+   "pads": {
+    "q": "Toe tips?",
+    "w": 4,
+    "states": {
+     "none": "No pads",
+     "small": "Small pads",
+     "large": "Large sticky pads"
+    }
+   },
+   "fold": {
+    "q": "Raised skin fold along each side of the back?",
+    "w": 4,
+    "states": {
+     "none": "None",
+     "full": "Continuous",
+     "broken": "Broken and inset near the hip",
+     "weak": "Weak"
+    }
+   },
+   "eyemask": {
+    "q": "Dark mask through the eye?",
+    "w": 3,
+    "states": {
+     "y": "Dark mask",
+     "n": "No mask"
+    }
+   },
+   "spade": {
+    "q": "Digging spade on the hind foot?",
+    "w": 3,
+    "states": {
+     "none": "None",
+     "small": "Small bump",
+     "sickle": "Black, long and curved",
+     "round": "Black, short and rounded"
+    }
+   },
+   "dors": {
+    "q": "Pattern on the back?",
+    "w": 3,
+    "states": {
+     "plain": "Plain",
+     "spots": "Round spots",
+     "square": "Square spots in rows",
+     "blotch": "Blotches",
+     "stripe": "Stripe or stripes",
+     "paren": "Reversed brackets )(",
+     "X": "An X",
+     "mottle": "Mottled",
+     "flecks": "Fine flecks",
+     "net": "Net pattern"
+    }
+   },
+   "dcol": {
+    "q": "Main back colour?",
+    "w": 1,
+    "states": {
+     "brown": "Brown",
+     "green": "Green",
+     "grey": "Grey",
+     "olive": "Olive",
+     "black": "Black",
+     "yellow": "Yellow",
+     "red": "Reddish",
+     "pink": "Pinkish tan"
+    }
+   },
+   "vent": {
+    "q": "Belly and underside of legs?",
+    "w": 2.5,
+    "states": {
+     "pale": "Pale, plain",
+     "spot": "Dark chest spots",
+     "mott": "Mottled",
+     "dark": "Dark",
+     "grey": "Grey",
+     "yel": "Yellow",
+     "orange": "Orange",
+     "red": "Red"
+    }
+   },
+   "build": {
+    "q": "Body build?",
+    "w": 2,
+    "states": {
+     "rob": "Stout and stubby"
+    },
+    "none": "Slimmer"
+   },
+   "hab": {
+    "q": "Where was it?",
+    "w": 0.6,
+    "soft": 1,
+    "states": {
+     "open": "Open ground",
+     "pond": "Pond or marsh",
+     "tree": "In plants or trees",
+     "burrow": "Burrow or loose soil",
+     "rock": "Rocks",
+     "stream": "Stream",
+     "forest": "Forest floor"
+    }
+   }
+  }
+ },
+ "turtle": {
+  "chars": {
+   "shell": {
+    "q": "What is the shell like?",
+    "w": 5,
+    "states": {
+     "hard": "Hard with scutes",
+     "soft": "Soft, leathery and flat",
+     "leather": "Rubbery with long ridges"
+    }
+   },
+   "limb": {
+    "q": "Limbs?",
+    "w": 5,
+    "states": {
+     "web": "Webbed feet",
+     "flip": "Flippers",
+     "stump": "Stubby, elephant-like"
+    }
+   },
+   "hinge": {
+    "q": "Hinges on the plastron?",
+    "w": 4,
+    "states": {
+     "0": "No hinge",
+     "1": "One hinge",
+     "2": "Two hinges"
+    }
+   },
+   "keel": {
+    "q": "Ridges along the top shell?",
+    "w": 3,
+    "states": {
+     "0": "Smooth, no keel",
+     "1": "One keel",
+     "3": "Three keels",
+     "knob": "Knobs along the keel",
+     "5+": "Seven long ridges"
+    }
+   },
+   "head": {
+    "q": "Head marks?",
+    "w": 3.5,
+    "states": {
+     "plain": "Plain",
+     "stripes": "Lengthwise stripes",
+     "spots": "Spots or flecks",
+     "blotch": "Coloured bar or blotch behind the eye",
+     "net": "Net or mottling",
+     "mask": "Broad pale mask",
+     "patch": "Big orange or yellow patch",
+     "hairpin": "Yellow hairpins on top"
+    }
+   },
+   "dors": {
+    "q": "Pattern on the top shell?",
+    "w": 3,
+    "states": {
+     "stripe": "Stripe or rays",
+     "spots": "Spots",
+     "net": "Net or rings",
+     "blotch": "Blotches",
+     "rings": "Growth-like rings",
+     "C": "C or swirl on second side scute",
+     "plain": "Plain"
+    }
+   },
+   "plas": {
+    "q": "Plastron?",
+    "w": 2.5,
+    "states": {
+     "plain": "Plain yellow or cream",
+     "dark": "Dark central figure",
+     "blotch": "Dark blotch on each scute",
+     "small": "Very small, cross-like",
+     "stripe": "Radiating lines"
+    }
+   },
+   "dome": {
+    "q": "Shell profile?",
+    "w": 2,
+    "states": {
+     "high": "High dome"
+    },
+    "none": "Low to moderate"
+   },
+   "dcol": {
+    "q": "Shell colour?",
+    "w": 1,
+    "states": {
+     "brown": "Brown",
+     "olive": "Olive",
+     "black": "Black",
+     "grey": "Grey"
+    }
+   },
+   "hab": {
+    "q": "Where was it?",
+    "w": 0.6,
+    "soft": 1,
+    "states": {
+     "sea": "Sea",
+     "pond": "Pond or marsh",
+     "river": "River",
+     "stream": "Stream",
+     "swamp": "Bog or swamp",
+     "saltmarsh": "Salt marsh",
+     "forest": "Woodland",
+     "open": "Open dry ground"
+    }
+   }
+  }
+ },
+ "crocodilian": {
+  "chars": {
+   "snout": {
+    "q": "Snout shape?",
+    "w": 5,
+    "states": {
+     "broad": "Broad and round",
+     "narrow": "Narrow, lower tooth showing"
+    }
+   },
+   "dcol": {
+    "q": "Colour?",
+    "w": 2,
+    "states": {
+     "black": "Black",
+     "olive": "Grey-olive"
+    }
+   }
+  }
+ },
+ "lizard": {
+  "chars": {
+   "limb": {
+    "q": "Legs?",
+    "w": 5,
+    "states": {
+     "4": "Four legs",
+     "0": "Legless"
+    }
+   },
+   "lid": {
+    "q": "Eyelids?",
+    "w": 4,
+    "states": {
+     "y": "Movable eyelids",
+     "n": "No eyelids",
+     "turret": "Cone-shaped turret eyes"
+    }
+   },
+   "pads": {
+    "q": "Widened toe pads?",
+    "w": 4,
+    "states": {
+     "y": "Toe pads",
+     "n": "No pads"
+    }
+   },
+   "scal": {
+    "q": "Scales on the back?",
+    "w": 4,
+    "states": {
+     "plate": "Square plates in rows",
+     "shiny": "Smooth and glossy",
+     "granular": "Fine and grainy",
+     "spiny": "Large, keeled and pointed",
+     "keeled": "Keeled",
+     "mixed": "Large scales mixed with small",
+     "horned": "Loose spines, with head horns",
+     "beaded": "Round beads",
+     "rings": "Worm-like rings",
+     "whip": "Tiny grains, large belly plates",
+     "tubercle": "Bumps on fine skin",
+     "spinytail": "Rings of spines on the tail"
+    }
+   },
+   "fold": {
+    "q": "Skin fold along the side or throat?",
+    "w": 2,
+    "states": {
+     "y": "Fold present",
+     "n": "No fold"
+    }
+   },
+   "coll": {
+    "q": "Black collar?",
+    "w": 4,
+    "states": {
+     "none": "No collar",
+     "1": "One collar",
+     "2": "Two collars",
+     "wedge": "Black shoulder wedge"
+    }
+   },
+   "belly": {
+    "q": "Belly marks (males)?",
+    "w": 3,
+    "states": {
+     "plain": "Plain",
+     "blue": "Blue patches",
+     "bars": "Two short side bars",
+     "spot": "Black side spot",
+     "darkline": "Dark lines on scale edges",
+     "midline": "Dark lines through scale centres",
+     "mott": "Mottled",
+     "stripe": "Lines below the side groove",
+     "yel": "Yellow",
+     "pink": "Pink to red",
+     "grey": "Grey",
+     "plate": "Large plain plates"
+    }
+   },
+   "patt": {
+    "q": "Pattern on the back?",
+    "w": 3,
+    "states": {
+     "plain": "Plain",
+     "stripe": "Lengthwise stripes",
+     "bands": "Crossbands",
+     "bars": "Checker bars",
+     "spots": "Spots",
+     "blotch": "Blotches",
+     "net": "Net pattern",
+     "flecks": "Flecks",
+     "diamond": "Diamonds or scallops"
+    }
+   },
+   "dcol": {
+    "q": "Main colour?",
+    "w": 1,
+    "states": {
+     "brown": "Brown",
+     "green": "Green",
+     "grey": "Grey",
+     "pale": "Pale sand",
+     "black": "Black",
+     "blue": "Blue",
+     "yellow": "Yellow",
+     "orange": "Orange and black",
+     "pink": "Pink"
+    }
+   },
+   "hab": {
+    "q": "Where was it?",
+    "w": 0.6,
+    "soft": 1,
+    "states": {
+     "forest": "Woodland floor",
+     "rock": "Rocks",
+     "open": "Open ground",
+     "sand": "Loose sand",
+     "tree": "Trees or shrubs",
+     "stream": "Streamside",
+     "town": "Walls and buildings"
+    }
+   }
+  }
+ },
+ "snake": {
+  "chars": {
+   "rattle": {
+    "q": "Rattle on the tail?",
+    "w": 5,
+    "states": {
+     "y": "Rattle present"
+    },
+    "none": "No rattle"
+   },
+   "venom": {
+    "q": "Venomous?",
+    "w": 0,
+    "hide": 1,
+    "states": {
+     "y": "Venomous"
+    }
+   },
+   "pit": {
+    "q": "Heat pit between eye and nostril? (from a safe distance)",
+    "w": 4,
+    "states": {
+     "y": "Pit present",
+     "n": "No pit"
+    }
+   },
+   "head": {
+    "q": "Head shape?",
+    "w": 2,
+    "states": {
+     "tri": "Broad triangle",
+     "wide": "Wider than the neck",
+     "same": "About as wide as the neck"
+    }
+   },
+   "pupil": {
+    "q": "Pupil?",
+    "w": 3.5,
+    "states": {
+     "vert": "Vertical, cat-like",
+     "round": "Round",
+     "eyeless": "Eyes only dark dots"
+    }
+   },
+   "scale": {
+    "q": "Scales?",
+    "w": 4,
+    "states": {
+     "keeled": "Keeled, dull",
+     "weak": "Weakly keeled",
+     "smooth": "Smooth, shiny"
+    }
+   },
+   "anal": {
+    "q": "Anal scale (last big belly scale)?",
+    "w": 3,
+    "states": {
+     "1": "Single",
+     "2": "Divided"
+    }
+   },
+   "snout": {
+    "q": "Snout?",
+    "w": 4,
+    "states": {
+     "up": "Upturned",
+     "point": "Very long and pointed"
+    },
+    "none": "Ordinary, rounded"
+   },
+   "patt": {
+    "q": "Pattern on the back?",
+    "w": 3.5,
+    "states": {
+     "plain": "Plain",
+     "stripe": "Lengthwise stripes",
+     "bands": "Crossbands",
+     "ring3": "Rings of three colours",
+     "blotch": "Blotches or saddles",
+     "diamond": "Diamonds",
+     "spots": "Small spots",
+     "flecks": "Specks on scales",
+     "collar": "Plain with a neck ring",
+     "net": "Chain or net",
+     "H": "Black H marks",
+     "bars": "Side bars from the belly"
+    }
+   },
+   "belly": {
+    "q": "Belly?",
+    "w": 3,
+    "states": {
+     "plain": "Plain",
+     "yel": "Yellow to orange",
+     "red": "Red",
+     "pink": "Pink",
+     "pale": "Pale",
+     "dark": "Dark",
+     "blk": "Mostly black",
+     "check": "Checkered",
+     "spot": "Spots or half-moons",
+     "blot": "Square blotches",
+     "mott": "Mottled",
+     "stripe": "Striped",
+     "bars": "Black and white bars",
+     "ring": "Rings go all the way round"
+    }
+   },
+   "dcol": {
+    "q": "Main colour?",
+    "w": 1,
+    "states": {
+     "black": "Black",
+     "brown": "Brown",
+     "grey": "Grey",
+     "green": "Green",
+     "yellow": "Yellow",
+     "red": "Red",
+     "orange": "Orange",
+     "pale": "Pale tan",
+     "blue": "Blue",
+     "pink": "Pinkish",
+     "olive": "Olive"
+    }
+   },
+   "rows": {
+    "q": "Scale rows at mid-body?",
+    "w": 0,
+    "hide": 1,
+    "free": 1,
+    "states": {}
+   },
+   "hab": {
+    "q": "Where was it?",
+    "w": 0.6,
+    "soft": 1,
+    "states": {
+     "forest": "Woodland",
+     "open": "Open ground",
+     "sand": "Sand",
+     "rock": "Rocks",
+     "pond": "Pond or marsh",
+     "swamp": "Swamp",
+     "stream": "Stream",
+     "river": "River",
+     "tree": "Shrubs or trees",
+     "saltmarsh": "Salt marsh",
+     "sea": "Sea",
+     "town": "Gardens"
+    }
+   }
+  }
+ }
+}

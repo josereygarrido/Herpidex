@@ -1,0 +1,105 @@
+// Loads the packed data and answers "what is here?" without a network connection.
+const RES = 0.01, TOP = 49.5, LEFT = -124.9; // area rasters
+export const DB = {};
+const get = async (f, t = 'json') => { const r = await fetch(`data/${f}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return t === 'json' ? r.json() : new Uint8Array(await r.arrayBuffer()); };
+export const lazy = {};
+export const need = f => lazy[f] ??= get(f);
+
+export function reader(b, p = 0) { return () => { let v = 0, s = 0, x; do { x = b[p++]; v += (x & 127) * 2 ** s; s += 7; } while (x > 127); return v; }; }
+
+export function unpackRanges(meta, bytes) {
+  const out = new Map();
+  for (const [name, at] of Object.entries(meta.at)) {
+    const next = reader(bytes, at), n = next(), a = new Int32Array(n * 3); let p = 0;
+    for (let i = 0; i < n; i++) { const start = p + next(), ls = next(); a[i * 3] = start; a[i * 3 + 1] = ls >> 2; a[i * 3 + 2] = ls & 3; p = start + (ls >> 2); }
+    out.set(name, a);
+  }
+  return out;
+}
+
+export async function load() {
+  const [sp, tree, rj, rb, ej, eb, cj, cb, hj, hb, places, parcas] = await Promise.all([get('species.json'), get('tree.json'), get('ranges.json'), get('ranges.bin', 'b'), get('eco.json'), get('eco.bin', 'b'), get('county.json'), get('county.bin', 'b'), get('huc8.json'), get('huc8.bin', 'b'), get('places.json'), get('parcas.json')]);
+  DB.chars = sp.chars; DB.sp = sp.sp; DB.by = new Map(sp.sp.map(s => [s.n, s])); DB.tree = tree; DB.grid = rj; DB.ranges = unpackRanges(rj, rb);
+  DB.eco = { ...ej, b: eb }; DB.county = { ...cj, b: cb }; DB.huc8 = { ...hj, b: hb }; DB.places = places; DB.parcas = parcas; DB.tip = new Map(); tree.forEach((n, i) => n[3] && DB.tip.set(n[3], i));
+  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({}));
+}
+
+/* ---- area rasters ---- */
+export function unitAt(L, lat, lng) {
+  const r = Math.floor((TOP - lat) / RES), c = Math.floor((lng - LEFT) / RES); if (r < 0 || r >= L.off.length || c < 0) return -1;
+  const next = reader(L.b, L.off[r]); let n = next(), x = 0; while (n--) { x += next(); const id = next(); if (c < x) return id - 1; } return -1;
+}
+export function unitNear(L, lat, lng) { for (let k = 0; k < 8; k++) for (const [a, b] of [[0, 0], [k, 0], [-k, 0], [0, k], [0, -k], [k, k], [-k, -k], [k, -k], [-k, k]]) { const u = unitAt(L, lat + a * RES, lng + b * RES); if (u >= 0) return u; } return -1; }
+
+/** Species of a whole area: every range cell the area touches, plus how much of the area each species covers. */
+export function scanArea(L, hit) {
+  const { nx, ny, d } = DB.grid, k = Math.round(d / RES), mask = new Uint8Array(nx * ny), eco = new Map(); let sx = 0, sy = 0, n = 0, box = [999, 999, -999, -999]; const row = new Int32Array(6000);
+  for (let r = 0; r < L.off.length; r++) {
+    const next = reader(L.b, L.off[r]); let m = next(), x = 0, any = false;
+    while (m--) {
+      const len = next(), id = next();
+      if (id && hit(id - 1)) {
+        if (!any && r % 3 === 1) { row.fill(0); const e = reader(DB.eco.b, DB.eco.off[r]); let q = e(), z = 0; while (q--) { const l = e(), i = e(); if (i) row.fill(i, z, z + l); z += l; } }
+        any = true; const gr = Math.floor(r / k); for (let c = Math.floor(x / k); c <= Math.floor((x + len - 1) / k); c++) if (gr < ny && c < nx) mask[gr * nx + c] = 1;
+        if (r % 3 === 1) for (let c = x; c < x + len; c += 3) if (row[c]) eco.set(row[c] - 1, (eco.get(row[c] - 1) || 0) + 1);
+        const la = TOP - (r + .5) * RES, lo = LEFT + (x + len / 2) * RES; sx += lo * len; sy += la * len; n += len; box = [Math.min(box[0], LEFT + x * RES), Math.min(box[1], la), Math.max(box[2], LEFT + (x + len) * RES), Math.max(box[3], la)];
+      }
+      x += len;
+    }
+  }
+  return { mask, lat: sy / n, lng: sx / n, box, eco: [...eco].sort((a, b) => b[1] - a[1]).map(e => e[0]), km2: n * 1.236 * Math.cos(sy / n * Math.PI / 180) };
+}
+export function speciesInMask(mask) {
+  const P = new Int32Array(mask.length + 1); for (let i = 0; i < mask.length; i++) P[i + 1] = P[i] + mask[i]; const total = P[mask.length], out = [];
+  for (const [n, a] of DB.ranges) { const c = [0, 0, 0, 0]; for (let i = 0; i < a.length; i += 3) { const k = P[a[i] + a[i + 1]] - P[a[i]]; if (k) c[a[i + 2]] += k; } if (!(c[1] + c[2] + c[3]) || !DB.by.has(n)) continue;
+    // Cells are about 5 km wide, so a big area's border touches ranges that lie outside it. Drop those slivers unless the area holds a fair part of the species' own range.
+    const top = c[2] ? 2 : c[3] ? 3 : 1, k = c[top]; if (total > 60) { let own = 0; for (let i = 0; i < a.length; i += 3) if (a[i + 2] === top) own += a[i + 1]; if (k / own < .1 && (top === 1 ? k / total < .03 : k <= 3)) continue; }
+    out.push({ n, st: c[2] ? 2 : c[3] ? 3 : 1, share: (c[2] || c[3] || c[1]) / total }); }
+  return out;
+}
+export function statusAt(a, i) { let lo = 0, hi = a.length / 3 - 1; while (lo <= hi) { const m = (lo + hi) >> 1, s = a[m * 3]; if (i < s) hi = m - 1; else if (i >= s + a[m * 3 + 1]) lo = m + 1; else return a[m * 3 + 2]; } return 0; }
+export function speciesAt(lat, lng) {
+  const { w, n, d, nx, ny } = DB.grid, r0 = Math.floor((n - lat) / d), c0 = Math.floor((lng - w) / d);
+  for (let k = 0; k <= 3; k++) { // step off open water to the nearest mapped cell
+    const best = new Map(); for (let r = r0 - k; r <= r0 + k; r++) for (let c = c0 - k; c <= c0 + k; c++) { if (r < 0 || c < 0 || r >= ny || c >= nx || Math.max(Math.abs(r - r0), Math.abs(c - c0)) !== k) continue; for (const [nm, a] of DB.ranges) { const s = statusAt(a, r * nx + c); if (s && DB.by.has(nm)) best.set(nm, Math.max(best.get(nm) || 0, s)); } }
+    if (best.size) return [...best].map(([n, st]) => ({ n, st, share: 1 }));
+  }
+  return [];
+}
+
+/* ---- distances ---- */
+const RAD = Math.PI / 180; export const DIRS = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'];
+export const bearing = (dx, dy) => (Math.atan2(dx, dy) / RAD + 360) % 360; export const compass = b => DIRS[Math.round(b / 45) % 8];
+export function nearestRange(name, lat, lng) {
+  const a = DB.ranges.get(name); if (!a) return null; const { w, n, d, nx } = DB.grid, kx = 111.32 * Math.cos(lat * RAD), fc = (lng - w) / d - .5; let best = 1e18, bx = 0, by = 0, only = 0; for (let i = 2; i < a.length; i += 3) if (a[i] > 1) { only = 1; break; }
+  for (let i = 0; i < a.length; i += 3) { if (only && a[i + 2] === 1) continue; const r = Math.floor(a[i] / nx), c = a[i] % nx, q = Math.min(c + a[i + 1] - 1, Math.max(c, fc)), dx = (w + (q + .5) * d - lng) * kx, dy = (n - (r + .5) * d - lat) * 110.95, D = dx * dx + dy * dy; if (D < best) { best = D; bx = dx; by = dy; } }
+  const km = Math.sqrt(best); return { km: km < 5 ? 0 : km, b: bearing(bx, by) };
+}
+const inRing = (x, y, R) => { let c = false; for (let i = 0, j = R.length - 1; i < R.length; j = i++) if ((R[i][1] > y) !== (R[j][1] > y) && x < (R[j][0] - R[i][0]) * (y - R[i][1]) / (R[j][1] - R[i][1]) + R[i][0]) c = !c; return c; };
+export function parcaAt(lat, lng) {
+  const kx = 111.32 * Math.cos(lat * RAD), ky = 110.95, inside = []; let best = { km: 1e9 };
+  for (const p of DB.parcas) for (const poly of p.g) {
+    if (inRing(lng, lat, poly[0]) && !poly.slice(1).some(h => inRing(lng, lat, h))) { if (!inside.includes(p)) inside.push(p); continue; }
+    for (const R of poly) for (let i = 1; i < R.length; i++) { const ax = (R[i - 1][0] - lng) * kx, ay = (R[i - 1][1] - lat) * ky, dx = (R[i][0] - lng) * kx - ax, dy = (R[i][1] - lat) * ky - ay, L = dx * dx + dy * dy, t = L ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / L)) : 0, x = ax + t * dx, y = ay + t * dy, km = Math.hypot(x, y); if (km < best.km) best = { p, km, b: bearing(x, y) }; }
+  }
+  return { inside, near: best };
+}
+
+/* ---- tree ---- */
+export function mrca(names) { const T = DB.tree; let path = null; for (const n of names) { let i = DB.tip.get(n); if (i == null) continue; const s = []; while (i >= 0) { s.push(i); i = T[i][0]; } if (!path) path = s; else { const set = new Set(s); path = path.filter(k => set.has(k)); } } if (!path) return null; const i = path[0]; return { i, age: T[i][1], flag: T[i][2] }; }
+export function datedAbove(i) { const T = DB.tree; while (i >= 0 && T[i][2]) i = T[i][0]; return i >= 0 ? T[i][1] : null; }
+export function subtree(names) {
+  const T = DB.tree, kids = new Map(), seen = new Set(); let root = -1;
+  for (const n of names) { let i = DB.tip.get(n); while (i != null && i >= 0 && !seen.has(i)) { seen.add(i); const p = T[i][0]; if (p >= 0) { if (!kids.has(p)) kids.set(p, []); kids.get(p).push(i); } else root = i; i = p; } }
+  const build = i => { let k = kids.get(i) || []; while (k.length === 1) { i = k[0]; k = kids.get(i) || []; } return k.length ? { i, age: T[i][1], flag: T[i][2], kids: k.map(build).sort((a, b) => size(a) - size(b)) } : { i, age: 0, flag: T[i][2], name: T[i][3], kids: [] }; };
+  return root < 0 ? null : build(root);
+}
+export const size = t => t.kids.length ? t.kids.reduce((s, k) => s + size(k), 0) : 1;
+export const tips = t => t.kids.length ? t.kids.flatMap(tips) : [t.name];
+const fmt = a => a >= 100 ? Math.round(a) : a >= 10 ? a.toFixed(0) : a >= 1 ? a.toFixed(1) : a.toFixed(2);
+export function ageText(m) { if (!m) return 'split not known'; if (m.flag === 1) { const a = datedAbove(m.i); return a ? `not dated, less than ${fmt(a)} million years` : 'not dated'; } if (m.flag === 2) return 'hybrid origin, no single split date'; return `about ${fmt(m.age)} million years ago`; }
+
+/* ---- photos ---- */
+const EXT = ['jpg', 'jpeg', 'png', 'gif', 'JPG']; export const LIC = { 'cc-by': 'CC BY', 'cc-by-nc': 'CC BY-NC', 'cc0': 'CC0', 'cc-by-sa': 'CC BY-SA', 'cc-by-nc-sa': 'CC BY-NC-SA' }; const LK = Object.keys(LIC);
+export const photo = a => ({ id: a[0], ext: EXT[a[1]], lic: LIC[LK[a[2]]], by: DB.photos.c[a[3]], obs: a[4], url: s => `https://inaturalist-open-data.s3.amazonaws.com/photos/${a[0]}/${s}.${EXT[a[1]]}` });
+export const photosOf = (n, k = 'a') => (DB.photos.p[n]?.[k] || []).map(photo);

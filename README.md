@@ -1,0 +1,48 @@
+# Herpidex
+
+An Android field guide that starts from where you are. It lists the amphibians and reptiles of any place in the lower 48 states, and tells you which look-alikes only the map can separate.
+
+Install it from the [latest release](https://github.com/josereygarrido/Herpidex/releases/latest): download `herpidex.apk` on an Android 8 or newer phone and open it.
+
+## What it does
+
+- **Here.** The species list for your location, or for a city, county, state, ecoregion, watershed or pair of coordinates. Also the EPA ecoregion (levels I to IV), the rock under you, coordinates to copy, and the public PARCA you are in, or the nearest one and its direction.
+- **Key.** A key built on the spot from the species you picked or everything at that place, with photos or drawings of each feature and the age of each split.
+- **Tree.** The phylogeny of just those species.
+- **Maps.** Their ranges, together.
+- **A page for every species.** Photos, identification, doubles, range, frog calls, eggs and larvae, relatives and sources.
+
+Lists, keys, trees and maps work with no signal. Photos, calls and the geology of a new place need a connection.
+
+## What to trust
+
+- Ranges are modelled on a grid of about 5 km. Near a boundary, both sides can be wrong.
+- The character table was compiled for this app from general herpetological knowledge. It has not been checked against specimens or, for most species, against the original description. Treat the key as a guide.
+- Contact zones between recently split species are boxes and watersheds in [`range_rules.json`](data/curated/range_rules.json). Corrections are welcome.
+- Dashed branches in the tree have no published date.
+
+## Folders
+
+| Folder | Contents |
+| --- | --- |
+| `app/` | The app: plain JavaScript, wrapped for Android with Capacitor |
+| `data/ranges/` | One range map per species, GeoJSON (`status` 2 expected, 1 possible, 3 introduced) |
+| `data/curated/` | Hand-written rules: characters, traits, range limits, tree additions |
+| `data/source/` | Your own files; see its [guide](data/source/README.md) |
+| `data/raw/` | Downloads made by the pipeline, not in Git |
+| `pipeline/` | Python scripts, numbered in the order they run |
+
+## Build it
+
+    cd app
+    npm ci
+    npm test
+    npm run dev
+
+The Android package is built and tested on an emulator by [GitHub Actions](.github/workflows/android.yml).
+
+To rebuild the data, install the packages in `pipeline/requirements.txt` with Python 3.12 or newer and run the scripts in `pipeline/` in number order.
+
+## Credits and licences
+
+The code is under the [MIT licence](LICENSE). The data is not: each source keeps its own terms, listed in [docs/DATA.md](docs/DATA.md). Photos and calls belong to the people credited beside them, under the Creative Commons licence shown. Many are for non-commercial use only, so do not sell this app.

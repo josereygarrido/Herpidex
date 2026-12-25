@@ -1,0 +1,200 @@
+# epithet ; snout-vent length cm ; traits ; note
+@Elgaria;limb=4 scal=plate lid=y pads=n fold=y coll=none belly=plain patt=bands dcol=brown hab=forest;3-20 white eggs in burrows (coerulea bears live young).;Young with plain bronze stripe down the back.
+coerulea;7-14;belly=darkline cx=allig;Northern alligator. Dark stripes along the edges of belly scale rows; dark eyes; live-bearing.
+kingii;8-14;belly=mott hab=rock;Madrean alligator. Bold wavy brown crossbands; black and white marks on upper jaw.
+multicarinata;8-18;belly=midline cx=allig;Southern alligator. Dark lines down the middle of belly scale rows; pale yellow eyes; crossbands clear.
+panamintina;9-15;belly=mott hab=rock;Panamint alligator. Pale with wide even crossbands. Desert mountains, Inyo and Mono counties.
+@Gerrhonotus;limb=4 scal=plate lid=y pads=n fold=y coll=none belly=plain patt=bands dcol=brown hab=rock;5-30 eggs, guarded by the female.;Young with crisp black and white bands.
+infernalis;10-20;;Texas alligator. Large plate-like scales, thin broken pale crossbands, yellow eyes. Hill Country and Big Bend.
+@Ophisaurus;limb=0 scal=plate lid=y pads=n fold=y coll=none belly=plain patt=stripe dcol=brown hab=open;4-19 eggs, coiled around by the female.;Young khaki with dark stripes.
+attenuatus;14-29;belly=stripe;Slender glass. Dark mid-back stripe and dark lines below the side groove. Legless with eyelids and ear holes.
+compressus;12-18;;Island glass. One dark side stripe, no stripes below the groove, upper lip scales touch the eye. Coastal scrub.
+mimicus;11-18;;Mimic glass. Small; dark mid-stripe, no lines below the groove, side stripes with pale spots. Pine flatwoods.
+ventralis;15-31;patt=flecks dcol=green;Eastern glass. No mid-back stripe, no lines below the groove; old adults greenish.
+@Anniella;limb=0 scal=shiny lid=y pads=n fold=n coll=none belly=plain patt=stripe dcol=pale hab=sand;Live-bearing, 1-4 young.;Young silver-grey with grey belly.
+alexanderae;9-15;cx=legless;Temblor legless. Light grey belly. Temblor Range foot, San Joaquin Valley.
+campi;9-15;cx=legless;Southern Sierra legless. Two dark side stripes, clearly paired. E Kern canyons.
+grinnelli;9-16;cx=legless;Bakersfield legless. Purple-grey belly. S San Joaquin Valley.
+pulchra;9-18;belly=yel cx=legless;Northern California legless. Yellow belly. Central coast and Sierra foothills N of Tehachapi.
+stebbinsi;9-16;belly=yel cx=legless;Southern California legless. Yellow belly, more tail scales. S of the Transverse Ranges.
+@Anolis;limb=4 scal=granular lid=y pads=y fold=n coll=none belly=plain patt=plain dcol=green hab=tree;Single eggs laid every week or two in warm months.;Tiny copy of the adult.
+carolinensis;4-8;;Green anole. Green to brown, long wedge snout, pink dewlap.
+distichus;4-6;dcol=grey patt=bands;Bark anole. Small, flat to the trunk, banded tail, short snout, pale yellow dewlap.
+cristatellus;4-8;dcol=brown;Crested anole, introduced. Males with tail crest; green-yellow dewlap edged in orange. Miami.
+cybotes;5-8;dcol=brown;Large-headed anole, introduced. Big head, pale yellow dewlap. S Florida.
+equestris;10-19;;Knight anole, introduced. Giant, green, yellow bar at shoulder and lip, bony casque.
+sagrei;4-7;dcol=brown patt=diamond;Brown anole, introduced. Red-orange dewlap with pale edge; females with pale back stripe with scalloped edges.
+@Crotaphytus;limb=4 scal=granular lid=y pads=n fold=n coll=2 belly=plain patt=spots dcol=green hab=rock;3-14 eggs in sandy burrows; females turn orange-barred.;Young strongly banded.
+bicinctores;8-11;dcol=brown patt=bands;Great Basin collared. Tail flattened side to side with pale stripe; brown with orange bands; front collar band complete at throat. 
+collaris;8-13;;Eastern collared. Two black collars, black mouth lining, round tail, green to yellow-brown with white spots.
+nebrius;8-11;dcol=pale;Sonoran collared. Pale tan with large white spots fading on sides. SW Arizona.
+reticulatus;8-14;dcol=brown patt=net;Reticulate collared. Pale net with rows of black blotches. S Texas thorn scrub.
+vestigium;8-12;dcol=brown patt=bands;Baja California collared. Thin white crossbars, rear collar widely broken. Desert slopes of S California.
+@Gambelia;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plain patt=spots dcol=pale hab=open;2-12 eggs; females gain orange bars.;Young with reddish spots and bold crossbars.
+copeii;8-13;cx=leopardl;Cope's leopard. Darker with few or no head spots. S San Diego County.
+sila;8-12;patt=bands;Blunt-nosed leopard. Short blunt snout, crossbars kept as adult, throat with grey spots. San Joaquin Valley.
+wislizenii;8-14;cx=leopardl;Long-nosed leopard. Many dark spots, pale crossbars, grey throat streaks, big head.
+@Coleonyx;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plain patt=bands dcol=yellow hab=rock;Two soft eggs, up to three clutches.;Young sharply banded.
+brevis;4-6;cx=bandgecko;Texas banded gecko. Bands break into mottling with age; 4 or fewer pores with a gap at the middle.
+reticulatus;7-10;patt=spots;Reticulate banded gecko. Large, brown spots and rows of bumps on the back. Big Bend.
+switaki;5-9;patt=spots dcol=brown;Switak's (barefoot) gecko. Dark with round pale spots, bumps on the back, banded tail. E San Diego County.
+variegatus;4-7;cx=bandgecko;Western banded gecko. Pinkish cream with brown bands; 6 or more pores in an unbroken row.
+@Heloderma;limb=4 scal=beaded lid=y pads=n fold=n coll=none belly=mott patt=net dcol=orange hab=open;2-12 large eggs that overwinter.;Young with four or five clear saddles.
+suspectum;23-36;;Gila monster. Venomous. Bead-like scales, black with pink or orange, black face, fat tail.
+@Dipsosaurus;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plain patt=net dcol=pale hab=sand;3-8 eggs.;Young with clear dark bars.
+dorsalis;10-15;;Desert iguana. Single low crest of keeled scales down the back, brown net on pale grey, long banded tail.
+@Sauromalus;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=plain patt=bands dcol=black hab=rock;5-16 eggs, about every other year.;Young banded, yellow and black tail.
+ater;13-23;;Common chuckwalla. Flat, pot-bellied with loose skin folds on neck and sides, blunt tail.
+@Callisaurus;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=blue patt=spots dcol=grey hab=sand;2-15 eggs.;Same as adult, tail bars bright.
+draconoides;6-10;;Zebra-tailed. White tail underside with crisp black bars, ear openings present, two belly bars at mid-body.
+@Cophosaurus;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=blue patt=spots dcol=grey hab=rock;2-9 eggs.;Same as adult.
+texanus;5-9;;Greater earless. No ear openings, black bars under the tail, two black curved bars near the groin.
+@Holbrookia;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=bars patt=spots dcol=brown hab=sand;2-12 eggs; females turn orange or red.;Same as adult.
+elegans;4-7;cx=earless;Elegant earless. Longer tail, two bars behind the armpit edged in blue. SE Arizona.
+lacerata;4-6;patt=blotch cx=spotear;Plateau spot-tailed earless. Dark round spots under the tail; fused blotches. Edwards Plateau.
+maculata;4-6;cx=earless;Common earless. No ear openings, plain white under the tail, two small black side bars.
+propinqua;4-7;;Keeled earless. Keeled back scales, long tail. Sandy S Texas and coast.
+subcaudalis;4-6;patt=blotch cx=spotear;Tamaulipan spot-tailed earless. Dark spots under the tail, unfused blotches. S Texas.
+@Petrosaurus;limb=4 scal=granular lid=y pads=n fold=y coll=1 belly=blue patt=bands dcol=grey hab=rock;2-6 eggs.;Same as adult.
+mearnsi;6-11;;Banded rock. Very flat, single black collar, smooth back scales but spiny tail. S California boulders.
+@Phrynosoma;limb=4 scal=horned lid=y pads=n fold=n coll=none belly=plain patt=blotch dcol=brown hab=open;10-40 eggs (hernandesi and douglasii bear live young).;Tiny, short-horned copy.
+blainvillii;6-11;;Coast horned. Two rows of side fringe scales, pointed chin scales in several rows, dark neck blotches. California.
+cornutum;6-13;;Texas horned. Two long central horns, two rows of side fringe, pale line down the back, dark bars from the eye.
+douglasii;3-7;cx=shorthorn;Pygmy short-horned. Horns reduced to nubs pointing up, deep notch at rear of head. Pacific Northwest.
+goodei;6-9;cx=flatdesert;Goode's horned. Like platyrhinos. SW Arizona.
+hernandesi;5-12;cx=shorthorn;Greater short-horned. Short stubby horns, deep notch at the back of the head, one row of fringe.
+mcallii;6-8;patt=stripe;Flat-tailed horned. Thin dark line down the middle of the back, long flat tail, two rows of fringe. Colorado Desert.
+modestum;4-7;patt=plain;Round-tailed horned. No side fringe, round slim tail, looks like a stone.
+ornatissimum;4-8;cx=shorthorn;Desert short-horned. New Mexico plains and basins. Range is the practical character.
+platyrhinos;6-9;cx=flatdesert;Desert horned. Blunt snout, one row of short fringe, one row of slightly large throat scales.
+solare;7-12;;Regal horned. Crown of ten horns with the four at the back touching.
+@Sceloporus;limb=4 scal=spiny lid=y pads=n fold=n coll=none belly=blue patt=bands dcol=grey hab=rock;4-20 eggs, or live young in some mountain species.;Same as adult, weaker blue.
+arenicolus;4-7;patt=plain dcol=pale hab=sand;Dunes sagebrush. Pale, almost unmarked; granular scales on thighs. Shinnery dunes, SE New Mexico and Texas.
+becki;6-9;dcol=brown cx=fence;Island fence. Channel Islands only. Throat blue broken by black lines.
+bimaculosus;8-14;patt=blotch coll=wedge cx=dspiny;Twin-spotted spiny. Black shoulder wedge, two rows of blotches. New Mexico, W Texas, SE Arizona.
+clarkii;7-14;patt=bands coll=wedge;Clark's spiny. Dark bars on the front legs, dark shoulder mark, blue-green tint.
+consobrinus;4-8;patt=stripe cx=fence;Prairie. Pale side stripes or bars. Plains and Ozarks to Louisiana.
+cowlesi;5-8;patt=stripe cx=fence;Southwestern fence. S New Mexico, SE Arizona, W Texas; nearly white on White Sands.
+cyanogenys;9-15;coll=1 dcol=blue;Blue spiny. Large, complete black collar edged in white, metallic blue-green. S Texas.
+graciosus;4-7;patt=stripe dcol=grey hab=open;Common sagebrush. Small scales, granular thigh back, rusty armpit, black shoulder bar.
+grammicus;4-7;patt=bands hab=tree;Mesquite. Small, arboreal, neck side scales much smaller than nape scales. S Texas.
+jarrovii;5-11;coll=1 patt=spots dcol=black;Yarrow's spiny. Broad black collar edged in white, pale spot in each black scale (fishnet). SE Arizona.
+magister;8-14;coll=wedge patt=blotch cx=dspiny;Desert spiny. Straw-yellow, black shoulder wedge, large pointed scales.
+marmoratus;4-7;patt=stripe;Rose-bellied. Pocket behind the thigh, pink belly patches with dark edges. S Texas.
+merriami;4-6;patt=spots;Canyon. Partial fold on the throat, tiny side scales, four rows of spots. Trans-Pecos canyons.
+occidentalis;6-9;cx=fence;Western fence. Yellow-orange under legs, blue throat patch single or divided, keeled scales on rear of thigh.
+olivaceus;8-12;patt=stripe hab=tree;Texas spiny. Large, vague pale side stripes, no collar, trees.
+orcutti;8-12;dcol=black;Granite spiny. Dark with purple stripe, blue-green belly, weakly keeled scales. S California boulders.
+poinsettii;8-14;coll=1 patt=bands;Crevice spiny. Black collar with white edge, strongly banded tail.
+slevini;4-7;patt=stripe dcol=brown hab=open;Slevin's bunchgrass. Side scales in rows parallel to the back; mountain grass, SE Arizona.
+tristichus;4-8;patt=stripe cx=fence;Plateau fence. Colorado Plateau.
+undulatus;4-9;patt=bands cx=fence;Eastern fence. Wavy dark crossbars, males with blue-black throat. East of the Mississippi.
+virgatus;4-7;patt=stripe dcol=brown;Striped plateau. White side stripes, two small blue throat spots, no blue belly. Chiricahua area.
+woodi;4-6;patt=stripe dcol=brown hab=sand;Florida scrub. Dark brown side stripe, no crossbars. Florida scrub ridges.
+@Uma;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=spot patt=net dcol=pale hab=sand;1-5 eggs.;Same as adult.
+inornata;7-12;cx=fringetoed;Coachella Valley fringe-toed. No black belly spot or only dots; streaked throat. Coachella Valley.
+notata;7-12;cx=fringetoed;Colorado Desert fringe-toed. Black belly spot, orange belly side stripe. W of the Colorado River.
+rufopunctata;7-12;cx=fringetoed;Yuman fringe-toed. SW Arizona. Range is the practical character.
+scoparia;7-11;;Mojave fringe-toed. Crescents on the throat, black belly spot, eye-like spots not joined into lines.
+thurmanae;7-11;cx=fringetoed;Mohawk Dunes fringe-toed. Mohawk Dunes, Arizona only.
+@Urosaurus;limb=4 scal=mixed lid=y pads=n fold=y coll=none belly=blue patt=blotch dcol=grey hab=tree;3-13 eggs.;Same as adult.
+graciosus;4-6;;Long-tailed brush. Tail about twice the body; one wide strip of large scales down the back.
+microscutatus;4-6;;Small-scaled (black-tailed brush). Blended small scales, orange or yellow throat. S San Diego County.
+ornatus;4-6;;Ornate tree. Two strips of large scales split by small ones; tail under twice the body.
+@Uta;limb=4 scal=mixed lid=y pads=n fold=y coll=none belly=grey patt=blotch dcol=brown hab=open;1-8 eggs, several clutches.;Same as adult.
+stansburiana;4-6;;Common side-blotched. Blue-black spot just behind the armpit; complete throat fold.
+@Phyllodactylus;limb=4 scal=granular lid=n pads=y fold=n coll=none belly=plain patt=blotch dcol=grey hab=rock;1-2 eggs, communal.;Tail brightly banded.
+nocticolus;4-7;;Peninsular leaf-toed gecko. Two large leaf-like pads at each toe tip. S California.
+@Rhineura;limb=0 scal=rings lid=n pads=n fold=n coll=none belly=plain patt=plain dcol=pink hab=sand;1-3 long eggs.;Pink copy of the adult.
+floridana;18-38;;Florida worm lizard. Pink, looks like an earthworm; shovel snout, no eyes visible, flat bumpy tail top.
+@Plestiodon;limb=4 scal=shiny lid=y pads=n fold=n coll=none belly=plain patt=stripe dcol=brown hab=forest;2-20 eggs in logs or soil, guarded by the female.;Often striped, with bright blue tail.
+anthracinus;4-7;;Coal. Broad dark side band, no light lines on top of the head, single chin scale (postmental).
+callicephalus;4-7;;Mountain. Pale Y or lyre on the head, blue tail. SE Arizona.
+egregius;4-7;;Mole. Tiny legs, slim, tail red, orange, blue or brown.
+fasciatus;5-9;cx=fiveline;Five-lined. Wide central row of scales under the tail, 26-30 rows, usually 4 upper lip scales before the one under the eye.
+gilberti;6-12;;Gilbert's. Large, plain olive or brown, coppery-red head and tail in old animals; young with red or blue tail.
+inexpectatus;5-9;cx=fiveline;Southeastern five-lined. Scales under the tail all about the same width; narrow middle stripe.
+laticeps;8-14;cx=fiveline;Broad-headed. Five upper lip scales before the one under the eye, 30-32 rows; big males with red swollen heads.
+multivirgatus;5-8;;Many-lined. Many thin dark and light lines, short legs, long tail.
+obsoletus;7-14;patt=net;Great Plains. Large; side scales run at a slant; black-edged scales. Young black with blue tail and white lip spots.
+reynoldsi;5-7;patt=plain dcol=pale hab=sand;Florida sand. Tiny limbs, one front toe, wedge snout, swims in sand. Central Florida ridges.
+septentrionalis;5-9;;Prairie. Seven pale stripes, plain postnasal missing. N Plains.
+skiltonianus;5-9;;Western. Wide brown back stripe edged in cream, blue tail, blue-green belly.
+tetragrammus;5-8;;Four-lined. Pale side stripes that stop near mid-body, no middle stripe. S Texas.
+@Scincella;limb=4 scal=shiny lid=y pads=n fold=n coll=none belly=plain patt=stripe dcol=brown hab=forest;1-7 eggs, not guarded.;Same as adult.
+lateralis;3-6;;Little brown skink. Tiny, coppery with dark side stripe, clear window in the lower eyelid.
+@Sphaerodactylus;limb=4 scal=keeled lid=n pads=y fold=n coll=none belly=plain patt=spots dcol=brown hab=forest;Single tiny egg.;Banded in elegans.
+notatus;2-3;;Reef gecko. Very tiny, small round pad on each toe, dark spots; females with three head stripes. S Florida.
+elegans;3-4;patt=net;Ashy gecko, introduced. White or yellow specks on brown; young with green bands and red tail. Florida Keys.
+@Aspidoscelis;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plain patt=stripe dcol=brown hab=open;1-6 eggs (all-female species lay without mating).;Bold stripes, often blue tail.
+arizonae;5-8;belly=blue cx=whipblue;Arizona striped. Blue-washed. Grasslands of Cochise and Graham counties.
+burti;8-14;patt=stripe/spots;Canyon spotted. Large, reddish head, stripes fading into spots. S Arizona canyons.
+exsanguis;6-10;patt=stripe/spots cx=whipspot;Chihuahuan spotted. All-female. Six pale stripes and pale spots in dark areas, enlarged scales before the gular fold.
+gularis;6-10;patt=stripe/spots belly=pink;Common spotted. Pink-red throat in males, spots only in side dark fields, tail reddish.
+hyperythrus;5-8;;Orange-throated. Orange throat, single undivided frontoparietal scale. SW California.
+laredoensis;6-9;cx=whipspot;Laredo striped. All-female. Narrow greenish mid-stripe. Lower Rio Grande, Texas.
+marmoratus;8-11;patt=net cx=whiptig;Marbled. Marbled pale on brown, peach-pink throat side. W Texas, S New Mexico.
+neavesi;7-10;cx=whiplab;Laboratory tetraploid (exsanguis x arizonae). Not known in the wild.
+neomexicanus;6-9;cx=whipstripe;New Mexico. All-female. Wavy middle stripe forking on the neck, greenish tail. Rio Grande Valley.
+neotesselatus;7-11;patt=stripe/bars cx=whipcheck;Colorado checkered. All-female. SE Colorado.
+priscillae;7-10;cx=whiplab;Laboratory tetraploid (uniparens x inornatus type). Not known in the wild.
+scalaris;7-11;patt=stripe/spots;Plateau spotted. Rusty hindquarters, plain bluish belly. Big Bend.
+sexlineatus;5-9;;Six-lined racerunner. Six pale stripes, no spots in the dark fields, greenish front. The only native whiptail in the East.
+sonorae;6-9;patt=stripe/spots cx=whipspot;Sonoran spotted. All-female. Six stripes with small dull spots, orange-tan tail.
+tesselatus;7-11;patt=bars/net cx=whipcheck;Common checkered. All-female. Black checker bars on pale yellow, few chin marks.
+tigris;6-12;patt=net/bars cx=whiptig;Tiger. Vague stripes with dark bars or net, small scales in front of the gular fold, black-specked throat.
+townsendae;7-10;cx=whiplab;Laboratory hybrid-origin. Not known in the wild.
+uniparens;5-9;cx=whipstripe;Desert grassland. All-female. Six or seven stripes, no spots, olive to blue-green tail.
+velox;6-9;cx=whipstripe;Plateau striped. All-female. Six or seven stripes, light blue tail. Colorado Plateau.
+motaguae;8-14;patt=spots;Giant whiptail, introduced. Large, pale spots on brown. Miami.
+@Xantusia;limb=4 scal=granular lid=n pads=n fold=y coll=none belly=plate patt=spots dcol=brown hab=rock;Live-bearing, 1-2 young.;Same as adult.
+arizonae;4-7;cx=nightl;Arizona night. Granite slabs near Yarnell.
+bezyi;4-7;cx=nightl;Bezy's night. Mazatzal and Superstition mountains.
+gracilis;5-7;;Sandstone night. Slim, small round dark spots. Truckhaven Rocks, Anza-Borrego.
+henshawi;5-7;patt=blotch;Granite night. Flat, large dark blotches on cream. S California granite flakes.
+riversiana;6-11;patt=stripe/net;Island night. Largest, stocky, two rows of eyebrow scales. S Channel Islands.
+sierrae;4-6;patt=net;Sierra night. Flat, linked dark spots, wide eye stripe. Greenhorn foothills, Kern County.
+vigilis;3-6;cx=nightl;Desert night. Tiny, slim, many small dark specks, vertical pupils and no eyelids. Under Joshua trees and yuccas.
+wigginsi;3-6;cx=nightl;Wiggins' night. S San Diego and Imperial deserts.
+@Agama;limb=4 scal=spiny lid=y pads=n fold=n coll=none belly=plain patt=spots dcol=brown hab=open;5-10 eggs.;Brown with paired pale spots.
+picticauda;9-15;;Peter's rock agama, introduced. Breeding males indigo with orange head and orange-black tail. Florida.
+@Chamaeleo;limb=4 scal=granular lid=turret pads=n fold=n coll=none belly=plain patt=bands dcol=green hab=tree;30-85 eggs.;Plain green.
+calyptratus;15-25;;Veiled chameleon, introduced. Tall head casque, grasping mitten feet. Florida.
+@Basiliscus;limb=4 scal=keeled lid=y pads=n fold=n coll=none belly=plain patt=stripe dcol=brown hab=stream;2-18 eggs.;Same as adult.
+vittatus;11-17;;Brown basilisk, introduced. Males with triangular head crest; runs over water. S Florida.
+@Cyrtopodion;limb=4 scal=tubercle lid=n pads=n fold=n coll=none belly=plain patt=spots dcol=pale hab=town;1-2 eggs.;Same as adult.
+scabrum;4-6;;Rough-tailed gecko, introduced. No toe pads; keeled bumps on tail. Galveston, Texas.
+@Gekko;limb=4 scal=tubercle lid=n pads=y fold=n coll=none belly=plain patt=spots dcol=blue hab=town;1-2 hard sticky eggs.;Tail banded black and white.
+gecko;10-18;;Tokay gecko, introduced. Large, blue-grey with orange spots, loud to-kay call.
+@Hemidactylus;limb=4 scal=tubercle lid=n pads=y fold=n coll=none belly=plain patt=spots dcol=pale hab=town;1-2 hard-shelled eggs, communal.;Tail banded.
+frenatus;4-6;scal=granular;Common house gecko. Six rows of spiny bumps around the tail, smooth back. S Florida, Texas.
+garnotii;4-6;scal=granular belly=yel;Indo-Pacific gecko. All-female, smooth, yellow belly, orange-red under a flat tail with saw edge.
+mabouia;5-7;;Tropical house gecko. Few low bumps, dark chevrons on the back. Florida.
+parvimaculatus;4-7;;Sri Lankan spotted house gecko. Three rows of dark round spots. Louisiana and Mississippi.
+platyurus;5-7;scal=granular;Flat-tailed house gecko. Skin fringe along sides and flat fringed tail.
+turcicus;4-6;;Mediterranean gecko. Many large pale bumps on back, light and dark spots.
+@Lepidodactylus;limb=4 scal=granular lid=n pads=y fold=n coll=none belly=plain patt=bands dcol=brown hab=town;1-2 sticky eggs.;Same as adult.
+lugubris;3-5;;Mourning gecko, introduced. All-female, small, W marks on back, claws missing on inner toe. Florida.
+@Phelsuma;limb=4 scal=granular lid=n pads=y fold=n coll=none belly=plain patt=spots dcol=green hab=tree;2 sticky eggs.;Dull green.
+grandis;10-14;;Madagascar giant day gecko, introduced. Bright green, red line from nostril to eye, red back spots. Keys.
+laticauda;4-7;;Gold dust day gecko, introduced. Yellow dust on the neck, three red bars on the lower back.
+@Ctenosaura;limb=4 scal=spinytail lid=y pads=n fold=n coll=none belly=plain patt=bands dcol=grey hab=rock;12-50 eggs.;Young bright green.
+macrolopha;20-35;;Sonoran spiny-tailed iguana, introduced. Rings of spines on tail. Arizona-Sonora Desert Museum grounds.
+similis;20-45;;Black spiny-tailed iguana, introduced. Rings of spines on tail, dark bands. SW Florida.
+@Iguana;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plain patt=bands dcol=green hab=tree;20-70 eggs.;Bright green.
+iguana;25-50;;Green iguana, introduced. Huge round scale below the ear, tall back spines, banded tail.
+@Podarcis;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plate patt=net dcol=green hab=town;2-8 eggs.;Same as adult.
+muralis;5-7;dcol=brown;Common wall lizard, introduced. Flat, brown net, blue side spots. Cincinnati area.
+siculus;6-9;;Italian wall lizard, introduced. Green back with dark mid-stripe. New York, Kansas, S California.
+@Leiocephalus;limb=4 scal=keeled lid=y pads=n fold=n coll=none belly=plain patt=bands dcol=brown hab=town;3-7 eggs.;Same as adult.
+carinatus;8-13;;Northern curly-tailed, introduced. Curls its banded tail over the back. SE Florida.
+@Tarentola;limb=4 scal=tubercle lid=n pads=y fold=n coll=none belly=plain patt=bands dcol=grey hab=town;1-2 eggs.;Same as adult.
+mauritanica;5-8;;Moorish gecko, introduced. Stocky, very spiny, claws on only the third and fourth toes. San Diego.
+@Gonatodes;limb=4 scal=granular lid=n pads=n fold=n coll=none belly=plain patt=plain dcol=black hab=tree;Single egg.;Mottled.
+albogularis;3-5;;Yellow-headed gecko, introduced. Males with yellow head and dark body; round pupils, no pads. Keys.
+@Ameiva;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plate patt=spots dcol=green hab=open;2-7 eggs.;Brown with side stripe.
+ameiva;12-20;;Giant ameiva, introduced. Large, green or dusky with pale eye-like side spots. Miami.
+@Cnemidophorus;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plate patt=stripe dcol=green hab=open;1-6 eggs.;Striped.
+lemniscatus;6-10;;Rainbow whiptail, introduced. Males blue-headed with green tail and yellow spots. Miami.
+@Salvator;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plate patt=bands dcol=black hab=open;10-70 eggs.;Bright green head for the first weeks.
+merianae;25-50;;Argentine black and white tegu, introduced. Very large, black and white beaded bands, two loreal scales.

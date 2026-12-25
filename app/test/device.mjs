@@ -1,0 +1,21 @@
+// Drives the installed app on an emulator: node test/device.mjs herpidex.apk shots
+import { _android } from 'playwright-core'; import { execFileSync } from 'node:child_process'; import { mkdirSync } from 'node:fs'; import assert from 'node:assert/strict';
+const [apk, out] = process.argv.slice(2), adb = (...a) => execFileSync('adb', a, { encoding: 'utf8' }), wait = ms => new Promise(r => setTimeout(r, ms)), PK = 'org.herpidex.app'; mkdirSync(out, { recursive: true });
+const shot = n => execFileSync('sh', ['-c', `adb exec-out screencap -p > "${out}/${n}.png"`]);
+adb('install', '-r', '-g', apk); adb('shell', 'settings', 'put', 'secure', 'location_mode', '3'); adb('emu', 'geo', 'fix', '-83.197', '35.053'); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`);
+const [d] = await _android.devices(); d.setDefaultTimeout(60000); const view = await d.webView({ pkg: PK }), p = await view.page(), errs = []; p.on('pageerror', e => errs.push(String(e)));
+const go = async h => { await p.evaluate(x => { location.hash = x; }, h); await wait(2500); };
+await p.waitForFunction(() => window.HX && document.querySelector('#demo')); await wait(1500); shot('1-start');
+const fix = setInterval(() => { try { adb('emu', 'geo', 'fix', '-83.197', '35.053'); } catch { } }, 2000);
+await p.evaluate(() => document.querySelector('#gps').click());
+const located = await p.waitForFunction(() => HX.S.res?.list?.length > 50, null, { timeout: 60000 }).then(() => true, () => false); clearInterval(fix); console.log('device location worked:', located);
+if (!located) { shot('x-no-location'); await p.evaluate(() => document.querySelector('#demo').click()); await p.waitForFunction(() => HX.S.res?.list?.length > 50); }
+await wait(5000); shot('2-here'); const n = await p.evaluate(() => HX.S.res.list.length); console.log('species here:', n);
+for (const s of ['Desmognathus ocoee', 'Desmognathus perlapsus', 'Desmognathus monticola', 'Plethodon metcalfi']) await p.evaluate(x => document.querySelector(`[data-pick="${x}"]`).click(), s);
+await p.evaluate(() => document.querySelector('#rows').scrollIntoView()); await wait(1500); shot('3-list');
+for (const [h, s] of [['key', '4-key'], ['tree', '5-tree'], ['maps', '6-maps'], ['sp/Desmognathus_ocoee', '7-species']]) { await go(h); shot(s); }
+await go('here'); await go('key'); adb('shell', 'input', 'keyevent', '4'); await wait(1000); const back = await p.evaluate(() => location.hash); console.log('after Back:', back);
+adb('shell', 'svc', 'wifi', 'disable'); adb('shell', 'svc', 'data', 'disable'); await wait(2000); adb('shell', 'am', 'force-stop', PK); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`); await wait(6000); shot('8-offline');
+const q = await (await d.webView({ pkg: PK })).page(); await q.waitForFunction(() => HX?.S?.res?.list?.length > 50); const off = await q.evaluate(() => HX.S.res.list.length); console.log('species offline:', off);
+adb('shell', 'svc', 'wifi', 'enable'); adb('shell', 'svc', 'data', 'enable'); await d.close();
+assert.deepEqual(errs, []); assert.equal(off, n); assert.ok(back !== '#key'); assert.ok(located, 'the phone location button did not work');

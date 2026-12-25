@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"species": "Hydromantes wintu", "status": "expected", "sources": ["curated points"], "citation": "Bingham et al. 2018"},"geometry":{"type":"Polygon","coordinates":[[[-122.3,40.75],[-122.3,40.8],[-122.3,40.85],[-122.3,40.9],[-122.1,40.9],[-122.1,40.85],[-122.1,40.8],[-122.1,40.75],[-122.3,40.75]]]}}]}

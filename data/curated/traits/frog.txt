@@ -1,0 +1,134 @@
+# Lines: @Genus ; traits ; eggs ; larvae     then     epithet ; body length cm ; traits ; diagnostic note   (call = voice)
+@Anaxyrus;skin=warty par=oval crest=weak pads=none fold=none pupil=horiz spade=small dors=blotch dcol=brown vent=pale hab=open;Long double or single strings of black eggs in jelly tubes, wound around plants or on the bottom.;Small, dark, bottom-living, often in dense schools; clear low fin, eyes on top of the head.
+americanus;5-11;par=kidney crest=strong vent=spot call="long musical trill, 6-30 seconds" cx=amtoad;Parotoid separate from the crest behind the eye or joined by a short spur; 1-2 large warts per dark spot; enlarged warts on shin; spotted chest.
+baxteri;5-7;crest=boss vent=spot call="harsh short trill";Wyoming. Small, crests fused into a raised boss, dark belly spots. Laramie Basin only.
+boreas;5-13;crest=none dors=stripe vent=spot call="soft bird-like chirps, no loud call" cx=westtoad;Pale stripe down the back, oval parotoids, no crests.
+californicus;5-8;crest=weak dors=mottle dcol=olive vent=pale call="long musical trill, about 10 seconds";Arroyo. Pale V across the head, parotoids pale in front, no back stripe, clean belly.
+canorus;4-8;par=round crest=none dors=mottle/plain dcol=olive vent=pale call="mellow sustained trill";Yosemite. Males plain olive-yellow, females blotched black; big flat parotoids nearly touching. High Sierra.
+cognatus;5-11;crest=boss par=oval vent=pale call="deafening jackhammer trill, up to 50 seconds";Great Plains. Large paired symmetrical dark blotches with pale edges; crests meet in a boss on the snout.
+debilis;3-5;par=large crest=none dors=net dcol=green vent=pale call="cricket-like buzz, 2-7 seconds";Green toad. Small, flat, bright green with black dots and lines, huge parotoids.
+exsul;4-7;crest=none dcol=black vent=mott call="soft chirps" cx=westtoad;Black toad. Nearly all black with white lines. Deep Springs Valley, California.
+fowleri;5-9;par=oval crest=strong vent=pale call="nasal bleating waaah, 1-4 seconds" cx=amtoad;Parotoid touches the crest behind the eye; 3 or more warts per dark spot; no enlarged shin warts; belly plain or one chest spot.
+hemiophrys;4-8;crest=boss vent=spot call="soft low trill, 2-5 seconds";Canadian. Raised boss between the eyes, grooved or not. N Plains.
+houstonensis;5-8;par=oval crest=strong vent=spot call="high clear trill, about 14 seconds" cx=amtoad;Houston. Thickened crests, small dark chest spots. Sandy pine areas, E-central Texas.
+microscaphus;5-8;crest=weak dors=mottle dcol=pink vent=pale call="musical trill, 6-10 seconds";Arizona. Pale bar across the head and eyelids, no stripe, clean belly. Hybridises with A. woodhousii.
+monfontanus;5-7;crest=none dors=stripe vent=spot call="soft chirps" cx=westtoad;Hot Creek toad. One canyon in Nye County, Nevada. Range is the practical character.
+nelsoni;4-7;crest=none dors=stripe vent=mott call="soft chirps" cx=westtoad;Amargosa. Narrow head, short legs whose elbow and knee do not meet. Oasis Valley, Nevada.
+nevadensis;5-7;crest=none dors=stripe vent=spot call="soft chirps" cx=westtoad;Railroad Valley toad. Nye County, Nevada. Range is the practical character.
+punctatus;4-8;par=round crest=none dors=spots dcol=grey vent=pale call="high clear trill, 4-10 seconds";Red-spotted. Flat, small round parotoids no bigger than the eye, red or buff warts. Eggs single, not in strings.
+quercicus;2-3;crest=weak dors=stripe vent=pale call="loud peeping like a baby chick";Oak. Tiny; white to orange back stripe and 4-5 pairs of dark spots. Eggs in short bars of 3-6.
+retiformis;3-6;par=large crest=none dors=net dcol=green vent=pale call="wheezy buzz, 1-3 seconds";Sonoran green. Black net enclosing round yellow-green spots. S-central Arizona.
+speciosus;5-9;par=oval crest=none dors=spots dcol=olive vent=pale call="rapid loud explosive trills, about 1 second each";Texas. No stripe, no crests, two sharp black digging tubercles on each hind foot, widely spaced oval parotoids.
+terrestris;4-11;par=kidney crest=strong vent=spot call="high shrill trill, 2-8 seconds" cx=amtoad;Southern. Pronounced knobs at the rear of the crests.
+williamsi;4-6;crest=none dors=stripe vent=spot call="soft chirps" cx=westtoad;Dixie Valley toad. Small, olive with rusty warts, large hearing disc. One hot-spring marsh in Churchill County, Nevada.
+woodhousii;6-13;par=oval crest=strong dors=stripe vent=pale call="nasal sheep-like waaah, 1-3 seconds" cx=amtoad;Woodhouse's. Large, pale stripe reaching the snout, long parotoids touching crests, belly mostly plain.
+@Incilius;skin=warty par=oval crest=strong pads=none fold=none pupil=horiz spade=small dors=plain dcol=brown vent=pale hab=open;Long strings of small black eggs.;Small and dark, sometimes with bars on the tail muscle.
+alvarius;10-19;par=kidney crest=weak skin=smooth dcol=olive call="weak low toot";Sonoran Desert toad. Very large, smooth leathery olive skin, big glands on the hind legs, white wart at corner of the mouth.
+nebulifer;5-10;par=triang dors=stripe dcol=brown call="long rattling trill, 2-6 seconds";Gulf Coast. Broad dark side stripe edged by a row of pale spiny warts; deep valley between the crests.
+@Rhinella;skin=warty par=huge crest=strong pads=none fold=none pupil=horiz spade=small dors=plain dcol=brown vent=mott hab=open;Very long strings of black eggs, thousands.;Small, black, schooling, with short clear tail fin.
+horribilis;10-20;call="slow low trill like a distant tractor";Mesoamerican cane toad. Huge triangular parotoids running down the sides. Native in far S Texas.
+marina;10-20;call="slow low trill like a distant tractor";Cane toad, introduced in Florida. Huge triangular parotoids; no crests on top of the head as in southern toad. Toxic to dogs.
+@Craugastor;skin=smooth par=none crest=none pads=none fold=none pupil=horiz spade=none dors=blotch dcol=brown vent=pale hab=rock;Large eggs laid on land in damp crevices, guarded by the male.;None: hatches as a tiny froglet.
+augusti;5-9;call="loud bark, like a dog in the distance";Barking frog. Toad-like but smooth, with a fold across the back of the head and a ring fold on the belly.
+@Eleutherodactylus;skin=smooth par=none crest=none pads=small fold=none pupil=horiz spade=none dors=mottle dcol=brown vent=pale hab=rock;Few large eggs on land under cover.;None: hatches as a tiny froglet.
+campi;2-3;call="soft low chirps, short trills";Rio Grande chirping. Slim, tiny, grey-brown with a dark line from nostril to eye. S Texas, spread by nursery plants.
+guttilatus;2-4;dcol=yellow call="sharp short whistle" cx=chirper;Spotted chirping. Yellowish with dark worm-like marks, bar between the eyes. Trans-Pecos.
+marnockii;2-4;dcol=green call="cricket-like chirps and trills" cx=chirper;Cliff chirping. Flat, greenish with dark mottling, large head. Edwards Plateau limestone.
+coqui;3-6;pads=large call="loud two-note ko-kee";Coqui, introduced. Stout, large pads, grey-brown.
+planirostris;1-3;dors=stripe/mottle dcol=red call="faint bird-like chirps";Greenhouse, introduced. Tiny, reddish eyes, stripes or mottling, disc-tipped toes with no webbing.
+@Acris;skin=warty par=none crest=none pads=small fold=none pupil=horiz spade=none dors=stripe dcol=brown/green vent=pale hab=pond;Single eggs or small loose clusters on plants or the bottom.;Long, with a black tail tip (often) and clear throat.
+blanchardi;2-4;call="metallic clicks like two pebbles, speeding up" cx=cricket;Dark triangle between the eyes, ragged thigh stripe, extensive webbing, stockier than crepitans. Midwest and Plains.
+crepitans;2-4;call="clicks like two pebbles, speeding up" cx=cricket;Northern. Blunt snout, short legs, ragged-edged thigh stripe, webbing to near the tip of the longest toe.
+gryllus;2-3;call="sharp rattling clicks in even pairs" cx=cricket;Southern. Pointed snout, long legs, clean-edged thigh stripe, less webbing with three joints of the longest toe free.
+@Dryophytes;skin=smooth par=none crest=none pads=large fold=none pupil=horiz spade=none dors=plain dcol=green vent=pale hab=tree;Small loose surface packets or clusters attached to plants.;Deep body with a high fin, often mottled; eyes set at the sides.
+andersonii;3-5;eyemask=y call="nasal quonk-quonk";Pine Barrens. Green with a lavender side stripe edged in white, orange under the legs.
+arenicolor;3-6;skin=rough dors=spots dcol=grey hab=rock call="hollow rivet-gun trill";Canyon. Looks like a stone: grey to cream, no eye stripe, orange-yellow thighs. Single eggs.
+avivoca;3-5;skin=rough dors=blotch dcol=grey/green call="bird-like whistled wit-wit-wit" cx=greytree;Bird-voiced. Like a small gray treefrog, pale greenish wash (not orange) inside the thighs.
+chrysoscelis;3-6;skin=rough dors=blotch dcol=grey/green call="fast harsh trill" cx=greytree;Cope's gray. White patch below the eye, orange-yellow thighs. Told from versicolor only by its faster, harsher trill or genetics.
+cinereus;3-6;dcol=green call="nasal queenk, like cowbells far away";Green. Long, smooth, bright green, white side stripe with a sharp edge along jaw and flank.
+femoralis;3-4;skin=rough dors=blotch dcol=brown/green call="like Morse code or a riveting machine";Pine woods. Row of yellow to white dots inside the dark thigh, usually hidden.
+gratiosus;5-7;skin=granular dors=spots dcol=green call="hollow doonk, like striking a barrel";Barking. Largest native treefrog, plump, granular skin, round dark spots, white upper lip.
+squirellus;2-4;dors=plain/spots dcol=green/brown call="duck-like quack; raspy rain call";Squirrel. No sharp side stripe edge, small, colour changes. The plain one left over.
+versicolor;3-6;skin=rough dors=blotch dcol=grey/green call="slow musical trill" cx=greytree;Gray. White patch below the eye, orange-yellow thighs. Slower melodic trill than chrysoscelis at the same temperature.
+wrightorum;2-5;eyemask=y dcol=green call="low metallic clack, 1-3 notes";Arizona. Green with a dark stripe through the eye onto the side, breaking into spots near the hip.
+@Pseudacris;skin=smooth par=none crest=none pads=small fold=none pupil=horiz spade=none dors=stripe dcol=brown vent=pale hab=pond eyemask=y;Small loose clusters on grass stems or twigs.;Small, dark bronze above, clear to lightly flecked fins, coppery belly.
+brachyphona;2-4;dors=paren call="raspy quick, like a wagon wheel turning" cx=mtnchorus;Mountain. Two back marks like reversed brackets )( that may touch.
+brimleyi;2-4;call="short guttural trill";Brimley's. Black side stripe from nose to groin; back stripes brown or grey and weaker; dark spots on chest.
+cadaverina;3-5;skin=rough dors=blotch dcol=grey eyemask=n pads=large hab=rock call="abrupt duck-like quack";California treefrog. Grey, blotched, large pads, no eye stripe. Boulder streams of S California.
+clarkii;2-3;dors=spots dcol=green call="rasping trill like a wood rasp";Spotted chorus. Green spots edged in black on grey-olive, green triangle between the eyes.
+collinsorum;2-4;dors=paren call="fast raspy" cx=mtnchorus;Collinses' mountain. Back marks like )( . Alabama, Mississippi, Georgia, south of the Tennessee River.
+crucifer;2-4;dors=X eyemask=n call="clear high peep; loud chorus like sleigh bells";Spring peeper. Dark X on a tan back.
+feriarum;2-4;call="rising raspy creeek, like a thumb on a comb" cx=chorus;Upland. Three thin, often broken stripes or rows of spots, pale upper lip line.
+fouquettei;2-3;call="slow raspy creeek" cx=chorus;Cajun. Stripes often broken into spots. Louisiana, Arkansas, E Texas, E Oklahoma, W Mississippi.
+hypochondriaca;2-5;pads=large dors=blotch/spots dcol=green/brown call="two-part krek-ek" cx=pactree;Baja California treefrog. S California and Nevada. Range is the practical character.
+illinoensis;4-5;dors=spots build=rob call="bell-like whistles in a row" cx=streck;Illinois. Stout, toad-like forelimbs, dark mask and dark spot under the eye. Sand prairies of Illinois, Missouri, Arkansas.
+kalmi;2-4;call="raspy creeek" cx=chorus;New Jersey. Broad, clear stripes. Delmarva to New York.
+maculata;2-4;call="raspy creeek, slow" cx=chorus;Boreal. Short shins, bold stripes, often green in the north.
+nigrita;2-3;dcol=grey call="slow mechanical ratchet, clicks countable" cx=chorus;Southern. Pointed snout, white upper lip, three rows of black spots or stripes on pale grey.
+ocularis;1-2;call="insect-like tinkle";Little grass. Smallest US frog; thin dark line through the eye and along the side.
+ornata;3-4;dors=blotch dcol=brown/green build=rob call="quick bell-like peeps, like a hammer on a chisel";Ornate. Plump, bold black mask and dark side spots edged in yellow or white, yellow groin.
+regilla;2-5;pads=large dors=blotch/spots dcol=green/brown call="two-part ribbit krek-ek" cx=pactree;Pacific treefrog. Dark eye stripe, round toe pads, colour changes. Pacific Northwest.
+sierra;2-5;pads=large dors=blotch/spots dcol=green/brown call="two-part krek-ek" cx=pactree;Sierran treefrog. Central California to Idaho and Montana. Range is the practical character.
+streckeri;3-5;dors=blotch build=rob call="clear bell-like whistles" cx=streck;Strecker's. Stout with toad-like front legs, dark mask, dark spot under the eye.
+triseriata;2-4;call="rising raspy creeek" cx=chorus;Western. Three dark stripes at least half as wide as the gaps. Midwest to New York.
+@Smilisca;skin=smooth par=none crest=none pads=large fold=none pupil=horiz spade=none dors=blotch dcol=brown vent=pale hab=tree;Surface film of small eggs in temporary water.;Medium, brown, fins lightly flecked.
+baudinii;5-9;eyemask=y call="wonk-wonk with chuckles";Mexican treefrog. Large, pale spot below the eye, dark patch from the eardrum. Far S Texas.
+fodiens;3-6;pads=small spade=round hab=burrow call="loud low wonk-wonk";Lowland burrowing. Flat casque head with skin fused to the skull, brown spots edged in black. S-central Arizona.
+@Ascaphus;skin=granular par=none crest=none pads=none fold=none pupil=vert spade=none dors=mottle dcol=brown/olive vent=pale hab=stream;Bead strings of large white eggs under rocks in cold streams.;Huge sucker mouth covering much of the underside; white spot on the tail tip.
+montanus;3-5;cx=tailed call="none";Rocky Mountain tailed. Males with a short tail-like organ; outer hind toe thick; no eardrum. N Rockies and Blue Mountains.
+truei;3-5;cx=tailed call="none";Coastal tailed. Same look; Cascades and coast.
+@Leptodactylus;skin=smooth par=none crest=none pads=none fold=weak pupil=horiz spade=none dors=spots dcol=brown vent=pale hab=burrow;Foam nest in a burrow at the water's edge.;Slim, brown.
+fragilis;3-5;call="rising throw-up, throw-up whistle";White-lipped. Pale stripe on the upper lip, ventral disc fold. Lower Rio Grande Valley, Texas.
+@Gastrophryne;skin=smooth par=none crest=none pads=none fold=none pupil=horiz spade=small dors=plain dcol=brown vent=pale hab=burrow;Surface film; each egg has a flat top.;Flat, black to dark, with no hard beak and eyes on the very side of the head.
+carolinensis;2-4;dors=stripe vent=mott call="nasal bleat like a sheep or buzzing bee, 1-4 seconds";Eastern narrow-mouthed. Tiny pointed head with a fold behind, broad dark mid-back with paler bands, mottled belly.
+mazatlanensis;2-4;dcol=grey call="brief whit then buzz";Sinaloan narrow-mouthed. Pointed head, plain grey-tan with dark specks and thigh bars. S Arizona.
+olivacea;2-4;dcol=olive call="short peep then long buzz";Western narrow-mouthed. Plain olive-grey, unspotted pale belly.
+@Hypopachus;skin=smooth par=none crest=none pads=none fold=none pupil=horiz spade=round dors=stripe dcol=brown vent=mott hab=burrow;Surface film.;Flat, with no hard beak.
+variolosus;3-5;call="long nasal bleat like a sheep";Sheep frog. Thin yellow line down the back and another down the belly, two spades per hind foot. S Texas.
+@Lithobates;skin=smooth par=none crest=none pads=none fold=full pupil=horiz spade=none dors=spots dcol=green/brown vent=pale hab=pond;Rounded jelly mass on stems (bullfrog group lays a wide surface film).;Large, heavy, olive-brown; tail fins speckled.
+areolatus;5-11;build=rob dcol=brown call="deep snore, like a hog" cx=gopher;Crawfish. Crowded round dark spots ringed with light, hump-backed, usually white unmarked throat. Lives in crayfish burrows.
+berlandieri;5-11;fold=broken dcol=brown/olive call="short rattling trill" cx=leopard;Rio Grande leopard. Pale, folds broken and set inward near the hip, weak upper lip line.
+blairi;5-11;fold=broken dcol=brown call="2-4 fast guttural clucks" cx=leopard;Plains leopard. Folds broken and shifted inward near the hip, pale spot on the eardrum, yellow groin.
+capito;5-11;build=rob dcol=grey call="deep roaring snore" cx=gopher;Carolina and Florida gopher. Stubby with warts, irregular dark blotches, spotted throat. Shares tortoise burrows.
+catesbeianus;9-20;fold=none dors=plain/mottle dcol=green vent=mott call="deep jug-o-rum";Bullfrog. Very large; fold runs around the eardrum and stops, never down the back. Longest toe reaches past webbing. Tadpoles with crisp black dots.
+chiricahuensis;5-11;fold=broken skin=rough dcol=green call="long snore, 1-2 seconds" cx=leopard;Chiricahua leopard. Many small pale bumps on the back of the thigh, stocky, green face, upturned eyes.
+clamitans;5-10;fold=full dors=plain/spots dcol=green/brown call="loose banjo string, gunk";Green. Folds run only about two-thirds of the back; green or bronze upper lip; barred legs. Surface film of eggs.
+fisheri;4-8;fold=broken dcol=green call="low snore" cx=leopard;Vegas Valley leopard. Now matched with Mogollon Rim populations of chiricahuensis. Range is the practical character.
+grylio;8-16;fold=none dors=plain/spots dcol=green vent=mott call="pig-like grunt";Pig. Pointed snout, fourth toe webbed nearly to its tip, light lines on the back of the thigh.
+heckscheri;8-16;fold=none dors=mottle dcol=green vent=dark call="low rolling snore and grunt";River. Pale spots on dark lips, dark grey belly, rough skin. Tadpoles school, with black-edged tails.
+kauffeldi;5-9;dcol=brown/green call="single chuck, in series" cx=leopard;Atlantic Coast leopard. Duller spots, dark net on the thigh with small pale spots. Connecticut to North Carolina, coastal.
+okaloosae;3-5;fold=full dors=plain dcol=green call="low chucks, about 5 per second";Florida bog. Small, green lips, very reduced webbing with three toe joints free. W Florida Panhandle seeps.
+onca;4-9;fold=broken dcol=brown call="short low chuck then grunts" cx=leopard;Relict leopard. Short legs, folds end well before the groin. Lake Mead region.
+palustris;4-8;dors=square dcol=brown call="low steady snore, 1-2 seconds";Pickerel. Two rows of square brown blotches between the folds; bright yellow-orange groin and thighs.
+pipiens;5-11;dcol=green/brown call="long rattling snore with grunts" cx=leopard;Northern leopard. Round dark spots ringed with light, unbroken folds, white upper lip line, no pale eardrum spot.
+septentrionalis;5-7;fold=full/none dors=mottle dcol=green vent=pale call="cut-cut-cut, like a hammer on wood";Mink. Smells of rotten onion; toes webbed to the tip of the fifth; blotched, not barred, hind legs.
+sevosus;6-11;build=rob dcol=black call="deep snore" cx=gopher;Dusky gopher. Dark and warty with dark-flecked belly. Harrison County, Mississippi.
+sphenocephalus;5-13;dcol=green/brown call="chuckle and squeaky balloon" cx=leopard;Southern leopard. Pointed snout, unbroken folds, light spot at the centre of the eardrum, few spots on sides.
+sylvaticus;4-8;dors=plain dcol=brown eyemask=y call="soft duck-like quack" hab=forest;Wood. Dark robber's mask, white upper lip, tan to pink-brown. Eggs in large communal rafts.
+tarahumarae;6-11;fold=weak dors=spots dcol=brown vent=mott call="grunts and snores";Tarahumara. Rusty brown, no white upper lip line, no eye mask, barred legs. Santa Rita Mountains, Arizona.
+virgatipes;4-7;fold=none dors=stripe dcol=brown call="hammer blows, tap-tap";Carpenter. Four golden-brown stripes, no folds, pointed snout. Sphagnum waters, New Jersey to Georgia.
+yavapaiensis;5-9;fold=broken dcol=brown call="short chuckles, under 1 second" cx=leopard;Lowland leopard. Folds broken and inset, net pattern on thigh, weak lip line. Arizona.
+@Rana;skin=smooth par=none crest=none pads=none fold=full pupil=horiz spade=none dors=spots dcol=brown vent=pale hab=pond eyemask=y;Rounded or loose jelly mass, shallow water.;Olive-brown with gold flecks, fins about as deep as the body.
+aurora;4-10;vent=red dors=flecks call="weak underwater stutter uh-uh-uh" cx=redleg;Northern red-legged. Red under the legs, mottled groin of green-yellow, eyes set to the side.
+boylii;4-8;skin=granular fold=weak dors=mottle dcol=grey vent=yel eyemask=n hab=stream call="faint grating croak underwater";Foothill yellow-legged. Rough, no mask, pale patch on top of the snout, yellow under the legs.
+cascadae;4-8;dors=spots vent=yel call="low grating clucks";Cascades. Crisp inky black spots, yellowish belly, honey-coloured lower body. High meadows.
+draytonii;5-14;vent=red dors=spots call="low grunts" cx=redleg;California red-legged. Larger, spots with light centres, paired vocal sacs. Coast ranges of California.
+luteiventris;4-10;vent=red/yel dors=spots call="hollow taps, like a woodpecker" cx=spotted;Columbia spotted. Upturned eyes, light jaw stripe, salmon to yellow belly pigment that looks painted on.
+muscosa;4-9;fold=weak dors=mottle vent=yel eyemask=n hab=stream call="faint clicks" cx=mtnyellow;Southern mountain yellow-legged. S Sierra Nevada and S California ranges. Smells of garlic when held.
+pretiosa;4-10;vent=red dors=spots call="faint rapid taps" cx=spotted;Oregon spotted. Upturned chartreuse eyes, black spots with pale centres, red spreading with age. Full webbing.
+sierrae;4-9;fold=weak dors=mottle vent=yel eyemask=n call="faint clicks" cx=mtnyellow;Sierra Nevada yellow-legged. Shorter legs than muscosa. N and central Sierra.
+@Rhinophrynus;skin=smooth par=none crest=none pads=none fold=none pupil=vert spade=sickle dors=stripe dcol=black vent=grey hab=burrow;Eggs sink and float up singly.;Wide mouth with barbels, schooling.
+dorsalis;5-9;call="loud whooa, like a calf";Mexican burrowing. Bloated oval body, tiny cone head, orange-red line down the back. S Texas.
+@Scaphiopus;skin=granular par=none crest=none pads=none fold=none pupil=vert spade=sickle dors=stripe dcol=olive vent=pale hab=burrow;Loose irregular bands along plant stems after heavy rain; hatch in 1-3 days.;Small, bronze to black, grows very fast in warm pools.
+couchii;5-9;dors=net dcol=green/yellow call="long bleat like a sheep in pain";Couch's. Bright greenish-yellow with dark net, eyes widely set, no boss.
+holbrookii;4-8;par=round call="low grunt like a young crow, wank" cx=espade;Eastern. Two yellowish lines from the eyes forming a lyre, bright yellow eyes, no boss, sickle spade.
+hurterii;4-8;par=round call="short bleating wank" cx=espade;Hurter's. Boss between and just behind the eyes. W of the Mississippi.
+@Spea;skin=smooth par=none crest=none pads=none fold=none pupil=vert spade=round dors=spots dcol=grey vent=pale hab=burrow;Small cylinder-shaped clusters on stems.;Round-bodied, eyes close together on top; some become large-jawed cannibals.
+bombifrons;4-6;crest=boss dors=stripe call="short rasping snore, under 1 second";Plains. Hard bony lump between the eyes, wedge spade.
+hammondii;4-7;dcol=olive call="long rolling snore, like a finger on a comb" cx=wspade;Western. No boss, small orange-tipped warts. California.
+intermontana;4-6;crest=boss call="hoarse low waa-waa" cx=wspade;Great Basin. Soft glandular lump between the eyes, hourglass on the back.
+multiplicata;4-6;dcol=brown call="slow rattling trill, over 1 second" cx=wspade;Mexican. No boss, red-tipped warts, copper eyes; smells of peanuts.
+@Osteopilus;skin=rough par=none crest=none pads=large fold=none pupil=horiz spade=none dors=blotch dcol=grey/brown vent=pale hab=tree;Surface film in any standing water.;Dark body, wide head, tail fins with dark flecks.
+septentrionalis;4-14;call="raspy snore with clicks";Cuban treefrog, introduced. Largest treefrog here, huge pads, skin fused to the skull, faint X or blotches. Bluish leg bones in young.
+@Xenopus;skin=smooth par=none crest=none pads=none fold=none pupil=round spade=none dors=mottle dcol=olive vent=pale hab=pond aq=1;Single eggs on plants.;Clear, with two long barbels, head-down.
+laevis;5-14;call="metallic trill underwater";African clawed, introduced. Flat, no eyelids or tongue, black claws on three hind toes, stitch-like side marks.

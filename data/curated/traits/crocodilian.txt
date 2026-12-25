@@ -1,0 +1,4 @@
+@Alligator;snout=broad dcol=black;Mound nest of plants, 30-50 hard white eggs, guarded.;Hatchling black with yellow crossbands.
+mississippiensis;180-430;;American alligator. Broad round snout; lower teeth hidden when the mouth is shut; black.
+@Crocodylus;snout=narrow dcol=olive;Hole or low mound nest in sand, 20-45 eggs.;Hatchling grey-olive with dark bands.
+acutus;200-430;;American crocodile. Narrow snout; fourth lower tooth shows when the mouth is shut; grey-olive. S Florida salt water.

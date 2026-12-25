@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"species": "Plethodon ainsworthi", "status": "expected", "sources": ["curated points"], "citation": "Lazell 1998; possibly extinct"},"geometry":{"type":"Polygon","coordinates":[[[-89.3,31.95],[-89.3,32.0],[-89.3,32.05],[-89.1,32.05],[-89.1,32.0],[-89.1,31.95],[-89.3,31.95]]]}}]}

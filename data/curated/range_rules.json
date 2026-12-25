@@ -1,0 +1,1678 @@
+{
+ "_about": "Hand-curated range logic for names that changed since USGS GAP (2001-2013 taxonomy). method: gap = trust GAP polygons for listed GAP names; inat = trust the iNaturalist open range because the GAP concept is a pre-split lump; clip = no layer exists under the current name, so clip a parent layer; points = point endemic, buffered. states/bbox/huc restrict the result. bbox = [W,S,E,N]. any = every cell inside the restriction counts as possible even where the parent GAP layer is absent.",
+ "synonyms": {
+  "Incilius alvarius": [
+   "Ollotis alvaria"
+  ],
+  "Incilius nebulifer": [
+   "Ollotis nebulifer"
+  ],
+  "Rhinella horribilis": [
+   "Rhinella marinus"
+  ],
+  "Eleutherodactylus campi": [
+   "Eleutherodactylus cystignathoides"
+  ],
+  "Dryophytes andersonii": [
+   "Hyla andersonii"
+  ],
+  "Dryophytes arenicolor": [
+   "Hyla arenicolor"
+  ],
+  "Dryophytes avivoca": [
+   "Hyla avivoca"
+  ],
+  "Dryophytes chrysoscelis": [
+   "Hyla chrysoscelis"
+  ],
+  "Dryophytes cinereus": [
+   "Hyla cinerea"
+  ],
+  "Dryophytes femoralis": [
+   "Hyla femoralis"
+  ],
+  "Dryophytes gratiosus": [
+   "Hyla gratiosa"
+  ],
+  "Dryophytes squirellus": [
+   "Hyla squirella"
+  ],
+  "Dryophytes versicolor": [
+   "Hyla versicolor"
+  ],
+  "Dryophytes wrightorum": [
+   "Hyla wrightorum"
+  ],
+  "Batrachoseps wrighti": [
+   "Batrachoseps wrightorum"
+  ],
+  "Eurycea wallacei": [
+   "Haideotriton wallacei"
+  ],
+  "Taricha sierrae": [
+   "Taricha sierrea"
+  ],
+  "Cryptobranchus alleganiensis": [
+   "Cryptobranchus alleganiensis alleganiensis",
+   "Cryptobranchus alleganiensis bishopi"
+  ],
+  "Kinosternon stejnegeri": [
+   "Kinosternon arizonense"
+  ],
+  "Apalone mutica": [
+   "Apalone mutica calvata",
+   "Apalone mutica mutica"
+  ],
+  "Charina bottae": [
+   "Charina bottae",
+   "Charina umbratica"
+  ],
+  "Masticophis bilineatus": [
+   "Coluber bilineatus"
+  ],
+  "Masticophis flagellum": [
+   "Coluber flagellum"
+  ],
+  "Masticophis lateralis": [
+   "Coluber lateralis"
+  ],
+  "Masticophis schotti": [
+   "Coluber schotti"
+  ],
+  "Masticophis taeniatus": [
+   "Coluber taeniatus"
+  ],
+  "Oxybelis microphthalmus": [
+   "Oxybelis aeneus"
+  ],
+  "Sonora cincta": [
+   "Chilomeniscus stramineus"
+  ],
+  "Sonora occipitalis": [
+   "Chionactis occipitalis"
+  ],
+  "Sonora palarostris": [
+   "Chionactis palarostris"
+  ],
+  "Pituophis melanoleucus": [
+   "Pituophis melanoleucus",
+   "Pituophis melanoleucus lodingi",
+   "Pituophis melanoleucus mugitus"
+  ],
+  "Heterodon nasicus": [
+   "Heterodon nasicus",
+   "Heterodon gloydi"
+  ],
+  "Liodytes alleni": [
+   "Regina alleni"
+  ],
+  "Liodytes rigida": [
+   "Regina rigida"
+  ],
+  "Thamnophis saurita": [
+   "Thamnophis sauritus"
+  ],
+  "Sceloporus marmoratus": [
+   "Sceloporus variabilis"
+  ],
+  "Urosaurus microscutatus": [
+   "Urosaurus nigricaudus"
+  ],
+  "Aspidoscelis hyperythrus": [
+   "Aspidoscelis hyperythra"
+  ],
+  "Aspidoscelis neomexicanus": [
+   "Aspidoscelis neomexicana"
+  ],
+  "Aspidoscelis neotesselatus": [
+   "Aspidoscelis neotesselata"
+  ],
+  "Aspidoscelis sexlineatus": [
+   "Aspidoscelis sexlineata"
+  ],
+  "Aspidoscelis tesselatus": [
+   "Aspidoscelis tesselata",
+   "Aspidoscelis dixoni"
+  ],
+  "Pseudemys concinna": [
+   "Pseudemys concinna",
+   "Pseudemys suwanniensis"
+  ]
+ },
+ "stale": [
+  "Acris crepitans",
+  "Pseudacris feriarum",
+  "Pseudacris triseriata",
+  "Lithobates sphenocephalus",
+  "Lithobates pipiens",
+  "Gastrophryne olivacea",
+  "Anaxyrus boreas",
+  "Aneides aeneus",
+  "Aneides flavipunctatus",
+  "Eurycea quadridigitata",
+  "Eurycea cirrigera",
+  "Eurycea spelaea",
+  "Eurycea multiplicata",
+  "Hydromantes shastae",
+  "Plethodon wehrlei",
+  "Necturus beyeri",
+  "Necturus maculosus",
+  "Siren intermedia",
+  "Siren lacertina",
+  "Actinemys marmorata",
+  "Graptemys gibbonsi",
+  "Graptemys ouachitensis",
+  "Graptemys pseudogeographica",
+  "Pseudemys concinna",
+  "Terrapene carolina",
+  "Kinosternon subrubrum",
+  "Sternotherus minor",
+  "Gopherus agassizii",
+  "Lichanura trivirgata",
+  "Arizona elegans",
+  "Lampropeltis triangulum",
+  "Lampropeltis getula",
+  "Lampropeltis calligaster",
+  "Lampropeltis pyromelana",
+  "Lampropeltis zonata",
+  "Lampropeltis alterna",
+  "Masticophis flagellum",
+  "Opheodrys aestivus",
+  "Pantherophis obsoletus",
+  "Pantherophis alleghaniensis",
+  "Pantherophis guttatus",
+  "Pantherophis emoryi",
+  "Pantherophis vulpinus",
+  "Salvadora hexalepis",
+  "Salvadora grahamiae",
+  "Sonora semiannulata",
+  "Trimorphodon vilkinsonii",
+  "Agkistrodon contortrix",
+  "Agkistrodon piscivorus",
+  "Crotalus molossus",
+  "Sistrurus catenatus",
+  "Contia tenuis",
+  "Anniella pulchra",
+  "Holbrookia lacerata",
+  "Sceloporus undulatus",
+  "Sceloporus poinsettii",
+  "Uma rufopunctata",
+  "Aspidoscelis tigris",
+  "Cemophora coccinea",
+  "Eleutherodactylus campi",
+  "Rhinella horribilis",
+  "Desmognathus conanti",
+  "Desmognathus fuscus",
+  "Desmognathus monticola",
+  "Desmognathus marmoratus",
+  "Desmognathus ocoee",
+  "Desmognathus orestes",
+  "Desmognathus carolinensis",
+  "Desmognathus wrighti",
+  "Desmognathus auriculatus",
+  "Desmognathus brimleyorum"
+ ],
+ "species": {
+  "Anaxyrus monfontanus": {
+   "method": "points",
+   "points": [
+    [
+     -116.32,
+     38.52
+    ]
+   ],
+   "km": 9,
+   "src": "Gordon et al. 2020"
+  },
+  "Anaxyrus nevadensis": {
+   "method": "points",
+   "points": [
+    [
+     -115.75,
+     38.6
+    ]
+   ],
+   "km": 12,
+   "src": "Gordon et al. 2020"
+  },
+  "Anaxyrus williamsi": {
+   "method": "points",
+   "points": [
+    [
+     -118.06,
+     39.79
+    ]
+   ],
+   "km": 9,
+   "src": "Gordon et al. 2017"
+  },
+  "Pseudacris collinsorum": {
+   "method": "clip",
+   "gap": [
+    "Pseudacris brachyphona"
+   ],
+   "states": [
+    "AL",
+    "MS",
+    "GA",
+    "TN"
+   ],
+   "bbox": [
+    -90,
+    31,
+    -84,
+    35.3
+   ],
+   "src": "Ospina et al. 2020"
+  },
+  "Pseudacris brachyphona": {
+   "method": "clip",
+   "gap": [
+    "Pseudacris brachyphona"
+   ],
+   "bbox": [
+    -90,
+    35.3,
+    -76,
+    42
+   ],
+   "src": "Ospina et al. 2020"
+  },
+  "Lithobates fisheri": {
+   "method": "clip",
+   "gap": [
+    "Lithobates chiricahuensis"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "bbox": [
+    -113,
+    33.6,
+    -109.4,
+    35.3
+   ],
+   "src": "Hekkala et al. 2011 (Mogollon Rim lineage)"
+  },
+  "Lithobates tarahumarae": {
+   "method": "points",
+   "points": [
+    [
+     -110.85,
+     31.7
+    ]
+   ],
+   "km": 10,
+   "src": "AZGFD reintroduction, Santa Rita Mts"
+  },
+  "Batrachoseps altasierrae": {
+   "method": "clip",
+   "gap": [
+    "Batrachoseps relictus"
+   ],
+   "bbox": [
+    -118.9,
+    35.55,
+    -118.35,
+    36.3
+   ],
+   "src": "Jockusch et al. 2012"
+  },
+  "Batrachoseps bramei": {
+   "method": "points",
+   "points": [
+    [
+     -118.45,
+     35.95
+    ],
+    [
+     -118.43,
+     36.05
+    ],
+    [
+     -118.45,
+     35.85
+    ]
+   ],
+   "km": 8,
+   "src": "Jockusch et al. 2012"
+  },
+  "Batrachoseps wakei": {
+   "method": "points",
+   "points": [
+    [
+     -120.64,
+     34.58
+    ]
+   ],
+   "km": 8,
+   "src": "Sweet and Jockusch 2021"
+  },
+  "Eurycea braggi": {
+   "method": "clip",
+   "gap": [
+    "Eurycea spelaea"
+   ],
+   "states": [
+    "AR"
+   ],
+   "src": "Phillips et al. 2017"
+  },
+  "Eurycea sphagnicola": {
+   "method": "clip",
+   "gap": [
+    "Eurycea quadridigitata"
+   ],
+   "bbox": [
+    -89.6,
+    30.1,
+    -85.9,
+    31.4
+   ],
+   "src": "Wray et al. 2017"
+  },
+  "Eurycea subfluvicola": {
+   "method": "points",
+   "points": [
+    [
+     -92.91,
+     34.43
+    ]
+   ],
+   "km": 8,
+   "src": "Steffen et al. 2014"
+  },
+  "Eurycea wallacei": {
+   "method": "gap"
+  },
+  "Hydromantes wintu": {
+   "method": "points",
+   "points": [
+    [
+     -122.2,
+     40.83
+    ]
+   ],
+   "km": 9,
+   "src": "Bingham et al. 2018"
+  },
+  "Plethodon ainsworthi": {
+   "method": "points",
+   "points": [
+    [
+     -89.2,
+     32.0
+    ]
+   ],
+   "km": 8,
+   "src": "Lazell 1998; possibly extinct"
+  },
+  "Plethodon pauleyi": {
+   "method": "clip",
+   "gap": [
+    "Plethodon wehrlei"
+   ],
+   "states": [
+    "WV",
+    "KY",
+    "TN"
+   ],
+   "bbox": [
+    -84,
+    36.4,
+    -80.9,
+    38.6
+   ],
+   "src": "Felix et al. 2019"
+  },
+  "Urspelerpes brucei": {
+   "method": "points",
+   "points": [
+    [
+     -83.25,
+     34.65
+    ],
+    [
+     -83.17,
+     34.7
+    ]
+   ],
+   "km": 10,
+   "src": "Camp et al. 2009"
+  },
+  "Necturus louisianensis": {
+   "method": "clip",
+   "gap": [
+    "Necturus maculosus"
+   ],
+   "states": [
+    "KS",
+    "OK",
+    "AR",
+    "LA",
+    "MO",
+    "TX"
+   ],
+   "bbox": [
+    -99,
+    30,
+    -90,
+    39.2
+   ],
+   "src": "Chabarria et al. 2018"
+  },
+  "Necturus moleri": {
+   "method": "clip",
+   "gap": [
+    "Necturus beyeri",
+    "Necturus alabamensis",
+    "Necturus punctatus"
+   ],
+   "any": true,
+   "huc": [
+    "0313",
+    "0312"
+   ],
+   "bbox": [
+    -85.6,
+    29.7,
+    -83.6,
+    33.0
+   ],
+   "src": "Guyer et al. 2020"
+  },
+  "Siren reticulata": {
+   "method": "clip",
+   "gap": [
+    "Siren lacertina",
+    "Siren intermedia"
+   ],
+   "bbox": [
+    -87.9,
+    30.3,
+    -85.4,
+    31.3
+   ],
+   "src": "Graham et al. 2018"
+  },
+  "Siren sphagnicola": {
+   "method": "clip",
+   "gap": [
+    "Siren intermedia"
+   ],
+   "bbox": [
+    -91,
+    30.2,
+    -85.9,
+    31.4
+   ],
+   "src": "Fedler et al. 2023"
+  },
+  "Macrochelys suwanniensis": {
+   "method": "clip",
+   "gap": [
+    "Macrochelys temminckii"
+   ],
+   "huc": [
+    "0311"
+   ],
+   "src": "Thomas et al. 2014"
+  },
+  "Macrochelys temminckii": {
+   "method": "clip",
+   "gap": [
+    "Macrochelys temminckii"
+   ],
+   "nothuc": [
+    "0311"
+   ],
+   "src": "Thomas et al. 2014"
+  },
+  "Kinosternon stejnegeri": {
+   "method": "gap"
+  },
+  "Cemophora lineri": {
+   "method": "clip",
+   "gap": [
+    "Cemophora coccinea"
+   ],
+   "states": [
+    "TX"
+   ],
+   "bbox": [
+    -99,
+    25.8,
+    -96.3,
+    29.0
+   ],
+   "src": "Weinell and Austin 2017"
+  },
+  "Lampropeltis floridana": {
+   "method": "clip",
+   "gap": [
+    "Lampropeltis getula"
+   ],
+   "states": [
+    "FL"
+   ],
+   "bbox": [
+    -83.5,
+    24.5,
+    -79.9,
+    29.0
+   ],
+   "src": "Krysko et al. 2017"
+  },
+  "Lampropeltis meansi": {
+   "method": "clip",
+   "gap": [
+    "Lampropeltis getula"
+   ],
+   "states": [
+    "FL"
+   ],
+   "bbox": [
+    -85.4,
+    29.6,
+    -84.6,
+    30.4
+   ],
+   "src": "Krysko et al. 2017"
+  },
+  "Lampropeltis nigrita": {
+   "method": "clip",
+   "gap": [
+    "Lampropeltis getula"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "bbox": [
+    -111.6,
+    31.3,
+    -109.0,
+    32.3
+   ],
+   "src": "Pyron and Burbrink 2009"
+  },
+  "Lampropeltis occipitolineata": {
+   "method": "clip",
+   "gap": [
+    "Lampropeltis calligaster"
+   ],
+   "states": [
+    "FL"
+   ],
+   "bbox": [
+    -82.6,
+    26.4,
+    -80.3,
+    28.3
+   ],
+   "src": "McKelvy and Burbrink 2017"
+  },
+  "Opheodrys carinatus": {
+   "method": "clip",
+   "gap": [
+    "Opheodrys aestivus"
+   ],
+   "states": [
+    "FL"
+   ],
+   "bbox": [
+    -83.2,
+    24.5,
+    -79.9,
+    29.6
+   ],
+   "src": "Grobman 1984"
+  },
+  "Rena segrega": {
+   "method": "clip",
+   "gap": [
+    "Leptotyphlops humilis"
+   ],
+   "states": [
+    "TX",
+    "NM",
+    "AZ"
+   ],
+   "bbox": [
+    -111.6,
+    28.9,
+    -100.8,
+    34.0
+   ],
+   "src": "Adalsteinsson et al. 2009"
+  },
+  "Rena humilis": {
+   "method": "clip",
+   "gap": [
+    "Leptotyphlops humilis"
+   ],
+   "bbox": [
+    -120.9,
+    31.3,
+    -111.3,
+    37.6
+   ],
+   "src": "Adalsteinsson et al. 2009"
+  },
+  "Rena dissecta": {
+   "method": "clip",
+   "gap": [
+    "Leptotyphlops dissectus"
+   ]
+  },
+  "Rena dulcis": {
+   "method": "clip",
+   "gap": [
+    "Leptotyphlops dulcis"
+   ]
+  },
+  "Anniella alexanderae": {
+   "method": "clip",
+   "gap": [
+    "Anniella pulchra"
+   ],
+   "any": true,
+   "bbox": [
+    -119.75,
+    34.95,
+    -119.2,
+    35.65
+   ],
+   "src": "Papenfuss and Parham 2013"
+  },
+  "Anniella campi": {
+   "method": "clip",
+   "gap": [
+    "Anniella pulchra"
+   ],
+   "any": true,
+   "bbox": [
+    -118.25,
+    35.2,
+    -117.8,
+    36.0
+   ],
+   "src": "Papenfuss and Parham 2013"
+  },
+  "Anniella grinnelli": {
+   "method": "clip",
+   "gap": [
+    "Anniella pulchra"
+   ],
+   "any": true,
+   "bbox": [
+    -119.7,
+    34.9,
+    -118.6,
+    36.9
+   ],
+   "src": "Papenfuss and Parham 2013"
+  },
+  "Phrynosoma ornatissimum": {
+   "method": "clip",
+   "gap": [
+    "Phrynosoma hernandesi"
+   ],
+   "states": [
+    "NM"
+   ],
+   "bbox": [
+    -107.6,
+    32.0,
+    -103.0,
+    36.0
+   ],
+   "src": "Montanucci 2015"
+  },
+  "Sceloporus becki": {
+   "method": "points",
+   "points": [
+    [
+     -120.1,
+     33.98
+    ],
+    [
+     -119.75,
+     34.0
+    ],
+    [
+     -120.37,
+     34.04
+    ]
+   ],
+   "km": 16,
+   "src": "Wiens and Reeder 1997"
+  },
+  "Uma thurmanae": {
+   "method": "points",
+   "points": [
+    [
+     -113.75,
+     32.68
+    ]
+   ],
+   "km": 16,
+   "src": "Derycke et al. 2020"
+  },
+  "Gopherus flavomarginatus": {
+   "method": "points",
+   "points": [
+    [
+     -107.1,
+     33.0
+    ]
+   ],
+   "km": 15,
+   "src": "Reintroduction, Armendaris Ranch NM"
+  },
+  "Aspidoscelis neavesi": {
+   "method": "none",
+   "note": "Laboratory-origin species; not known in the wild."
+  },
+  "Aspidoscelis priscillae": {
+   "method": "none",
+   "note": "Laboratory-origin species; not known in the wild."
+  },
+  "Aspidoscelis townsendae": {
+   "method": "none",
+   "note": "Laboratory-origin species; not known in the wild."
+  },
+  "Aneides caryaensis": {
+   "method": "points",
+   "points": [
+    [
+     -82.27,
+     35.43
+    ],
+    [
+     -82.35,
+     35.5
+    ]
+   ],
+   "km": 13,
+   "src": "Patton et al. 2019"
+  },
+  "Plethodon meridianus": {
+   "method": "gap"
+  },
+  "Trimorphodon lambda": {
+   "method": "clip",
+   "gap": [
+    "Trimorphodon biscutatus"
+   ],
+   "bbox": [
+    -117.0,
+    31.3,
+    -108.5,
+    38.0
+   ],
+   "src": "DeVitt et al. 2008"
+  },
+  "Hydrophis platurus": {
+   "method": "points",
+   "points": [
+    [
+     -117.27,
+     32.85
+    ]
+   ],
+   "km": 12,
+   "src": "Accidental strandings, southern California"
+  },
+  "Desmognathus aureatus": {
+   "method": "clip",
+   "gap": [
+    "Desmognathus marmoratus"
+   ],
+   "any": true,
+   "huc": [
+    "03130001",
+    "03060102"
+   ],
+   "bbox": [
+    -83.95,
+    34.55,
+    -82.95,
+    35.12
+   ],
+   "src": "Pyron and Beamer 2022 (Pisgah shovel-nosed revision); Chattahoochee, Chattooga and Tallulah headwaters"
+  },
+  "Desmognathus orestes": {
+   "method": "auto",
+   "union_gap": true,
+   "src": "Tilley and Mahoney 1996 concept (GAP) plus current records"
+  },
+  "Plestiodon tetragrammus": {
+   "method": "inat",
+   "src": "GAP layer for this name maps the Arizona Mountain Skink, not Texas; iNaturalist open range used"
+  }
+ },
+ "parents": {
+  "Acris blanchardi": [
+   "Acris crepitans"
+  ],
+  "Pseudacris fouquettei": [
+   "Pseudacris feriarum",
+   "Pseudacris triseriata"
+  ],
+  "Gastrophryne mazatlanensis": [
+   "Gastrophryne olivacea"
+  ],
+  "Lithobates kauffeldi": [
+   "Lithobates sphenocephalus",
+   "Lithobates pipiens"
+  ],
+  "Aneides iecanus": [
+   "Aneides flavipunctatus"
+  ],
+  "Aneides klamathensis": [
+   "Aneides flavipunctatus"
+  ],
+  "Aneides niger": [
+   "Aneides flavipunctatus"
+  ],
+  "Eurycea arenicola": [
+   "Eurycea cirrigera",
+   "Eurycea quadridigitata"
+  ],
+  "Eurycea hillisi": [
+   "Eurycea quadridigitata",
+   "Eurycea chamberlaini"
+  ],
+  "Eurycea nerea": [
+   "Eurycea spelaea"
+  ],
+  "Eurycea paludicola": [
+   "Eurycea quadridigitata"
+  ],
+  "Hydromantes samweli": [
+   "Hydromantes shastae"
+  ],
+  "Plethodon dixi": [
+   "Plethodon wehrlei"
+  ],
+  "Plethodon jacksoni": [
+   "Plethodon wehrlei"
+  ],
+  "Necturus mounti": [
+   "Necturus beyeri",
+   "Necturus alabamensis"
+  ],
+  "Siren nettingi": [
+   "Siren intermedia"
+  ],
+  "Actinemys pallida": [
+   "Actinemys marmorata"
+  ],
+  "Graptemys pearlensis": [
+   "Graptemys gibbonsi"
+  ],
+  "Graptemys sabinensis": [
+   "Graptemys ouachitensis"
+  ],
+  "Pseudemys floridana": [
+   "Pseudemys concinna",
+   "Pseudemys peninsularis"
+  ],
+  "Terrapene triunguis": [
+   "Terrapene carolina"
+  ],
+  "Kinosternon hippocrepis": [
+   "Kinosternon subrubrum"
+  ],
+  "Kinosternon steindachneri": [
+   "Kinosternon subrubrum"
+  ],
+  "Sternotherus intermedius": [
+   "Sternotherus minor"
+  ],
+  "Sternotherus peltifer": [
+   "Sternotherus minor"
+  ],
+  "Gopherus morafkai": [
+   "Gopherus agassizii"
+  ],
+  "Lichanura orcutti": [
+   "Lichanura trivirgata"
+  ],
+  "Arizona occidentalis": [
+   "Arizona elegans"
+  ],
+  "Lampropeltis annulata": [
+   "Lampropeltis triangulum"
+  ],
+  "Lampropeltis californiae": [
+   "Lampropeltis getula"
+  ],
+  "Lampropeltis elapsoides": [
+   "Lampropeltis triangulum"
+  ],
+  "Lampropeltis gentilis": [
+   "Lampropeltis triangulum"
+  ],
+  "Lampropeltis holbrooki": [
+   "Lampropeltis getula"
+  ],
+  "Lampropeltis knoblochi": [
+   "Lampropeltis pyromelana"
+  ],
+  "Lampropeltis multifasciata": [
+   "Lampropeltis zonata"
+  ],
+  "Lampropeltis nigra": [
+   "Lampropeltis getula"
+  ],
+  "Lampropeltis rhombomaculata": [
+   "Lampropeltis calligaster"
+  ],
+  "Lampropeltis splendida": [
+   "Lampropeltis getula"
+  ],
+  "Masticophis fuliginosus": [
+   "Coluber flagellum"
+  ],
+  "Masticophis piceus": [
+   "Coluber flagellum"
+  ],
+  "Pantherophis quadrivittatus": [
+   "Pantherophis alleghaniensis"
+  ],
+  "Pantherophis ramspotti": [
+   "Pantherophis vulpina",
+   "Pantherophis gloydi"
+  ],
+  "Pantherophis vulpinus": [
+   "Pantherophis vulpina",
+   "Pantherophis gloydi"
+  ],
+  "Salvadora deserticola": [
+   "Salvadora hexalepis"
+  ],
+  "Salvadora lineata": [
+   "Salvadora grahamiae"
+  ],
+  "Sonora annulata": [
+   "Chionactis occipitalis"
+  ],
+  "Sonora episcopa": [
+   "Sonora semiannulata"
+  ],
+  "Sonora taylori": [
+   "Sonora semiannulata"
+  ],
+  "Trimorphodon lyrophanes": [
+   "Trimorphodon biscutatus"
+  ],
+  "Agkistrodon conanti": [
+   "Agkistrodon piscivorus"
+  ],
+  "Agkistrodon laticinctus": [
+   "Agkistrodon contortrix"
+  ],
+  "Crotalus ornatus": [
+   "Crotalus molossus"
+  ],
+  "Crotalus pyrrhus": [
+   "Crotalus mitchellii"
+  ],
+  "Crotalus stephensi": [
+   "Crotalus mitchellii"
+  ],
+  "Sistrurus tergeminus": [
+   "Sistrurus catenatus"
+  ],
+  "Contia longicauda": [
+   "Contia tenuis"
+  ],
+  "Anniella stebbinsi": [
+   "Anniella pulchra"
+  ],
+  "Holbrookia subcaudalis": [
+   "Holbrookia lacerata"
+  ],
+  "Sceloporus consobrinus": [
+   "Sceloporus undulatus"
+  ],
+  "Sceloporus cowlesi": [
+   "Sceloporus undulatus"
+  ],
+  "Sceloporus cyanogenys": [],
+  "Aspidoscelis marmoratus": [
+   "Aspidoscelis tigris"
+  ],
+  "Trimorphodon vilkinsonii": [
+   "Trimorphodon vilkinsonii",
+   "Trimorphodon biscutatus"
+  ]
+ },
+ "limits": {
+  "Lampropeltis holbrooki": {
+   "states": [
+    "MS",
+    "LA",
+    "TX",
+    "AR",
+    "MO",
+    "OK",
+    "KS",
+    "NE",
+    "IA",
+    "IL",
+    "TN",
+    "AL"
+   ],
+   "bbox": [
+    -103,
+    25,
+    -87.2,
+    43
+   ]
+  },
+  "Lampropeltis nigra": {
+   "boxes": [
+    [
+     -90.2,
+     33.3,
+     -85.0,
+     42
+    ],
+    [
+     -85.0,
+     34.3,
+     -81.0,
+     40.5
+    ]
+   ]
+  },
+  "Lampropeltis getula": {
+   "boxes": [
+    [
+     -88.4,
+     29.2,
+     -75,
+     33.5
+    ],
+    [
+     -85.8,
+     33.4,
+     -74.4,
+     41
+    ]
+   ]
+  },
+  "Lampropeltis nigrita": {
+   "states": [
+    "AZ"
+   ]
+  },
+  "Sternotherus peltifer": {
+   "huc": [
+    "0315",
+    "0316",
+    "0317",
+    "0318",
+    "06",
+    "0314"
+   ]
+  },
+  "Sternotherus minor": {
+   "huc": [
+    "0305",
+    "0306",
+    "0307",
+    "0308",
+    "0309",
+    "0310",
+    "0311",
+    "0312",
+    "0313"
+   ]
+  },
+  "Sternotherus intermedius": {
+   "huc": [
+    "0314"
+   ]
+  },
+  "Siren nettingi": {
+   "bbox": [
+    -107,
+    24,
+    -87.2,
+    43
+   ]
+  },
+  "Siren intermedia": {
+   "bbox": [
+    -88.2,
+    24,
+    -75,
+    39
+   ]
+  },
+  "Kinosternon hippocrepis": {
+   "bbox": [
+    -107,
+    24,
+    -86.6,
+    43
+   ]
+  },
+  "Kinosternon subrubrum": {
+   "bbox": [
+    -89.6,
+    24,
+    -72,
+    42
+   ]
+  },
+  "Terrapene triunguis": {
+   "bbox": [
+    -101,
+    25,
+    -87.0,
+    40.5
+   ]
+  },
+  "Terrapene carolina": {
+   "bbox": [
+    -91.2,
+    24,
+    -69.5,
+    45
+   ],
+   "states": [
+    "AL",
+    "CT",
+    "DE",
+    "FL",
+    "GA",
+    "IL",
+    "IN",
+    "KY",
+    "LA",
+    "MA",
+    "MD",
+    "ME",
+    "MI",
+    "MS",
+    "NC",
+    "NH",
+    "NJ",
+    "NY",
+    "OH",
+    "PA",
+    "RI",
+    "SC",
+    "TN",
+    "VA",
+    "WV",
+    "DC",
+    "WI",
+    "VT"
+   ]
+  },
+  "Eurycea paludicola": {
+   "bbox": [
+    -97,
+    28.5,
+    -88.3,
+    34.5
+   ]
+  },
+  "Eurycea quadridigitata": {
+   "bbox": [
+    -86.6,
+    26,
+    -76.5,
+    36
+   ]
+  },
+  "Necturus mounti": {
+   "bbox": [
+    -88.6,
+    30,
+    -85.0,
+    32.6
+   ]
+  },
+  "Graptemys sabinensis": {
+   "huc": [
+    "0804",
+    "0805",
+    "0808",
+    "1201",
+    "1202",
+    "1203",
+    "1204"
+   ]
+  },
+  "Rena dulcis": {
+   "states": [
+    "TX",
+    "OK",
+    "KS"
+   ]
+  },
+  "Plestiodon tetragrammus": {
+   "states": [
+    "TX"
+   ]
+  },
+  "Trimorphodon lambda": {
+   "bbox": [
+    -117,
+    31.3,
+    -109.3,
+    38
+   ]
+  },
+  "Trimorphodon vilkinsonii": {
+   "bbox": [
+    -109.2,
+    28,
+    -102,
+    34.5
+   ]
+  },
+  "Crotalus ornatus": {
+   "bbox": [
+    -108.3,
+    28,
+    -97.5,
+    35.5
+   ]
+  },
+  "Crotalus molossus": {
+   "bbox": [
+    -115.5,
+    31.2,
+    -106.2,
+    37
+   ]
+  },
+  "Lampropeltis pyromelana": {
+   "bbox": [
+    -115.5,
+    31.2,
+    -108.6,
+    39.8
+   ]
+  },
+  "Lampropeltis knoblochi": {
+   "boxes": [
+    [
+     -111.2,
+     31.2,
+     -107.5,
+     32.45
+    ]
+   ]
+  },
+  "Salvadora deserticola": {
+   "bbox": [
+    -110.9,
+    28,
+    -101.5,
+    34.5
+   ]
+  },
+  "Salvadora hexalepis": {
+   "bbox": [
+    -121,
+    31,
+    -109.6,
+    41
+   ]
+  },
+  "Salvadora grahamiae": {
+   "bbox": [
+    -113,
+    28.9,
+    -101.8,
+    37
+   ]
+  },
+  "Salvadora lineata": {
+   "states": [
+    "TX"
+   ]
+  },
+  "Masticophis fuliginosus": {
+   "bbox": [
+    -117.3,
+    32.4,
+    -116.3,
+    32.95
+   ]
+  },
+  "Agkistrodon conanti": {
+   "bbox": [
+    -87.7,
+    24,
+    -79.9,
+    32.2
+   ]
+  },
+  "Agkistrodon piscivorus": {
+   "boxes": [
+    [
+     -103,
+     25.5,
+     -87.4,
+     40
+    ],
+    [
+     -88,
+     31.2,
+     -75.5,
+     38
+    ]
+   ]
+  },
+  "Gopherus agassizii": {
+   "bbox": [
+    -118.9,
+    33.0,
+    -113.2,
+    37.6
+   ]
+  },
+  "Gopherus morafkai": {
+   "states": [
+    "AZ"
+   ]
+  },
+  "Hypsiglena ochrorhyncha": {
+   "bbox": [
+    -123,
+    32.4,
+    -114.8,
+    39.5
+   ]
+  },
+  "Sceloporus cyanogenys": {
+   "states": [
+    "TX"
+   ]
+  },
+  "Desmognathus wrighti": {
+   "boxes": [
+    [
+     -84.4,
+     34.8,
+     -82.62,
+     35.86
+    ],
+    [
+     -83.6,
+     35.5,
+     -82.85,
+     36.0
+    ]
+   ]
+  },
+  "Desmognathus organi": {
+   "boxes": [
+    [
+     -82.6,
+     35.5,
+     -81.2,
+     36.95
+    ],
+    [
+     -82.83,
+     35.92,
+     -82.5,
+     36.95
+    ]
+   ]
+  }
+ },
+ "alien_states": {
+  "Rhinella marina": [
+   "FL"
+  ],
+  "Eleutherodactylus coqui": [
+   "CA"
+  ],
+  "Eleutherodactylus planirostris": [
+   "FL",
+   "GA",
+   "AL",
+   "MS",
+   "LA",
+   "TX",
+   "SC"
+  ],
+  "Osteopilus septentrionalis": [
+   "FL",
+   "GA",
+   "LA"
+  ],
+  "Xenopus laevis": [
+   "CA",
+   "AZ",
+   "FL"
+  ],
+  "Typhlonectes natans": [
+   "FL"
+  ],
+  "Caiman crocodilus": [
+   "FL"
+  ],
+  "Agama picticauda": [
+   "FL",
+   "GA",
+   "TX"
+  ],
+  "Anolis cristatellus": [
+   "FL"
+  ],
+  "Anolis cybotes": [
+   "FL"
+  ],
+  "Anolis distichus": [
+   "FL"
+  ],
+  "Anolis equestris": [
+   "FL"
+  ],
+  "Anolis garmani": [
+   "FL"
+  ],
+  "Anolis sagrei": [
+   "FL",
+   "GA",
+   "AL",
+   "MS",
+   "LA",
+   "TX",
+   "SC",
+   "CA"
+  ],
+  "Chamaeleo calyptratus": [
+   "FL",
+   "CA"
+  ],
+  "Basiliscus vittatus": [
+   "FL"
+  ],
+  "Cyrtopodion scabrum": [
+   "TX"
+  ],
+  "Gekko gecko": [
+   "FL"
+  ],
+  "Hemidactylus frenatus": [
+   "FL",
+   "TX"
+  ],
+  "Hemidactylus garnotii": [
+   "FL",
+   "GA",
+   "TX",
+   "SC",
+   "CA"
+  ],
+  "Hemidactylus mabouia": [
+   "FL"
+  ],
+  "Hemidactylus parvimaculatus": [
+   "LA",
+   "MS",
+   "AL"
+  ],
+  "Hemidactylus platyurus": [
+   "FL",
+   "CA"
+  ],
+  "Hemidactylus turcicus": [
+   "FL",
+   "GA",
+   "AL",
+   "MS",
+   "LA",
+   "TX",
+   "SC",
+   "VA",
+   "AR",
+   "OK",
+   "NM",
+   "AZ",
+   "CA",
+   "NV"
+  ],
+  "Phelsuma grandis": [
+   "FL"
+  ],
+  "Phelsuma laticauda": [
+   "FL"
+  ],
+  "Ctenosaura macrolopha": [
+   "AZ"
+  ],
+  "Ctenosaura pectinata": [
+   "TX",
+   "FL"
+  ],
+  "Ctenosaura similis": [
+   "FL"
+  ],
+  "Iguana iguana": [
+   "FL",
+   "TX"
+  ],
+  "Podarcis muralis": [
+   "OH",
+   "KY",
+   "IN",
+   "CA"
+  ],
+  "Podarcis siculus": [
+   "NY",
+   "NJ",
+   "CT",
+   "PA",
+   "KS",
+   "CA",
+   "MA"
+  ],
+  "Leiocephalus carinatus": [
+   "FL"
+  ],
+  "Tarentola annularis": [
+   "FL",
+   "CA"
+  ],
+  "Tarentola mauritanica": [
+   "CA",
+   "FL"
+  ],
+  "Gonatodes albogularis": [
+   "FL"
+  ],
+  "Sphaerodactylus elegans": [
+   "FL"
+  ],
+  "Ameiva ameiva": [
+   "FL"
+  ],
+  "Aspidoscelis motaguae": [
+   "FL"
+  ],
+  "Cnemidophorus lemniscatus": [
+   "FL"
+  ],
+  "Salvator merianae": [
+   "FL",
+   "GA"
+  ],
+  "Varanus niloticus": [
+   "FL"
+  ],
+  "Boa constrictor": [
+   "FL"
+  ],
+  "Python bivittatus": [
+   "FL"
+  ],
+  "Indotyphlops braminus": [
+   "FL",
+   "GA",
+   "AL",
+   "MS",
+   "LA",
+   "TX",
+   "SC",
+   "NC",
+   "VA",
+   "AZ",
+   "CA",
+   "TN"
+  ],
+  "Acanthodactylus boskianus": [],
+  "Lampropholis delicata": [],
+  "Lepidodactylus lugubris": [
+   "FL"
+  ],
+  "Pelodiscus sinensis": [],
+  "Pelodiscus maackii": [],
+  "Chalcides ocellatus": [
+   "FL",
+   "AZ"
+  ]
+ },
+ "alien_core": {
+  "Anolis sagrei": [
+   "FL",
+   "LA",
+   "TX"
+  ],
+  "Hemidactylus turcicus": [
+   "FL",
+   "AL",
+   "MS",
+   "LA",
+   "TX",
+   "AZ",
+   "CA"
+  ],
+  "Eleutherodactylus planirostris": [
+   "FL",
+   "LA",
+   "AL"
+  ],
+  "Osteopilus septentrionalis": [
+   "FL"
+  ],
+  "Indotyphlops braminus": [
+   "FL",
+   "TX",
+   "LA"
+  ]
+ }
+}
