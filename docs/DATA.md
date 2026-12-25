@@ -6,6 +6,9 @@
 | Ranges | USGS Gap Analysis Project | Public domain |
 | Ranges | iNaturalist open range maps | See the iNaturalist open data terms; credit iNaturalist |
 | *Desmognathus* ranges | Pyron and Beamer 2022 and 2023 voucher tables; iNaturalist and museum records | Points are not included here, only ranges at about 5 km |
+| State check of ranges | NatureServe Explorer | Used to review which states each range covers; cite NatureServe. Its data are not copied here |
+| Eggs and larvae | Gregoire 2005 and Parmelee, Knutson and Lyon 2002, USGS | Public domain, reworded |
+| Species descriptions | Plazi treatments on Zenodo (CC0) and open-access papers (CC BY) | Reworded; listed in `data/curated/sourced.txt` and linked in the app |
 | Amphibian tree | Jetz and Pyron 2018 | Cite the paper |
 | Squamate tree | Tonini and others 2016 | Cite the paper |
 | Turtle tree | Thomson, Spinks and Shaffer 2021, Zenodo 4458620 | CC0 |

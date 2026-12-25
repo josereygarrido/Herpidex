@@ -19,6 +19,8 @@ Lists, keys, trees and maps work with no signal. Photos, calls and the geology o
 - Ranges are modelled on a grid of about 5 km. Near a boundary, both sides can be wrong.
 - The character table was compiled for this app from general herpetological knowledge. It has not been checked against specimens or, for most species, against the original description. Treat the key as a guide.
 - Contact zones between recently split species are boxes and watersheds in [`range_rules.json`](data/curated/range_rules.json). Corrections are welcome.
+- The same file holds a state-by-state review of every range against NatureServe Explorer. `pipeline/13_check_states.py` repeats the comparison.
+- Facts in [`sourced.txt`](data/curated/sourced.txt) come from a named publication, linked on the species page. Everything in `data/curated/traits/` is general knowledge and still needs checking.
 - Dashed branches in the tree have no published date.
 
 ## Folders

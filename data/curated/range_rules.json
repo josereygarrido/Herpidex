@@ -1138,19 +1138,28 @@
    ]
   },
   "Siren nettingi": {
-   "bbox": [
-    -107,
-    24,
-    -87.2,
-    43
+   "states": [
+    "AL",
+    "MS",
+    "LA",
+    "TX",
+    "AR",
+    "OK",
+    "MO",
+    "TN",
+    "KY",
+    "IL",
+    "IN",
+    "MI",
+    "OH"
    ]
   },
   "Siren intermedia": {
-   "bbox": [
-    -88.2,
-    24,
-    -75,
-    39
+   "nothuc": [
+    "0315",
+    "0316",
+    "0317",
+    "0318"
    ]
   },
   "Kinosternon hippocrepis": {
@@ -1674,5 +1683,591 @@
    "TX",
    "LA"
   ]
+ },
+ "states": {
+  "_about": "State-level review against NatureServe Explorer (native states), December 2026. add: restore the iNaturalist range (expected) or GAP/parent range (possible) in that state, inside box if given. drop: spill-over across a state line. exotic: native elsewhere, introduced there. Recent splits that NatureServe does not yet follow were left alone.",
+  "add": {
+   "Dryophytes andersonii": [
+    "NJ"
+   ],
+   "Lithobates virgatipes": [
+    "NJ",
+    "DE",
+    "MD"
+   ],
+   "Sistrurus catenatus": [
+    "IL",
+    "WI",
+    "NY",
+    "PA",
+    "IA",
+    "MO",
+    "OH",
+    "IN"
+   ],
+   "Pseudacris fouquettei": [
+    "LA",
+    "OK",
+    "TX",
+    "AR",
+    "MO"
+   ],
+   "Pseudacris feriarum": [
+    "PA",
+    "WV",
+    "FL"
+   ],
+   "Acris crepitans": [
+    "FL",
+    "LA"
+   ],
+   "Desmognathus ocoee": [
+    "AL"
+   ],
+   "Desmognathus valtos": [
+    "VA"
+   ],
+   "Desmognathus welteri": [
+    "WV",
+    "TN",
+    "KY"
+   ],
+   "Desmognathus ochrophaeus": [
+    "NJ",
+    "TN",
+    "KY"
+   ],
+   "Plethodon virginia": [
+    "WV"
+   ],
+   "Lithobates pipiens": [
+    "WA",
+    "CA",
+    "TX",
+    "OR",
+    "NV",
+    "WV",
+    "KY"
+   ],
+   "Agkistrodon piscivorus": [
+    "IN",
+    "KS"
+   ],
+   "Lithobates sphenocephalus": [
+    "IA",
+    "PA"
+   ],
+   "Pseudacris maculata": [
+    "VT"
+   ],
+   "Lampropeltis holbrooki": [
+    "IA"
+   ],
+   "Lampropeltis elapsoides": [
+    "KY"
+   ],
+   "Glyptemys muhlenbergii": [
+    "NJ",
+    "PA",
+    "NY",
+    "MD",
+    "DE",
+    "CT",
+    "MA"
+   ],
+   "Apalone spinifera": [
+    "VT"
+   ],
+   "Pantherophis obsoletus": [
+    "MN",
+    "IA"
+   ],
+   "Pantherophis emoryi": [
+    "IL"
+   ],
+   "Masticophis flagellum": [
+    "IL"
+   ],
+   "Cemophora coccinea": [
+    "IN",
+    "TN",
+    "KY",
+    "VA",
+    "MO"
+   ],
+   "Pseudacris nigrita": [
+    "VA"
+   ],
+   "Kinosternon baurii": [
+    "DE"
+   ],
+   "Plethodon wehrlei": [
+    "OH"
+   ],
+   "Rana pretiosa": [
+    "CA"
+   ],
+   "Sceloporus magister": [
+    "TX"
+   ],
+   "Pseudacris triseriata": [
+    "NY"
+   ],
+   "Gastrophryne olivacea": [
+    "AR",
+    "CO",
+    "NM"
+   ],
+   "Anaxyrus boreas": [
+    "NM"
+   ],
+   "Agkistrodon contortrix": [
+    "IA",
+    "MA",
+    "NE"
+   ],
+   "Pantherophis alleghaniensis": [
+    "VT"
+   ],
+   "Contia tenuis": [
+    "WA"
+   ],
+   "Siren lacertina": [
+    "VA"
+   ],
+   "Sceloporus undulatus": [
+    "NY"
+   ]
+  },
+  "box": {
+   "Acris crepitans": {
+    "LA": [
+     -91.6,
+     30,
+     -89,
+     31.1
+    ]
+   },
+   "Lampropeltis holbrooki": {
+    "IA": [
+     -96,
+     40.3,
+     -91,
+     41.3
+    ]
+   },
+   "Lampropeltis elapsoides": {
+    "KY": [
+     -88.6,
+     36.4,
+     -84,
+     37.4
+    ]
+   },
+   "Glyptemys muhlenbergii": {
+    "NJ": [
+     -77.6,
+     39.2,
+     -73,
+     42.6
+    ],
+    "PA": [
+     -77.6,
+     39.2,
+     -73,
+     42.6
+    ],
+    "NY": [
+     -77.6,
+     39.2,
+     -73,
+     42.6
+    ],
+    "MD": [
+     -77.6,
+     39.2,
+     -73,
+     42.6
+    ],
+    "DE": [
+     -77.6,
+     39.2,
+     -73,
+     42.6
+    ],
+    "CT": [
+     -77.6,
+     39.2,
+     -73,
+     42.6
+    ],
+    "MA": [
+     -77.6,
+     39.2,
+     -73,
+     42.6
+    ]
+   },
+   "Apalone spinifera": {
+    "VT": [
+     -73.45,
+     44.4,
+     -73,
+     45.02
+    ]
+   }
+  },
+  "drop": {
+   "Anaxyrus hemiophrys": [
+    "NE",
+    "IA"
+   ],
+   "Anaxyrus microscaphus": [
+    "CA"
+   ],
+   "Acris blanchardi": [
+    "TN"
+   ],
+   "Acris crepitans": [
+    "AR",
+    "MO",
+    "IL",
+    "IN",
+    "OH"
+   ],
+   "Dryophytes arenicolor": [
+    "NV"
+   ],
+   "Dryophytes avivoca": [
+    "MO"
+   ],
+   "Dryophytes chrysoscelis": [
+    "NY",
+    "ME"
+   ],
+   "Pseudacris clarkii": [
+    "NM"
+   ],
+   "Pseudacris feriarum": [
+    "AR"
+   ],
+   "Pseudacris fouquettei": [
+    "TN",
+    "KY",
+    "IL"
+   ],
+   "Pseudacris illinoensis": [
+    "TN",
+    "KY"
+   ],
+   "Pseudacris sierra": [
+    "WA"
+   ],
+   "Pseudacris streckeri": [
+    "MO",
+    "IL"
+   ],
+   "Pseudacris triseriata": [
+    "TN",
+    "MO"
+   ],
+   "Lithobates capito": [
+    "MS"
+   ],
+   "Lithobates heckscheri": [
+    "LA"
+   ],
+   "Lithobates kauffeldi": [
+    "RI"
+   ],
+   "Lithobates okaloosae": [
+    "AL"
+   ],
+   "Lithobates onca": [
+    "CA"
+   ],
+   "Lithobates yavapaiensis": [
+    "NV"
+   ],
+   "Scaphiopus hurterii": [
+    "KS",
+    "MO"
+   ],
+   "Spea multiplicata": [
+    "KS"
+   ],
+   "Ambystoma annulatum": [
+    "KS",
+    "IL"
+   ],
+   "Ambystoma jeffersonianum": [
+    "TN"
+   ],
+   "Ambystoma mabeei": [
+    "GA"
+   ],
+   "Dicamptodon aterrimus": [
+    "OR",
+    "WA"
+   ],
+   "Aneides ferreus": [
+    "WA"
+   ],
+   "Aneides iecanus": [
+    "OR"
+   ],
+   "Aneides vagrans": [
+    "OR"
+   ],
+   "Batrachoseps wrighti": [
+    "WA"
+   ],
+   "Desmognathus abditus": [
+    "AL"
+   ],
+   "Desmognathus auriculatus": [
+    "SC"
+   ],
+   "Desmognathus balsameus": [
+    "SC",
+    "GA"
+   ],
+   "Desmognathus carolinensis": [
+    "SC"
+   ],
+   "Desmognathus cheaha": [
+    "TN"
+   ],
+   "Desmognathus kanawha": [
+    "TN"
+   ],
+   "Desmognathus lycos": [
+    "TN"
+   ],
+   "Desmognathus mavrokoilius": [
+    "SC"
+   ],
+   "Desmognathus monticola": [
+    "OH"
+   ],
+   "Desmognathus ocoee": [
+    "SC"
+   ],
+   "Desmognathus pascagoula": [
+    "FL"
+   ],
+   "Desmognathus perlapsus": [
+    "TN"
+   ],
+   "Desmognathus santeetlah": [
+    "SC",
+    "GA"
+   ],
+   "Desmognathus wrighti": [
+    "SC"
+   ],
+   "Eurycea chamberlaini": [
+    "VA"
+   ],
+   "Eurycea hillisi": [
+    "SC"
+   ],
+   "Eurycea multiplicata": [
+    "TX",
+    "MO"
+   ],
+   "Eurycea wallacei": [
+    "AL"
+   ],
+   "Hydromantes platycephalus": [
+    "NV"
+   ],
+   "Plethodon albagula": [
+    "IL"
+   ],
+   "Plethodon caddoensis": [
+    "OK"
+   ],
+   "Plethodon chattahoochee": [
+    "TN",
+    "SC"
+   ],
+   "Plethodon cylindraceus": [
+    "MD"
+   ],
+   "Plethodon dorsalis": [
+    "MO",
+    "AL"
+   ],
+   "Plethodon glutinosus": [
+    "NC"
+   ],
+   "Plethodon idahoensis": [
+    "WA",
+    "OR"
+   ],
+   "Plethodon metcalfi": [
+    "TN"
+   ],
+   "Plethodon mississippi": [
+    "AR"
+   ],
+   "Plethodon ocmulgee": [
+    "SC"
+   ],
+   "Plethodon savannah": [
+    "SC"
+   ],
+   "Plethodon serratus": [
+    "IL"
+   ],
+   "Plethodon vandykei": [
+    "OR"
+   ],
+   "Plethodon variolatus": [
+    "NC"
+   ],
+   "Plethodon ventralis": [
+    "SC"
+   ],
+   "Plethodon yonahlossee": [
+    "SC"
+   ],
+   "Necturus beyeri": [
+    "FL"
+   ],
+   "Notophthalmus perstriatus": [
+    "AL",
+    "SC"
+   ],
+   "Taricha sierrae": [
+    "NV"
+   ],
+   "Chrysemys picta": [
+    "MS"
+   ],
+   "Graptemys flavimaculata": [
+    "AL",
+    "LA"
+   ],
+   "Graptemys gibbonsi": [
+    "AL",
+    "LA"
+   ],
+   "Graptemys pearlensis": [
+    "AL"
+   ],
+   "Graptemys nigrinoda": [
+    "FL"
+   ],
+   "Graptemys pulchra": [
+    "TN"
+   ],
+   "Pseudemys peninsularis": [
+    "GA"
+   ],
+   "Terrapene triunguis": [
+    "IL",
+    "IN",
+    "KY"
+   ],
+   "Sternotherus minor": [
+    "SC"
+   ],
+   "Drymarchon couperi": [
+    "SC"
+   ],
+   "Lampropeltis getula": [
+    "TN"
+   ],
+   "Lampropeltis nigra": [
+    "SC"
+   ],
+   "Lampropeltis zonata": [
+    "NV"
+   ],
+   "Pantherophis ramspotti": [
+    "WI",
+    "IL"
+   ],
+   "Pantherophis vulpinus": [
+    "IA"
+   ],
+   "Pituophis melanoleucus": [
+    "IN"
+   ],
+   "Trimorphodon lyrophanes": [
+    "NV",
+    "AZ"
+   ],
+   "Trimorphodon vilkinsonii": [
+    "AZ"
+   ],
+   "Crotalus oreganus": [
+    "NM"
+   ],
+   "Crotalus pricei": [
+    "NM"
+   ],
+   "Carphophis amoenus": [
+    "MO"
+   ],
+   "Thamnophis butleri": [
+    "IL"
+   ],
+   "Elgaria panamintina": [
+    "NV"
+   ],
+   "Phrynosoma goodei": [
+    "CA"
+   ],
+   "Phrynosoma solare": [
+    "CA"
+   ],
+   "Sceloporus consobrinus": [
+    "IL",
+    "TN",
+    "AL",
+    "KY"
+   ],
+   "Sceloporus merriami": [
+    "NM"
+   ],
+   "Sceloporus poinsettii": [
+    "AZ"
+   ],
+   "Sceloporus undulatus": [
+    "AR",
+    "LA",
+    "MO"
+   ],
+   "Uma notata": [
+    "AZ"
+   ],
+   "Plestiodon egregius": [
+    "SC"
+   ],
+   "Aspidoscelis marmoratus": [
+    "AZ"
+   ],
+   "Aspidoscelis neotesselatus": [
+    "NM"
+   ],
+   "Aspidoscelis tesselatus": [
+    "AZ"
+   ]
+  },
+  "exotic": {
+   "Phrynosoma cornutum": [
+    "FL",
+    "GA",
+    "AL",
+    "SC",
+    "NC"
+   ],
+   "Anolis carolinensis": [
+    "VA"
+   ]
+  }
  }
 }

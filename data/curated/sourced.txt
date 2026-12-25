@@ -1,0 +1,111 @@
+# Facts taken from a named published source, reworded. They override the lines in traits/*.txt.
+# !KEY ; citation ; link            defines a source
+# d=* keeps the summary in traits/*.txt, which was already written from that source.
+# Genus species ; KEY[,KEY] ; field=value ...      fields: d (diagnosis) e (eggs) l (larvae) t (key characters, k=v k=v) s (total length cm)
+!SE05;Gregoire 2005, Tadpoles of the Southeastern United States Coastal Plain, USGS;https://web.archive.org/web/2011/http://fl.biology.usgs.gov/armi/Guide_to_Tadpoles/guide_to_tadpoles.html
+!MW02;Parmelee, Knutson and Lyon 2002, A field guide to amphibian larvae and eggs of Minnesota, Wisconsin, and Iowa, USGS;https://pubs.usgs.gov/publication/2001205
+!FED23;Fedler, Enge and Moler 2023, Zootaxa (Siren revision);https://doi.org/10.5281/zenodo.7786180
+!GRA18;Graham and others 2018, PLoS ONE (Siren reticulata);https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6281224/
+!REI19;Reilly and Wake 2019, PeerJ 7:e7370;https://doi.org/10.7717/peerj.7370
+!FEI14;Feinberg and others 2014, PLoS ONE (Rana kauffeldi);https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4212910/
+!JOC12;Jockusch and others 2012, Zootaxa (Batrachoseps);https://doi.org/10.5281/zenodo.5685143
+!VAL22;Pyron and Beamer 2022, Zootaxa 5188 (Desmognathus valtos);https://doi.org/10.5281/zenodo.7103760
+!STE14;Steffen and others 2014, Zootaxa 3786 (Eurycea subfluvicola);https://doi.org/10.5281/zenodo.5585031
+!LEM08;Lemmon and others 2008, Zootaxa (Pseudacris fouquettei);https://doi.org/10.5281/zenodo.5618062
+!NEB;Review of Incilius nebulifer, Zootaxa;https://doi.org/10.5281/zenodo.6093989
+!HOL;Holbrookia lacerata: one species or two?, Zootaxa;https://doi.org/10.5281/zenodo.5625493
+!UMA20;Derycke and others 2020, ZooKeys (Uma thurmanae);https://doi.org/10.5281/zenodo.3845815
+!PYB09;Pyron and Burbrink 2009, Zootaxa (Lampropeltis getula group);https://doi.org/10.5281/zenodo.6219708
+!KRY06;Krysko and Judd 2006, Zootaxa (Lampropeltis getula complex);https://doi.org/10.5281/zenodo.5064436
+!SAL;Salvadora revision, ZooKeys 2022;https://doi.org/10.5281/zenodo.5514529
+!AGK;Agkistrodon lineages, Zool. J. Linn. Soc.;https://doi.org/10.5281/zenodo.10543012
+!MAC14;Thomas and others 2014, Zootaxa (Macrochelys);https://doi.org/10.5281/zenodo.6141534
+!OCO22;Pyron and Beamer 2022, Zootaxa 5190 (Desmognathus ocoee group);https://doi.org/10.5281/zenodo.7120197
+!PAS22;Pyron and others 2022, Zootaxa 5133 (Desmognathus pascagoula);https://doi.org/10.5281/zenodo.14293307
+!SHO23;Pyron and Beamer 2023, Zootaxa (shovel-nosed Desmognathus revision);https://doi.org/10.5281/zenodo.7864747
+
+Desmognathus ocoee;OCO22;d=*
+Desmognathus adatsihi;OCO22;d=*
+Desmognathus balsameus;OCO22;d=*
+Desmognathus pascagoula;PAS22;d=*
+Desmognathus aureatus;SHO23;d=*
+Desmognathus intermedius;SHO23;d=*
+Desmognathus marmoratus;SHO23;d=*
+Siren intermedia;FED23;t=dors=flecks dcol=grey vent=dark;d=Intermediate siren. 29-33 costal grooves as counted in the 2023 revision (older counts run higher). Yellow lip stripe and snout patch often present; black spots or a net may be present or absent. Chesapeake Bay to central Florida and through the Florida Panhandle, not west of it.
+Siren nettingi;FED23;t=dors=flecks dcol=grey vent=dark;d=Usually 32-34 costal grooves in the 2023 revision. Small ones have a solid yellow lip stripe and snout patch and gold flecks, which S. sphagnicola lacks. Mobile Bay drainage and west; none native in Florida.
+Siren sphagnicola;FED23;t=dors=plain dcol=grey vent=dark;s=8-20;d=Seepage siren, the smallest siren (longest complete one measured 19.6 cm). Plain mouse grey, sometimes with small black head spots. No yellow lip stripe (at most a few beige spots) and no gold flecks. Pinkish-red gill stalks, 30-33 costal grooves, rounded tail tip.;l=Grey like the adult, without the orange, red or yellow marks of other young sirens.
+Siren reticulata;GRA18;d=Large irregular dark spots joined in a net over the whole back. Small head for its size, 38-42 costal grooves, the most of any siren. Reaches about 60 cm. S Alabama and the Florida Panhandle.
+Aneides niger;REI19;d=Adults almost solid black. Young have many tiny white dots, lost with growth. Usually 17 trunk vertebrae. Santa Cruz Mountains only, so range separates it from every other black salamander.
+Aneides iecanus;REI19;d=Head, body and tail heavily speckled with small pale spots. Averages 16 trunk vertebrae (17 in A. klamathensis and A. niger). Shasta Lake area north to Castle Crags.
+Aneides klamathensis;REI19;d=Frosted green-grey look with few small bright spots on the back. North of the Van Duzen River into Oregon. Inland, near the contact zone, it cannot safely be told from A. flavipunctatus by eye.
+Aneides flavipunctatus;REI19;d=Very variable: solid black on the southern coast, spotted in the southern interior, frosted in the north. Coast ranges from the Van Duzen River south to Sonoma and Napa counties. Hard to tell from A. klamathensis where they meet.
+Lithobates kauffeldi;FEI14;d=Back of the thigh is dark with small pale spots (usually pale with dark marks in northeastern L. pipiens and L. sphenocephalus). Eardrum spot small and dull, seldom clean white. Males have large paired vocal sacs. Call is one unpulsed chuck.
+Batrachoseps altasierrae;JOC12;d=Slender, about 4 cm snout to vent, usually 18-19 trunk vertebrae. Longer trunk, narrower head and smaller feet than B. relictus; smaller than B. simatus, which has 20-21. Greenhorn Mountains and nearby. Use range.
+Batrachoseps bramei;JOC12;d=Small, about 3.5 cm snout to vent, usually 18-19 trunk vertebrae. Broad flattened head, long limbs and big feet for a small slender salamander. West side of the upper Kern Canyon. Use range.
+Batrachoseps simatus;JOC12;d=Usually 20-21 trunk vertebrae (18-19 in B. altasierrae and B. bramei) and larger than either. Long flat head. Lower Kern River Canyon.
+Desmognathus valtos;VAL22;t=dors=plain dcol=olive/grey vent=mott;d=Carolina swamp dusky. Dark greenish grey with an orange wash, often a yellow or orange stripe on the tail. Longer body and weaker tail keel than D. auriculatus, with a brighter, finely flecked belly rather than a black one. 17-62 mm snout to vent. Coastal Plain from E Georgia to SE Virginia.
+Eurycea subfluvicola;STE14;d=Keeps its gills for life. Amber-yellow with irregular dark blotches and an unmarked see-through belly with a sharp edge along the side. Longer trunk, flatter head, longer snout and smaller eyes than larvae of E. multiplicata beside it. Mature by about 32 mm snout to vent.
+Pseudacris fouquettei;LEM08;d=Three brown stripes or rows of spots on tan or grey, white lip stripe. No X on the back (P. crucifer), slimmer than P. streckeri, no green or triangle between the eyes (P. clarkii). Told from P. feriarum, P. maculata and P. nigrita mainly by range and call. Meets P. nigrita in a narrow zone at the Pearl River.
+Incilius nebulifer;NEB;d=Broad head with a full set of low, strong crests. Dark brown with a broad cream stripe down the back and along each side, and a row of sharp-pointed warts low on each side. Eardrum about half the width of the eye.;l=Dark grey and small, 20-25 mm in all.
+Holbrookia lacerata;HOL;d=Plateau spot-tailed earless. Blotches on the back often fused into bands, and dark bands on the hind legs. Averages 4 dark spots under the tail. Breeding females, and some males, turn red-orange on the throat and neck.
+Holbrookia subcaudalis;HOL;d=Tamaulipan spot-tailed earless. Four rows of mostly separate round blotches; hind legs spotted, not banded. Averages 5 dark spots under the tail, and most have black spots low on the sides. Females turn greenish yellow, never orange on the throat.
+Uma thurmanae;UMA20;d=Mohawk Dunes fringe-toed. No fixed outward difference from the rest of the U. notata group; described from genetics and average measurements. Mohawk Dunes, Arizona. Use range.
+Lampropeltis californiae;PYB09;d=California king. Dark brown or black with 21-44 broad pale bands that widen down the sides. On the coast from Los Angeles to San Diego some have one pale back stripe instead. 23-25 scale rows, smooth.
+Lampropeltis getula;PYB09;d=Eastern king. Dark brown or black with 17-36 narrow white or yellow crossbands joined like chain links. Bands become more numerous and the ground colour paler toward peninsular Florida.
+Lampropeltis holbrooki;PYB09;d=Speckled king. Black with a white or yellow speck in the centre of each scale, seldom with faint bands. The 2009 revision ends its range at the Mississippi River; the map here also shows speckled snakes just east of it.
+Lampropeltis nigra;PYB09;d=Eastern black king. Black with a pale speck on each scale, strong in the south and nearly gone in the north. Belly usually checkered black and white. East of the Mississippi River in the 2009 revision, which separates it from L. holbrooki by range.
+Lampropeltis splendida;PYB09;d=Desert king. Row of 42-97 dark blotches down the back, set off by heavy yellow speckling on the sides. Dark head, sometimes with a yellow collar effect. W Texas to SE Arizona.
+Lampropeltis meansi;KRY06;d=Apalachicola king. Pale overall: narrow or wide bands with much lightened spaces between, or striped or patternless. Belly two-toned, loosely checkered or mostly dark. 21 scale rows. Franklin and Liberty counties, Florida.
+Salvadora deserticola;SAL;d=Big Bend patch-nosed. Usually two upper lip scales reach the eye, with 9 in all. Undivided loreal scale. Side line on the 4th scale row, or between rows 3 and 4. 66-87 scales under the tail.
+Salvadora hexalepis;SAL;d=Western patch-nosed. Usually one upper lip scale, the sixth of 9, reaches the eye; none or one does in the Mojave form, and two in some others. Loreal scale normally divided. 75-103 scales under the tail.
+Salvadora grahamiae;SAL;d=Eastern (mountain) patch-nosed. Two upper lip scales reach the eye, with 8 or 9 in all. Pale back stripe with dark edges; line low on the side faint or missing, which separates it from S. lineata.
+Salvadora lineata;SAL;d=Texas patch-nosed. Like S. grahamiae but with a clear extra dark line on the 3rd scale row, low on each side from the front third of the body to the vent.
+Agkistrodon piscivorus;AGK;d=Northern cottonmouth. Heavy, with a flat-topped head and white mouth lining. 10-17 dark crossbands, often lost in dark adults. No vertical lines at the snout tip, and the dark cheek stripe is often faint in adults (A. conanti keeps bold face marks).
+Macrochelys suwanniensis;MAC14;d=Suwannee alligator snapper. Notch at the rear edge of the shell very wide and crescent-shaped (narrowest in M. temminckii). Suwannee River drainage only.
+
+Acris gryllus;SE05;l=Looks like a small true frog tadpole: eyes on top. Olive to beige, pinkish belly, long low tail with a row of dark spots along the top of the muscle. Tail tip often, but not always, black. To about 38 mm.
+Anaxyrus quercicus;SE05;l=Tiny. Dark olive to almost black, with a black spot over each eye and nostril and a sharply down-curved snout. Clear white bands along the tail muscle. To about 24 mm.
+Anaxyrus terrestris;SE05;l=Dark all over, belly included, and widest near the vent. A gold line under each eye runs diagonally upward. Short rounded tail with clear fins. To about 24 mm.
+Gastrophryne carolinensis;SE05;l=Unmistakable: flattened, almost square from above, jet black with whitish side blotches below, pointed head and eyes at the sides. A white stripe runs part way down the middle of the tail. 25-48 mm.
+Dryophytes avivoca;SE05;l=Mostly black with silver to reddish bands across the top of the tail. A pale or reddish line joins the eyes and nostrils in a triangle. To about 40 mm.
+Dryophytes chrysoscelis;SE05,MW02;e=Small clusters of brown eggs fixed to floating plants near the surface; outer jelly weak.;l=Very variable, tan to grey or gold, cream belly with the gut coil visible. High fin, long thin tail tip, often an orange-red wash. Eyes at the sides. 32-45 mm. Same as D. versicolor.
+Dryophytes versicolor;MW02;e=Small clusters of brown eggs fixed to floating plants near the surface; outer jelly weak.;l=High fins, often tinged red-orange, and a thin whip-like tail tip. Eyes at the sides. Older ones have heavy black blotches over fin and muscle. Same as D. chrysoscelis.
+Dryophytes cinereus;SE05;l=Olive-green with a pale yellow stripe from nostril to eye on each side, the best mark. Tail may be spotted or washed red. To about 40 mm.
+Dryophytes femoralis;SE05;l=Dark olive to greenish black with purplish sides. A pale stripe runs from the body half way or more down the middle of the tail. Deep fins with big dark blotches and often bright red. 20-40 mm.
+Dryophytes gratiosus;SE05;l=The largest treefrog tadpole, 50-70 mm. Small ones are pale green with a dark saddle half way down the tail; big ones clear yellow. Very high fin that starts at the eyes.
+Dryophytes squirellus;SE05;l=Hard to identify: brown to green, yellow belly with a black centre, long deep tail with a thin tip and clear or lightly flecked fins. To about 32 mm.
+Osteopilus septentrionalis;SE05;l=Dark rounded body, clear belly showing the gut coil, dark flecks on the fins, eyes at the sides. 26-32 mm.
+Pseudacris crucifer;SE05,MW02;e=Laid singly or two or three together on dead leaves, sticks and grass in shallow water.;l=Snout looks square from above, eyes at the sides. Greenish brown to almost clear. Any blotches lie along the outer edge of the fin, leaving a clear band next to the muscle. 30-34 mm.
+Pseudacris nigrita;SE05;l=Dark brown with a pale stripe along each side of the back and a light coppery belly. Eyes at the sides. To about 18 mm.
+Pseudacris ocularis;SE05;l=Dark olive with scattered black spots, pinkish belly. Tail muscle dark above and pale below; clear fins with large blotches along the edge. To about 23 mm.
+Pseudacris ornata;SE05;l=Reddish brown with a pale line along each side from the snout back, light belly, clear throat and very high fin. About 25 mm. Winter.
+Pseudacris triseriata;MW02;e=Loose, uneven clumps of 5-20 eggs on plants or debris in shallow water, among the first of spring.;l=Brown, black or grey above and bronze or silver below. Tail muscle dark on the upper half and pale on the lower, with clear fins. Eyes at the sides. 26-37 mm. Same as P. maculata.
+Pseudacris maculata;MW02;e=Loose, uneven clumps of 5-20 eggs on plants or debris in shallow water, among the first of spring.;l=Brown, black or grey above and bronze or silver below. Tail muscle dark on the upper half and pale on the lower, with clear fins. Eyes at the sides. 26-37 mm. Same as P. triseriata.
+Lithobates capito;SE05;l=Deep-bodied, greenish and unspotted on the body. Cream to yellow belly that hides the gut coil. Eyes on top. To about 90 mm.
+Lithobates catesbeianus;SE05,MW02;e=Floating film one egg deep, often over 1 m across, up to 20,000 eggs. One weak jelly layer per egg (two in L. clamitans).;l=Very large, over 100 mm, taking 1-2 years. Olive with small crisp black dots, mostly on the upper half of the tail, though some lack them. Creamy yellow belly. Eyes on top.
+Lithobates clamitans;SE05,MW02;e=Floating film of up to 5,000 eggs, smaller than a bullfrog's. Two jelly layers per egg.;l=Greenish brown with fuzzy dots and dashes, not crisp round dots. Cream belly that hides the gut. Long tail with low fins. Eyes on top. 30-65 mm.
+Lithobates grylio;SE05;l=Dark green to brown with a solid black throat and a yellowish, often netted belly. Row of dark dots along the upper fin. Small ones have a pale gold band behind the eyes. Over 100 mm.
+Lithobates heckscheri;SE05;l=Swims in large schools. Big ones are unlike any other: olive with reddish eyes and whitish fins edged in black. Small ones nearly black with a gold band behind the eyes. To 100 mm or more.
+Lithobates sphenocephalus;SE05,MW02;e=Rounded mass on plants or on the bottom in shallow water.;l=Usually a white line down the middle of the snout between the nostrils. Olive with black mottling, light pink belly, sometimes with the gut coil showing. Eyes on top. To about 89 mm.
+Lithobates virgatipes;SE05;l=Dark greenish grey to almost black. A row of dark dots along the upper fin may join into a line, with a second dark line along the tail muscle. To about 90 mm.
+Lithobates pipiens;MW02;e=Rounded mass on plants or on the bottom in shallow water. Eggs black on one side and white on the other (brown and yellowish in L. palustris).;l=Green to yellowish green without big dark tail blotches, gut coil partly visible. Eyes on top. 45-85 mm.
+Lithobates palustris;MW02;e=Rounded mass on plants or on the bottom. Eggs brown on one side and yellowish on the other (black and white in L. pipiens).;l=Green to olive with large dark blotches on both tail muscle and fins. Eyes on top. 45-85 mm.
+Lithobates septentrionalis;MW02;e=Loose rounded mass of 500-3,000 eggs, often more than 1 m deep, not at the surface.;l=Very like L. clamitans: greenish with fuzzy dark marks, low fins and an opaque belly. Pink-buff spots on the tail have been reported.
+Lithobates sylvaticus;MW02;e=Loose round masses 5-12 cm across, many together near the surface, very early. Each loses its shape when lifted; eggs widely spaced in clear jelly.;l=Clear fins, higher than in other true frogs, ending in a sharp point. Body brownish with a green sheen, a cream line along the edge of the mouth and usually a cream belly. 42-48 mm.
+Spea bombifrons;MW02;e=Cylinder or oval of 10-250 eggs on underwater plants after heavy rain. Hatches in about a day.;l=Brown or bronze, broadest just behind the eyes, with mostly clear, veined fins. Some grow bigger heads and mouths and eat meat. Black spade shows before the change. 40-48 mm.
+Scaphiopus holbrookii;SE05;l=In large schools in temporary pools. Dark bronze with small orange spots, widest near the eyes, close-set eyes on top and a beak-like snout. Short rounded tail. To about 35 mm; gone within three weeks.
+Acris crepitans;MW02;e=Single or in loose clusters of 7-40 near the surface.;l=Tail tip often jet black, more so in ponds with dragonfly larvae than in waters with fish. Eyes between top and side. Dark bands along the top of the tail muscle. 27-44 mm.
+Acris blanchardi;MW02;e=Single or in loose clusters of 7-40 near the surface.;l=Tail tip often jet black, more so in ponds with dragonfly larvae than in waters with fish. Eyes between top and side. Dark bands along the top of the tail muscle. 27-44 mm.
+Anaxyrus americanus;MW02;e=Long strings in a double jelly tube, with a partition between eggs (A. fowleri and A. woodhousii: single tube, no partitions).;l=Small, black or dark brown, often with metallic flecks. Clear fin with a rounded tip, eyes on top. 18-24 mm. Other toads look the same.
+Anaxyrus fowleri;MW02;e=Long strings in a single jelly tube with no partitions between eggs.;l=Small and dark, with a clear round-tipped fin and eyes on top. 18-24 mm. Not separable in the field from other toads.
+Anaxyrus woodhousii;MW02;e=Long strings in a single jelly tube with no partitions between eggs.;l=Small and dark, with a clear round-tipped fin and eyes on top. 18-24 mm. Not separable in the field from other toads.
+Anaxyrus hemiophrys;MW02;e=Long strings in a single jelly tube.;l=Small and dark, with a clear round-tipped fin and eyes on top. 18-24 mm. Not separable in the field from other toads.
+Anaxyrus cognatus;MW02;e=Long strings with a scalloped outline, pinched between eggs.;l=Small and dark, with a clear round-tipped fin and eyes on top. 18-24 mm. Not separable in the field from other toads.
+Ambystoma laterale;MW02;e=Small clumps of 7-40 on plants or debris on the pond bottom.;l=Pond type, darker than A. maculatum, with black-mottled fins and dark blotches on the back. Transforms at about 34 mm snout to vent.
+Ambystoma maculatum;MW02;e=Firm oval mass 6-10 cm across, up to 250 eggs, clear or milky and often green with algae.;l=Pond type with a pale chin and throat and a dull back and fin without blotches. Transforms at 49-60 mm; spots come soon after.
+Ambystoma texanum;MW02;e=Single or in small loose clusters on plants or debris; bigger masses sausage-shaped.;l=Pond type with dark pigment on the chin (pale in A. maculatum). Transforms at 48-61 mm.
+Ambystoma tigrinum;MW02;e=Single or in masses of 18-110, firm when fresh and flimsy later. Eggs large, 2-3 mm, in three jelly layers.;l=Pond type. Toes flat and pointed from base to tip, unlike other mole salamanders. Grows past 100 mm; the rest transform under about 61 mm.
+Hemidactylium scutatum;MW02;e=In moss at the edge of bogs, guarded by the female; larvae drop into the water.;l=Tiny pond type with four hind toes and a fin that runs onto the back. Transforms at 17-25 mm.
+Necturus maculosus;MW02;e=Hung one by one under a rock, board or slab over an area 15-30 cm wide. Each egg 5-6.5 mm.;l=Striped, with big gills, four hind toes and a fin on the tail only (it runs onto the back in Hemidactylium). Larval for years.
+Notophthalmus viridescens;MW02;e=Laid singly on sticks, leaves and stems. Tough rubbery jelly, often oval, sticky outside.;l=Pond type with a dark stripe through the eye and no grooves on the sides. Yellow spots along the back.
+Plethodon cinereus;MW02;e=3-17 eggs in a cavity in a rotten log or under a rock, with the female coiled round them.;l=No larva: hatches after about two months as a 2 cm salamander.

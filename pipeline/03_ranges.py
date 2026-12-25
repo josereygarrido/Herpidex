@@ -46,6 +46,7 @@ LISTED = np.unique([h for v in rows.values() for h, _ in v]); GAPLESS = {str(h) 
 HOLE = np.isin(HUC, list(GAPLESS)) & LAND; NR, NC = distance_transform_edt(HOLE | ~LAND, sampling=(KMY, KMX), return_distances=False, return_indices=True); NR, NC = NR[HOLE], NC[HOLE]
 print('cells filled from the nearest watershed GAP lists:', int(HOLE.sum()), flush=True)
 def fill(m): m = m.copy(); m[HOLE] = m[NR, NC]; return m
+REV = rules['states']
 cache = {}
 def gap(names, origin='1'):
     m = np.zeros((NY, NX), bool)
@@ -133,6 +134,17 @@ def build(r):
     if n in LIM and n not in over: g[~region(LIM[n])] = 0
     if not r.get('alien') and n not in over and rule.get('method') not in ('none', 'points'):
         g2 = gap(SYN.get(n, [n]), '2'); g[g2 & (g == 0)] = 3           # native to CONUS, introduced here
+    if n not in over:
+        a = g.copy()
+        for q in REV['add'].get(n, []):
+            m = (ST == q); b = REV['box'].get(n, {}).get(q)
+            if b: m &= (XX >= b[0]) & (XX <= b[2]) & (YY >= b[1]) & (YY <= b[3])
+            new = m & (g == 0); i = new & I if I is not None else np.zeros_like(new); p = new & (G | (gap(PAR[n]) if n in PAR else False))
+            if i.any() or p.any(): g[p] = 1; g[i] = 2
+            elif b: g[new] = 1
+        for q in REV['drop'].get(n, []): g[(ST == q) & (g < 3)] = 0
+        for q in REV['exotic'].get(n, []): g[(ST == q) & (g > 0)] = 3
+        if not np.array_equal(a > 0, g > 0): src = src + ['NatureServe state list']
     ix = np.flatnonzero(g)
     return n, (ix.astype(np.int32), g.ravel()[ix]), {'src': src, 'note': rule.get('note'), 'cite': rule.get('src'), 'n2': int((g == 2).sum()), 'n1': int((g == 1).sum()), 'n3': int((g == 3).sum())}
 import multiprocessing as mp

@@ -23,12 +23,13 @@
 "Anaxyrus boreas": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 67432,
-"n1": 0,
+"n1": 561,
 "n3": 0
 },
 "Anaxyrus californicus": {
@@ -100,12 +101,13 @@
 "Anaxyrus hemiophrys": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 12503,
-"n1": 4673,
+"n2": 12424,
+"n1": 3955,
 "n3": 0
 },
 "Anaxyrus houstonensis": {
@@ -121,12 +123,13 @@
 "Anaxyrus microscaphus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 6633,
-"n1": 4301,
+"n2": 6587,
+"n1": 3888,
 "n3": 0
 },
 "Anaxyrus monfontanus": {
@@ -316,23 +319,25 @@
 "Acris blanchardi": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 82488,
+"n2": 79861,
 "n1": 0,
 "n3": 0
 },
 "Acris crepitans": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 41076,
-"n1": 0,
+"n2": 34428,
+"n1": 1586,
 "n3": 0
 },
 "Acris gryllus": {
@@ -349,45 +354,49 @@
 "Dryophytes andersonii": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 1081,
+"n2": 1677,
 "n1": 2338,
 "n3": 0
 },
 "Dryophytes arenicolor": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 16518,
-"n1": 8434,
+"n2": 16467,
+"n1": 8071,
 "n3": 0
 },
 "Dryophytes avivoca": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 19675,
-"n1": 8999,
+"n2": 19604,
+"n1": 8592,
 "n3": 0
 },
 "Dryophytes chrysoscelis": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 119545,
-"n1": 36527,
+"n2": 119404,
+"n1": 29390,
 "n3": 0
 },
 "Dryophytes cinereus": {
@@ -491,12 +500,13 @@
 "Pseudacris clarkii": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 22341,
-"n1": 8068,
+"n2": 22317,
+"n1": 7755,
 "n3": 0
 },
 "Pseudacris collinsorum": {
@@ -523,22 +533,24 @@
 "Pseudacris feriarum": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 31413,
-"n1": 0,
+"n2": 30931,
+"n1": 1907,
 "n3": 0
 },
 "Pseudacris fouquettei": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 3696,
+"n2": 23787,
 "n1": 0,
 "n3": 0
 },
@@ -554,11 +566,12 @@
 },
 "Pseudacris illinoensis": {
 "src": [
-"GAP"
+"GAP",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 1507,
+"n2": 1449,
 "n1": 0,
 "n3": 0
 },
@@ -576,11 +589,12 @@
 "Pseudacris maculata": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 105264,
+"n2": 105312,
 "n1": 29235,
 "n3": 0
 },
@@ -630,34 +644,37 @@
 },
 "Pseudacris sierra": {
 "src": [
-"GAP"
+"GAP",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 41157,
+"n2": 35776,
 "n1": 0,
 "n3": 0
 },
 "Pseudacris streckeri": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 15638,
-"n1": 11633,
+"n2": 15601,
+"n1": 9956,
 "n3": 0
 },
 "Pseudacris triseriata": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 16015,
-"n1": 0,
+"n2": 15634,
+"n1": 2433,
 "n3": 0
 },
 "Smilisca baudinii": {
@@ -740,12 +757,13 @@
 "Gastrophryne olivacea": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 38944,
-"n1": 0,
+"n2": 39054,
+"n1": 2370,
 "n3": 0
 },
 "Hypopachus variolosus": {
@@ -795,12 +813,13 @@
 "Lithobates capito": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 11397,
-"n1": 4209,
+"n2": 11205,
+"n1": 4018,
 "n3": 0
 },
 "Lithobates catesbeianus": {
@@ -860,44 +879,48 @@
 "Lithobates heckscheri": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 4522,
-"n1": 5400,
+"n2": 4519,
+"n1": 5303,
 "n3": 0
 },
 "Lithobates kauffeldi": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 5214,
+"n2": 5091,
 "n1": 0,
 "n3": 0
 },
 "Lithobates okaloosae": {
 "src": [
-"GAP"
+"GAP",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 356,
+"n2": 338,
 "n1": 0,
 "n3": 0
 },
 "Lithobates onca": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 505,
-"n1": 655,
+"n2": 405,
+"n1": 503,
 "n3": 0
 },
 "Lithobates palustris": {
@@ -914,12 +937,13 @@
 "Lithobates pipiens": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 137997,
-"n1": 0,
+"n1": 11581,
 "n3": 0
 },
 "Lithobates septentrionalis": {
@@ -946,12 +970,13 @@
 "Lithobates sphenocephalus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 75918,
-"n1": 0,
+"n1": 567,
 "n3": 0
 },
 "Lithobates sylvaticus": {
@@ -978,23 +1003,25 @@
 "Lithobates virgatipes": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 5302,
+"n2": 6841,
 "n1": 2554,
 "n3": 0
 },
 "Lithobates yavapaiensis": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 6470,
-"n1": 3996,
+"n2": 6375,
+"n1": 3648,
 "n3": 0
 },
 "Rana aurora": {
@@ -1121,12 +1148,13 @@
 "Scaphiopus hurterii": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 19713,
-"n1": 5843,
+"n2": 19573,
+"n1": 4898,
 "n3": 0
 },
 "Spea bombifrons": {
@@ -1165,23 +1193,25 @@
 "Spea multiplicata": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 34226,
-"n1": 12760,
+"n2": 34122,
+"n1": 12260,
 "n3": 0
 },
 "Ambystoma annulatum": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 5958,
-"n1": 2605,
+"n2": 5942,
+"n1": 2400,
 "n3": 0
 },
 "Ambystoma barbouri": {
@@ -1240,12 +1270,13 @@
 "Ambystoma jeffersonianum": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 22362,
-"n1": 7941,
+"n2": 22338,
+"n1": 7542,
 "n3": 0
 },
 "Ambystoma laterale": {
@@ -1262,12 +1293,13 @@
 "Ambystoma mabeei": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 3282,
-"n1": 1901,
+"n1": 1845,
 "n3": 0
 },
 "Ambystoma macrodactylum": {
@@ -1350,12 +1382,13 @@
 "Dicamptodon aterrimus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 1019,
-"n1": 2438,
+"n2": 1002,
+"n1": 2273,
 "n3": 0
 },
 "Dicamptodon copei": {
@@ -1458,12 +1491,13 @@
 "Aneides ferreus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 2721,
-"n1": 1260,
+"n1": 1143,
 "n3": 0
 },
 "Aneides flavipunctatus": {
@@ -1491,11 +1525,12 @@
 "Aneides iecanus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 837,
+"n2": 762,
 "n1": 0,
 "n3": 0
 },
@@ -1535,12 +1570,13 @@
 "Aneides vagrans": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 648,
-"n1": 551,
+"n1": 486,
 "n3": 0
 },
 "Batrachoseps altasierrae": {
@@ -1763,22 +1799,24 @@
 "Batrachoseps wrighti": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 893,
-"n1": 844,
+"n2": 859,
+"n1": 613,
 "n3": 0
 },
 "Desmognathus abditus": {
 "src": [
-"31 current-name observations"
+"31 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 464,
-"n1": 417,
+"n2": 459,
+"n1": 374,
 "n3": 0
 },
 "Desmognathus adatsihi": {
@@ -1849,12 +1887,13 @@
 "Desmognathus auriculatus": {
 "src": [
 "23 Pyron & Beamer voucher localities",
-"1 current-name observations"
+"1 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 984,
-"n1": 1041,
+"n2": 895,
+"n1": 865,
 "n3": 0
 },
 "Desmognathus bairdi": {
@@ -1871,12 +1910,13 @@
 "Desmognathus balsameus": {
 "src": [
 "5 museum records",
-"122 current-name observations"
+"122 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 181,
-"n1": 298,
+"n1": 227,
 "n3": 0
 },
 "Desmognathus brimleyorum": {
@@ -1904,12 +1944,13 @@
 "Desmognathus carolinensis": {
 "src": [
 "25 Pyron & Beamer voucher localities",
-"325 current-name observations"
+"325 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 560,
-"n1": 530,
+"n2": 537,
+"n1": 449,
 "n3": 0
 },
 "Desmognathus catahoula": {
@@ -1925,12 +1966,13 @@
 },
 "Desmognathus cheaha": {
 "src": [
-"232 current-name observations"
+"232 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 1009,
-"n1": 1205,
+"n1": 1159,
 "n3": 0
 },
 "Desmognathus conanti": {
@@ -2003,23 +2045,25 @@
 "Desmognathus kanawha": {
 "src": [
 "27 Pyron & Beamer voucher localities",
-"331 current-name observations"
+"331 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 1090,
-"n1": 1053,
+"n2": 988,
+"n1": 934,
 "n3": 0
 },
 "Desmognathus lycos": {
 "src": [
 "13 Pyron & Beamer voucher localities",
-"443 current-name observations"
+"443 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 2158,
-"n1": 2345,
+"n2": 2061,
+"n1": 2106,
 "n3": 0
 },
 "Desmognathus marmoratus": {
@@ -2036,42 +2080,46 @@
 "Desmognathus mavrokoilius": {
 "src": [
 "37 Pyron & Beamer voucher localities",
-"433 current-name observations"
+"433 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 848,
-"n1": 626,
+"n1": 580,
 "n3": 0
 },
 "Desmognathus monticola": {
 "src": [
-"412 current-name observations"
+"412 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 8045,
+"n2": 7946,
 "n1": 1082,
 "n3": 0
 },
 "Desmognathus ochrophaeus": {
 "src": [
-"463 current-name observations"
+"463 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 10669,
-"n1": 907,
+"n2": 10709,
+"n1": 1662,
 "n3": 0
 },
 "Desmognathus ocoee": {
 "src": [
-"361 current-name observations"
+"361 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 652,
-"n1": 542,
+"n2": 826,
+"n1": 664,
 "n3": 0
 },
 "Desmognathus orestes": {
@@ -2097,23 +2145,25 @@
 },
 "Desmognathus pascagoula": {
 "src": [
-"8 Pyron & Beamer voucher localities"
+"8 Pyron & Beamer voucher localities",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 426,
-"n1": 336,
+"n1": 323,
 "n3": 0
 },
 "Desmognathus perlapsus": {
 "src": [
 "1 museum records",
-"236 current-name observations"
+"236 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 648,
-"n1": 766,
+"n1": 749,
 "n3": 0
 },
 "Desmognathus planiceps": {
@@ -2128,12 +2178,13 @@
 },
 "Desmognathus santeetlah": {
 "src": [
-"14 Pyron & Beamer voucher localities"
+"14 Pyron & Beamer voucher localities",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 457,
-"n1": 361,
+"n1": 297,
 "n3": 0
 },
 "Desmognathus tilleyi": {
@@ -2163,32 +2214,35 @@
 "src": [
 "12 Pyron & Beamer voucher localities",
 "4 museum records",
-"39 current-name observations"
+"39 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 1770,
+"n2": 1843,
 "n1": 1357,
 "n3": 0
 },
 "Desmognathus welteri": {
 "src": [
-"56 current-name observations"
+"56 current-name observations",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 438,
-"n1": 346,
+"n2": 800,
+"n1": 1368,
 "n3": 0
 },
 "Desmognathus wrighti": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 664,
+"n2": 635,
 "n1": 0,
 "n3": 0
 },
@@ -2249,12 +2303,13 @@
 "Eurycea chamberlaini": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 3218,
-"n1": 1875,
+"n1": 1783,
 "n3": 0
 },
 "Eurycea chisholmensis": {
@@ -2292,11 +2347,12 @@
 "Eurycea hillisi": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 6269,
+"n2": 5899,
 "n1": 0,
 "n3": 0
 },
@@ -2346,11 +2402,12 @@
 "Eurycea multiplicata": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 3788,
+"n2": 3544,
 "n1": 0,
 "n3": 0
 },
@@ -2533,11 +2590,12 @@
 },
 "Eurycea wallacei": {
 "src": [
-"GAP"
+"GAP",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 624,
+"n2": 608,
 "n1": 0,
 "n3": 0
 },
@@ -2628,12 +2686,13 @@
 "Hydromantes platycephalus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 1129,
-"n1": 987,
+"n1": 875,
 "n3": 0
 },
 "Hydromantes samweli": {
@@ -2690,12 +2749,13 @@
 "Plethodon albagula": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 6836,
-"n1": 2795,
+"n2": 6816,
+"n1": 2641,
 "n3": 0
 },
 "Plethodon amplus": {
@@ -2744,23 +2804,25 @@
 "Plethodon caddoensis": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 94,
-"n1": 104,
+"n2": 93,
+"n1": 92,
 "n3": 0
 },
 "Plethodon chattahoochee": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 364,
-"n1": 290,
+"n2": 322,
+"n1": 223,
 "n3": 0
 },
 "Plethodon cheoah": {
@@ -2799,12 +2861,13 @@
 "Plethodon cylindraceus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 6817,
-"n1": 3264,
+"n2": 6790,
+"n1": 3061,
 "n3": 0
 },
 "Plethodon dixi": {
@@ -2821,12 +2884,13 @@
 "Plethodon dorsalis": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 5409,
-"n1": 2827,
+"n2": 5358,
+"n1": 2463,
 "n3": 0
 },
 "Plethodon dunni": {
@@ -2876,12 +2940,13 @@
 "Plethodon glutinosus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 29896,
-"n1": 8901,
+"n2": 29737,
+"n1": 8388,
 "n3": 0
 },
 "Plethodon grobmani": {
@@ -2920,12 +2985,13 @@
 "Plethodon idahoensis": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 3345,
-"n1": 2462,
+"n2": 3220,
+"n1": 1779,
 "n3": 0
 },
 "Plethodon jacksoni": {
@@ -3006,23 +3072,25 @@
 "Plethodon metcalfi": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 405,
-"n1": 360,
+"n1": 314,
 "n3": 0
 },
 "Plethodon mississippi": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 8703,
-"n1": 3076,
+"n2": 8644,
+"n1": 2506,
 "n3": 0
 },
 "Plethodon montanus": {
@@ -3060,12 +3128,13 @@
 "Plethodon ocmulgee": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 522,
-"n1": 1701,
+"n2": 518,
+"n1": 1531,
 "n3": 0
 },
 "Plethodon ouachitae": {
@@ -3124,11 +3193,12 @@
 },
 "Plethodon savannah": {
 "src": [
-"GAP"
+"GAP",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 121,
+"n2": 96,
 "n1": 0,
 "n3": 0
 },
@@ -3146,12 +3216,13 @@
 "Plethodon serratus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 6205,
-"n1": 5483,
+"n2": 6121,
+"n1": 5164,
 "n3": 0
 },
 "Plethodon shenandoah": {
@@ -3212,23 +3283,25 @@
 "Plethodon vandykei": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 1283,
-"n1": 1181,
+"n2": 1251,
+"n1": 904,
 "n3": 0
 },
 "Plethodon variolatus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 830,
-"n1": 659,
+"n2": 826,
+"n1": 585,
 "n3": 0
 },
 "Plethodon vehiculum": {
@@ -3245,22 +3318,24 @@
 "Plethodon ventralis": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 4604,
-"n1": 2962,
+"n1": 2870,
 "n3": 0
 },
 "Plethodon virginia": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 27,
+"n2": 841,
 "n1": 0,
 "n3": 0
 },
@@ -3278,12 +3353,13 @@
 "Plethodon wehrlei": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 4568,
-"n1": 0,
+"n1": 191,
 "n3": 0
 },
 "Plethodon welleri": {
@@ -3300,12 +3376,13 @@
 "Plethodon yonahlossee": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 770,
-"n1": 823,
+"n1": 800,
 "n3": 0
 },
 "Pseudotriton montanus": {
@@ -3364,11 +3441,12 @@
 "Necturus beyeri": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 8709,
+"n2": 8161,
 "n1": 0,
 "n3": 0
 },
@@ -3493,12 +3571,13 @@
 "Notophthalmus perstriatus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 4943,
-"n1": 1454,
+"n2": 4912,
+"n1": 1160,
 "n3": 0
 },
 "Notophthalmus viridescens": {
@@ -3537,12 +3616,13 @@
 "Taricha sierrae": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 2762,
-"n1": 3082,
+"n1": 2982,
 "n3": 0
 },
 "Taricha torosa": {
@@ -3583,19 +3663,20 @@
 ],
 "note": null,
 "cite": null,
-"n2": 13868,
+"n2": 13510,
 "n1": 0,
 "n3": 0
 },
 "Siren lacertina": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 16118,
-"n1": 0,
+"n1": 993,
 "n3": 0
 },
 "Siren nettingi": {
@@ -3605,7 +3686,7 @@
 ],
 "note": null,
 "cite": null,
-"n2": 27754,
+"n2": 28419,
 "n1": 0,
 "n3": 0
 },
@@ -3763,12 +3844,13 @@
 "Chrysemys picta": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 161381,
-"n1": 30900,
+"n2": 161331,
+"n1": 27622,
 "n3": 3195
 },
 "Clemmys guttata": {
@@ -3817,12 +3899,13 @@
 },
 "Glyptemys muhlenbergii": {
 "src": [
-"GAP"
+"GAP",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 2705,
-"n1": 0,
+"n1": 5606,
 "n3": 0
 },
 "Graptemys barbouri": {
@@ -3861,12 +3944,13 @@
 "Graptemys flavimaculata": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 510,
-"n1": 940,
+"n2": 501,
+"n1": 725,
 "n3": 0
 },
 "Graptemys geographica": {
@@ -3883,23 +3967,25 @@
 "Graptemys gibbonsi": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 1568,
+"n2": 1088,
 "n1": 0,
 "n3": 0
 },
 "Graptemys nigrinoda": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 2286,
-"n1": 1920,
+"n1": 1856,
 "n3": 0
 },
 "Graptemys oculifera": {
@@ -3927,11 +4013,12 @@
 "Graptemys pearlensis": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 2233,
+"n2": 1968,
 "n1": 0,
 "n3": 0
 },
@@ -3949,12 +4036,13 @@
 "Graptemys pulchra": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 3416,
-"n1": 2279,
+"n1": 2213,
 "n3": 0
 },
 "Graptemys sabinensis": {
@@ -4048,12 +4136,13 @@
 "Pseudemys peninsularis": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 4230,
-"n1": 528,
+"n2": 4223,
+"n1": 354,
 "n3": 0
 },
 "Pseudemys rubriventris": {
@@ -4103,11 +4192,12 @@
 "Terrapene triunguis": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 50689,
+"n2": 45801,
 "n1": 0,
 "n3": 0
 },
@@ -4136,11 +4226,12 @@
 "Kinosternon baurii": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 12799,
+"n2": 13032,
 "n1": 2702,
 "n3": 0
 },
@@ -4255,11 +4346,12 @@
 "Sternotherus minor": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 9165,
+"n2": 8962,
 "n1": 0,
 "n3": 0
 },
@@ -4364,12 +4456,13 @@
 "Apalone spinifera": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 122745,
-"n1": 44839,
+"n1": 44921,
 "n3": 125
 },
 "Alligator mississippiensis": {
@@ -4473,12 +4566,13 @@
 "Cemophora coccinea": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 40384,
-"n1": 0,
+"n2": 40696,
+"n1": 7998,
 "n3": 0
 },
 "Cemophora lineri": {
@@ -4505,12 +4599,13 @@
 "Drymarchon couperi": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 7989,
-"n1": 1416,
+"n2": 7974,
+"n1": 1279,
 "n3": 0
 },
 "Drymarchon melanurus": {
@@ -4615,12 +4710,13 @@
 "Lampropeltis elapsoides": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 25571,
-"n1": 0,
+"n1": 1432,
 "n3": 0
 },
 "Lampropeltis extenuata": {
@@ -4657,23 +4753,25 @@
 "Lampropeltis getula": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 24338,
+"n2": 23764,
 "n1": 0,
 "n3": 0
 },
 "Lampropeltis holbrooki": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 58811,
-"n1": 0,
+"n1": 1108,
 "n3": 0
 },
 "Lampropeltis knoblochi": {
@@ -4711,11 +4809,12 @@
 "Lampropeltis nigra": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 16651,
+"n2": 16304,
 "n1": 0,
 "n3": 0
 },
@@ -4786,11 +4885,12 @@
 "Lampropeltis zonata": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 9901,
+"n2": 9798,
 "n1": 0,
 "n3": 0
 },
@@ -4808,12 +4908,13 @@
 "Masticophis flagellum": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 84846,
-"n1": 0,
+"n1": 92,
 "n3": 0
 },
 "Masticophis fuliginosus": {
@@ -4917,12 +5018,13 @@
 "Pantherophis alleghaniensis": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 21539,
-"n1": 0,
+"n2": 21558,
+"n1": 204,
 "n3": 0
 },
 "Pantherophis bairdi": {
@@ -4939,12 +5041,13 @@
 "Pantherophis emoryi": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 53687,
-"n1": 0,
+"n1": 373,
 "n3": 0
 },
 "Pantherophis guttatus": {
@@ -4961,12 +5064,13 @@
 "Pantherophis obsoletus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 44288,
-"n1": 0,
+"n1": 4012,
 "n3": 0
 },
 "Pantherophis quadrivittatus": {
@@ -4983,11 +5087,12 @@
 "Pantherophis ramspotti": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 15280,
+"n2": 12293,
 "n1": 0,
 "n3": 0
 },
@@ -5005,11 +5110,12 @@
 "Pantherophis vulpinus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 19566,
+"n2": 18401,
 "n1": 0,
 "n3": 0
 },
@@ -5049,12 +5155,13 @@
 "Pituophis melanoleucus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 17160,
-"n1": 9035,
+"n1": 8716,
 "n3": 0
 },
 "Pituophis ruthveni": {
@@ -5343,22 +5450,24 @@
 "Trimorphodon lyrophanes": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 8054,
+"n2": 5679,
 "n1": 0,
 "n3": 0
 },
 "Trimorphodon vilkinsonii": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 3256,
+"n2": 3196,
 "n1": 0,
 "n3": 0
 },
@@ -5376,12 +5485,13 @@
 "Agkistrodon contortrix": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 79568,
-"n1": 0,
+"n1": 1105,
 "n3": 0
 },
 "Agkistrodon laticinctus": {
@@ -5398,12 +5508,13 @@
 "Agkistrodon piscivorus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 47824,
-"n1": 0,
+"n1": 355,
 "n3": 0
 },
 "Crotalus adamanteus": {
@@ -5486,12 +5597,13 @@
 "Crotalus oreganus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 51360,
-"n1": 12909,
+"n2": 51122,
+"n1": 11290,
 "n3": 0
 },
 "Crotalus ornatus": {
@@ -5508,12 +5620,13 @@
 "Crotalus pricei": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 345,
-"n1": 1292,
+"n2": 323,
+"n1": 1212,
 "n3": 0
 },
 "Crotalus pyrrhus": {
@@ -5596,12 +5709,13 @@
 "Sistrurus catenatus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 2645,
-"n1": 0,
+"n1": 17989,
 "n3": 0
 },
 "Sistrurus miliarius": {
@@ -5629,12 +5743,13 @@
 "Carphophis amoenus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 40350,
-"n1": 11093,
+"n2": 40151,
+"n1": 10433,
 "n3": 0
 },
 "Carphophis vermis": {
@@ -5673,12 +5788,13 @@
 "Contia tenuis": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 7169,
-"n1": 0,
+"n2": 7387,
+"n1": 1011,
 "n3": 0
 },
 "Diadophis punctatus": {
@@ -6120,12 +6236,13 @@
 "Thamnophis butleri": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 3014,
-"n1": 5462,
+"n2": 2990,
+"n1": 5290,
 "n3": 0
 },
 "Thamnophis couchii": {
@@ -6339,11 +6456,12 @@
 },
 "Elgaria panamintina": {
 "src": [
-"GAP"
+"GAP",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 891,
+"n2": 797,
 "n1": 0,
 "n3": 0
 },
@@ -6460,9 +6578,9 @@
 ],
 "note": null,
 "cite": null,
-"n2": 49845,
-"n1": 6916,
-"n3": 84
+"n2": 49489,
+"n1": 6245,
+"n3": 1111
 },
 "Anolis distichus": {
 "src": [
@@ -6745,8 +6863,8 @@
 "note": null,
 "cite": null,
 "n2": 38806,
-"n1": 15972,
-"n3": 0
+"n1": 14284,
+"n3": 1688
 },
 "Phrynosoma douglasii": {
 "src": [
@@ -6762,12 +6880,13 @@
 "Phrynosoma goodei": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 965,
-"n1": 992,
+"n2": 964,
+"n1": 918,
 "n3": 0
 },
 "Phrynosoma hernandesi": {
@@ -6827,12 +6946,13 @@
 "Phrynosoma solare": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 5251,
-"n1": 2271,
+"n2": 5169,
+"n1": 1823,
 "n3": 0
 },
 "Sceloporus arenicolus": {
@@ -6881,11 +7001,12 @@
 "Sceloporus consobrinus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 79766,
+"n2": 74378,
 "n1": 0,
 "n3": 0
 },
@@ -6967,12 +7088,13 @@
 "Sceloporus merriami": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
 "n2": 3091,
-"n1": 1105,
+"n1": 1056,
 "n3": 0
 },
 "Sceloporus occidentalis": {
@@ -7011,11 +7133,12 @@
 "Sceloporus poinsettii": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 12420,
+"n2": 11919,
 "n1": 0,
 "n3": 0
 },
@@ -7044,12 +7167,13 @@
 "Sceloporus undulatus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 55334,
-"n1": 0,
+"n2": 51550,
+"n1": 204,
 "n3": 0
 },
 "Sceloporus virgatus": {
@@ -7088,12 +7212,13 @@
 "Uma notata": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 646,
-"n1": 686,
+"n2": 467,
+"n1": 198,
 "n3": 0
 },
 "Uma rufopunctata": {
@@ -7218,12 +7343,13 @@
 "Plestiodon egregius": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 9407,
-"n1": 3104,
+"n2": 9392,
+"n1": 2915,
 "n3": 0
 },
 "Plestiodon fasciatus": {
@@ -7425,11 +7551,12 @@
 "Aspidoscelis marmoratus": {
 "src": [
 "iNaturalist",
-"GAP (pre-split fence)"
+"GAP (pre-split fence)",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 10538,
+"n2": 9519,
 "n1": 0,
 "n3": 0
 },
@@ -7455,12 +7582,13 @@
 "Aspidoscelis neotesselatus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 914,
-"n1": 1210,
+"n2": 903,
+"n1": 1046,
 "n3": 0
 },
 "Aspidoscelis priscillae": {
@@ -7507,12 +7635,13 @@
 "Aspidoscelis tesselatus": {
 "src": [
 "GAP",
-"iNaturalist"
+"iNaturalist",
+"NatureServe state list"
 ],
 "note": null,
 "cite": null,
-"n2": 14086,
-"n1": 4954,
+"n2": 13964,
+"n1": 4659,
 "n3": 0
 },
 "Aspidoscelis tigris": {

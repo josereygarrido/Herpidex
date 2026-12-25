@@ -35,6 +35,27 @@ for g in ('salamander', 'frog', 'turtle', 'crocodilian', 'lizard', 'snake'):
         if rf: o['ref'] = [re.sub(r'\s+', ' ', html.unescape(x)).strip() for x in (rf if isinstance(rf, list) else [rf])][:6]
         if r.get('subspecies'): o['sub'] = r['subspecies']
         out.append(o)
+# facts from named sources override the compiled lines
+KEY, by = {}, {o['n']: o for o in out}
+for ln in open(ROOT/'data/curated/sourced.txt'):
+    ln = ln.strip()
+    if not ln or ln[0] == '#': continue
+    if ln[0] == '!': k, c, u = ln[1:].split(';', 2); KEY[k] = [c, u]; continue
+    n, ks, F = ln.split(';', 2); F = re.split(r';(?=[delst]=)', F); o = by.get(n)
+    if o is None: err.append('sourced: unknown '+n); continue
+    assert not o.get('src'), n; o['src'] = []
+    F = {f.split('=', 1)[0]: f.split('=', 1)[1].strip() for f in F}; assert set(F) <= set('delts'), (n, set(F))
+    if 'd' in F:
+        if F['d'] != '*': o['d'] = F['d']
+        o['lit'] = 1
+    if 's' in F: o['s'] = size(F['s'])
+    for k in 'el':
+        if k in F: o[k] = F[k]; o[k+'s'] = 1
+    for k, v in kv(F.get('t', '')).items():
+        for x in v.split('/'):
+            if x not in C[o['g']]['chars'][k]['states']: err.append(f'sourced {n} {k}={x}')
+        o['t'][k] = v.split('/')
+    for k in ks.split(','): o['src'].append([*KEY[k], ''.join(q for q in 'del' if q in F)])
 keep = {r['sci'] for r in ssar if not r.get('alien') or meta[r['sci']]['n1']+meta[r['sci']]['n2']}
 print('species', len(out), 'missing traits', sorted(keep-seen), 'extra', sorted(seen-keep)); print('errors', len(err), collections.Counter(e.split(' ', 2)[-1] for e in err).most_common(60))
 try: W = json.load(open(ROOT/'data/raw/wiki.json'))
