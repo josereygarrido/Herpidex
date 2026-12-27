@@ -1,1 +1,12 @@
-{"appId":"org.herpidex.app","appName":"Herpidex","webDir":"dist","android":{"backgroundColor":"#ffd257"}}
+{
+  "appId": "org.herpidex.app",
+  "appName": "Herpidex",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#ffd257",
+    "minWebViewVersion": 108
+  },
+  "server": {
+    "errorPath": "update.html"
+  }
+}

@@ -4,9 +4,15 @@ const [apk, out] = process.argv.slice(2), adb = (...a) => execFileSync('adb', a,
 const shot = n => execFileSync('sh', ['-c', `adb exec-out screencap -p > "${out}/${n}.png"`]);
 const t0 = Date.now(), step = s => console.log(`${((Date.now() - t0) / 1000).toFixed(0)} s: ${s}`), tryAdb = (...a) => { try { return adb(...a); } catch (e) { return String(e.message).slice(0, 300); } };
 setTimeout(() => { console.error('gave up after 6 minutes'); try { shot('x-timeout'); } catch { } console.error(tryAdb('logcat', '-d', '-t', '150', '*:W')); process.exit(1); }, 360000).unref();
-step('web view: ' + (tryAdb('shell', 'dumpsys', 'webviewupdate').match(/Current WebView package.*/)?.[0] || 'unknown'));
+const engine = tryAdb('shell', 'dumpsys', 'webviewupdate').match(/Current WebView package.*?([\d.]+)\)/)?.[1]; step('web view: ' + engine);
+adb('shell', 'settings', 'put', 'global', 'hide_error_dialogs', '1'); // the emulator's own "isn't responding" boxes would swallow key presses
 adb('install', '-r', '-g', apk); step('installed'); adb('shell', 'settings', 'put', 'secure', 'location_mode', '3'); adb('emu', 'geo', 'fix', '-83.197', '35.053'); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`);
-step('started'); const [d] = await _android.devices(); step('connected'); d.setDefaultTimeout(60000); const view = await d.webView({ pkg: PK }), p = await view.page(), errs = []; step('attached'); p.on('pageerror', e => errs.push(String(e)));
+step('started');
+if (parseInt(engine) < 108) { // too old to run the app: it must say so instead of showing a blank page
+  let ui = ''; for (let i = 0; i < 12 && !ui.includes('Android System WebView'); i++) { await wait(3000); tryAdb('shell', 'uiautomator', 'dump', '/sdcard/ui.xml'); ui = tryAdb('shell', 'cat', '/sdcard/ui.xml'); }
+  shot('1-update-needed'); assert.ok(ui.includes('Android System WebView'), 'no update message on an old web view'); step('update message shown'); process.exit(0);
+}
+const [d] = await _android.devices(); step('connected'); d.setDefaultTimeout(60000); const view = await d.webView({ pkg: PK }), p = await view.page(), errs = []; step('attached'); p.on('pageerror', e => errs.push(String(e)));
 const go = async h => { await p.evaluate(x => { location.hash = x; }, h); await wait(2500); };
 await p.waitForFunction(() => window.HX && document.querySelector('#demo')); await wait(1500); shot('1-start');
 const fix = setInterval(() => { try { adb('emu', 'geo', 'fix', '-83.197', '35.053'); } catch { } }, 2000);

@@ -2,7 +2,7 @@
 
 An Android field guide that starts from where you are. It lists the amphibians and reptiles of any place in the lower 48 states, and tells you which look-alikes only the map can separate.
 
-Install it from the [latest release](https://github.com/josereygarrido/Herpidex/releases/latest): download `herpidex.apk` on an Android 8 or newer phone and open it.
+Install it from the [latest release](https://github.com/josereygarrido/Herpidex/releases/latest): download `herpidex.apk` on an Android 8 or newer phone and open it. It needs Android System WebView 108 or newer, which the Play Store keeps up to date; on an older one Herpidex asks you to update it.
 
 ## What it does
 
