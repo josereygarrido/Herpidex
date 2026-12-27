@@ -7,7 +7,7 @@ from names import forms, ssar
 J = lambda p, d=None: json.load(open(ROOT/p)) if (ROOT/p).exists() else d
 S = {r['sci']: r for r in ssar()}; W = {r['n'] for r in (lambda x: x if isinstance(x, list) else x.get('sp', x.get('species')))(J('app/public/data/species.json'))}
 quotes, gb, rev = J('data/curated/originals.json'), J('data/raw/gbif_text.json', {}), J('data/curated/revisions.json')
-epmc, cr = J('data/raw/articles_epmc.json', {}), J('data/raw/articles_crossref.json', {})
+epmc, cr = J('data/raw/articles_epmc.json', {}), J('data/raw/articles_crossref.json', {}); orig = J('data/raw/articles_origin.json', {})
 Y = lambda n: int((re.findall(r'\d{4}', S[n]['auth']) or [0])[0]); clean = lambda t: ' '.join(html.unescape(html.unescape(re.sub(r'<[^>]+>', '', t or ''))).split()).rstrip('.')
 P = {4: 1848, 6: 1852, 7: 1854, 8: 1856, 9: 1857, 10: 1858, 11: 1859, 12: 1860, 13: 1861, 15: 1863, 17: 1865, 18: 1866, 19: 1867, 21: 1869, 23: 1871, 35: 1883, 42: 1890, 53: 1901}
 BOOK = {'Long': ('T. Say, in E. James', 1823, 'Account of an Expedition from Pittsburgh to the Rocky Mountains'), 'Harl35': ('R. Harlan', 1835, 'Medical and Physical Researches'), 'Marcy': ('S. F. Baird and C. Girard', 1853, 'Reptiles, in R. B. Marcy, Exploration of the Red River of Louisiana'),
@@ -80,11 +80,11 @@ def articles(n, lib):
         out[k] = {'t': t, 'a': by, 'y': y, 'j': clean(j), 'u': u, 'f': free, 'own': own}
     for t, by, y, j, u, free, hit, named in lib:
         if n in named or (n in hit and not named and len(hit) < 3): add(u, t, by, y, j, free, True)
-    for src, D in ((0, epmc.get(n) or {}), (1, cr.get(n) or {})):
+    for src, D in ((2, orig.get(n) or {}), (0, epmc.get(n) or {}), (1, cr.get(n) or {})):
         for d, x in D.items():
             pm = x[4] if len(x) > 4 else None
             u = f'https://doi.org/{d}' if d.startswith('10.') else 'https://europepmc.org/article/' + '/'.join(d.upper().split(':', 1))
-            add(u, x[0], x[1], x[2], x[3], bool(pm), False)
+            add(u, x[0], x[1], x[2], x[3], bool(pm), src == 2)
     L = sorted(out.values(), key=lambda x: (-(2 * x['own'] + 2 * bool(CORE.search(x['t'])) - 2 * bool(NOISE.search(x['t'])) + bool(x['f'])), -(x['y'] or 0)))
     au = lambda a: '' if not a else a[0] if len(a) == 1 else f'{a[0]} and {a[1]}' if len(a) == 2 else f'{a[0]} and others'
     return [[x['t'], au([html.unescape(b) for b in x['a']]), x['y'], x['j'], x['u'].replace('https://doi.org/', 'd:'), int(x['f'])] for x in L[:150]]
