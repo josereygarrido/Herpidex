@@ -4,15 +4,15 @@
 | --- | --- | --- |
 | Names | SSAR, *Scientific and Standard English Names of Amphibians and Reptiles of North America North of Mexico* | Names only are used, not the comments |
 | Ranges | USGS Gap Analysis Project | Public domain |
-| Ranges | iNaturalist open range maps | See the iNaturalist open data terms; credit iNaturalist |
-| *Desmognathus* ranges | Pyron and Beamer 2022 and 2023 voucher tables; iNaturalist and museum records | Points are not included here, only ranges at about 5 km |
-| State check of ranges | NatureServe Explorer | Used to review which states each range covers; cite NatureServe. Its data are not copied here |
+| Reptile ranges, once downloaded | GARD 1.7: Roll and others 2017; Caetano and others 2022, [doi 10.5061/dryad.9cnp5hqmb](https://doi.org/10.5061/dryad.9cnp5hqmb) | CC0; cite both papers |
+| Published specimens | Pyron and Beamer 2022 and 2023 specimen tables; specimens cited in papers and type specimens, through GBIF | Coordinates are not included here, only 5 km cells |
+| State records | NatureServe Explorer | Decides where a species with an outdated map is listed; cite NatureServe |
 | Eggs and larvae | Gregoire 2005 and Parmelee, Knutson and Lyon 2002, USGS | Public domain, reworded |
 | Species descriptions | Plazi treatments on Zenodo (CC0) and open-access papers (CC BY) | Reworded; listed in `data/curated/sourced.txt` and linked in the app |
-| Amphibian tree | Jetz and Pyron 2018 | Cite the paper |
-| Squamate tree | Tonini and others 2016 | Cite the paper |
+| Frog tree | Portik, Streicher and Wiens 2023, [doi 10.1016/j.ympev.2023.107907](https://doi.org/10.1016/j.ympev.2023.107907) | Cite the paper |
+| Salamander tree | Stewart and Wiens 2025, [salamander-timetree](https://github.com/aast242/salamander-timetree) | GPL-3.0; cite the paper |
+| Squamate tree | Title and others 2024, [squamata](https://github.com/macroevolution/squamata) | CC0; cite the paper |
 | Turtle tree | Thomson, Spinks and Shaffer 2021, Zenodo 4458620 | CC0 |
-| *Desmognathus* tree | Pyron and others 2022, [doi 10.1002/ece3.8574](https://doi.org/10.1002/ece3.8574) | CC BY |
 | Ages joining the trees | TimeTree | Approximate |
 | Ecoregions | US EPA | Public domain |
 | Watersheds | USGS Watershed Boundary Dataset | Public domain |

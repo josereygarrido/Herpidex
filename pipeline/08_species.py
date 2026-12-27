@@ -2,7 +2,7 @@
 import json, re, html, collections, sys
 from grid import ROOT
 C = json.load(open(ROOT/'data/curated/characters.json')); ssar = json.load(open(ROOT/'data/derived/ssar_names.json')); meta = json.load(open(ROOT/'data/derived/range_meta.json'))
-SPE = {r['sci']: r for r in ssar}; out, err = [], []
+NOTE = json.load(open(ROOT/'data/curated/range_rules.json'))['notes']; SPE = {r['sci']: r for r in ssar}; out, err = [], []
 def kv(s): return dict(re.findall(r'(\w+)=("[^"]*"|\S+)', s))
 def size(s): a, _, b = s.partition('-'); return [float(a), float(b or a)]
 GEN, seen = {}, set()
@@ -29,8 +29,8 @@ for g in ('salamander', 'frog', 'turtle', 'crocodilian', 'lizard', 'snake'):
             for x in v.split('/'):
                 if x not in C[g]['chars'][k]['states']: err.append(f'{n} {k}={x}')
         o['t'] = {k: v.split('/') for k, v in t.items()}; o['e'] = eggs; o['l'] = larv if not nolarva or n.endswith('aeneus') else 'Hatches as a tiny adult; no swimming larva.'
-        o['r'] = {'s': m['src'], 'c': m['cite'], 'x': [m['n2'], m['n1']]}; 
-        if m['note']: o['r']['n'] = m['note']
+        o['r'] = {k: v for k, v in {'k': m['kind'], 's': m['src'], 'o': m['old'], 'd': m['dots'], 'st': m['states'], 'n': NOTE.get(n)}.items() if v}
+
         rf = r.get('refs')
         if rf: o['ref'] = [re.sub(r'\s+', ' ', html.unescape(x)).strip() for x in (rf if isinstance(rf, list) else [rf])][:6]
         if r.get('subspecies'): o['sub'] = r['subspecies']
@@ -56,7 +56,7 @@ for ln in open(ROOT/'data/curated/sourced.txt'):
             if x not in C[o['g']]['chars'][k]['states']: err.append(f'sourced {n} {k}={x}')
         o['t'][k] = v.split('/')
     for k in ks.split(','): o['src'].append([*KEY[k], ''.join(q for q in 'del' if q in F)])
-keep = {r['sci'] for r in ssar if not r.get('alien') or meta[r['sci']]['n1']+meta[r['sci']]['n2']}
+keep = {r['sci'] for r in ssar if not r.get('alien') or meta[r['sci']]['kind'] != 'none'}
 print('species', len(out), 'missing traits', sorted(keep-seen), 'extra', sorted(seen-keep)); print('errors', len(err), collections.Counter(e.split(' ', 2)[-1] for e in err).most_common(60))
 try: W = json.load(open(ROOT/'data/raw/wiki.json'))
 except FileNotFoundError: W = {}

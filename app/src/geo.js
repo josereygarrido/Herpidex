@@ -20,3 +20,5 @@ export function shapes(runs, grid, keep) {
   return rings.map(P => { const Q = []; for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length]; Q.push([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]); } return Q.map(([x, y]) => proj(w + (x + c1 + .5) * d, N - (y + r1 + .5) * d)); });
 }
 export const path = rings => { const p = new Path2D(); for (const R of rings) { R.forEach(([x, y], i) => i ? p.lineTo(x, y) : p.moveTo(x, y)); p.closePath(); } return p; };
+/** Centres of the cells with one status, projected: published records are drawn as spots, never joined into a range. */
+export function spots(runs, { nx, w, n: N, d }, st) { const o = []; for (let i = 0; i < runs.length; i += 3) if (runs[i + 2] === st) for (let k = 0; k < runs[i + 1]; k++) { const a = runs[i] + k; o.push(proj(w + (a % nx + .5) * d, N - (Math.floor(a / nx) + .5) * d)); } return o; }

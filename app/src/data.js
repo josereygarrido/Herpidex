@@ -11,7 +11,7 @@ export function unpackRanges(meta, bytes) {
   const out = new Map();
   for (const [name, at] of Object.entries(meta.at)) {
     const next = reader(bytes, at), n = next(), a = new Int32Array(n * 3); let p = 0;
-    for (let i = 0; i < n; i++) { const start = p + next(), ls = next(); a[i * 3] = start; a[i * 3 + 1] = ls >> 2; a[i * 3 + 2] = ls & 3; p = start + (ls >> 2); }
+    for (let i = 0; i < n; i++) { const start = p + next(), ls = next(); a[i * 3] = start; a[i * 3 + 1] = ls >> 3; a[i * 3 + 2] = ls & 7; p = start + (ls >> 3); }
     out.set(name, a);
   }
   return out;
@@ -49,19 +49,21 @@ export function scanArea(L, hit) {
   }
   return { mask, lat: sy / n, lng: sx / n, box, eco: [...eco].sort((a, b) => b[1] - a[1]).map(e => e[0]), km2: n * 1.236 * Math.cos(sy / n * Math.PI / 180) };
 }
+// Grid values: 2 mapped, 3 introduced, 4 near a published record, 1 on a map older than the species' split, 5 same but not recorded from that state (drawn, never listed), 6 both 4 and an older map.
+const ORDER = [2, 3, 4, 1], better = (a, b) => !a || ORDER.indexOf(b) < ORDER.indexOf(a) ? b : a;
 export function speciesInMask(mask) {
   const P = new Int32Array(mask.length + 1); for (let i = 0; i < mask.length; i++) P[i + 1] = P[i] + mask[i]; const total = P[mask.length], out = [];
-  for (const [n, a] of DB.ranges) { const c = [0, 0, 0, 0]; for (let i = 0; i < a.length; i += 3) { const k = P[a[i] + a[i + 1]] - P[a[i]]; if (k) c[a[i + 2]] += k; } if (!(c[1] + c[2] + c[3]) || !DB.by.has(n)) continue;
+  for (const [n, a] of DB.ranges) { const c = [0, 0, 0, 0, 0, 0, 0]; for (let i = 0; i < a.length; i += 3) { const k = P[a[i] + a[i + 1]] - P[a[i]]; if (k) c[a[i + 2] === 6 ? 4 : a[i + 2]] += k; } if (!(c[1] + c[2] + c[3] + c[4]) || !DB.by.has(n)) continue;
     // Cells are about 5 km wide, so a big area's border touches ranges that lie outside it. Drop those slivers unless the area holds a fair part of the species' own range.
-    const top = c[2] ? 2 : c[3] ? 3 : 1, k = c[top]; if (total > 60) { let own = 0; for (let i = 0; i < a.length; i += 3) if (a[i + 2] === top) own += a[i + 1]; if (k / own < .1 && (top === 1 ? k / total < .03 : k <= 3)) continue; }
-    out.push({ n, st: c[2] ? 2 : c[3] ? 3 : 1, share: (c[2] || c[3] || c[1]) / total }); }
+    const top = ORDER.find(s => c[s]), k = c[top]; if (total > 60) { let own = 0; for (let i = 0; i < a.length; i += 3) if ((a[i + 2] === 6 ? 4 : a[i + 2]) === top) own += a[i + 1]; if (k / own < .1 && (top === 1 ? k / total < .03 : k <= 3)) continue; }
+    out.push({ n, st: top, share: k / total }); }
   return out;
 }
 export function statusAt(a, i) { let lo = 0, hi = a.length / 3 - 1; while (lo <= hi) { const m = (lo + hi) >> 1, s = a[m * 3]; if (i < s) hi = m - 1; else if (i >= s + a[m * 3 + 1]) lo = m + 1; else return a[m * 3 + 2]; } return 0; }
 export function speciesAt(lat, lng) {
   const { w, n, d, nx, ny } = DB.grid, r0 = Math.floor((n - lat) / d), c0 = Math.floor((lng - w) / d);
   for (let k = 0; k <= 3; k++) { // step off open water to the nearest mapped cell
-    const best = new Map(); for (let r = r0 - k; r <= r0 + k; r++) for (let c = c0 - k; c <= c0 + k; c++) { if (r < 0 || c < 0 || r >= ny || c >= nx || Math.max(Math.abs(r - r0), Math.abs(c - c0)) !== k) continue; for (const [nm, a] of DB.ranges) { const s = statusAt(a, r * nx + c); if (s && DB.by.has(nm)) best.set(nm, Math.max(best.get(nm) || 0, s)); } }
+    const best = new Map(); for (let r = r0 - k; r <= r0 + k; r++) for (let c = c0 - k; c <= c0 + k; c++) { if (r < 0 || c < 0 || r >= ny || c >= nx || Math.max(Math.abs(r - r0), Math.abs(c - c0)) !== k) continue; for (const [nm, a] of DB.ranges) { let s = statusAt(a, r * nx + c); if (s === 6) s = 4; if (s && s < 5 && DB.by.has(nm)) best.set(nm, better(best.get(nm), s)); } }
     if (best.size) return [...best].map(([n, st]) => ({ n, st, share: 1 }));
   }
   return [];
@@ -71,9 +73,9 @@ export function speciesAt(lat, lng) {
 const RAD = Math.PI / 180; export const DIRS = ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'];
 export const bearing = (dx, dy) => (Math.atan2(dx, dy) / RAD + 360) % 360; export const compass = b => DIRS[Math.round(b / 45) % 8];
 export function nearestRange(name, lat, lng) {
-  const a = DB.ranges.get(name); if (!a) return null; const { w, n, d, nx } = DB.grid, kx = 111.32 * Math.cos(lat * RAD), fc = (lng - w) / d - .5; let best = 1e18, bx = 0, by = 0, only = 0; for (let i = 2; i < a.length; i += 3) if (a[i] > 1) { only = 1; break; }
-  for (let i = 0; i < a.length; i += 3) { if (only && a[i + 2] === 1) continue; const r = Math.floor(a[i] / nx), c = a[i] % nx, q = Math.min(c + a[i + 1] - 1, Math.max(c, fc)), dx = (w + (q + .5) * d - lng) * kx, dy = (n - (r + .5) * d - lat) * 110.95, D = dx * dx + dy * dy; if (D < best) { best = D; bx = dx; by = dy; } }
-  const km = Math.sqrt(best); return { km: km < 5 ? 0 : km, b: bearing(bx, by) };
+  const a = DB.ranges.get(name); if (!a) return null; const { w, n, d, nx } = DB.grid, kx = 111.32 * Math.cos(lat * RAD), fc = (lng - w) / d - .5; let best = 1e18, bx = 0, by = 0, only = 0; for (let i = 2; i < a.length; i += 3) if (a[i] === 2 || a[i] === 3) { only = 1; break; }
+  for (let i = 0; i < a.length; i += 3) { const s = a[i + 2]; if (s > 3 || only && s === 1) continue; const r = Math.floor(a[i] / nx), c = a[i] % nx, q = Math.min(c + a[i + 1] - 1, Math.max(c, fc)), dx = (w + (q + .5) * d - lng) * kx, dy = (n - (r + .5) * d - lat) * 110.95, D = dx * dx + dy * dy; if (D < best) { best = D; bx = dx; by = dy; } }
+  const km = Math.sqrt(best); return best > 1e17 ? null : { km: km < 5 ? 0 : km, b: bearing(bx, by), old: !only };
 }
 const inRing = (x, y, R) => { let c = false; for (let i = 0, j = R.length - 1; i < R.length; j = i++) if ((R[i][1] > y) !== (R[j][1] > y) && x < (R[j][0] - R[i][0]) * (y - R[i][1]) / (R[j][1] - R[i][1]) + R[i][0]) c = !c; return c; };
 export function parcaAt(lat, lng) {
@@ -86,18 +88,18 @@ export function parcaAt(lat, lng) {
 }
 
 /* ---- tree ---- */
-export function mrca(names) { const T = DB.tree; let path = null; for (const n of names) { let i = DB.tip.get(n); if (i == null) continue; const s = []; while (i >= 0) { s.push(i); i = T[i][0]; } if (!path) path = s; else { const set = new Set(s); path = path.filter(k => set.has(k)); } } if (!path) return null; const i = path[0]; return { i, age: T[i][1], flag: T[i][2] }; }
+export function mrca(names) { const T = DB.tree; let path = null; for (const n of names) { let i = DB.tip.get(n); if (i == null) continue; const s = []; while (i >= 0) { s.push(i); i = T[i][0]; } if (!path) path = s; else { const set = new Set(s); path = path.filter(k => set.has(k)); } } if (!path) return null; const i = path[0]; return { i, age: T[i][1], flag: T[i][2], lo: T[i][4], hi: T[i][5] }; }
 export function datedAbove(i) { const T = DB.tree; while (i >= 0 && T[i][2]) i = T[i][0]; return i >= 0 ? T[i][1] : null; }
 export function subtree(names) {
   const T = DB.tree, kids = new Map(), seen = new Set(); let root = -1;
   for (const n of names) { let i = DB.tip.get(n); while (i != null && i >= 0 && !seen.has(i)) { seen.add(i); const p = T[i][0]; if (p >= 0) { if (!kids.has(p)) kids.set(p, []); kids.get(p).push(i); } else root = i; i = p; } }
-  const build = i => { let k = kids.get(i) || []; while (k.length === 1) { i = k[0]; k = kids.get(i) || []; } return k.length ? { i, age: T[i][1], flag: T[i][2], kids: k.map(build).sort((a, b) => size(a) - size(b)) } : { i, age: 0, flag: T[i][2], name: T[i][3], kids: [] }; };
+  const build = i => { let k = kids.get(i) || []; while (k.length === 1) { i = k[0]; k = kids.get(i) || []; } return k.length ? { i, age: T[i][1], flag: T[i][2], lo: T[i][4], hi: T[i][5], kids: k.map(build).sort((a, b) => size(a) - size(b)) } : { i, age: 0, flag: T[i][2], name: T[i][3], kids: [] }; };
   return root < 0 ? null : build(root);
 }
 export const size = t => t.kids.length ? t.kids.reduce((s, k) => s + size(k), 0) : 1;
 export const tips = t => t.kids.length ? t.kids.flatMap(tips) : [t.name];
 const fmt = a => a >= 100 ? Math.round(a) : a >= 10 ? a.toFixed(0) : a >= 1 ? a.toFixed(1) : a.toFixed(2);
-export function ageText(m) { if (!m) return 'split not known'; if (m.flag === 1) { const a = datedAbove(m.i); return a ? `not dated, less than ${fmt(a)} million years` : 'not dated'; } if (m.flag === 2) return 'hybrid origin, no single split date'; return `about ${fmt(m.age)} million years ago`; }
+export function ageText(m) { if (!m) return 'split not known'; if (m.flag === 1) { const a = datedAbove(m.i); return a ? `not dated, less than ${fmt(a)} million years` : 'not dated'; } if (m.flag === 2) return 'hybrid origin, no single split date'; return `about ${fmt(m.age)} million years ago${m.hi ? ` (${fmt(m.lo)} to ${fmt(m.hi)})` : ''}`; }
 
 /* ---- photos ---- */
 const EXT = ['jpg', 'jpeg', 'png', 'gif', 'JPG']; export const LIC = { 'cc-by': 'CC BY', 'cc-by-nc': 'CC BY-NC', 'cc0': 'CC0', 'cc-by-sa': 'CC BY-SA', 'cc-by-nc-sa': 'CC BY-NC-SA' }; const LK = Object.keys(LIC);

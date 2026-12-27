@@ -12,6 +12,8 @@ app/android/local.properties
 
 # Point localities: rebuilt by the pipeline, never published
 data/derived/desmog_points.json
+data/derived/published_points.json
+.claude/
 
 # Your own source files stay on your computer; only the folder guide is shared
 data/source/**

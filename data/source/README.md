@@ -9,7 +9,7 @@ Nothing in this folder except this page goes to GitHub.
 | `papers/` | Species descriptions and revisions |
 | `photos/` | Photos you have permission to use |
 
-A file in `ranges/` replaces the modelled range of that species. After adding one, run steps 03, 09 and 08 from the main README.
+A file in `ranges/` replaces the map of that species. After adding one, run steps 03, 09 and 08 from the main README.
 
 The replacement range is then **published** in the app and in `data/ranges/`, so get the contributor's permission first.
 

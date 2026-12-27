@@ -16,10 +16,11 @@ Lists, keys, trees and maps work with no signal. Photos, calls and the geology o
 
 ## What to trust
 
-- Ranges are modelled on a grid of about 5 km. Near a boundary, both sides can be wrong.
+- Ranges are published maps, put on a grid of about 5 km. This project does not draw, trim or model any range, and uses none from iNaturalist. Each species page names its source.
+- Many USGS maps date from 2001 to 2013. They can miss places, or include places where the species is gone.
+- Recently split species often have no map of their own. They show spots for specimens in published papers, the older map in pale ink, or "no published range map".
 - The character table was compiled for this app from general herpetological knowledge. It has not been checked against specimens or, for most species, against the original description. Treat the key as a guide.
-- Contact zones between recently split species are boxes and watersheds in [`range_rules.json`](data/curated/range_rules.json). Corrections are welcome.
-- The same file holds a state-by-state review of every range against NatureServe Explorer. `pipeline/13_check_states.py` repeats the comparison.
+- [`range_rules.json`](data/curated/range_rules.json) records which published map belongs to which species. `pipeline/13_check_states.py` compares the maps with the state records in NatureServe Explorer; it changes nothing.
 - Facts in [`sourced.txt`](data/curated/sourced.txt) come from a named publication, linked on the species page. Everything in `data/curated/traits/` is general knowledge and still needs checking.
 - Dashed branches in the tree have no published date.
 
@@ -28,8 +29,8 @@ Lists, keys, trees and maps work with no signal. Photos, calls and the geology o
 | Folder | Contents |
 | --- | --- |
 | `app/` | The app: plain JavaScript, wrapped for Android with Capacitor |
-| `data/ranges/` | One range map per species, GeoJSON (`status` 2 expected, 1 possible, 3 introduced) |
-| `data/curated/` | Hand-written rules: characters, traits, range limits, tree additions |
+| `data/ranges/` | One range map per species, GeoJSON with its source |
+| `data/curated/` | Hand-written rules: characters, traits, names on older maps, tree additions |
 | `data/source/` | Your own files; see its [guide](data/source/README.md) |
 | `data/raw/` | Downloads made by the pipeline, not in Git |
 | `pipeline/` | Python scripts, numbered in the order they run |

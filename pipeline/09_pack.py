@@ -14,19 +14,19 @@ def runs(i, s):                                     # -> starts, lengths, status
     b = np.flatnonzero((np.diff(i) != 1) | (np.diff(s) != 0) | (i[1:] % NX == 0))+1; a = np.r_[0, b]; e = np.r_[b, len(i)]; return np.c_[i[a], e-a, s[a]]
 def geo(k):
     i, s = ix[off[k]:off[k+1]], st[off[k]:off[k+1]]; F = []
-    for v, lab in ((2, 'expected'), (1, 'possible'), (3, 'introduced here')):
+    for v, lab in ((2, 'published record' if 'dots' in meta[nm[k]]['kind'] else 'published range'), (1, 'published before the species was split'), (5, 'published before the species was split'), (6, 'published before the species was split'), (3, 'introduced here')):
         q = runs(i[s == v], s[s == v])
         if not len(q): continue
         r, c = q[:, 0]//NX, q[:, 0] % NX; u = shapely.set_precision(shapely.union_all(shapely.box(W+c*D, N-(r+1)*D, W+(c+q[:, 1])*D, N-r*D)), 1e-3)
-        F.append('{"type":"Feature","properties":%s,"geometry":%s}' % (json.dumps({'species': str(nm[k]), 'status': lab, 'sources': meta[nm[k]]['src'], 'citation': meta[nm[k]]['cite']}), shapely.to_geojson(u).replace(', ', ',')))
+        F.append('{"type":"Feature","properties":%s,"geometry":%s}' % (json.dumps({'species': str(nm[k]), 'status': lab, 'source': meta[nm[k]]['src'], 'map_was_made_for': meta[nm[k]]['old']}), shapely.to_geojson(u).replace(', ', ',')))
     if F: open(ROOT/'data/ranges'/(str(nm[k]).replace(' ', '_')+'.geojson'), 'w').write('{"type":"FeatureCollection","features":['+',\n'.join(F)+']}')
 if __name__ == '__main__':
-    os.makedirs(ROOT/'data/ranges', exist_ok=True); buf, idx = bytearray(), {}
+    os.makedirs(ROOT/'data/ranges', exist_ok=True); [p.unlink() for p in (ROOT/'data/ranges').glob('*.geojson')]; buf, idx = bytearray(), {}
     for k, n in enumerate(nm):
         q = runs(ix[off[k]:off[k+1]], st[off[k]:off[k+1]])
         if not len(q): continue
         p = 0; seq = [len(q)]
-        for a, l, s in q: seq += [a-p, l*4+s]; p = a+l
+        for a, l, s in q: seq += [a-p, l*8+s]; p = a+l
         b = varint(seq); idx[str(n)] = len(buf); buf += b
     (OUT/'ranges.bin').write_bytes(buf); json.dump({'w': W, 'n': N, 'd': D, 'nx': NX, 'ny': NY, 'at': idx}, open(OUT/'ranges.json', 'w'), separators=(',', ':')); print('ranges.bin', len(buf)//1024, 'KB', len(idx), 'species')
     with mp.get_context('fork').Pool(4) as p: p.map(geo, range(len(nm)), chunksize=8)
