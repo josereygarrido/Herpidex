@@ -56,6 +56,11 @@ for ln in open(ROOT/'data/curated/sourced.txt'):
             if x not in C[o['g']]['chars'][k]['states']: err.append(f'sourced {n} {k}={x}')
         o['t'][k] = v.split('/')
     for k in ks.split(','): o['src'].append([*KEY[k], ''.join(q for q in 'del' if q in F)])
+US = [('Grey', 'Gray'), ('grey', 'gray'), ('olour', 'olor'), ('entre ', 'enter '), ('entre,', 'enter,'), ('entre.', 'enter.'), ('entres', 'enters'), ('entred', 'entered')]
+for o in out:
+    for k in 'del':
+        if o.get(k):
+            for x, y in US: o[k] = o[k].replace(x, y)
 keep = {r['sci'] for r in ssar if not r.get('alien') or meta[r['sci']]['kind'] != 'none'}
 print('species', len(out), 'missing traits', sorted(keep-seen), 'extra', sorted(seen-keep)); print('errors', len(err), collections.Counter(e.split(' ', 2)[-1] for e in err).most_common(60))
 try: W = json.load(open(ROOT/'data/raw/wiki.json'))

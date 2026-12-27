@@ -71,7 +71,7 @@
     }
    },
    "dcol": {
-    "q": "Main back colour?",
+    "q": "Main back color?",
     "w": 1.5,
     "states": {
      "black": "Black",
@@ -79,20 +79,20 @@
      "red": "Red or chestnut",
      "orange": "Orange",
      "yellow": "Yellow or tan",
-     "grey": "Grey",
+     "grey": "Gray",
      "olive": "Olive",
      "green": "Green",
      "pale": "Pinkish white"
     }
    },
    "vent": {
-    "q": "Belly colour?",
+    "q": "Belly color?",
     "w": 3,
     "states": {
      "pale": "Pale, unmarked",
-     "dark": "Dark grey to brown",
+     "dark": "Dark gray to brown",
      "blk": "Black",
-     "grey": "Grey",
+     "grey": "Gray",
      "brown": "Brown",
      "salt": "Salt-and-pepper",
      "mott": "Mottled",
@@ -217,12 +217,12 @@
     }
    },
    "dcol": {
-    "q": "Main back colour?",
+    "q": "Main back color?",
     "w": 1,
     "states": {
      "brown": "Brown",
      "green": "Green",
-     "grey": "Grey",
+     "grey": "Gray",
      "olive": "Olive",
      "black": "Black",
      "yellow": "Yellow",
@@ -238,7 +238,7 @@
      "spot": "Dark chest spots",
      "mott": "Mottled",
      "dark": "Dark",
-     "grey": "Grey",
+     "grey": "Gray",
      "yel": "Yellow",
      "orange": "Orange",
      "red": "Red"
@@ -315,7 +315,7 @@
      "plain": "Plain",
      "stripes": "Lengthwise stripes",
      "spots": "Spots or flecks",
-     "blotch": "Coloured bar or blotch behind the eye",
+     "blotch": "Colored bar or blotch behind the eye",
      "net": "Net or mottling",
      "mask": "Broad pale mask",
      "patch": "Big orange or yellow patch",
@@ -355,13 +355,13 @@
     "none": "Low to moderate"
    },
    "dcol": {
-    "q": "Shell colour?",
+    "q": "Shell color?",
     "w": 1,
     "states": {
      "brown": "Brown",
      "olive": "Olive",
      "black": "Black",
-     "grey": "Grey"
+     "grey": "Gray"
     }
    },
    "hab": {
@@ -392,11 +392,11 @@
     }
    },
    "dcol": {
-    "q": "Colour?",
+    "q": "Color?",
     "w": 2,
     "states": {
      "black": "Black",
-     "olive": "Grey-olive"
+     "olive": "Gray-olive"
     }
    }
   }
@@ -473,12 +473,12 @@
      "bars": "Two short side bars",
      "spot": "Black side spot",
      "darkline": "Dark lines on scale edges",
-     "midline": "Dark lines through scale centres",
+     "midline": "Dark lines through scale centers",
      "mott": "Mottled",
      "stripe": "Lines below the side groove",
      "yel": "Yellow",
      "pink": "Pink to red",
-     "grey": "Grey",
+     "grey": "Gray",
      "plate": "Large plain plates"
     }
    },
@@ -498,12 +498,12 @@
     }
    },
    "dcol": {
-    "q": "Main colour?",
+    "q": "Main color?",
     "w": 1,
     "states": {
      "brown": "Brown",
      "green": "Green",
-     "grey": "Grey",
+     "grey": "Gray",
      "pale": "Pale sand",
      "black": "Black",
      "blue": "Blue",
@@ -605,7 +605,7 @@
      "plain": "Plain",
      "stripe": "Lengthwise stripes",
      "bands": "Crossbands",
-     "ring3": "Rings of three colours",
+     "ring3": "Rings of three colors",
      "blotch": "Blotches or saddles",
      "diamond": "Diamonds",
      "spots": "Small spots",
@@ -637,12 +637,12 @@
     }
    },
    "dcol": {
-    "q": "Main colour?",
+    "q": "Main color?",
     "w": 1,
     "states": {
      "black": "Black",
      "brown": "Brown",
-     "grey": "Grey",
+     "grey": "Gray",
      "green": "Green",
      "yellow": "Yellow",
      "red": "Red",

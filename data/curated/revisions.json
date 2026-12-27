@@ -1,0 +1,256 @@
+[
+ {
+  "species": [
+   "Coluber constrictor"
+  ],
+  "says": "Genome-wide data point to two unrecognized species that meet where subtropical Florida gives way to the temperate mainland. The paper does not name the second one.",
+  "status": "Proposed, not named",
+  "who": "Burbrink and others",
+  "year": 2025,
+  "title": "The genetic origins of species boundaries at subtropical and temperate ecoregions in the North American racers (Coluber constrictor)",
+  "journal": "Heredity",
+  "doi": "10.1038/s41437-024-00737-7",
+  "free": true
+ },
+ {
+  "group": "glutinosus",
+  "species": [
+   "Plethodon glutinosus",
+   "Plethodon albagula",
+   "Plethodon amplus",
+   "Plethodon aureolus",
+   "Plethodon chattahoochee",
+   "Plethodon cheoah",
+   "Plethodon chlorobryonis",
+   "Plethodon cylindraceus",
+   "Plethodon grobmani",
+   "Plethodon jordani",
+   "Plethodon kentucki",
+   "Plethodon kiamichi",
+   "Plethodon kisatchie",
+   "Plethodon meridianus",
+   "Plethodon metcalfi",
+   "Plethodon mississippi",
+   "Plethodon montanus",
+   "Plethodon ocmulgee",
+   "Plethodon savannah",
+   "Plethodon sequoyah",
+   "Plethodon shermani",
+   "Plethodon teyahalee",
+   "Plethodon variolatus"
+  ],
+  "says": "The slimy salamander group shows extensive hybridization, and its genetic clusters often do not match the named species. The authors think it has been split too finely and say its species should be revisited.",
+  "status": "Names questioned",
+  "who": "Waldron and others",
+  "year": 2026,
+  "title": "Phylogenomics of the woodland salamanders (Plethodon): Reticulate evolution and indistinct species boundaries",
+  "journal": "Molecular Phylogenetics and Evolution",
+  "doi": "10.1016/j.ympev.2026.108579"
+ },
+ {
+  "species": [
+   "Plethodon cinereus"
+  ],
+  "says": "Five lineages were found, with mixing where they meet. The authors conclude it is still one species.",
+  "status": "One species kept",
+  "who": "Waldron and others",
+  "year": 2025,
+  "title": "The Limits of the Metapopulation: Lineage Fragmentation in a Widespread Terrestrial Salamander (Plethodon cinereus)",
+  "journal": "Systematic Biology",
+  "doi": "10.1093/sysbio/syae053"
+ },
+ {
+  "species": [
+   "Eurycea bislineata",
+   "Eurycea cirrigera",
+   "Eurycea wilderae"
+  ],
+  "says": "Old changes in river drainages let the lineages in this group mix, so its history is a network and not a clean tree. The authors ask that its naming take that into account.",
+  "status": "Names questioned",
+  "who": "Pierson and others",
+  "year": 2024,
+  "title": "River Drainage Reorganization and Reticulate Evolution in the Two-Lined Salamander (Eurycea bislineata) Species Complex",
+  "journal": "Systematic Biology",
+  "doi": "10.1093/sysbio/syad064"
+ },
+ {
+  "species": [
+   "Desmognathus aeneus"
+  ],
+  "says": "Four deeply separate lineages were found, but they mix freely when they meet. The authors conclude they are one species.",
+  "status": "One species kept",
+  "who": "Pyron and others",
+  "year": 2024,
+  "title": "Discerning structure versus speciation in phylogeographic analysis of Seepage Salamanders (Desmognathus aeneus) using demography, environment, geography, and phenotype",
+  "journal": "Molecular Ecology",
+  "doi": "10.1111/mec.17219"
+ },
+ {
+  "species": [
+   "Crotalus willardi"
+  ],
+  "says": "Up to seven distinct populations were found, and only three of them match the named subspecies.",
+  "status": "Subspecies questioned",
+  "who": "Buontempo and others",
+  "year": 2026,
+  "title": "Evolutionary history of Ridge-nosed Rattlesnakes (Crotalus willardi): A specialized and diverse montane species",
+  "journal": "Molecular Phylogenetics and Evolution",
+  "doi": "10.1016/j.ympev.2025.108522"
+ },
+ {
+  "species": [
+   "Crotalus viridis",
+   "Crotalus oreganus"
+  ],
+  "says": "Different parts of the genome give different, strongly supported family trees, because of past mixing and natural selection. Relationships within this group are still unsettled.",
+  "status": "Tree unsettled",
+  "who": "Bernstein and others",
+  "year": 2025,
+  "title": "Disentangling a genome-wide mosaic of conflicting phylogenetic signals in Western Rattlesnakes",
+  "journal": "Molecular Phylogenetics and Evolution",
+  "doi": "10.1016/j.ympev.2025.108309"
+ },
+ {
+  "species": [
+   "Aspidoscelis tigris"
+  ],
+  "says": "Gene flow is widespread across the tiger whiptail complex, both across its range and across the genome.",
+  "status": "Limits under study",
+  "who": "Barley and others",
+  "year": 2025,
+  "title": "Speciation Genomics in the Tiger Whiptail Lizards (Aspidoscelis tigris Complex)",
+  "journal": "Genome Biology and Evolution",
+  "doi": "10.1093/gbe/evaf218",
+  "free": true
+ },
+ {
+  "species": [
+   "Phrynosoma modestum"
+  ],
+  "says": "Two lineages were found, but the authors could not recommend splitting them.",
+  "status": "One species kept",
+  "who": "Amoroso and others",
+  "year": 2026,
+  "title": "Understanding Genomic Landscapes of Differentiation in Round-Tailed Horned Lizards (Phrynosoma modestum)",
+  "journal": "Genome Biology and Evolution",
+  "doi": "10.1093/gbe/evag217",
+  "free": true
+ },
+ {
+  "species": [
+   "Sceloporus tristichus",
+   "Sceloporus cowlesi"
+  ],
+  "says": "Neither of these two fence lizards forms a single branch of the family tree, which raises concerns about whether both are valid species.",
+  "status": "Names questioned",
+  "who": "Leaché and others",
+  "year": 2025,
+  "title": "Hybrid Zone Analysis Using Coalescent-Based Estimates of Introgression and Migration in Plateau Fence Lizards (Sceloporus tristichus)",
+  "journal": "Molecular Ecology",
+  "doi": "10.1111/mec.17819"
+ },
+ {
+  "species": [
+   "Storeria dekayi"
+  ],
+  "says": "Brown snakes from Cuatro Ciénegas, Mexico, appear to be an undescribed species. The authors keep all US populations as this species.",
+  "status": "US name unchanged; not yet peer reviewed",
+  "who": "Castillo-Sanchez and others",
+  "year": 2025,
+  "title": "Phylogenomics and species delimitation in the brown snake Storeria dekayi (Natricidae)",
+  "journal": "bioRxiv preprint",
+  "doi": "10.1101/2025.10.30.685713",
+  "free": true
+ },
+ {
+  "species": [
+   "Anaxyrus houstonensis"
+  ],
+  "says": "Genome-wide data support the Houston Toad as its own species, and find four populations to manage separately.",
+  "status": "Species confirmed",
+  "who": "Sirsi and others",
+  "year": 2024,
+  "title": "Using genome-wide data to ascertain taxonomic status and assess population genetic structure for Houston toads (Bufo [= Anaxyrus] houstonensis)",
+  "journal": "Scientific Reports",
+  "doi": "10.1038/s41598-024-53705-w",
+  "free": true
+ },
+ {
+  "species": [
+   "Actinemys marmorata",
+   "Actinemys pallida"
+  ],
+  "says": "Shell shape gives only weak support for splitting western pond turtles into these two species. Location is a better guide than looks.",
+  "status": "Split weakly supported by shape",
+  "who": "Burroughs and others",
+  "year": 2024,
+  "title": "Morphological Species Delimitation in The Western Pond Turtle (Actinemys): Can Machine Learning Methods Aid in Cryptic Species Identification?",
+  "journal": "Integrative Organismal Biology",
+  "doi": "10.1093/iob/obae010",
+  "free": true
+ },
+ {
+  "species": [
+   "Elgaria coerulea"
+  ],
+  "says": "Sierra Nevada populations split off first, and the Pacific Northwest was settled recently. Neighboring populations still exchange genes.",
+  "status": "Lineages found, no name change",
+  "who": "Leaché and others",
+  "year": 2024,
+  "title": "Repeated patterns of reptile diversification in Western North America supported by the Northern Alligator Lizard (Elgaria coerulea)",
+  "journal": "Journal of Heredity",
+  "doi": "10.1093/jhered/esad073",
+  "free": true
+ },
+ {
+  "species": [
+   "Phrynosoma mcallii"
+  ],
+  "says": "The Colorado River and the Salton Sea separate its populations, with some gene flow between them.",
+  "status": "Lineages found, no name change",
+  "who": "Gottscho and others",
+  "year": 2024,
+  "title": "Population genomics of flat-tailed horned lizards (Phrynosoma mcallii) informs conservation and management across a fragmented Colorado Desert landscape",
+  "journal": "Molecular Ecology",
+  "doi": "10.1111/mec.17308",
+  "free": true
+ },
+ {
+  "species": [
+   "Eurycea chamberlaini"
+  ],
+  "says": "Populations in the southwestern Coastal Plain of South Carolina are clearly distinct from all others, with little gene flow. Species limits in this group are still open.",
+  "status": "Limits under study",
+  "who": "Pierson and others",
+  "year": 2026,
+  "title": "Range-wide phylogeography of Chamberlain's dwarf salamander (Eurycea chamberlaini)",
+  "journal": "Conservation Genetics",
+  "url": "https://europepmc.org/article/AGR/IND609516244"
+ },
+ {
+  "species": [
+   "Pituophis melanoleucus"
+  ],
+  "says": "Genome-wide data show separate populations across the range of the Eastern Pinesnake that the authors say may rise to the level of new species. No new names are given in the summary.",
+  "status": "Suggested, not named",
+  "who": "Khakurel and others",
+  "year": 2023,
+  "title": "Species delimitation of Eastern Pinesnake complex (Pituophis melanoleucus)",
+  "journal": "Bulletin of the Society of Systematic Biologists",
+  "doi": "10.18061/bssb.v2i1.9423",
+  "free": true
+ },
+ {
+  "species": [
+   "Plethodon kentucki"
+  ],
+  "says": "Tested whether four genetic groups in the Cumberland Plateau Salamander are separate species. They were judged not distinct enough to split, according to Amphibian Species of the World.",
+  "status": "Tested, still one species",
+  "who": "Watts and others",
+  "year": 2024,
+  "title": "Cryptic species within a cryptic species? Species delimitation in the Cumberland Plateau Salamander, Plethodon kentucki",
+  "journal": "Herpetologica",
+  "doi": "10.1655/herpetologica-d-22-00044",
+  "free": false
+ }
+]

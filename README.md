@@ -9,8 +9,8 @@ Install it from the [latest release](https://github.com/josereygarrido/Herpidex/
 - **Here.** The species list for your location, or for a city, county, state, ecoregion, watershed or pair of coordinates. Also the EPA ecoregion (levels I to IV), the rock under you, coordinates to copy, and the public PARCA you are in, or the nearest one and its direction.
 - **Key.** A key built on the spot from the species you picked or everything at that place, with photos or drawings of each feature and the age of each split.
 - **Tree.** The phylogeny of just those species.
-- **Maps.** Their ranges, together.
-- **A page for every species.** Photos, identification, doubles, range, frog calls, eggs and larvae, relatives and sources.
+- **Maps.** Every species at that place, together or one at a time. Darker green means more species.
+- **A page for every species.** Photos, identification, doubles, range, frog calls, eggs and larvae, relatives, newer revisions, quotes from the original description where the law allows, and links to research articles.
 
 Lists, keys, trees and maps work with no signal. Photos, calls and the geology of a new place need a connection.
 
@@ -23,6 +23,8 @@ Lists, keys, trees and maps work with no signal. Photos, calls and the geology o
 - [`range_rules.json`](data/curated/range_rules.json) records which published map belongs to which species. `pipeline/13_check_states.py` compares the maps with the state records in NatureServe Explorer; it changes nothing.
 - Facts in [`sourced.txt`](data/curated/sourced.txt) come from a named publication, linked on the species page. Everything in `data/curated/traits/` is general knowledge and still needs checking.
 - Dashed branches in the tree have no published date.
+- Newer revisions are shown as notes. Names stay with the SSAR checklist.
+- Quotes from old books were read from scans by machine. Check spellings and numbers against the linked page. Most descriptions printed after 1930 are linked, not quoted.
 
 ## Folders
 

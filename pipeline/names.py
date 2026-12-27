@@ -1,0 +1,8 @@
+"""Older scientific names a paper may use for the same species: genus moves only, with the changed Latin ending."""
+import json, re
+from grid import ROOT
+OLD = {'Lithobates': ['Rana'], 'Anaxyrus': ['Bufo'], 'Incilius': ['Bufo'], 'Rhinella': ['Bufo', 'Chaunus'], 'Dryophytes': ['Hyla'], 'Pseudacris': ['Hyla'], 'Pantherophis': ['Elaphe'], 'Bogertophis': ['Elaphe'], 'Senticolis': ['Elaphe'], 'Plestiodon': ['Eumeces'], 'Aspidoscelis': ['Cnemidophorus'], 'Masticophis': ['Coluber'], 'Coluber': ['Masticophis'], 'Actinemys': ['Clemmys', 'Emys'], 'Emydoidea': ['Emys'], 'Glyptemys': ['Clemmys'], 'Craugastor': ['Eleutherodactylus'], 'Eleutherodactylus': ['Syrrhophus'], 'Smilisca': ['Pternohyla'], 'Spea': ['Scaphiopus'], 'Ommatotriton': ['Triturus'], 'Hydromantes': [], 'Rena': ['Leptotyphlops'], 'Pituophis': [], 'Haldea': ['Virginia'], 'Regina': ['Liodytes'], 'Liodytes': ['Regina', 'Seminatrix'], 'Nerodia': ['Natrix'], 'Gyalopion': [], 'Sonora': ['Chionactis', 'Chilomeniscus'], 'Hypsiglena': [], 'Uma': [], 'Trachemys': ['Pseudemys', 'Chrysemys'], 'Pseudemys': ['Chrysemys'], 'Cubophis': [], 'Isthmura': ['Pseudoeurycea'], 'Kinosternon': [], 'Plethodon': [], 'Phyllorhynchus': []}
+def forms(n):
+    g, e = n.split(' ')[:2]; stem = re.sub(r'(us|a|um|is|e)$', '', e) if len(e) > 5 else e
+    return [f'{x} {y}' for x in [g] + OLD.get(g, []) for y in ({e} if x == g else {e, *({stem + 'a', stem + 'us'} if re.search('(us|a|um)$', e) else ())})], re.compile(r'\b(?:' + '|'.join([g] + OLD.get(g, [])) + r'|[A-Z]\.)\s*(?:\([A-Z][a-z]+\)\s*)?(?:[a-z]+\s+)?' + re.escape(stem) + r'(?:us|a|um|is|e)?\b')
+def ssar(): return [r for r in json.load(open(ROOT/'data/derived/ssar_names.json')) if not r['alien']]
