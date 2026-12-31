@@ -1,5 +1,5 @@
 // Editor notes: a small tab at the top of every screen. It keeps a picture of the screen with a typed or spoken note, and packs them all for one email.
-import { keep, kept, forget } from './keep.js';
+import { keep, kept, forget, bury, changed } from './keep.js';
 import * as Pics from './pics.js';
 import { DB } from './data.js';
 import { shot, zip, mail, give, isNative } from './device.js';
@@ -7,7 +7,9 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};
 let db; const open = () => db ??= new Promise((ok, no) => { const r = indexedDB.open('herpidex-notes', 1); r.onupgradeneeded = () => r.result.createObjectStore('n', { keyPath: 'id' }); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
 const run = async (mode, f) => { const d = await open(); return new Promise((ok, no) => { const t = d.transaction('n', mode, { durability: 'strict' }), q = f(t.objectStore('n')); t.oncomplete = () => ok(q?.result); t.onerror = t.onabort = () => no(t.error); }); };
 export const list = async () => (await run('readonly', s => s.getAll())).sort((a, b) => a.id - b.id);
-const save = n => run('readwrite', s => s.put(n)), drop = id => run('readwrite', s => s.delete(id));
+const save = async n => { n.at = Date.now(); await run('readwrite', s => s.put(n)); changed(); }, drop = async id => { bury(`note:${id}`); await run('readwrite', s => s.delete(id)); changed(); };
+/** Puts a note from the backup on this device, or takes off one that was deleted on another. */
+export const take = async (n, id) => { await run('readwrite', s => n ? s.put(n) : s.delete(id)); dispatchEvent(new Event('hx:notes')); };
 const to = v => { if (v == null) return localStorage.getItem('hx.noteto') || ''; localStorage.setItem('hx.noteto', v); };
 export const enabled = v => { if (v == null) return localStorage.getItem('hx.ed') !== '0'; localStorage.setItem('hx.ed', v ? '1' : '0'); const e = document.getElementById('ed'); if (e) e.hidden = !v; };
 const when = t => new Date(t).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' }), ext = b => /mp4|m4a/.test(b.type) ? 'm4a' : /ogg/.test(b.type) ? 'ogg' : 'webm';
@@ -50,5 +52,6 @@ export function mount({ icon, title, say, species, group }) {
     $('[data-send]', el).onclick = async () => { const i = $('.to input', el), a = i.value.trim(); if (!a || !i.checkValidity()) return tell('Enter the email address to send to.'); to(a); try { await mail(a, `Herpidex notes (${L.length + P})`, `${L.length} notes and ${P} photos from Herpidex. Unzip the file and open notes.html.`, name, await pack(await list(), place())); tell('Your email app has the notes. Press send there.'); } catch (e) { tell(`No email app opened: ${e.message}. Use “Save file”.`); } };
     let sure = false; if (L.length) $('[data-clear2]', el).onclick = async e => { if (!sure) { sure = true; e.target.textContent = 'Really delete all?'; return; } for (const n of L) await drop(n.id); all(); };
   }
+  addEventListener('hx:notes', () => { if (!el.className) small(); });
   kept('note').then(k => { if (!k || !enabled()) return small(); at = { where: k.where, hash: k.hash }; ({ text: draft, voice, pic } = k); form(); say('Your unsaved note is back'); });
 }

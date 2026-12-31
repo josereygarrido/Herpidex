@@ -1,10 +1,11 @@
 // The life list: what was seen, where, when and with whom. It stays on the device until the person exports it.
-import { keep, kept, forget } from './keep.js';
+import { keep, kept, forget, bury, changed } from './keep.js';
 import { DB } from './data.js';
 import { give } from './device.js';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), KEY = 'hx.life';
 export const all = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
 const put = L => { const t = Date.now(); localStorage.setItem(KEY, JSON.stringify(L)); localStorage.setItem(KEY + '.t', t); return keep('life', { t, L }); };
+export const set = put;
 /** Take the copy on disk when it is newer than what the web view still had. */
 export async function restore() { const k = await kept('life'); if (k?.L && k.t > +(localStorage.getItem(KEY + '.t') || 0)) { localStorage.setItem(KEY, JSON.stringify(k.L)); localStorage.setItem(KEY + '.t', k.t); } }
 /** Keep a half-written entry, and put it back on that species' page. */
@@ -12,8 +13,8 @@ let hold; export const draft = f => { clearTimeout(hold); hold = setTimeout(() =
 export const done = () => { clearTimeout(hold); return forget('entry'); };
 export async function resume(el, n) { const k = await kept('entry'), f = el?.querySelector('.lifeform'); if (k?.n !== n || !f) return; for (const [a, v] of Object.entries(k.q)) if (f.elements[a]) f.elements[a].value = v; f.closest('details').open = true; }
 export const of = n => all().filter(x => x.n === n);
-export function add(x) { const L = all(); L.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), ...x }); put(L); }
-export const remove = id => put(all().filter(x => x.id !== id));
+export function add(x) { const L = all(); L.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), ...x }); put(L); changed(); }
+export const remove = id => { bury(`life:${id}`); put(all().filter(x => x.id !== id)); changed(); };
 const at = x => Number.isFinite(x.lat) && Number.isFinite(x.lng), nameOf = x => { const s = DB.by.get(x.n); return s ? `${s.c} (${s.n})` : x.n || x.t || 'Unnamed place'; };
 export const today = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
 /** Reads "35.05, -83.19" out of a typed place. */
@@ -35,7 +36,7 @@ export function parse(name, text) {
   const X = new DOMParser().parseFromString(text, 'text/xml'); if (X.querySelector('parsererror')) throw new Error('This file is damaged.');
   return [...X.getElementsByTagName('Placemark')].map(p => { const g = k => p.getElementsByTagName(k)[0]?.textContent.trim() || '', e = Object.fromEntries([...p.getElementsByTagName('Data')].map(q => [q.getAttribute('name'), q.textContent.trim()])), pt = p.getElementsByTagName('Point')[0], [lng, lat] = (pt?.textContent || '').trim().split(',').map(Number), t = g('name'), text = g('description').replace(/<[^>]+>/g, ' '); return { n: species(e.latin) || species(t) || species(text), t, w: e.where || t, lat: pt ? lat : undefined, lng: pt ? lng : undefined, d: e.when || '', who: e.who || '', note: e.notes || (e.latin ? '' : text.trim()) }; }).filter(at);
 }
-export function merge(R) { const L = all(), k = x => [x.n || x.t, x.w, x.d, x.lat, x.lng].join('|'), have = new Set(L.map(k)), fresh = R.filter(x => !have.has(k(x)) && have.add(k(x))); fresh.forEach((x, i) => { x.id = Date.now().toString(36) + 'i' + i; }); put([...L, ...fresh]); return fresh.length; }
+export function merge(R) { const L = all(), k = x => [x.n || x.t, x.w, x.d, x.lat, x.lng].join('|'), have = new Set(L.map(k)), fresh = R.filter(x => !have.has(k(x)) && have.add(k(x))); fresh.forEach((x, i) => { x.id = Date.now().toString(36) + 'i' + i; }); put([...L, ...fresh]); changed(); return fresh.length; }
 /* ---- the form on a species page, and the list ---- */
 export function form(n, loc, icon) {
   const L = of(n), here = loc && loc.lat != null ? `${loc.label ? loc.label + ' · ' : ''}${loc.lat.toFixed(5)}, ${loc.lng.toFixed(5)}` : '';
@@ -43,15 +44,15 @@ export function form(n, loc, icon) {
 <form class="lifeform" data-life="${esc(n)}"><label>Where<input name="w" value="${esc(here)}" placeholder="Place, or coordinates" autocomplete="off" required></label><label>When<input name="d" type="date" value="${today()}" max="${today()}" required></label><label>With whom<input name="who" autocomplete="off"></label><label>Notes<input name="note" autocomplete="off"></label><div class="chips"><button class="btn full">Save</button><a class="btn" href="#life">Open life list</a></div></form></details>`;
 }
 let msg = '', warn = '';
-export function page(el, { icon, back, link, say }) {
+export function page(el, { icon, back, link, say, backup = '', kept: where = 'Saved on this device.' }) {
   const L = all().sort((a, b) => (b.d || '').localeCompare(a.d || '')), kinds = new Set(L.map(x => x.n).filter(Boolean)).size, on = L.filter(at).length;
   const li = x => { const s = DB.by.get(x.n); return `<li><span>${s ? `<a href="${link(x.n)}"><b>${esc(s.c)}</b> (<i>${esc(s.n)}</i>)</a>` : `<b>${esc(x.t || 'Unnamed place')}</b>`}<small>${esc([x.d, x.w].filter(Boolean).join(', '))}${x.who ? `. With ${esc(x.who)}` : ''}${x.note ? `. ${esc(x.note)}` : ''}</small>${at(x) ? `<a class="small" href="https://www.google.com/maps/search/?api=1&query=${x.lat},${x.lng}" target="_blank" rel="noopener">Open in Google Maps</a>` : ''}</span><button data-unlife="${esc(x.id)}" aria-label="Delete this entry">${icon('x')}</button></li>`; };
-  el.innerHTML = `<div class="bar">${back}</div><div class="body pad"><div class="sec"><h1>Life list</h1><p>${kinds} species, ${L.length} ${L.length === 1 ? 'entry' : 'entries'}. Saved on this device.</p></div>
+  el.innerHTML = `<div class="bar">${back}</div><div class="body pad"><div class="sec"><h1>Life list</h1><p>${kinds} species, ${L.length} ${L.length === 1 ? 'entry' : 'entries'}. ${where}</p></div>
 <div class="chips"><button class="btn" data-exp="csv" ${L.length ? '' : 'disabled'}>${icon('save')} CSV</button><button class="btn" data-exp="kml" ${on ? '' : 'disabled'}>${icon('save')} Google Maps (KML)</button><label class="btn">Import<input class="vh" type="file" id="lifein" accept=".csv,.kml,.json,.geojson"></label></div>
 ${warn ? `<div class="flag" role="alert"><p><b>Exact spots can expose rare species to collectors.</b> The file holds the coordinates of ${on} ${on === 1 ? 'entry' : 'entries'}.</p><div class="chips" style="margin-top:10px"><button class="btn full" data-expgo="${warn}">Export with coordinates</button>${warn === 'csv' ? '<button class="btn" data-expgo="csv0">Export without them</button>' : ''}<button class="btn" data-expgo="">Cancel</button></div></div>` : ''}<p class="small" role="status" style="margin-top:8px">${esc(msg)}</p>
 <details><summary>Move it to and from Google Maps</summary><ol class="how"><li>Export the KML file here.</li><li>Open <a href="https://www.google.com/maps/d/" target="_blank" rel="noopener">Google My Maps</a> on a computer, create a map and choose Import.</li><li>The map then shows in Google Maps under You, Maps.</li><li>To bring points back, use Export to KML in My Maps, tick “Export as KML”, and import that file here. CSV and Google Takeout’s Saved Places.json also work.</li></ol></details>
-${L.length ? `<ul class="seen big">${L.map(li).join('')}</ul>` : '<p class="none">Open a species and choose “Add to life list”.</p>'}</div>`;
-  const again = () => page(el, { icon, back, link, say });
+${L.length ? `<ul class="seen big">${L.map(li).join('')}</ul>` : '<p class="none">Open a species and choose “Add to life list”.</p>'}${backup}</div>`;
+  const again = () => page(el, { icon, back, link, say, backup, kept: where });
   el.onclick = async e => {
     const x = e.target.closest('[data-exp],[data-expgo],[data-unlife]'); if (!x) return; const d = x.dataset; msg = '';
     if (d.unlife) { remove(d.unlife); return again(); } if (d.exp) { if (d.exp === 'csv' && !on) d.expgo = 'csv'; else { warn = d.exp; return again(); } } warn = ''; const k = d.expgo;

@@ -7,6 +7,8 @@ import * as Y from './layers.js';
 import * as Life from './life.js';
 import * as Notes from './notes.js';
 import * as Pics from './pics.js';
+import * as Backup from './backup.js';
+import { changed } from './keep.js';
 import { animal, edge, rock, icon } from './art.js';
 
 const { DB } = D, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -14,7 +16,7 @@ const V = Object.fromEntries(['here', 'key', 'tree', 'maps', 'place', 'sp', 'lif
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), slug = n => n.replace(' ', '_');
 const store = {
   get: k => { try { return JSON.parse(localStorage.getItem('hx.' + k)); } catch { return null; } },
-  set: (k, v) => { try { localStorage.setItem('hx.' + k, JSON.stringify(v)); } catch { /* storage full or blocked: the app still works */ } },
+  set: (k, v) => { try { const j = JSON.stringify(v), was = localStorage.getItem('hx.' + k); localStorage.setItem('hx.' + k, j); if ((k === 'sel' || k === 'loc') && was !== j) { localStorage.setItem(`hx.${k}.t`, Date.now()); changed(); } } catch { /* storage full or blocked: the app still works */ } },
 };
 const GR = ['salamander', 'frog', 'caecilian', 'turtle', 'crocodilian', 'lizard', 'snake'];
 const GN = { salamander: 'Salamanders', frog: 'Frogs and toads', caecilian: 'Caecilians', turtle: 'Turtles', crocodilian: 'Crocodilians', lizard: 'Lizards', snake: 'Snakes' };
@@ -630,7 +632,7 @@ function about() {
 function route() { const [a, b] = location.hash.slice(1).split('/'); return [V[a] ? a : 'here', decodeURIComponent(b || '')]; }
 const TABS = [['here', 'Species'], ['key', 'Key'], ['tree', 'Tree'], ['maps', 'Maps'], ['place', 'Place']]; let tab = 'here';
 function tabs() { const n = S.sel.size; $('#tabs').innerHTML = TABS.map(([k, t]) => `<a href="#${k}" ${tab === k ? 'aria-current="page"' : ''}>${icon(k)}${t}${k === 'key' && n ? `<b aria-label="${n} picked">${n}</b>` : ''}</a>`).join(''); }
-const life = () => Life.page(V.life, { icon, link, say, back: `<button class="btn" data-back>${icon('back')} Back</button>` });
+const life = () => Life.page(V.life, { icon, link, say, backup: Backup.card(), kept: Backup.on() ? 'Saved on this device and in your backup.' : undefined, back: `<button class="btn" data-back>${icon('back')} Back</button>` });
 function render() {
   Cite.clearCards(); AU.pause(); auOff();
   const [r, id] = route(); if (TABS.some(t => t[0] === r)) tab = r; for (const k in V) V[k].hidden = k !== r;
@@ -642,6 +644,9 @@ let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() 
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => { if (['maps', 'sp'].includes(route()[0])) render(); });
 V.here.innerHTML = `<div id="boot"><div>${animal('salamander')}<p>Unrolling the maps…</p></div></div>`; tabs();
 Promise.all([D.load(), Pics.load()]).then(Life.restore).then(() => {
-  V.here.innerHTML = ''; if (S.loc?.layer === 'huc8') S.loc = null; if (S.loc) locate(S.loc, false); seen = location.hash; render(); window.HX = { S, DB, D, K, Cite, Life, Pics, locate }; Notes.mount({ icon, say, species: working, group: GN, title: () => { const [r, id] = route(); return r === 'sp' ? plain(DB.by.get(id.replace('_', ' ')) || { c: 'Species', n: id }) : ({ here: 'Species list', key: 'Key', tree: 'Tree', maps: 'Maps', place: 'Place', life: 'Life list', about: 'Sources' })[r] + (S.loc ? `, ${S.loc.label}` : ''); } });
+  V.here.innerHTML = ''; if (S.loc?.layer === 'huc8') S.loc = null; if (S.loc) locate(S.loc, false); seen = location.hash; render(); window.HX = { S, DB, D, K, Cite, Life, Pics, Notes, Backup, locate }; Notes.mount({ icon, say, species: working, group: GN, title: () => { const [r, id] = route(); return r === 'sp' ? plain(DB.by.get(id.replace('_', ' ')) || { c: 'Species', n: id }) : ({ here: 'Species list', key: 'Key', tree: 'Tree', maps: 'Maps', place: 'Place', life: 'Life list', about: 'Sources' })[r] + (S.loc ? `, ${S.loc.label}` : ''); } });
+  Backup.mount({ say, done: r => { // a first sign-in brings back the picks, and the place when this phone has none
+    if (r.first) { const had = S.sel.size; S.sel = new Set(r.sel); if (S.sel.size !== had) { store.set('sel', r.sel); Object.assign(S.key, { ans: [], skip: [], g: null }); } if (!S.loc && r.loc) locate(r.loc, false); else if (S.sel.size !== had) { V.here.innerHTML = ''; render(); } }
+    if (route()[0] === 'life') life(); bar(); } });
   if (window.Capacitor?.isNativePlatform?.()) import('@capacitor/app').then(({ App }) => App.addListener('backButton', ({ canGoBack }) => { if (canGoBack) history.back(); else App.exitApp(); }));
 }).catch(e => { V.here.innerHTML = `<div id="boot"><div><h2>The maps did not load</h2><p>${esc(e.message)}. Close Herpidex and open it again.</p></div></div>`; });

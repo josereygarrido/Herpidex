@@ -1,5 +1,6 @@
 // Which photo shows which feature of which species, the photos still missing, and the ones a person adds from their phone.
 import { DB, photosOf } from './data.js';
+import { bury, changed } from './keep.js';
 export const UNDER = new Set(['vent', 'belly', 'plas']);
 // Whole-animal features that an ordinary portrait shows. Every other feature needs a photo picked for it.
 const LOOK = new Set(['build', 'dors', 'dcol', 'patt', 'coll', 'shell', 'dome']);
@@ -50,9 +51,11 @@ async function clean(file) {
 const forgetUrl = k => { if (URLS.has(k)) { URL.revokeObjectURL(URLS.get(k)); URLS.delete(k); } };
 export async function add(k, file, by) {
   const pic = await clean(file), raw = hasPlace(new Uint8Array(await file.slice(0, 262144).arrayBuffer())) ? new Blob([await file.arrayBuffer()], { type: 'image/jpeg' }) : null, m = { id: k, pic, raw, by: by || '', at: Date.now() };
-  await run('readwrite', s => s.put(m)); forgetUrl(k); MINE.set(k, m); return m;
+  await take(m); changed(); return m;
 }
-export async function remove(k) { await run('readwrite', s => s.delete(k)); forgetUrl(k); MINE.delete(k); }
+/** Puts a photo on this device, or takes one off. */
+export async function take(m, k = m.id) { await run('readwrite', s => m ? s.put(m) : s.delete(k)); forgetUrl(k); if (m) MINE.set(k, m); else MINE.delete(k); }
+export async function remove(k) { bury(`pic:${k}`); await take(null, k); changed(); }
 export const located = () => added().some(m => m.raw);
 
 /* ---- export ---- */
@@ -70,7 +73,7 @@ export const html = () => added().map(m => { const [n, ch, st] = m.id.split('|')
 /** Draws the expandable table into `el`. Each feature opens to its species, and each row takes a photo. */
 export function table(el, L, { icon, say, group = '', head = true }) {
   const Q = needs(L), left = Q.reduce((t, q) => t + q.left, 0), gs = new Set(Q.map(q => q.g)).size > 1;
-  el.innerHTML = `${head ? `<p class="soft"><b data-left>${left.toLocaleString('en-US')}</b> photos needed for ${L.length} species. Photos stay on this device until you export them with the editor notes.</p>` : ''}<label class="to">Photographer<input data-by value="${esc(localStorage.getItem('hx.picby') || '')}" placeholder="Name for the photo credit" autocomplete="name"></label>${Q.map((q, i) => `<details data-q="${i}" data-key="${q.k}"><summary><span>${gs ? `${esc(group && group[q.g] || q.g)}: ` : ''}${esc(q.def.q)} <small>${q.left}</small></span></summary><div></div></details>`).join('') || '<p>Every feature has a photo.</p>'}`;
+  el.innerHTML = `${head ? `<p class="soft"><b data-left>${left.toLocaleString('en-US')}</b> photos needed for ${L.length} species. Added photos export with the editor notes.</p>` : ''}<label class="to">Photographer<input data-by value="${esc(localStorage.getItem('hx.picby') || '')}" placeholder="Name for the photo credit" autocomplete="name"></label>${Q.map((q, i) => `<details data-q="${i}" data-key="${q.k}"><summary><span>${gs ? `${esc(group && group[q.g] || q.g)}: ` : ''}${esc(q.def.q)} <small>${q.left}</small></span></summary><div></div></details>`).join('') || '<p>Every feature has a photo.</p>'}`;
   const row = (q, r, j) => { const k = id(r.s.n, q.ch, r.st), m = MINE.get(k); return `<tr data-r="${j}"><td>${esc(r.s.c)} (<i>${esc(r.s.n)}</i>)</td><td>${esc(q.def.states[r.st])}</td><td>${m ? `<img src="${url(m)}" alt="Your photo"><button class="btn sm" data-off>Remove</button>` : `<label class="btn sm">${icon('plus')}Photo<input class="vh" type="file" accept="image/*" aria-label="Add a photo: ${esc(r.s.c)}, ${esc(q.def.states[r.st])}"></label>`}</td></tr>`; };
   el.querySelector('[data-by]').onchange = e => localStorage.setItem('hx.picby', e.target.value.trim());
   el.querySelectorAll('details[data-q]').forEach(d => { d.ontoggle = () => { if (!d.open || d.lastElementChild.innerHTML) return; const q = Q[d.dataset.q]; d.lastElementChild.innerHTML = `<table class="need"><thead><tr><th>Species</th><th>Shows</th><th>Photo</th></tr></thead><tbody>${q.rows.map((r, j) => row(q, r, j)).join('')}</tbody></table>`; }; });
