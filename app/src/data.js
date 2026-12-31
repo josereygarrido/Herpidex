@@ -21,7 +21,7 @@ export async function load() {
   const [sp, tree, rj, rb, ej, eb, cj, cb, hj, hb, places, parcas] = await Promise.all([get('species.json'), get('tree.json'), get('ranges.json'), get('ranges.bin', 'b'), get('eco.json'), get('eco.bin', 'b'), get('county.json'), get('county.bin', 'b'), get('huc12.json'), get('huc12.bin', 'b'), get('places.json'), get('parcas.json')]);
   DB.chars = sp.chars; DB.sp = sp.sp; DB.by = new Map(sp.sp.map(s => [s.n, s])); DB.tree = tree; DB.grid = rj; DB.ranges = unpackRanges(rj, rb);
   DB.eco = { ...ej, b: eb }; DB.county = { ...cj, b: cb }; DB.huc = { ...hj, b: hb, delta: true }; DB.places = places; DB.parcas = parcas; DB.tip = new Map(); tree.forEach((n, i) => n[3] && DB.tip.set(n[3], i));
-  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} }));
+  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.shows = await get('shows.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} }));
 }
 
 /* ---- area rasters ---- */

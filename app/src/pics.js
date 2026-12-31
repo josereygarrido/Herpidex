@@ -15,6 +15,7 @@ export function photo(s, ch, st) {
   const v = s.t[ch]; if (st !== '_' && !v?.includes(st)) return null;
   const f = DB.features[s.g]?.[ch]?.[st]; if (f?.n === s.n) return { ...f, src: f.f, big: f.url };
   const u = UNDER.has(ch) && DB.under[s.n]; if (u && (u.st ? u.st === st : v.length === 1)) return { ...u, src: u.f, big: u.url, n: s.n };
+  const w = DB.shows[s.n]?.[ch]?.[st], A = w && photosOf(s.n), p = A?.find(p => p.id === w); if (p) return { src: LOOK.has(ch) && A[0] === p ? `thumb/${slug(s.n)}.webp` : `show/${w}.webp`, big: p.url('large'), n: s.n, by: p.by, lic: p.lic };
   if (st === '_' || (LOOK.has(ch) || ch === 'limb' && s.g === 'lizard') && v.length === 1) { const p = DB.photos.p[s.n]?.a && photosOf(s.n)[0]; if (p) return { src: `thumb/${slug(s.n)}.webp`, big: p.url('large'), n: s.n, by: p.by, lic: p.lic }; }
   return null;
 }

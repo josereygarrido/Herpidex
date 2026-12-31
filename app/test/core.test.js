@@ -48,3 +48,12 @@ test('the table of missing photos lists each species and form once, and exports 
 test('a location inside a photo is noticed', () => {
   const tiff = tag => [0x49, 0x49, 42, 0, 8, 0, 0, 0, 1, 0, tag & 255, tag >> 8, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0], jpg = t => Uint8Array.from([255, 216, 255, 225, 0, 30, 69, 120, 105, 102, 0, 0, ...t, 255, 218, 0, 0]); assert.ok(Pics.hasPlace(jpg(tiff(0x8825)))); assert.ok(!Pics.hasPlace(jpg(tiff(0x0112))));
 });
+
+test('every checked photo belongs to its species, shows an answer that species has, and is on the phone', async () => {
+  const { access } = await import('node:fs/promises'); let n = 0;
+  for (const [name, F] of Object.entries(DB.shows)) {
+    const s = DB.by.get(name); assert.ok(s, name); const ids = new Set(D.photosOf(name).map(p => p.id));
+    for (const [ch, M] of Object.entries(F)) for (const [st, id] of Object.entries(M)) { assert.ok(s.t[ch]?.includes(st), `${name} ${ch} ${st}`); assert.ok(ids.has(id), `${name} ${id}`); const p = Pics.photo(s, ch, st); assert.ok(p?.by && p.lic && p.n === name, name); await access(new URL(`../public/${p.src}`, import.meta.url)); n++; }
+  }
+  assert.ok(n > 2500, String(n));
+});
