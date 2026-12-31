@@ -3,20 +3,206 @@
 3522930,
 null
 ],
+"Actinemys marmorata": [
+5295887,
+"plain"
+],
+"Agkistrodon contortrix": [
+345134383,
+null
+],
 "Anaxyrus americanus": [
 429012152,
+null
+],
+"Anaxyrus baxteri": [
+413662863,
 null
 ],
 "Anaxyrus boreas": [
 268065435,
 null
 ],
+"Anaxyrus exsul": [
+30494966,
+null
+],
 "Anaxyrus fowleri": [
 3572302,
 null
 ],
+"Anaxyrus hemiophrys": [
+672988681,
+"pale"
+],
+"Anaxyrus nevadensis": [
+287452510,
+null
+],
+"Anaxyrus punctatus": [
+260262290,
+null
+],
+"Anaxyrus speciosus": [
+12573409,
+null
+],
+"Anaxyrus terrestris": [
+405741946,
+null
+],
 "Anaxyrus woodhousii": [
 403510833,
+null
+],
+"Aneides lugubris": [
+589967365,
+null
+],
+"Anniella pulchra": [
+362098277,
+null
+],
+"Anolis carolinensis": [
+89441306,
+null
+],
+"Anolis equestris": [
+22372382,
+"green"
+],
+"Apalone ferox": [
+140545720,
+"dark"
+],
+"Apalone mutica": [
+575597518,
+null
+],
+"Aspidoscelis burti": [
+23095509,
+null
+],
+"Aspidoscelis laredoensis": [
+624341,
+null
+],
+"Aspidoscelis neomexicanus": [
+362235837,
+null,
+0.54,
+0.52,
+0.5
+],
+"Aspidoscelis velox": [
+689845529,
+null
+],
+"Carphophis amoenus": [
+296624400,
+null,
+0.7,
+0.47,
+0.56
+],
+"Carphophis vermis": [
+193127698,
+null
+],
+"Cemophora coccinea": [
+731231985,
+null
+],
+"Chelydra serpentina": [
+1615777,
+null
+],
+"Chrysemys dorsalis": [
+499581334,
+null
+],
+"Chrysemys picta": [
+484591682,
+"dark"
+],
+"Clemmys guttata": [
+20079138,
+null
+],
+"Clonophis kirtlandii": [
+392884104,
+null
+],
+"Coleonyx variegatus": [
+413504027,
+null
+],
+"Coluber constrictor": [
+2510332,
+null
+],
+"Coniophanes imperialis": [
+10040248,
+"yel"
+],
+"Contia longicauda": [
+5598252,
+null
+],
+"Contia tenuis": [
+169501968,
+null
+],
+"Cophosaurus texanus": [
+3339450,
+null
+],
+"Crotalus atrox": [
+2391530,
+"plain"
+],
+"Deirochelys reticularia": [
+188587775,
+null
+],
+"Desmognathus folkertsi": [
+191215521,
+null
+],
+"Desmognathus fuscus": [
+663632211,
+null
+],
+"Desmognathus imitator": [
+86211116,
+null
+],
+"Desmognathus intermedius": [
+484886132,
+null
+],
+"Desmognathus lycos": [
+376312825,
+null
+],
+"Desmognathus mavrokoilius": [
+729829993,
+null
+],
+"Desmognathus monticola": [
+293691741,
+null
+],
+"Desmognathus tilleyi": [
+443345018,
+null
+],
+"Diadophis punctatus": [
+277797139,
+null
+],
+"Dicamptodon tenebrosus": [
+264022279,
 null
 ],
 "Dryophytes chrysoscelis": [
@@ -27,76 +213,68 @@ null
 201991985,
 null
 ],
+"Dryophytes squirellus": [
+228498967,
+null
+],
 "Dryophytes versicolor": [
 4986869,
+null
+],
+"Eleutherodactylus campi": [
+4253568,
+null
+],
+"Elgaria coerulea": [
+32867451,
+null
+],
+"Elgaria kingii": [
+88936599,
+"mott"
+],
+"Elgaria multicarinata": [
+3450641,
+null
+],
+"Emydoidea blandingii": [
+38518315,
+null
+],
+"Ensatina eschscholtzii": [
+3249959,
+"orange"
+],
+"Eurycea bislineata": [
+339393840,
+null
+],
+"Eurycea hillisi": [
+2955828,
+null
+],
+"Eurycea rathbuni": [
+762238635,
+null
+],
+"Eurycea sphagnicola": [
+270630830,
+null
+],
+"Eutropis multifasciata": [
+259840371,
+"yel"
+],
+"Gambelia copeii": [
+98417648,
 null
 ],
 "Gastrophryne carolinensis": [
 260703946,
 null
 ],
-"Incilius nebulifer": [
-69445414,
-null
-],
-"Lithobates berlandieri": [
-545968718,
-null
-],
-"Lithobates palustris": [
-60740870,
-null
-],
-"Lithobates sphenocephalus": [
-184652889,
-null
-],
-"Lithobates sylvaticus": [
-67108104,
-null
-],
-"Osteopilus septentrionalis": [
-112059313,
-null
-],
-"Pseudacris crucifer": [
-408000306,
-null
-],
-"Rana aurora": [
-21539450,
-null
-],
-"Rana boylii": [
-168403711,
-null
-],
-"Rhinella marina": [
-5920134,
-null
-],
-"Scaphiopus holbrookii": [
-545515621,
-null
-],
-"Actinemys marmorata": [
-5295887,
-"plain"
-],
-"Apalone ferox": [
-140545720,
-"dark"
-],
-"Chrysemys picta": [
-484591682,
-"dark"
-],
-"Clemmys guttata": [
-20079138,
-null
-],
-"Emydoidea blandingii": [
-38518315,
+"Gekko badenii": [
+377549384,
 null
 ],
 "Glyptemys insculpta": [
@@ -111,356 +289,48 @@ null
 312987694,
 null
 ],
+"Graptemys barbouri": [
+458662475,
+"plain"
+],
+"Graptemys caglei": [
+59628121,
+"plain"
+],
+"Graptemys ernsti": [
+200149249,
+"plain"
+],
+"Graptemys flavimaculata": [
+179631734,
+"plain"
+],
 "Graptemys geographica": [
 688851367,
+"plain"
+],
+"Graptemys nigrinoda": [
+747574116,
 "plain"
 ],
 "Graptemys ouachitensis": [
 635390978,
 "dark"
 ],
-"Kinosternon baurii": [
-244108851,
-null
-],
-"Kinosternon flavescens": [
-144099451,
-null
-],
-"Kinosternon hippocrepis": [
-723667651,
-null
-],
-"Kinosternon sonoriense": [
-338215,
-null
-],
-"Kinosternon steindachneri": [
-444030557,
-null
-],
-"Kinosternon subrubrum": [
-437289426,
-null
-],
-"Malaclemys terrapin": [
-300102411,
+"Graptemys pearlensis": [
+489731868,
 "plain"
 ],
-"Pseudemys concinna": [
-476591553,
-null
-],
-"Pseudemys rubriventris": [
-250851692,
-null
-],
-"Sternotherus odoratus": [
-264205123,
-null
-],
-"Sternotherus peltifer": [
-728751952,
-null
-],
-"Terrapene carolina": [
-81192067,
-"dark"
-],
-"Terrapene ornata": [
-3404796,
-null
-],
-"Terrapene triunguis": [
-3159370,
+"Graptemys pseudogeographica": [
+64421208,
 "plain"
 ],
-"Trachemys scripta": [
-75455857,
-"blotch"
-],
-"Cemophora coccinea": [
-731231985,
-null
-],
-"Clonophis kirtlandii": [
-392884104,
-null
-],
-"Coluber constrictor": [
-2510332,
-null
-],
-"Contia longicauda": [
-5598252,
-null
-],
-"Contia tenuis": [
-169501968,
-null
-],
-"Crotalus atrox": [
-2391530,
+"Graptemys versa": [
+55747060,
 "plain"
-],
-"Hypsiglena jani": [
-356949676,
-null
-],
-"Lampropeltis gentilis": [
-280743794,
-null
-],
-"Lampropeltis triangulum": [
-161365243,
-null
-],
-"Lichanura orcutti": [
-16915779,
-null
-],
-"Liodytes alleni": [
-698776659,
-null
-],
-"Liodytes rigida": [
-631818990,
-null
-],
-"Nerodia fasciata": [
-257964278,
-null
-],
-"Nerodia rhombifer": [
-358357172,
-null
-],
-"Nerodia sipedon": [
-322106718,
-null
-],
-"Pantherophis emoryi": [
-358073318,
-null
-],
-"Pituophis catenifer": [
-1763457,
-null
-],
-"Regina septemvittata": [
-526912616,
-null
-],
-"Seminatrix pygaea": [
-179755254,
-null
-],
-"Storeria occipitomaculata": [
-202059302,
-null
-],
-"Tantilla gracilis": [
-3645059,
-null
-],
-"Tantilla nigriceps": [
-495328749,
-null
-],
-"Thamnophis atratus": [
-1283773,
-null
-],
-"Thamnophis ordinoides": [
-229779885,
-null
-],
-"Thamnophis sirtalis": [
-3504062,
-null
-],
-"Tropidoclonion lineatum": [
-2367460,
-null
-],
-"Virginia striatula": [
-80758093,
-null
-],
-"Virginia valeriae": [
-258883920,
-null
-],
-"Anniella pulchra": [
-362098277,
-null
-],
-"Cophosaurus texanus": [
-3339450,
-null
-],
-"Elgaria coerulea": [
-32867451,
-null
-],
-"Elgaria multicarinata": [
-3450641,
-null
-],
-"Phrynosoma blainvillii": [
-218100344,
-"spot"
-],
-"Phrynosoma cornutum": [
-673478913,
-null
-],
-"Sceloporus clarkii": [
-49099964,
-"plain"
-],
-"Sceloporus consobrinus": [
-189086162,
-null
-],
-"Sceloporus graciosus": [
-904191,
-"plain"
-],
-"Sceloporus olivaceus": [
-14044650,
-null
-],
-"Sceloporus tristichus": [
-366147176,
-null
-],
-"Uma scoparia": [
-877508,
-null
-],
-"Uta stansburiana": [
-456255056,
-null
-],
-"Aneides lugubris": [
-589967365,
-null
-],
-"Desmognathus folkertsi": [
-191215521,
-null
-],
-"Desmognathus tilleyi": [
-443345018,
-null
 ],
 "Hemidactylium scutatum": [
 441561945,
-null
-],
-"Plethodon glutinosus": [
-625187339,
-null
-],
-"Plethodon shenandoah": [
-703085708,
-null
-],
-"Plethodon websteri": [
-114188292,
-null
-],
-"Pseudotriton ruber": [
-159385488,
-null
-],
-"Taricha rivularis": [
-355112176,
-null
-],
-"Desmognathus fuscus": [
-663632211,
-null
-],
-"Desmognathus monticola": [
-293691741,
-null
-],
-"Ensatina eschscholtzii": [
-3249959,
-"orange"
-],
-"Eurycea bislineata": [
-339393840,
-null
-],
-"Notophthalmus viridescens": [
-199448844,
-null
-],
-"Plethodon cinereus": [
-3524725,
-null
-],
-"Taricha granulosa": [
-441132191,
-null
-],
-"Taricha torosa": [
-203130236,
-"yel"
-],
-"Desmognathus imitator": [
-86211116,
-null
-],
-"Desmognathus lycos": [
-376312825,
-null
-],
-"Dicamptodon tenebrosus": [
-264022279,
-null
-],
-"Eurycea hillisi": [
-2955828,
-null
-],
-"Eurycea sphagnicola": [
-270630830,
-null
-],
-"Carphophis amoenus": [
-296624400,
-null
-],
-"Carphophis vermis": [
-193127698,
-null
-],
-"Coniophanes imperialis": [
-10040248,
-"yel"
-],
-"Masticophis taeniatus": [
-51637198,
-null
-],
-"Nerodia erythrogaster": [
-4287592,
-"yel"
-],
-"Opheodrys aestivus": [
-203222607,
-"plain"
-],
-"Sonora taylori": [
-362763703,
-null
-],
-"Storeria victa": [
-47585376,
 null
 ],
 "Hemidactylus garnotii": [
@@ -475,9 +345,266 @@ null
 430712399,
 null
 ],
+"Heterodon nasicus": [
+235622478,
+null
+],
+"Heterodon platirhinos": [
+7334532,
+"plain"
+],
+"Holbrookia elegans": [
+230054624,
+null,
+0.42,
+0.52,
+0.6
+],
+"Holbrookia lacerata": [
+191792794,
+"plain"
+],
+"Holbrookia propinqua": [
+474608802,
+"plain"
+],
+"Holbrookia subcaudalis": [
+197785144,
+"plain"
+],
+"Hypsiglena jani": [
+356949676,
+null
+],
+"Incilius nebulifer": [
+69445414,
+null
+],
+"Kinosternon baurii": [
+244108851,
+null
+],
+"Kinosternon flavescens": [
+144099451,
+null
+],
+"Kinosternon hippocrepis": [
+723667651,
+null
+],
+"Kinosternon hirtipes": [
+293364664,
+null
+],
+"Kinosternon sonoriense": [
+338215,
+null
+],
+"Kinosternon steindachneri": [
+444030557,
+null
+],
+"Kinosternon stejnegeri": [
+431439217,
+null
+],
+"Kinosternon subrubrum": [
+437289426,
+null
+],
+"Lampropeltis calligaster": [
+189848026,
+null
+],
+"Lampropeltis gentilis": [
+280743794,
+null
+],
+"Lampropeltis knoblochi": [
+251774487,
+null
+],
+"Lampropeltis nigra": [
+192407366,
+null
+],
+"Lampropeltis triangulum": [
+161365243,
+null
+],
+"Leptodactylus fragilis": [
+54572089,
+null
+],
+"Lichanura orcutti": [
+16915779,
+null
+],
+"Liodytes alleni": [
+698776659,
+null
+],
+"Liodytes rigida": [
+631818990,
+null
+],
+"Lithobates berlandieri": [
+545968718,
+null
+],
+"Lithobates catesbeianus": [
+229222467,
+null
+],
+"Lithobates clamitans": [
+173507867,
+null
+],
+"Lithobates palustris": [
+60740870,
+null
+],
+"Lithobates sphenocephalus": [
+184652889,
+null
+],
+"Lithobates sylvaticus": [
+67108104,
+null
+],
+"Lithobates tarahumarae": [
+9867546,
+"pale"
+],
+"Macrochelys temminckii": [
+268064188,
+null
+],
+"Malaclemys terrapin": [
+300102411,
+"plain"
+],
+"Masticophis flagellum": [
+39818262,
+"spot"
+],
+"Masticophis taeniatus": [
+51637198,
+null
+],
+"Necturus louisianensis": [
+168222424,
+"spot"
+],
+"Nerodia cyclopion": [
+1808277,
+null
+],
+"Nerodia erythrogaster": [
+4287592,
+"yel"
+],
+"Nerodia fasciata": [
+257964278,
+null
+],
+"Nerodia floridana": [
+22365093,
+null
+],
+"Nerodia rhombifer": [
+358357172,
+null
+],
+"Nerodia sipedon": [
+322106718,
+null
+],
+"Notophthalmus viridescens": [
+199448844,
+null
+],
+"Opheodrys aestivus": [
+203222607,
+"plain"
+],
+"Ophisaurus ventralis": [
+202700897,
+null
+],
+"Osteopilus septentrionalis": [
+112059313,
+null
+],
+"Oxybelis microphthalmus": [
+566521696,
+null
+],
+"Pantherophis alleghaniensis": [
+38782349,
+null
+],
+"Pantherophis emoryi": [
+358073318,
+null
+],
+"Pantherophis guttatus": [
+189138655,
+null
+],
+"Pantherophis obsoletus": [
+66150791,
+"plain"
+],
+"Pantherophis quadrivittatus": [
+65170965,
+null
+],
+"Phrynosoma blainvillii": [
+218100344,
+"spot"
+],
+"Phrynosoma cornutum": [
+673478913,
+null
+],
+"Phrynosoma goodei": [
+156337048,
+null
+],
+"Phrynosoma hernandesi": [
+16860176,
+null
+],
 "Phrynosoma platyrhinos": [
 500904945,
 "spot"
+],
+"Phyllorhynchus browni": [
+293853800,
+null,
+0.68,
+0.74,
+0.62
+],
+"Phyllorhynchus decurtatus": [
+74794401,
+null
+],
+"Pituophis catenifer": [
+1763457,
+null,
+0.33,
+0.4,
+0.62
+],
+"Pituophis melanoleucus": [
+365515152,
+"plain"
+],
+"Plestiodon fasciatus": [
+39432364,
+null
 ],
 "Plestiodon laticeps": [
 611725185,
@@ -487,52 +614,368 @@ null
 378843245,
 null
 ],
+"Plethodon cinereus": [
+3524725,
+null
+],
+"Plethodon glutinosus": [
+625187339,
+null
+],
+"Plethodon shenandoah": [
+703085708,
+null
+],
+"Plethodon teyahalee": [
+573073535,
+null
+],
+"Plethodon websteri": [
+114188292,
+null
+],
+"Pseudacris brachyphona": [
+34389342,
+null
+],
+"Pseudacris crucifer": [
+408000306,
+null
+],
+"Pseudacris regilla": [
+2164745,
+null
+],
+"Pseudemys alabamensis": [
+23961040,
+"plain"
+],
+"Pseudemys concinna": [
+476591553,
+null
+],
+"Pseudemys floridana": [
+213909608,
+null
+],
+"Pseudemys gorzugi": [
+16275260,
+null
+],
+"Pseudemys peninsularis": [
+54866946,
+null
+],
+"Pseudemys rubriventris": [
+250851692,
+"plain"
+],
+"Pseudemys texana": [
+164481860,
+null
+],
+"Pseudotriton ruber": [
+159385488,
+null
+],
+"Rana aurora": [
+21539450,
+"pale",
+0.56,
+0.35,
+0.58
+],
+"Rana boylii": [
+168403711,
+null
+],
+"Rana luteiventris": [
+10477763,
+"mott"
+],
+"Rana pretiosa": [
+572976635,
+"pale"
+],
+"Regina septemvittata": [
+526912616,
+null
+],
+"Rena segrega": [
+278888834,
+null
+],
+"Rhinella marina": [
+5920134,
+null
+],
+"Rhyacotriton kezeri": [
+317546511,
+null
+],
+"Salvadora grahamiae": [
+550134494,
+null
+],
+"Scaphiopus holbrookii": [
+545515621,
+null
+],
+"Sceloporus arenicolus": [
+306187330,
+null
+],
+"Sceloporus bimaculosus": [
+559293510,
+null
+],
+"Sceloporus clarkii": [
+49099964,
+"plain"
+],
+"Sceloporus consobrinus": [
+189086162,
+null,
+0.56,
+0.44,
+0.42
+],
 "Sceloporus cowlesi": [
 35689891,
+null
+],
+"Sceloporus cyanogenys": [
+191897335,
+"plain"
+],
+"Sceloporus graciosus": [
+904191,
+"plain"
+],
+"Sceloporus grammicus": [
+190131187,
+"plain"
+],
+"Sceloporus jarrovii": [
+150825480,
+null
+],
+"Sceloporus magister": [
+384139577,
+null
+],
+"Sceloporus merriami": [
+2043479,
+null
+],
+"Sceloporus occidentalis": [
+323105683,
+"blue"
+],
+"Sceloporus olivaceus": [
+14044650,
+null
+],
+"Sceloporus slevini": [
+66411506,
+null
+],
+"Sceloporus tristichus": [
+366147176,
+null
+],
+"Sceloporus undulatus": [
+180420120,
 null
 ],
 "Sceloporus virgatus": [
 220472679,
 "plain"
 ],
+"Sceloporus woodi": [
+213146872,
+"blue",
+0.48,
+0.49,
+0.38
+],
 "Scincella lateralis": [
 189719889,
+null
+],
+"Seminatrix pygaea": [
+179755254,
+null
+],
+"Sonora occipitalis": [
+132035588,
+null
+],
+"Sonora taylori": [
+362763703,
+null
+],
+"Sternotherus carinatus": [
+209565996,
+null
+],
+"Sternotherus depressus": [
+10037837,
+null
+],
+"Sternotherus intermedius": [
+210634387,
+null
+],
+"Sternotherus minor": [
+39171995,
+null
+],
+"Sternotherus odoratus": [
+264205123,
+null
+],
+"Sternotherus peltifer": [
+728751952,
+null
+],
+"Storeria occipitomaculata": [
+202059302,
+null
+],
+"Storeria victa": [
+47585376,
+null
+],
+"Tantilla atriceps": [
+167097329,
+null
+],
+"Tantilla coronata": [
+389556799,
+"plain"
+],
+"Tantilla cucullata": [
+515045790,
+"yel"
+],
+"Tantilla gracilis": [
+3645059,
+null
+],
+"Tantilla nigriceps": [
+495328749,
 null
 ],
 "Tantilla planiceps": [
 7736433,
 "red"
 ],
-"Sceloporus occidentalis": [
-323105683,
-"blue"
+"Tantilla wilcoxi": [
+711989342,
+"red"
 ],
-"Nerodia cyclopion": [
-1808277,
+"Taricha granulosa": [
+441132191,
 null
 ],
-"Ophisaurus ventralis": [
-202700897,
+"Taricha rivularis": [
+355112176,
 null
 ],
-"Phrynosoma hernandesi": [
-16860176,
+"Taricha torosa": [
+203130236,
+"yel"
+],
+"Terrapene carolina": [
+81192067,
+"dark"
+],
+"Terrapene ornata": [
+3404796,
 null
 ],
-"Lampropeltis calligaster": [
-189848026,
-null
-],
-"Pantherophis obsoletus": [
-66150791,
+"Terrapene triunguis": [
+3159370,
 "plain"
+],
+"Thamnophis atratus": [
+1283773,
+null
+],
+"Thamnophis cyrtopsis": [
+541329900,
+null
+],
+"Thamnophis elegans": [
+431816852,
+null
+],
+"Thamnophis ordinoides": [
+229779885,
+null
 ],
 "Thamnophis proximus": [
 159278323,
 null
 ],
-"Pantherophis guttatus": [
-189138655,
+"Thamnophis radix": [
+85540367,
+null
+],
+"Thamnophis sirtalis": [
+3504062,
+null
+],
+"Trachemys gaigeae": [
+243402509,
+"blotch"
+],
+"Trachemys scripta": [
+75455857,
+"blotch",
+0.53,
+0.32,
+0.56
+],
+"Tropidoclonion lineatum": [
+2367460,
+null
+],
+"Uma notata": [
+347230308,
+null
+],
+"Uma scoparia": [
+877508,
+null
+],
+"Uma thurmanae": [
+110989624,
+null
+],
+"Urosaurus ornatus": [
+20669604,
+null
+],
+"Uta stansburiana": [
+456255056,
+null
+],
+"Virginia striatula": [
+80758093,
+null
+],
+"Virginia valeriae": [
+258883920,
+null
+],
+"Xantusia vigilis": [
+369972,
+null
+],
+"Xenopus laevis": [
+542974927,
 null
 ]
 }
