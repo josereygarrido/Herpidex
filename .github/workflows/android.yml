@@ -66,6 +66,10 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: { name: herpidex-apk }
-      - run: gh release create "$GITHUB_REF_NAME" herpidex.apk --repo "$GITHUB_REPOSITORY" --title "Herpidex $GITHUB_REF_NAME" --notes "Download herpidex.apk on an Android 8 or newer phone and open it to install."
+      # A release made on the website already exists when its tag starts this job, so the app is added to it
+      - run: |
+          gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 \
+            || gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "Herpidex $GITHUB_REF_NAME" --notes "Download herpidex.apk on an Android 8 or newer phone and open it to install."
+          gh release upload "$GITHUB_REF_NAME" herpidex.apk --clobber --repo "$GITHUB_REPOSITORY"
         env:
           GH_TOKEN: ${{ github.token }}
