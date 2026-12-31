@@ -57,6 +57,10 @@ for ln in open(ROOT/'data/curated/sourced.txt'):
             if x not in C[o['g']]['chars'][k]['states']: err.append(f'sourced {n} {k}={x}')
         o['t'][k] = v.split('/')
     for k in ks.split(','): o['src'].append([*KEY[k], ''.join(q for q in 'del' if q in F)])
+# Characters corrected against a source read later (the source is in guides.json, ssar.json or library.json)
+for n, k, v in json.load(open(ROOT/'data/curated/corrections.json')):
+    for x in v: assert k == 'rows' or x in C[by[n]['g']]['chars'][k]['states'], (n, k, x)
+    by[n]['t'][k] = v
 US = [('Grey', 'Gray'), ('grey', 'gray'), ('olour', 'olor'), ('entre ', 'enter '), ('entre,', 'enter,'), ('entre.', 'enter.'), ('entres', 'enters'), ('entred', 'entered')]
 for o in out:
     for k in 'del':

@@ -13,7 +13,7 @@ export const treeFor = (...g) => TREES[new Set(g.map(x => TREE_OF[x])).size > 1 
 const a = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
 /** Reference line: linked title, plus the DOI and a search for free copies when the link is a publisher's page. */
 export function refLine([who, title, where, url]) {
-  const doi = url.match(/doi\.org\/(.+)$/)?.[1], t = title || who; return `${title && who ? esc(who) + '. ' : ''}${a(url, `<cite>${esc(t)}</cite>`)}${where ? `. ${esc(where)}` : ''}${doi ? `. ${a(url, 'doi:' + esc(decodeURIComponent(doi)))}${/zenodo|journal\.pone|peerj|zookeys/.test(doi) ? '' : ` · ${a('https://scholar.google.com/scholar?q=' + encodeURIComponent(title ? `"${title}"` : who), 'Find a free copy')}`}` : ''}`;
+  const doi = url.match(/doi\.org\/(.+)$/)?.[1], t = title || who; return `${title && who ? esc(who) + '. ' : ''}${url ? a(url, `<cite>${esc(t)}</cite>`) : `<cite>${esc(t)}</cite>`}${where ? `. ${esc(where)}` : ''}${doi ? `. ${a(url, 'doi:' + esc(decodeURIComponent(doi)))}${/zenodo|journal\.pone|peerj|zookeys/.test(doi) ? '' : ` · ${a('https://scholar.google.com/scholar?q=' + encodeURIComponent(title ? `"${title}"` : who), 'Find a free copy')}`}` : ''}`;
 }
 /** Species accounts to check against, for characters no paper is tied to yet. */
 export function accounts(s) {
@@ -21,11 +21,16 @@ export function accounts(s) {
   const u = DB.status?.sp[s.n]?.u; if (u) o.push(['NatureServe Explorer', 'https://explorer.natureserve.org' + u]); return o.map(([t, l]) => a(l, t)).join(', ');
 }
 export const proof = (n, ch, st) => (DB.cite.sp[n]?.[ch] || []).filter(e => st == null || e[0] === st);
-const entry = (n, e) => { const s = DB.by.get(n), w = esc(e[2]); return `<li><b>${esc(s.c)}</b> (<i>${esc(n)}</i>)${e[3] === 2 ? `, for ${esc(e[4] || 'its family')}: “${w}”` : e[3] ? `${e[4] ? `, as <i>${esc(e[4])}</i>` : ''}: “${w}”` : `: ${w}`}<br>${refLine(DB.cite.src[e[1]])}</li>`; };
+const said = (n, ch, st) => { const d = DB.chars[DB.by.get(n).g].chars[ch]; return `${d.q.replace(/\s*\(.*?\)|\?.*$/g, '')}: ${d.states?.[st] ?? st}`; };
+const entry = (n, e, ch) => {
+  const s = DB.by.get(n), [st, i, words, kind, of] = e, w = words ? esc(words) : esc(said(n, ch, st)), as = of ? `, as <i>${esc(of)}</i>` : '';
+  const how = kind === 3 ? `${as}: ${w}. The account describes the whole animal and says nothing against it.` : kind === 2 ? `, for ${esc(of || 'its family')}: ${words ? `“${w}”` : w}` : kind ? `${as}: “${w}”` : `${as}: ${w}`;
+  return `<li><b>${esc(s.c)}</b> (<i>${esc(n)}</i>)${how}<br>${refLine(DB.cite.src[i])}</li>`;
+};
 /** Body of the citation card for one answer: papers for up to four species in play, or where to check. */
 export function body(ch, st, list, label) {
   const got = list.flatMap(n => proof(n, ch, st).map(e => [n, e])), shown = got.slice(0, 4), s = DB.by.get(list[0]);
-  return `<p class="ct">${esc(label)}</p>${shown.length ? `<ul>${shown.map(x => entry(...x)).join('')}</ul>${got.length > 4 ? `<p class="soft">Papers cover ${got.length} of the ${list.length} species.</p>` : ''}` : `<p><b>No paper linked yet.</b> General knowledge, needs checking.</p>${s ? `<p>Check ${accounts(s)}</p>` : ''}`}`;
+  return `<p class="ct">${esc(label)}</p>${shown.length ? `<ul>${shown.map(x => entry(...x, ch)).join('')}</ul>${got.length > 4 ? `<p class="soft">Papers cover ${got.length} of the ${list.length} species.</p>` : ''}` : `<p><b>No paper linked yet.</b> General knowledge, needs checking.</p>${s ? `<p>Check ${accounts(s)}</p>` : ''}`}`;
 }
 /** The paper behind a species the published tree leaves out. */
 export const placed = n => { const r = DB.cite.rel?.[n], s = DB.by.get(n); return r == null ? '' : `<p class="cites">${esc(s.c)} (<i>${esc(n)}</i>): ${r ? `“${esc(r[1])}” ${refLine(DB.cite.src[r[0]])}` : 'no paper linked for its place yet.'}</p>`; };

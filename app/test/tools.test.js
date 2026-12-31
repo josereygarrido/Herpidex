@@ -10,7 +10,10 @@ test('the life list survives CSV with quotes, commas and line breaks', () => {
 test('a spreadsheet does not run a note as a formula', () => { L.add({ n: 'Anaxyrus americanus', w: '=1+1', d: '2026-05-02', who: '', note: '' }); assert.ok(!/(^|,)"?=1/m.test(L.csv(L.all()))); });
 test('typed coordinates are read', () => { const c = L.coords('35.05, -83.19'); assert.equal(+c.lat, 35.05); assert.equal(+c.lng, -83.19); assert.equal(L.coords('Highlands').lat, undefined); });
 test('every citation names a character the species has, and links to its source', () => {
-  for (const [n, E] of Object.entries(DB.cite.sp)) for (const [ch, R] of Object.entries(E)) for (const [st, i, x] of R) { assert.ok(DB.by.get(n).t[ch].includes(st), `${n} ${ch} ${st}`); assert.ok(DB.cite.src[i][3].startsWith('https://') && x, n); }
+  for (const [n, E] of Object.entries(DB.cite.sp)) for (const [ch, R] of Object.entries(E)) for (const [st, i, x, k] of R) {
+    assert.ok(DB.by.get(n).t[ch].includes(st), `${n} ${ch} ${st}`); const [, t, j, u] = DB.cite.src[i];
+    if (u) assert.ok(u.startsWith('https://') && x, n); else assert.ok(/^Peterson Field Guide/.test(t) && /, page \d+$/.test(j) && !x && k !== 1, `${n} ${t}`);   // a printed book: its page, in none of its words
+  }
 });
 test('sources of a genus or family say so, and hand-placed species name their paper', () => {
   for (const [n, E] of Object.entries(DB.cite.sp)) for (const R of Object.values(E)) for (const [, , , k, of] of R) assert.ok(k !== 2 || of, n);

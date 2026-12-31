@@ -49,3 +49,6 @@ def trim(cl, m):
     while a and cl[a-1] != ' ': a -= 1
     while z < len(cl) and cl[z-1] != ' ': z += 1
     return ('… ' if a else '')+cl[a:z].strip()+(' …' if z < len(cl) else '')
+# Places named in a habitat account
+HAB={'stream':r'\bstreams?\b|creek|brook|\bbranch','spring':r'\bsprings?\b(?! (?:to|and|through|into|rain|or early))|seep','cave':r'\bcaves?\b|aquifer|cavern','forest':r'forest|\bwood(?:land|s|ed)|\blogs?\b|leaf[- ]litter|hammock','pond':r'\bponds?\b|marsh|\blakes?\b|\bpools?\b|wetland|slough|ditch|cattle tank|vernal|bays\b','rock':r'\brock|crevice|talus|outcrop|cliff|boulder|lava','swamp':r'swamp|\bbogs?\b|muck|bayou|\bfens?\b','river':r'\brivers?\b','open':r'grassland|prairie|desert|plains?\b|\bopen\b|fields?\b|pasture|savanna|\bflats?\b|meadow|farmland|scrub|chaparral|sagebrush','tree':r'\btrees?\b|shrubs?|bush|arboreal|vegetation','burrow':r'burrow|sandy|loose soil|friable|gravel','sand':r'\bsand|dune','town':r'building|\bwalls?\b|houses?\b|\btowns?\b|cit(?:y|ies)|urban|garden|dwelling|human','sea':r'ocean|\bseas?\b|marine|coastal waters|gulf','saltmarsh':r'salt[- ]?marsh|brackish|estuar|tidal'}
+HNO = re.compile(r'(?i)\b(?:not|avoid|rare|rarely|absent|except|rather than|unlike|formerly|threat|eggs?|larva[el]?|tadpoles?|prey|eats?|unsuitable|barrier|dispers|extirpat|lost)')

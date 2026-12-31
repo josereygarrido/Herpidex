@@ -63,10 +63,48 @@ def put(n, ch, st, p, words, kind, note, most):
     assert st in by[n]['t'].get(ch, []), (n, ch, st)
     L = out.setdefault(n, {}).setdefault(ch, []); i = page(p); have = [e for e in L if e[0] == st and e[3] != 2]
     if len(have) < most and all(e[1] != i for e in have): L.append([st, i, words, kind]+([note] if note else []))
-for n, ch, st, w, p, old in LB['species']: put(n, ch, st, p, w, 1, old, 2)
+FX = {(n, ch) for n, ch, v in json.load(open(ROOT/'data/curated/corrections.json'))}
+def dropped(n, ch, st): return (n, ch) in FX and st not in by[n]['t'].get(ch, [])        # quoted for a value that was corrected since
+for n, ch, st, w, p, old in LB['species']: dropped(n, ch, st) or put(n, ch, st, p, w, 1, old, 2)
+# Species accounts of the Catalogue of American Amphibians and Reptiles (ssar.json): a short quotation with the account it comes from, under the name the account uses
+SR = json.load(open(ROOT/'data/curated/ssar.json'))
+for n, ch, st, w, i, old in SR['species']:
+    if dropped(n, ch, st): continue
+    assert st in by[n]['t'].get(ch, []), (n, ch, st)
+    L = out.setdefault(n, {}).setdefault(ch, []); k = sid(SR['works'][i])
+    if sum(e[0] == st and e[3] < 2 for e in L) < 2 and all(e[1] != k for e in L): L.append([st, k, w, 1]+([old] if old else []))
+for names, label, ch, st, w, i in SR['groups']:
+    for n in names:
+        L = out.setdefault(n, {}).setdefault(ch, [])
+        if not any(e[0] == st for e in L): L.append([st, sid(SR['works'][i]), w, 2, label])
+# Read in the two Peterson guides (guides.json): the page that states the character, in no words of the guide's own. `none` marks a character the full account leaves out,
+# which is weaker: an account that describes the animal and names no collar, crest or mask. Kind 3 says so in the app.
+GD = json.load(open(ROOT/'data/curated/guides.json'))
+def guide(b, p): who, t, pub = GD['works'][b]; return sid([who, t, f'{pub}, page {p}', ''])
+for n, ch, st, b, p, old in GD['species']:
+    assert st in by[n]['t'].get(ch, []), (n, ch, st)
+    L = out.setdefault(n, {}).setdefault(ch, [])
+    if not any(e[0] == st and e[3] != 2 for e in L): L.append([st, guide(b, p), '', 0]+([old] if old else []))
 for sel, label, ch, st, w, p in LB['groups']:
     for s in SP:
         if (s['n'].split()[0] in sel or '='+s['f'] in sel) and st in s['t'].get(ch, []) and not any(e[0] == st for e in out.get(s['n'], {}).get(ch, [])): put(s['n'], ch, st, p, w, 2, label, 1)
+for names, label, ch, st, b, p in GD['groups']:
+    for n in names:
+        L = out.setdefault(n, {}).setdefault(ch, [])
+        if not any(e[0] == st for e in L): L.append([st, guide(b, p), '', 2, label])
+for n, ch, st, b, p, old in GD['none']:
+    L = out.setdefault(n, {}).setdefault(ch, [])
+    if not any(e[0] == st for e in L): L.append([st, guide(b, p), '', 3]+([old] if old else []))
+# Where it lives, from the habitat comments in NatureServe Explorer, quoted
+for s in SP:
+    g = ROOT/'data/raw/natureserve'/(s['n'].replace(' ', '_')+'.json')
+    if not g.exists() or 'hab' not in s['t']: continue
+    d = json.load(open(g)); hc = html.unescape(re.sub(r'<[^>]+>', ' ', (d.get('animalCharacteristics') or {}).get('habitatComments') or (d.get('speciesCharacteristics') or {}).get('habitatComments') or ''))
+    for st in s['t']['hab']:
+        L = out.setdefault(s['n'], {}).setdefault('hab', [])
+        if any(e[0] == st and e[3] < 2 for e in L): continue
+        got = next(((c, m) for c in clauses(hc) if not HNO.search(c) and (m := re.search('(?i)'+HAB[st], c))), None)
+        if got: L.append([st, sid(['NatureServe', 'NatureServe Explorer: '+d['scientificName'], 'habitat comments, CC BY 4.0', 'https://explorer.natureserve.org'+d['nsxUrl']]), trim(*got), 1])
 out = {n: E for n, E in out.items() if E}
 # The paper behind each species the published trees leave out (26_placed.py), or 0 where none could be read
 GR, PL = json.load(open(ROOT/'data/curated/grafts.json')), json.load(open(ROOT/'data/curated/placed.json'))
@@ -78,7 +116,13 @@ for E in out.values():
 for v in rel.values():
     if v: v[0] = ren[v[0]]
 json.dump({'src': [src[i] for i in used], 'sp': out, 'rel': rel}, open(P/'evidence.json', 'w'), ensure_ascii=False, separators=(',', ':'))
-N = collections.Counter((by[n]['g'], c) for n, E in out.items() for c in E); own = sum(any(e[3] != 2 for e in L) for E in out.values() for L in E.values()); need = collections.Counter((s['g'], c) for s in SP for c in s['t'] if c not in ('hab', 'venom'))
+N = collections.Counter((by[n]['g'], c) for n, E in out.items() for c in E); own = sum(any(e[3] < 2 for e in L) for E in out.values() for L in E.values()); need = collections.Counter((s['g'], c) for s in SP for c in s['t'] if c not in ('hab', 'venom'))
 print('hand-placed', len(rel), 'with a paper', sum(map(bool, rel.values())))
 print(len(out), 'of', len(SP), 'species;', sum(N.values()), 'of', sum(need.values()), 'characters have a source,', own, 'of them for the species itself;', len(used), 'pages and papers,', len({tuple(src[i][:2]) for i in used}), 'works')
+T = collections.Counter(); W = collections.Counter()
+for s in SP:
+    for c, v in s['t'].items():
+        if c == 'venom': continue
+        for st in v: K = {e[3] for e in out.get(s['n'], {}).get(c, []) if e[0] == st}; k = 'own' if K & {0, 1} else 'group' if 2 in K else 'not mentioned' if 3 in K else 'none'; T[k] += 1; W[s['g'], c] += k == 'none'
+print('states', dict(T), 'none by character', sorted(((v, *k) for k, v in W.items() if v), reverse=True))
 print('least covered', sorted(((round(N[k]/v, 2), *k, v) for k, v in need.items()))[:25])
