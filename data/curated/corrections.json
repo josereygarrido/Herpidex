@@ -65,6 +65,13 @@
 ]
 ],
 [
+"Ambystoma californiense",
+"vent",
+[
+"grey"
+]
+],
+[
 "Ameiva praesignis",
 "dcol",
 [
@@ -182,6 +189,13 @@
 ],
 [
 "Aneides aeneus",
+"build",
+[
+"flat"
+]
+],
+[
+"Aneides caryaensis",
 "build",
 [
 "flat"
@@ -338,6 +352,28 @@
 ]
 ],
 [
+"Batrachoseps attenuatus",
+"vent",
+[
+"blk"
+]
+],
+[
+"Batrachoseps campi",
+"build",
+[
+"rob"
+]
+],
+[
+"Batrachoseps campi",
+"dcol",
+[
+"grey",
+"brown"
+]
+],
+[
 "Batrachoseps campi",
 "dors",
 [
@@ -364,6 +400,14 @@
 "dors",
 [
 "stripe"
+]
+],
+[
+"Batrachoseps gabrieli",
+"vent",
+[
+"dark",
+"blk"
 ]
 ],
 [
@@ -403,6 +447,29 @@
 [
 "grey",
 "blk"
+]
+],
+[
+"Batrachoseps simatus",
+"dcol",
+[
+"black"
+]
+],
+[
+"Batrachoseps simatus",
+"vent",
+[
+"dark",
+"blk"
+]
+],
+[
+"Batrachoseps stebbinsi",
+"dcol",
+[
+"red",
+"brown"
 ]
 ],
 [
@@ -547,6 +614,21 @@
 ]
 ],
 [
+"Desmognathus aeneus",
+"dcol",
+[
+"brown",
+"yellow"
+]
+],
+[
+"Desmognathus aeneus",
+"vent",
+[
+"mott"
+]
+],
+[
 "Desmognathus apalachicolae",
 "build",
 [
@@ -612,6 +694,22 @@
 ]
 ],
 [
+"Desmognathus imitator",
+"dcol",
+[
+"brown",
+"black"
+]
+],
+[
+"Desmognathus imitator",
+"vent",
+[
+"dark",
+"grey"
+]
+],
+[
 "Desmognathus intermedius",
 "hab",
 [
@@ -624,6 +722,14 @@
 [
 "dark",
 "blk"
+]
+],
+[
+"Desmognathus marmoratus",
+"dcol",
+[
+"brown",
+"black"
 ]
 ],
 [
@@ -646,6 +752,23 @@
 "build",
 [
 "rob"
+]
+],
+[
+"Desmognathus ochrophaeus",
+"dcol",
+[
+"brown",
+"yellow",
+"red"
+]
+],
+[
+"Desmognathus ochrophaeus",
+"vent",
+[
+"grey",
+"dark"
 ]
 ],
 [
@@ -712,6 +835,13 @@
 "build",
 [
 "rob"
+]
+],
+[
+"Dicamptodon aterrimus",
+"vent",
+[
+"dark"
 ]
 ],
 [
@@ -850,6 +980,13 @@
 ]
 ],
 [
+"Eurycea junaluska",
+"vent",
+[
+"pale"
+]
+],
+[
 "Eurycea latitans",
 "build",
 [
@@ -928,7 +1065,8 @@
 "Eurycea quadridigitata",
 "vent",
 [
-"grey"
+"grey",
+"yel"
 ]
 ],
 [
@@ -936,6 +1074,13 @@
 "tail",
 [
 "fin"
+]
+],
+[
+"Eurycea robusta",
+"build",
+[
+"rob"
 ]
 ],
 [
@@ -1390,10 +1535,10 @@
 "Hydromantes shastae",
 "dcol",
 [
+"brown",
 "grey",
 "green",
-"red",
-"yellow"
+"red"
 ]
 ],
 [
@@ -1977,6 +2122,13 @@
 ]
 ],
 [
+"Plethodon amplus",
+"vent",
+[
+"grey"
+]
+],
+[
 "Plethodon angusticlavius",
 "vent",
 [
@@ -2547,7 +2699,7 @@
 "dors",
 [
 "plain",
-"spots"
+"flecks"
 ]
 ],
 [
