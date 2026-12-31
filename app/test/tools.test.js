@@ -32,3 +32,8 @@ test('every lower 48 state has a dated legal source, and its species are in the 
   assert.equal(Object.keys(law).length, 48);
   for (const [q, L] of Object.entries(law)) { assert.ok(L.by && L.y && /^https:/.test(L.u), q); for (const [n, v] of Object.entries(L.sp)) assert.ok(DB.by.has(n) && v, `${q} ${n}`); }
 });
+
+test('name disagreements belong to species in the guide and link to the list', () => {
+  const { names } = DB.status; assert.ok(Object.keys(names).length > 50);
+  for (const [n, L] of Object.entries(names)) { assert.ok(DB.by.has(n), n); for (const [w, t, u] of L) assert.ok(w && t && u.startsWith('https://'), n); }
+});

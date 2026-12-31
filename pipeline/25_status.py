@@ -72,5 +72,5 @@ for s in SP:
     for m in names:
         if m in G and (m == n or s['r'].get('k') != 'old'): o['w'] = {**G[m], **o.get('w', {})}
     if o: out[n] = o
-json.dump({'date': datetime.date.today().isoformat(), 'swap': {k: v for k, v in sorted(new.items()) if k in CONUS}, 'law': json.load(open(ROOT/'data/curated/state_law.json')), 'sp': out}, open(P/'status.json', 'w'), ensure_ascii=False, separators=(',', ':')); json.dump(bg, open(P/'background.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+json.dump({'date': datetime.date.today().isoformat(), 'swap': {k: v for k, v in sorted(new.items()) if k in CONUS}, 'law': json.load(open(ROOT/'data/curated/state_law.json')), 'names': json.load(open(ROOT/'data/curated/names.json')), 'sp': out}, open(P/'status.json', 'w'), ensure_ascii=False, separators=(',', ':')); json.dump(bg, open(P/'background.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('status', len(out), 'S ranks', sum('s' in o for o in out.values()), 'IUCN', collections.Counter(o.get('i') for o in out.values()), 'federal', sum('f' in o for o in out.values()), 'plans', sum('w' in o for o in out.values()), 'background', len(bg)); print('no NatureServe record', none)
