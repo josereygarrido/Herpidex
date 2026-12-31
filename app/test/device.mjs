@@ -39,7 +39,7 @@ await go('sp/Desmognathus_ocoee'); await p.evaluate(() => { const f = document.q
 await p.evaluate(() => document.querySelector('#ed .tab').click()); await p.waitForFunction(() => document.querySelector('#ed .r2 img')?.naturalWidth > 100, null, { timeout: 20000 }); await wait(500); shot('11-note');
 await p.evaluate(() => { document.querySelector('#ed textarea').value = 'Test'; document.querySelector('#ed [data-save]').click(); }); await p.waitForFunction(() => document.querySelector('#ed .tab b')?.textContent === '1'); step('note saved');
 await p.evaluate(() => { HX.S.base = 'topo'; HX.S.mview = 'area'; }); await go('maps'); await wait(4000); shot('12-map-area');
-await go('here'); await go('key'); adb('shell', 'input', 'keyevent', '4'); await wait(1000); const back = await p.evaluate(() => location.hash); console.log('after Back:', back);
+await go('here'); await go('key'); adb('shell', 'input', 'keyevent', '4'); const t1 = Date.now(); let back = '#key'; while (back === '#key' && Date.now() - t1 < 10000) { await wait(250); back = await p.evaluate(() => location.hash); } console.log(`after Back: ${back}, ${Date.now() - t1} ms`); // a busy emulator can take over a second
 adb('shell', 'svc', 'wifi', 'disable'); adb('shell', 'svc', 'data', 'disable'); await wait(2000); adb('shell', 'am', 'force-stop', PK); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`); await wait(6000); shot('8-offline');
 const q = await (await d.webView({ pkg: PK })).page(); await q.waitForFunction(() => window.HX?.S?.res?.list?.length > 50); const off = await q.evaluate(() => HX.S.res.list.length); console.log('species offline:', off);
 adb('shell', 'svc', 'wifi', 'enable'); adb('shell', 'svc', 'data', 'enable'); await d.close();
