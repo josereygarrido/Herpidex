@@ -159,6 +159,28 @@
 ]
 ],
 [
+"Anaxyrus williamsi",
+"dcol",
+[
+"olive"
+]
+],
+[
+"Anaxyrus williamsi",
+"dors",
+[
+"stripe",
+"flecks"
+]
+],
+[
+"Anaxyrus williamsi",
+"vent",
+[
+"mott"
+]
+],
+[
 "Aneides aeneus",
 "build",
 [
@@ -510,6 +532,14 @@
 ]
 ],
 [
+"Desmognathus adatsihi",
+"dcol",
+[
+"brown",
+"yellow"
+]
+],
+[
 "Desmognathus aeneus",
 "build",
 [
@@ -524,6 +554,21 @@
 ]
 ],
 [
+"Desmognathus aureatus",
+"dcol",
+[
+"brown",
+"black"
+]
+],
+[
+"Desmognathus aureatus",
+"hab",
+[
+"stream"
+]
+],
+[
 "Desmognathus auriculatus",
 "dors",
 [
@@ -535,6 +580,14 @@
 "build",
 [
 "rob"
+]
+],
+[
+"Desmognathus balsameus",
+"dcol",
+[
+"brown",
+"black"
 ]
 ],
 [
@@ -556,6 +609,36 @@
 "build",
 [
 "rob"
+]
+],
+[
+"Desmognathus intermedius",
+"hab",
+[
+"stream"
+]
+],
+[
+"Desmognathus intermedius",
+"vent",
+[
+"dark",
+"blk"
+]
+],
+[
+"Desmognathus marmoratus",
+"hab",
+[
+"stream"
+]
+],
+[
+"Desmognathus marmoratus",
+"vent",
+[
+"dark",
+"blk"
 ]
 ],
 [
@@ -601,11 +684,27 @@
 ]
 ],
 [
+"Desmognathus perlapsus",
+"vent",
+[
+"mott",
+"dark"
+]
+],
+[
 "Desmognathus santeetlah",
 "dcol",
 [
 "brown",
 "olive"
+]
+],
+[
+"Desmognathus valtos",
+"dors",
+[
+"blotch",
+"plain"
 ]
 ],
 [
@@ -729,6 +828,14 @@
 ],
 [
 "Eurycea chisholmensis",
+"dors",
+[
+"mottle",
+"plain"
+]
+],
+[
+"Eurycea chisholmensis",
 "tail",
 [
 "fin"
@@ -765,6 +872,28 @@
 ]
 ],
 [
+"Eurycea nana",
+"dors",
+[
+"spots",
+"flecks"
+]
+],
+[
+"Eurycea naufragia",
+"dcol",
+[
+"grey"
+]
+],
+[
+"Eurycea naufragia",
+"dors",
+[
+"net"
+]
+],
+[
 "Eurycea neotenes",
 "build",
 [
@@ -781,6 +910,14 @@
 ],
 [
 "Eurycea paludicola",
+"dcol",
+[
+"brown",
+"yellow"
+]
+],
+[
+"Eurycea pterophila",
 "dcol",
 [
 "brown",
@@ -810,6 +947,14 @@
 ],
 [
 "Eurycea sosorum",
+"dcol",
+[
+"brown",
+"grey"
+]
+],
+[
+"Eurycea sosorum",
 "tail",
 [
 "fin",
@@ -826,10 +971,26 @@
 ],
 [
 "Eurycea tonkawae",
+"dcol",
+[
+"brown",
+"olive"
+]
+],
+[
+"Eurycea tonkawae",
 "tail",
 [
 "fin",
 "keel"
+]
+],
+[
+"Eurycea tridentifera",
+"dcol",
+[
+"pale",
+"yellow"
 ]
 ],
 [
@@ -858,6 +1019,14 @@
 ],
 [
 "Eurycea tynerensis",
+"hab",
+[
+"stream",
+"spring"
+]
+],
+[
+"Eurycea tynerensis",
 "tail",
 [
 "fin",
@@ -882,7 +1051,8 @@
 "Eurycea waterlooensis",
 "dors",
 [
-"spots"
+"spots",
+"plain"
 ]
 ],
 [
@@ -1128,6 +1298,14 @@
 ]
 ],
 [
+"Gyrinophilus subterraneus",
+"dors",
+[
+"net",
+"mottle"
+]
+],
+[
 "Hemidactylium scutatum",
 "vent",
 [
@@ -1178,6 +1356,20 @@
 [
 "keeled",
 "granular"
+]
+],
+[
+"Holbrookia subcaudalis",
+"belly",
+[
+"spot"
+]
+],
+[
+"Holbrookia subcaudalis",
+"hab",
+[
+"open"
 ]
 ],
 [
@@ -1434,6 +1626,14 @@
 ]
 ],
 [
+"Leiolepis belliana",
+"hab",
+[
+"sand",
+"open"
+]
+],
+[
 "Leiolepis rubritaeniata",
 "patt",
 [
@@ -1597,11 +1797,58 @@
 ]
 ],
 [
+"Necturus alabamensis",
+"dors",
+[
+"spots",
+"plain"
+]
+],
+[
+"Necturus alabamensis",
+"hab",
+[
+"river",
+"stream"
+]
+],
+[
+"Necturus beyeri",
+"hab",
+[
+"river",
+"stream"
+]
+],
+[
+"Necturus lewisi",
+"hab",
+[
+"river",
+"stream"
+]
+],
+[
 "Necturus maculosus",
 "vent",
 [
 "spot",
 "grey"
+]
+],
+[
+"Necturus punctatus",
+"build",
+[
+"slim"
+]
+],
+[
+"Necturus punctatus",
+"hab",
+[
+"stream",
+"river"
 ]
 ],
 [
@@ -2208,6 +2455,30 @@
 ]
 ],
 [
+"Pseudobranchus axanthus",
+"dors",
+[
+"stripe",
+"plain"
+]
+],
+[
+"Pseudobranchus axanthus",
+"hab",
+[
+"swamp",
+"pond"
+]
+],
+[
+"Pseudobranchus striatus",
+"hab",
+[
+"swamp",
+"pond"
+]
+],
+[
 "Pseudobranchus striatus",
 "vent",
 [
@@ -2377,11 +2648,34 @@
 ]
 ],
 [
+"Siren intermedia",
+"hab",
+[
+"swamp",
+"pond"
+]
+],
+[
 "Siren nettingi",
 "dcol",
 [
 "olive",
 "brown",
+"grey"
+]
+],
+[
+"Siren sphagnicola",
+"hab",
+[
+"swamp",
+"spring"
+]
+],
+[
+"Siren sphagnicola",
+"vent",
+[
 "grey"
 ]
 ],
@@ -2664,6 +2958,14 @@
 [
 "net",
 "stripe"
+]
+],
+[
+"Xenopus tropicalis",
+"dcol",
+[
+"brown",
+"black"
 ]
 ]
 ]

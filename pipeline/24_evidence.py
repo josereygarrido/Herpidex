@@ -105,6 +105,25 @@ for s in SP:
         if any(e[0] == st and e[3] < 2 for e in L): continue
         got = next(((c, m) for c in clauses(hc) if not HNO.search(c) and (m := re.search('(?i)'+HAB[st], c))), None)
         if got: L.append([st, sid(['NatureServe', 'NatureServe Explorer: '+d['scientificName'], 'habitat comments, CC BY 4.0', 'https://explorer.natureserve.org'+d['nsxUrl']]), trim(*got), 1])
+# Description papers and the larval handbook, read one by one (papers.json). A quotation where the paper is open; the page and no words where it is a printed book
+PP = json.load(open(ROOT/'data/curated/papers.json'))
+for n, ch, st, w, k, old in PP['species']:
+    if dropped(n, ch, st): continue
+    assert st in by[n]['t'].get(ch, []), (n, ch, st)
+    L = out.setdefault(n, {}).setdefault(ch, []); i = sid(PP['works'][k])
+    if sum(e[0] == st and e[3] < 2 for e in L) < 2 and all(e[1] != i or e[0] != st for e in L): L.append([st, i, w, 1 if w else 0]+([old] if old else []))
+for names, label, ch, st, w, k in PP['groups']:
+    for n in names:
+        L = out.setdefault(n, {}).setdefault(ch, [])
+        if not any(e[0] == st for e in L): L.append([st, sid(PP['works'][k]), w, 2, label])
+# A species split from another in recent years: what the older accounts say of the species it was part of, where the key gives both the same value. It is labelled as that species.
+for n, P0 in PP['split'].items():
+    for ch, vals in by[n]['t'].items():
+        for st in vals:
+            L = out.setdefault(n, {}).setdefault(ch, [])
+            if any(e[0] == st for e in L): continue
+            got = next(((p, e) for p in P0 for e in out.get(p, {}).get(ch, []) if e[0] == st), None)
+            if got: p, e = got; L.append([st, e[1], e[2], 3, p] if e[3] == 3 else [st, e[1], e[2], 2, e[4] if e[3] == 2 else f'{p}, which it was split from'])
 out = {n: E for n, E in out.items() if E}
 # The paper behind each species the published trees leave out (26_placed.py), or 0 where none could be read
 GR, PL = json.load(open(ROOT/'data/curated/grafts.json')), json.load(open(ROOT/'data/curated/placed.json'))
