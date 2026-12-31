@@ -2,7 +2,7 @@ import './style.css';
 import * as D from './data.js';
 import * as K from './key.js';
 import * as G from './geo.js';
-import { animal, edge, rock, icon, diagram } from './art.js';
+import { animal, edge, rock, icon } from './art.js';
 
 const { DB } = D, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const V = Object.fromEntries(['here', 'key', 'tree', 'maps', 'place', 'sp', 'about'].map(k => [k, $('#v-' + k)]));
@@ -196,7 +196,7 @@ async function keep(e) {
   await Promise.all(Array.from({ length: 6 }, async () => { let u; while ((u = q.pop())) { try { if (!await c.match(u)) { const r = await fetch(u); if (!r.ok) throw new Error(r.status); await c.put(u, r); } } catch { bad++; } t.textContent = `Saving photo ${++n} of ${U.length}`; } }));
   delete b.dataset.busy; t.textContent = bad ? `Saved ${n - bad} of ${U.length}. Tap to retry` : `Saved ${n} photos`; say(t.textContent);
 }
-addEventListener('error', async e => { // a photo that will not load: try the saved copy, then the drawing
+addEventListener('error', async e => { // a photo that will not load: try the saved copy, then the silhouette
   const i = e.target; if (i?.tagName !== 'IMG' || i.dataset.tried) return; i.dataset.tried = 1;
   const m = 'caches' in window && await caches.match(i.src.replace(/\/(small|large)\./, '/medium.')); if (m) i.src = URL.createObjectURL(await m.blob()); else if (i.dataset.alt) i.src = i.dataset.alt; else if (i.closest('figure')) i.closest('figure').classList.add('bad'); else if (i.closest('.pic')) i.remove();
 }, true);
@@ -222,22 +222,21 @@ const useSeg = () => S.sel.size && S.res ? `<div class="seg"><button class="chip
 const nothing = t => `<div class="body pad"><div class="sec"><h2>Nothing to ${t} yet</h2><p style="margin:8px 0 16px">Choose a place first. Then pick species there, or use the whole list.</p><a class="btn full" href="#here">Choose a place</a></div></div>`;
 
 /* ---------- tab 2: the key ---------- */
-/* Features a normal portrait does not show: use a photo only when one was picked by eye, otherwise the drawing alone. */
+/* Features a normal portrait does not show need a photo picked by eye. Undersides come from a species in play, and every photo is a real animal. */
 const ZL = [], zput = L => ZL.push(L) - 1;
-const HIDDEN = new Set(['vent', 'belly', 'plas', 'hinge', 'pupil', 'anal', 'pit', 'groove', 'spade', 'gill', 'rows']);
-function pic(g, ch, st, L) {
-  const f = DB.features[g]?.[ch]?.[st]; if (f) return { src: f.f, big: f.url, at: f.at, w: f.w, n: f.n, by: f.by, lic: f.lic }; if (HIDDEN.has(ch)) return null;
-  const c = having(ch, st, L)[0]; return c ? lead(c) : null;
-}
+const HIDDEN = new Set(['vent', 'belly', 'plas', 'hinge', 'pupil', 'anal', 'pit', 'groove', 'spade', 'gill', 'rows']), UNDER = new Set(['vent', 'belly', 'plas']);
 const having = (ch, st, L) => L.filter(s => (st === '_' ? !s.t[ch] : s.t[ch]?.includes(st)) && DB.photos.p[s.n]?.a).sort((a, b) => (a.t[ch]?.length || 0) - (b.t[ch]?.length || 0));
 const lead = s => { const p = D.photosOf(s.n)[0]; return { src: `thumb/${slug(s.n)}.webp`, big: p.url('large'), n: s.n, by: p.by, lic: p.lic }; };
-/** Photo (or drawing) of one answer as a button that magnifies it, followed by the species in play that show it. */
+/** Photos of one answer: a species in play first, then the example picked for the key. */
+function pics(g, ch, st, L) {
+  const f = DB.features[g]?.[ch]?.[st], pick = f && { ...f, src: f.f, big: f.url }, own = UNDER.has(ch) ? D.undersides(L, ch, st) : HIDDEN.has(ch) ? [] : having(ch, st, L).slice(0, 12).map(lead);
+  const all = UNDER.has(ch) ? [...own, ...own.length ? [] : [pick]] : [pick, ...own]; return all.filter((p, i, a) => p && a.findIndex(q => q?.n === p.n) === i);
+}
+/** One answer's photo as a button that magnifies it, followed by the other species in play that show it. */
 function shot(g, ch, st, label, L, ans, cls = '') {
-  const p = pic(g, ch, st, L), dg = diagram(g, ch, st), cap = z => `<b>${esc(label)}</b>. ${briefN(z.n)}, photo ${esc(z.by)}, ${z.lic}`, list = [];
-  if (p) list.push({ ...p, cap: cap(p), ans }); else if (dg) list.push({ svg: dg, cap: `<b>${esc(label)}</b>. Drawing`, ans });
-  if (!HIDDEN.has(ch)) for (const s of having(ch, st, L).slice(0, 12)) if (s.n !== p?.n) { const z = lead(s); list.push({ ...z, cap: cap(z), ans }); }
-  if (!list.length) return `<span class="pic ${cls}">${animal(g)}</span>`;
-  return `<button class="pic ${cls}" data-z="${zput(list)}:0" aria-label="Magnify: ${esc(label)}">${p ? `<img src="${p.src}" alt="">` : ''}${dg}<span class="mag">${icon('find')}</span></button>`;
+  const P = pics(g, ch, st, L); if (!P.length) return `<span class="pic none ${cls}">${animal(g)}<em>No photo yet</em></span>`;
+  const z = zput(P.map(p => ({ ...p, ans, cap: `<b>${esc(label)}</b>. ${briefN(p.n)}, photo ${esc(p.by)}, ${p.lic}` })));
+  return `<button class="pic ${cls}" data-z="${z}:0" aria-label="Magnify: ${esc(label)}"><img src="${P[0].src}" alt=""><span class="mag">${icon('find')}</span></button>`;
 }
 function key() {
   ZL.length = 0;
@@ -253,7 +252,7 @@ function step(L, chars) {
   const trail = k.ans.length || k.skip.length ? `<div class="trail">${k.ans.map((a, i) => `<button data-undo="${i}" aria-label="Undo: ${ans(a)}">${ans(a)}${icon('x')}</button>`).join('')}<button data-restart>Start over</button></div>` : '';
   if (C.length < 2 || !best) return trail + end(C, L);
   const m = D.mrca(C.map(s => s.n)), o = [...best.m].filter(([, b]) => b.length).sort((a, b) => b[1].length - a[1].length);
-  const opt = ([st, b]) => { const p = pic(k.g, best.ch, st, b), l = K.label(best.def, st); return `<div class="opt">${shot(k.g, best.ch, st, l, b, [best.ch, st])}<button class="tx" data-ans="${esc(st)}" data-ch="${best.ch}"><b>${esc(l)}</b><small>${b.length} species${p ? `. Shown: ${briefN(p.n)}, photo ${esc(p.by)}, ${p.lic}` : ''}</small><span class="this">${icon('check')} Choose</span></button></div>`; };
+  const opt = ([st, b]) => { const p = pics(k.g, best.ch, st, b)[0], l = K.label(best.def, st); return `<div class="opt">${shot(k.g, best.ch, st, l, b, [best.ch, st])}<button class="tx" data-ans="${esc(st)}" data-ch="${best.ch}"><b>${esc(l)}</b><small>${b.length} species${p ? `. Shown: ${briefN(p.n)}, photo ${esc(p.by)}, ${p.lic}` : ''}</small><span class="this">${icon('check')} Choose</span></button></div>`; };
   return `${trail}<h2 class="q">${esc(best.def.q)}</h2><p class="soft" style="margin:-8px 0 12px">Tap a picture to magnify it. Tap the words to choose.</p><div class="opts">${o.map(opt).join('')}</div><p style="margin-top:14px"><button class="btn" data-skip="${best.ch}">I can’t see that</button></p><h3 style="margin-top:24px">Still possible: ${C.length} of ${L.length}</h3>${m ? `<p class="soft">Their last shared ancestor: ${D.ageText(m)}.</p>` : ''}<div class="left">${C.map(s => `<a href="${link(s.n)}">${thumb(s)}${brief(s)}</a>`).join('')}</div>`;
 }
 function whereText(s) { if (!S.res) return ''; const r = S.res.by.get(s.n); const k = s.r.k; if (r) return r.st === 1 ? 'Possible here.' : r.st === 3 ? 'Introduced here.' : r.st === 4 ? 'Record within 15 miles.' : k.startsWith('dots') ? 'Recorded here.' : 'Mapped here.'; const d = D.nearestRange(s.n, S.res.lat, S.res.lng); return !d ? 'No published range map.' : d.old ? 'Not recorded from this state.' : `Nearest ${k.startsWith('dots') ? 'record' : 'range'}: ${mi(d.km)} ${D.compass(d.b)}.`; }
@@ -306,7 +305,7 @@ function zoomIn(L, i) {
   let d = $('#zoom'); if (!d) { d = document.createElement('dialog'); d.id = 'zoom'; document.body.append(d); d.addEventListener('close', () => { if (history.state?.zoom) history.back(); }); }
   const draw = () => {
     const z = L[i], many = L.length > 1; d.setAttribute('aria-label', 'Magnified picture');
-    d.innerHTML = `<form method="dialog"><button aria-label="Close picture">${icon('x')}</button></form><div class="zw">${z.svg || `<img src="${z.big}" data-alt="${z.src}" alt="">`}</div>${many ? `<button class="zg p" aria-label="Previous picture" ${i ? '' : 'disabled'}>${icon('prev')}</button><button class="zg n" aria-label="Next picture" ${i < L.length - 1 ? '' : 'disabled'}>${icon('next')}</button>` : ''}<div class="zc"><p>${z.cap}${many ? ` <span class="soft">${i + 1} of ${L.length}</span>` : ''}</p>${z.ans ? `<button class="btn full" data-choose>Choose this</button>` : ''}</div>`;
+    d.innerHTML = `<form method="dialog"><button aria-label="Close picture">${icon('x')}</button></form><div class="zw"><img src="${z.big}" data-alt="${z.src}" alt=""></div>${many ? `<button class="zg p" aria-label="Previous picture" ${i ? '' : 'disabled'}>${icon('prev')}</button><button class="zg n" aria-label="Next picture" ${i < L.length - 1 ? '' : 'disabled'}>${icon('next')}</button>` : ''}<div class="zc"><p>${z.cap}${many ? ` <span class="soft">${i + 1} of ${L.length}</span>` : ''}</p>${z.ans ? `<button class="btn full" data-choose>Choose this</button>` : ''}</div>`;
     const im = $('.zw img', d), w = $('.zw', d); let k = 1;
     const set = (n, x, y) => { k = n; if (n === 1) { im.removeAttribute('style'); return; } im.style.cssText = `width:${n * 100}%;height:auto;object-fit:initial`; w.scrollTo(x * im.offsetWidth - w.clientWidth / 2, y * im.offsetHeight - w.clientHeight / 2); };
     if (im) {
@@ -466,6 +465,10 @@ function facts(s) {
   const def = DB.chars[s.g].chars, one = (q, a) => `<div><dt>${esc(q)}</dt><dd>${esc(a)}</dd></div>`;
   return `<dl class="facts">${one('Size', sizeText(s))}${Object.entries(s.t).filter(([c]) => def[c] && c !== 'hab' && c !== 'venom').map(([c, v]) => one(def[c].q.replace(/ \(.*\)/, ''), c === 'rows' ? v.join('/') : v.map(x => K.label(def[c], x)).join(' or '))).join('')}${s.t.hab ? one('Habitat', s.t.hab.map(x => def.hab.states[x]).join(', ')) : ''}</dl>`;
 }
+function belly(s) {
+  const u = DB.under[s.n]; if (!u) return ''; const t = s.g === 'turtle' ? 'Plastron' : 'Belly', z = zput([{ src: u.f, big: u.url, cap: `<b>${t}</b>. ${full(s)}, photo ${esc(u.by)}, ${u.lic}` }]);
+  return `<figure class="under"><button class="pic" data-z="${z}:0" aria-label="Magnify: ${t.toLowerCase()}"><img src="${u.f}" alt="${t} of ${esc(s.c)}"><span class="mag">${icon('find')}</span></button><figcaption><b>${t}.</b> Photo <a href="https://www.inaturalist.org/${u.obs ? `observations/${u.obs}` : `photos/${u.id}`}" target="_blank" rel="noopener">${esc(u.by)}</a>, ${u.lic}</figcaption></figure>`;
+}
 const cited = (s, k) => (s.src || []).filter(x => x[2].includes(k)).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join('; ');
 function young(s) {
   const own = s.es || s.ls, src = [...new Set([cited(s, 'e'), cited(s, 'l')].filter(Boolean))].join('; ');
@@ -492,7 +495,7 @@ async function species(id) {
   const P = DB.photos.p[n] || {}, kinds = [['a', 'Adults'], ['j', 'Young'], ['l', s.g === 'frog' ? 'Tadpoles' : 'Larvae'], ['e', 'Eggs']].filter(([k]) => P[k]?.length), has = drawn(n);
   V.sp.innerHTML = `<div class="bar">${back}<button class="btn" data-pick="${esc(n)}" aria-pressed="${S.sel.has(n)}">${S.sel.has(n) ? 'Picked' : 'Pick'}</button></div><div class="body"><div id="slides">${show(s, 24, kinds[0]?.[0] || 'a')}</div><div class="pad">${kinds.length > 1 ? `<div class="kinds">${kinds.map(([k, t], i) => `<button class="chip" data-kind="${k}" aria-pressed="${!i}">${t} (${P[k].length})</button>`).join('')}</div>` : ''}
 <div class="names"><h1>${esc(s.c)}${s.al ? INV : ''}</h1><p class="sci">(${esc(s.n)})</p><p class="soft">${esc(s.a)}. ${esc(s.f)}${s.t.venom ? '. <b>Venomous</b>' : ''}</p></div><p class="lead">${prose(s.d, s.n.split(' ')[0])}</p>${S.res ? `<p class="flag"><b>${esc(S.loc.label)}:</b> ${whereText(s)}</p>` : ''}
-<div class="duo"><div><div class="sec"><h2>How to identify it</h2>${facts(s)}<p class="soft small" style="margin-top:12px">${cited(s, 'd') ? `Summary at the top from ${cited(s, 'd')}. The table was compiled for this app. Use it as a guide.` : 'Compiled for this app. Use it as a guide.'}</p></div>${s.x ? doubles(s) : ''}${similar(s)}</div>
+<div class="duo"><div><div class="sec"><h2>How to identify it</h2>${belly(s)}${facts(s)}<p class="soft small" style="margin-top:12px">${cited(s, 'd') ? `Summary at the top from ${cited(s, 'd')}. The table was compiled for this app. Use it as a guide.` : 'Compiled for this app. Use it as a guide.'}</p></div>${s.x ? doubles(s) : ''}${similar(s)}</div>
 <div><div class="sec"><h2>Range</h2>${has ? `<canvas class="mini" data-mini="${esc(n)}" role="img" aria-label="Range map" style="margin-top:10px"></canvas>` : ''}<p class="soft small" style="margin-top:8px">${srcText(s)}</p></div>${voice(s)}<div class="sec"><h2>${s.g === 'frog' ? 'Eggs and tadpoles' : s.g === 'salamander' ? 'Eggs and larvae' : 'Eggs and young'}</h2>${young(s)}</div>${kin(s)}</div></div>
 <div id="lit" class="txt"></div><div class="sec txt" id="bg"></div><div class="sec"><h2>Name and sources</h2><p>Named by ${esc(s.a)}. Names follow the SSAR checklist.</p>${s.ref?.length ? `<ul class="ref">${s.ref.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><div class="sec txt" id="arts"></div></div></div>`;
   literature(s, id); V.sp.scrollTop = 0; if (has) base().then(() => minis(V.sp));

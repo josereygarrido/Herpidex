@@ -7,7 +7,7 @@ Install it from the [latest release](https://github.com/josereygarrido/Herpidex/
 ## What it does
 
 - **Species.** The species list for your location, or for a city, county, state, ecoregion, watershed or pair of coordinates. Choose a radius in miles, or search the watershed (HUC6 to HUC12), county, state or ecoregion (levels I to IV) around the point. Introduced species carry a pink mark and can be switched off.
-- **Key.** A key built on the spot from the species you picked or everything at that place, with photos or drawings of each feature and the age of each split.
+- **Key.** A key built on the spot from the species you picked or everything at that place, with photos of each feature and the age of each split.
 - **Tree.** The phylogeny of just those species.
 - **Maps.** Every species at that place, together or one at a time. Darker green means more species. Introduced ranges are pink.
 - **Place.** Coordinates to copy, the EPA ecoregion, watershed, geology, and the public PARCA you are in, or the nearest one and its direction.

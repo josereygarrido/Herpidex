@@ -31,3 +31,9 @@ test('the tree holds the SSAR species and nothing else', async () => {
   for (const n of DB.tree) if (n[0] >= 0 && !n[2]) { let p = n[0]; while (p > 0 && DB.tree[p][2]) p = DB.tree[p][0]; assert.ok(DB.tree[p][1] >= n[1] - 1e-6, JSON.stringify(n)); }
 });
 test('published records draw as spots', () => { const q = G.spots(DB.ranges.get('Desmognathus lycos'), DB.grid, 2); assert.ok(q.length >= 5 && q.length <= 13, String(q.length)); const [lo, la] = G.unproj(...q[0]); assert.ok(lo > -83.5 && lo < -76.5 && la > 33 && la < 37.5, JSON.stringify([lo, la])); });
+test('belly photos', async () => {
+  const names = Object.keys(DB.under); assert.ok(names.length > 120, String(names.length));
+  for (const n of names) { const u = DB.under[n]; assert.ok(DB.by.has(n), n); assert.ok(u.by && u.lic && u.obs && u.url, n); assert.ok((await readFile(new URL('../public/' + u.f, import.meta.url))).length > 2000, n); }
+  const L = DB.sp.filter(s => s.g === 'snake'), q = D.undersides(L, 'belly', 'check'); assert.ok(q.length && q.every(x => DB.by.get(x.n).t.belly.includes('check')));
+  assert.ok(!D.undersides(DB.sp.filter(s => s.g === 'lizard'), 'belly', 'plain').some(x => x.n === 'Phrynosoma blainvillii')); // that photo shows a spotted belly
+});
