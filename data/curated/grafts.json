@@ -13,7 +13,6 @@
   "Pseudacris hypochondriaca": "Pseudacris regilla",
   "Pseudacris sierra": "Pseudacris regilla",
   "Necturus louisianensis": "Necturus maculosus",
-  "Siren nettingi": "Siren intermedia",
   "Ameiva praesignis": "Ameiva ameiva",
   "Macrochelys suwanniensis": "Macrochelys temminckii",
   "Kinosternon hippocrepis": "Kinosternon subrubrum",
@@ -39,14 +38,12 @@
   "Agkistrodon conanti": "Agkistrodon piscivorus",
   "Crotalus ornatus": "Crotalus molossus",
   "Crotalus pyrrhus": "Crotalus mitchellii",
-  "Crotalus stephensi": "Crotalus mitchellii",
   "Heterodon kennerlyi": "Heterodon nasicus",
   "Rena segrega": "Rena humilis",
   "Storeria victa": "Storeria dekayi",
   "Tantilla oolitica": "Tantilla relicta",
   "Phrynosoma ornatissimum": "Phrynosoma hernandesi",
   "Sceloporus becki": "Sceloporus occidentalis",
-  "Uma thurmanae": "Uma rufopunctata",
   "Urosaurus microscutatus": "Urosaurus nigricaudus",
   "Acris blanchardi": "Acris crepitans",
   "Gastrophryne mazatlanensis": "Gastrophryne olivacea",
@@ -54,7 +51,8 @@
   "Eurycea robusta": "Eurycea rathbuni",
   "Trimorphodon lyrophanes": "Trimorphodon biscutatus",
   "Trimorphodon vilkinsonii": "Trimorphodon lambda",
-  "Lepidochelys kempii": "Lepidochelys olivacea"
+  "Lepidochelys kempii": "Lepidochelys olivacea",
+  "Crotalus stephensi": "Crotalus tigris"
  },
  "mrca": {
   "Ophisaurus mimicus": [
@@ -100,6 +98,10 @@
   "Plethodon grobmani": [
    "Plethodon ocmulgee",
    "Plethodon savannah"
+  ],
+  "Siren nettingi": [
+   "Siren intermedia",
+   "Siren lacertina"
   ]
  },
  "hybrid": {
@@ -119,6 +121,11 @@
   "Eretmochelys imbricata": [
    "Caretta caretta",
    "Lepidochelys olivacea"
+  ],
+  "Uma thurmanae": [
+   "Uma notata",
+   "Uma inornata",
+   "Uma rufopunctata"
   ]
  }
 }

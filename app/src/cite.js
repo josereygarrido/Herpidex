@@ -21,12 +21,14 @@ export function accounts(s) {
   const u = DB.status?.sp[s.n]?.u; if (u) o.push(['NatureServe Explorer', 'https://explorer.natureserve.org' + u]); return o.map(([t, l]) => a(l, t)).join(', ');
 }
 export const proof = (n, ch, st) => (DB.cite.sp[n]?.[ch] || []).filter(e => st == null || e[0] === st);
-const entry = (n, e) => { const s = DB.by.get(n), w = esc(e[2]); return `<li><b>${esc(s.c)}</b> (<i>${esc(n)}</i>)${e[3] === 2 ? `, for its family: “${w}”` : e[3] ? `: “${w}”` : `: ${w}`}<br>${refLine(DB.cite.src[e[1]])}</li>`; };
+const entry = (n, e) => { const s = DB.by.get(n), w = esc(e[2]); return `<li><b>${esc(s.c)}</b> (<i>${esc(n)}</i>)${e[3] === 2 ? `, for ${esc(e[4] || 'its family')}: “${w}”` : e[3] ? `${e[4] ? `, as <i>${esc(e[4])}</i>` : ''}: “${w}”` : `: ${w}`}<br>${refLine(DB.cite.src[e[1]])}</li>`; };
 /** Body of the citation card for one answer: papers for up to four species in play, or where to check. */
 export function body(ch, st, list, label) {
   const got = list.flatMap(n => proof(n, ch, st).map(e => [n, e])), shown = got.slice(0, 4), s = DB.by.get(list[0]);
   return `<p class="ct">${esc(label)}</p>${shown.length ? `<ul>${shown.map(x => entry(...x)).join('')}</ul>${got.length > 4 ? `<p class="soft">Papers cover ${got.length} of the ${list.length} species.</p>` : ''}` : `<p><b>No paper linked yet.</b> General knowledge, needs checking.</p>${s ? `<p>Check ${accounts(s)}</p>` : ''}`}`;
 }
+/** The paper behind a species the published tree leaves out. */
+export const placed = n => { const r = DB.cite.rel?.[n], s = DB.by.get(n); return r == null ? '' : `<p class="cites">${esc(s.c)} (<i>${esc(n)}</i>): ${r ? `“${esc(r[1])}” ${refLine(DB.cite.src[r[0]])}` : 'no paper linked for its place yet.'}</p>`; };
 const CARDS = []; export const clearCards = () => { CARDS.length = 0; };
 /** Attributes that make any element show a citation card; `make` builds the HTML when it opens. */
 export const card = make => `data-cite="${CARDS.push(make) - 1}"`;

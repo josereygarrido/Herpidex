@@ -42,7 +42,11 @@ USGS frog call recordings are used there by permission of their owners, so the a
 
 ## Sources for characters
 
-`pipeline/24_evidence.py` looks for each character of the key in the quoted descriptions, the NatureServe diagnoses, the papers in `sourced.txt` and the AmphibiaWeb family accounts, one clause at a time. The matches were then read by eye and the wrong ones are listed in the script. A character with a match shows a Source button. The key marks the others "Unsourced".
+`pipeline/24_evidence.py` looks for each character of the key in the quoted descriptions, the NatureServe diagnoses, the papers in `sourced.txt` and the AmphibiaWeb family accounts, one clause at a time. The matches were then read by eye and the wrong ones are listed in the script. `data/curated/library.json` adds passages from page scans in the Biodiversity Heritage Library, each read by eye against its page, with the work, the page and the name used there. Old names often covered what are now several species, so the source card shows the old name. Statements about a whole genus or family are used only where no passage covers the species itself, and the card says so. A character with a match shows a Source button. The key marks the others "Unsourced".
+
+As of 2026-12-31, 3,823 of 7,062 characters have a source, 1,765 of them for the species itself. Habitat and venom are not counted. Where the literature contradicted a character it was corrected: skin folds (collared, leopard and horned lizards, desert iguana, Gila monster, spiny-tailed iguanas), head width (garter, patch-nosed and glossy snakes, where authors disagree, so both answers fit), the collar of the reticulate collared lizard and the anal plate of the thornscrub hook-nosed snake.
+
+`pipeline/26_placed.py` holds the paper behind each species the published trees leave out. Species without one say so under Closest relatives.
 
 ## When an introduced species is listed
 

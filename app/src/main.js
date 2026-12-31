@@ -536,7 +536,7 @@ function similar(s) {
 function kin(s) {
   const T = DB.tree, under = (k, p) => { while (k >= 0 && k !== p) k = T[k][0]; return k === p; }; let p = T[DB.tip.get(s.n)]?.[0] ?? -1, sis = [];
   while (p >= 0 && !(sis = DB.sp.filter(o => o.n !== s.n && under(DB.tip.get(o.n), p))).length) p = T[p][0]; if (!sis.length) return '';
-  const a = o => `<a href="${link(o.n)}">${full(o)}</a>`; return `<div class="sec"><h2>Closest relatives</h2><p>${sis.length <= 4 ? sis.map(a).join(', ') : `A group of ${sis.length} species that includes ${a(sis[0])}`}. Split ${D.ageText({ i: p, age: T[p][1], flag: T[p][2] })}.</p>${T[p][2] === 1 ? `<p class="cites">The published tree leaves out one of them, so it is placed by its named relatives. Tree: ${Cite.refLine(Cite.treeFor(s.g))}</p>` : dates(s.g)}</div>`;
+  const a = o => `<a href="${link(o.n)}">${full(o)}</a>`; return `<div class="sec"><h2>Closest relatives</h2><p>${sis.length <= 4 ? sis.map(a).join(', ') : `A group of ${sis.length} species that includes ${a(sis[0])}`}. Split ${D.ageText({ i: p, age: T[p][1], flag: T[p][2] })}.</p>${T[p][2] === 1 ? `<p class="cites">The published tree leaves out one of them, so it is placed by its named relatives. Tree: ${Cite.refLine(Cite.treeFor(s.g))}</p>` : dates(s.g)}${[s, ...sis.length <= 4 ? sis : []].map(o => Cite.placed(o.n)).join('')}</div>`;
 }
 function voice(s) {
   if (s.g !== 'frog') return ''; const call = DB.calls[s.n] || [];

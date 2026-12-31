@@ -56,4 +56,11 @@ adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`); await wait(6000)
 const z = await _android.devices().then(x => x[0]), u = await (await z.webView({ pkg: PK })).page(); await u.waitForFunction(() => window.HX && document.querySelector('#ed textarea'), null, { timeout: 30000 }); shot('13-restored');
 assert.equal(await u.evaluate(() => document.querySelector('#ed textarea').value), 'half note'); await u.evaluate(() => { location.hash = 'sp/Desmognathus_monticola'; }); await wait(2500);
 assert.equal(await u.evaluate(() => document.querySelector('.lifeform').elements.note.value), 'half entry'); assert.equal(await u.evaluate(() => HX.Life.all().length), 1); step('nothing typed was lost'); await z.close();
+// Is it the app or the phone's own web view that ties to Play services? Android's plain HTML viewer has a web view and none of this app's code.
+for (const [name, target] of [['plain web view', 'com.android.htmlviewer/.HTMLViewerActivity'], ['Herpidex', `${PK}/.MainActivity`]]) {
+  const pk = target.split('/')[0]; tryAdb('shell', 'am', 'force-stop', PK); tryAdb('shell', 'am', 'force-stop', 'com.android.htmlviewer'); tryAdb('shell', 'sh', '-c', `'echo "<p>Test</p>" > /data/local/tmp/t.html; chmod 644 /data/local/tmp/t.html'`); await wait(12000);
+  const t0 = Date.now(); console.log(`${name}: ${tryAdb('shell', 'am', 'start', '-n', target, '-a', 'android.intent.action.VIEW', '-d', 'file:///data/local/tmp/t.html', '-t', 'text/html').trim().split('\n').pop()}`);
+  for (let i = 0; i < 5; i++) { console.log(`  after ${((Date.now() - t0) / 1000).toFixed(1)} s, tied to Play fonts: ${holders().some(l => l.includes(pk)) ? 'yes' : 'no'}`); await wait(700); }
+  const id = () => tryAdb('shell', 'pidof', pk).trim(), a = id(), g = tryAdb('shell', 'pidof', 'com.google.android.gms.persistent').trim(); tryAdb('shell', 'kill', '-9', g); await wait(6000); const b = id(); console.log(`  process ${a} then ${b}: ${!a ? 'never started' : a === b ? 'stayed open' : 'was closed'} when Play services restarted`);
+}
 assert.deepEqual(errs, []); assert.equal(off, n); assert.ok(back !== '#key'); assert.ok(located, 'the phone location button did not work');

@@ -12,6 +12,10 @@ test('typed coordinates are read', () => { const c = L.coords('35.05, -83.19'); 
 test('every citation names a character the species has, and links to its source', () => {
   for (const [n, E] of Object.entries(DB.cite.sp)) for (const [ch, R] of Object.entries(E)) for (const [st, i, x] of R) { assert.ok(DB.by.get(n).t[ch].includes(st), `${n} ${ch} ${st}`); assert.ok(DB.cite.src[i][3].startsWith('https://') && x, n); }
 });
+test('sources of a genus or family say so, and hand-placed species name their paper', () => {
+  for (const [n, E] of Object.entries(DB.cite.sp)) for (const R of Object.values(E)) for (const [, , , k, of] of R) assert.ok(k !== 2 || of, n);
+  for (const [n, r] of Object.entries(DB.cite.rel)) { assert.ok(DB.by.has(n), n); assert.ok(!r || (DB.cite.src[r[0]][3].startsWith('https://') && r[1]), n); }
+});
 test('status is present and names known species', () => {
   assert.ok(Object.keys(DB.status.sp).length > 700); for (const n of Object.keys(DB.status.sp)) assert.ok(DB.by.has(n), n); assert.equal(DB.status.sp['Glyptemys muhlenbergii'].g[0], 'G');
   for (const [q, l] of Object.entries(DB.status.law)) for (const n of [...Object.keys(l.sp), ...Object.keys(l.t || {})]) assert.ok(DB.by.has(n), `${q} ${n}`);

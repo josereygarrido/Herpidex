@@ -4,7 +4,7 @@ bottae;30-80;rows=32-53;Northern rubber boa. Rubbery loose skin, tail blunt like
 @Lichanura;scale=smooth anal=1 pupil=vert head=same patt=stripe belly=mott dcol=grey pit=n hab=rock;Live-bearing, 1-12 young.;Young paler with sharper stripes.
 orcutti;50-110;cx=rosy;Northern three-lined boa. Stripes orange to brown, often with ragged edges. S California and W Arizona.
 trivirgata;50-90;cx=rosy;Rosy boa. Three sharp dark brown stripes on cream. SW Arizona and extreme S San Diego County.
-@Arizona;scale=smooth anal=1 pupil=vert head=same patt=blotch belly=plain dcol=pale pit=n hab=sand;3-24 eggs.;Same as adult.
+@Arizona;scale=smooth anal=1 pupil=vert head=same/wide patt=blotch belly=plain dcol=pale pit=n hab=sand;3-24 eggs.;Same as adult.
 elegans;65-140;rows=29-35 cx=glossy;Eastern glossy. Shiny, bleached tan with many blotches, longer tail, 2 preocular scales in eastern forms. Plains to W Texas.
 occidentalis;65-130;rows=27-31 cx=glossy;Western glossy. Shorter tail, one preocular. California, Arizona, Nevada.
 @Bogertophis;scale=weak anal=2 pupil=round head=wide patt=plain belly=plain dcol=yellow pit=n hab=rock;2-11 eggs.;Same as adult.
@@ -24,7 +24,7 @@ margaritiferus;75-125;rows=17;Speckled racer. Yellow dot on every scale of a dar
 streckeri;14-48;rows=17 snout=up;Tamaulipan hook-nosed. Small upturned snout, rostral touches the frontal. S Texas.
 @Gyalopion;scale=smooth anal=2 pupil=round head=same patt=bands belly=plain dcol=brown pit=n hab=open;1-4 eggs.;Same as adult.
 canum;18-38;rows=17 snout=up;Chihuahuan hook-nosed. Brown bands with dark edges on tan, upturned snout, pops its vent.
-quadrangulare;15-30;rows=17 snout=up dcol=pale;Thornscrub hook-nosed. Black saddles on ash with rusty side stripe. Santa Cruz County, Arizona.
+quadrangulare;15-30;anal=1 rows=17 snout=up dcol=pale;Thornscrub hook-nosed. Black saddles on ash with rusty side stripe. Santa Cruz County, Arizona.
 @Lampropeltis;scale=smooth anal=1 pupil=round head=same patt=bands belly=check dcol=black pit=n hab=forest;2-20 eggs stuck in a cluster.;Brighter than adult.
 alterna;60-140;rows=23-27 head=wide dcol=grey hab=rock;Gray-banded. Grey with black-edged bands, orange or not, big eyes. Trans-Pecos.
 annulata;45-100;patt=ring3 cx=milk;Mexican milksnake. Broad red rings, black snout, black belly. S Texas.
@@ -80,7 +80,7 @@ melanoleucus;120-230;rows=27-33 dcol=pale;Eastern pine. White to tan with dark b
 ruthveni;90-160;rows=28-33;Louisiana pine. Only 28-42 blotches, very different front to back. W Louisiana, E Texas.
 @Rhinocheilus;scale=smooth anal=1 pupil=round head=same patt=bands belly=plain dcol=red pit=n hab=open;4-11 eggs.;Less red.
 lecontei;50-105;rows=23;Long-nosed. Black saddles with cream flecks, red between, long pointed snout, mostly undivided scales under the tail.
-@Salvadora;scale=smooth anal=2 pupil=round head=same patt=stripe belly=plain dcol=grey pit=n hab=open;4-12 eggs.;Same as adult.
+@Salvadora;scale=smooth anal=2 pupil=round head=same/wide patt=stripe belly=plain dcol=grey pit=n hab=open;4-12 eggs.;Same as adult.
 deserticola;55-110;rows=17 cx=patch;Big Bend patch-nosed. Thin dark line on 4th row, one upper lip scale reaching the eye, orange-tinged belly.
 grahamiae;55-110;rows=17;Eastern (mountain) patch-nosed. Pale wide back stripe with dark edges, chin shields touching or nearly.
 hexalepis;50-115;rows=17 cx=patch;Western patch-nosed. Large curled nose scale, usually no upper lip scale touching the eye.
@@ -200,7 +200,7 @@ pygaea;25-55;rows=17;Black swamp. Shiny black, plain red belly with black tabs a
 dekayi;23-50;rows=17 cx=brown;Dekay's brown. Two rows of dark spots along a pale back stripe, dark downward bar on side of head, no loreal.
 occipitomaculata;20-40;rows=15 belly=red patt=stripe;Red-bellied. Red-orange belly, three pale spots on the nape.
 victa;23-48;rows=15 cx=brown;Florida brown. Broad pale band across the head, 15 rows. Peninsular Florida.
-@Thamnophis;scale=keeled anal=1 pupil=round head=same patt=stripe belly=plain dcol=black pit=n hab=pond;Live-bearing, 5-40 young.;Same as adult.
+@Thamnophis;scale=keeled anal=1 pupil=round head=same/wide patt=stripe belly=plain dcol=black pit=n hab=pond;Live-bearing, 5-40 young.;Same as adult.
 atratus;45-100;rows=17-21 hab=stream cx=westgarter;Aquatic. Yellow-orange mid-stripe or weak, pale throat, narrow snout. Coastal California and Oregon.
 brachystoma;25-55;rows=17;Short-headed. Tiny head no wider than the neck, no spots between stripes. NW Pennsylvania, SW New York.
 butleri;38-70;rows=19;Butler's. Small head; side stripe on row 3 and overlapping rows 2 and 4. Great Lakes.

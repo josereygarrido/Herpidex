@@ -28,13 +28,13 @@ cristatellus;4-8;dcol=brown;Crested anole, introduced. Males with tail crest; gr
 cybotes;5-8;dcol=brown;Large-headed anole, introduced. Big head, pale yellow dewlap. S Florida.
 equestris;10-19;;Knight anole, introduced. Giant, green, yellow bar at shoulder and lip, bony casque.
 sagrei;4-7;dcol=brown patt=diamond;Brown anole, introduced. Red-orange dewlap with pale edge; females with pale back stripe with scalloped edges.
-@Crotaphytus;limb=4 scal=granular lid=y pads=n fold=n coll=2 belly=plain patt=spots dcol=green hab=rock;3-14 eggs in sandy burrows; females turn orange-barred.;Young strongly banded.
+@Crotaphytus;limb=4 scal=granular lid=y pads=n fold=y coll=2 belly=plain patt=spots dcol=green hab=rock;3-14 eggs in sandy burrows; females turn orange-barred.;Young strongly banded.
 bicinctores;8-11;dcol=brown patt=bands;Great Basin collared. Tail flattened side to side with pale stripe; brown with orange bands; front collar band complete at throat. 
 collaris;8-13;;Eastern collared. Two black collars, black mouth lining, round tail, green to yellow-brown with white spots.
 nebrius;8-11;dcol=pale;Sonoran collared. Pale tan with large white spots fading on sides. SW Arizona.
-reticulatus;8-14;dcol=brown patt=net;Reticulate collared. Pale net with rows of black blotches. S Texas thorn scrub.
+reticulatus;8-14;coll=2/none dcol=brown patt=net;Reticulate collared. Pale net with rows of black blotches. S Texas thorn scrub.
 vestigium;8-12;dcol=brown patt=bands;Baja California collared. Thin white crossbars, rear collar widely broken. Desert slopes of S California.
-@Gambelia;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plain patt=spots dcol=pale hab=open;2-12 eggs; females gain orange bars.;Young with reddish spots and bold crossbars.
+@Gambelia;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=plain patt=spots dcol=pale hab=open;2-12 eggs; females gain orange bars.;Young with reddish spots and bold crossbars.
 copeii;8-13;cx=leopardl;Cope's leopard. Darker with few or no head spots. S San Diego County.
 sila;8-12;patt=bands;Blunt-nosed leopard. Short blunt snout, crossbars kept as adult, throat with grey spots. San Joaquin Valley.
 wislizenii;8-14;cx=leopardl;Long-nosed leopard. Many dark spots, pale crossbars, grey throat streaks, big head.
@@ -43,9 +43,9 @@ brevis;4-6;cx=bandgecko;Texas banded gecko. Bands break into mottling with age; 
 reticulatus;7-10;patt=spots;Reticulate banded gecko. Large, brown spots and rows of bumps on the back. Big Bend.
 switaki;5-9;patt=spots dcol=brown;Switak's (barefoot) gecko. Dark with round pale spots, bumps on the back, banded tail. E San Diego County.
 variegatus;4-7;cx=bandgecko;Western banded gecko. Pinkish cream with brown bands; 6 or more pores in an unbroken row.
-@Heloderma;limb=4 scal=beaded lid=y pads=n fold=n coll=none belly=mott patt=net dcol=orange hab=open;2-12 large eggs that overwinter.;Young with four or five clear saddles.
+@Heloderma;limb=4 scal=beaded lid=y pads=n fold=y coll=none belly=mott patt=net dcol=orange hab=open;2-12 large eggs that overwinter.;Young with four or five clear saddles.
 suspectum;23-36;;Gila monster. Venomous. Bead-like scales, black with pink or orange, black face, fat tail.
-@Dipsosaurus;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plain patt=net dcol=pale hab=sand;3-8 eggs.;Young with clear dark bars.
+@Dipsosaurus;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=plain patt=net dcol=pale hab=sand;3-8 eggs.;Young with clear dark bars.
 dorsalis;10-15;;Desert iguana. Single low crest of keeled scales down the back, brown net on pale grey, long banded tail.
 @Sauromalus;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=plain patt=bands dcol=black hab=rock;5-16 eggs, about every other year.;Young banded, yellow and black tail.
 ater;13-23;;Common chuckwalla. Flat, pot-bellied with loose skin folds on neck and sides, blunt tail.
@@ -61,7 +61,7 @@ propinqua;4-7;;Keeled earless. Keeled back scales, long tail. Sandy S Texas and 
 subcaudalis;4-6;patt=blotch cx=spotear;Tamaulipan spot-tailed earless. Dark spots under the tail, unfused blotches. S Texas.
 @Petrosaurus;limb=4 scal=granular lid=y pads=n fold=y coll=1 belly=blue patt=bands dcol=grey hab=rock;2-6 eggs.;Same as adult.
 mearnsi;6-11;;Banded rock. Very flat, single black collar, smooth back scales but spiny tail. S California boulders.
-@Phrynosoma;limb=4 scal=horned lid=y pads=n fold=n coll=none belly=plain patt=blotch dcol=brown hab=open;10-40 eggs (hernandesi and douglasii bear live young).;Tiny, short-horned copy.
+@Phrynosoma;limb=4 scal=horned lid=y pads=n fold=y coll=none belly=plain patt=blotch dcol=brown hab=open;10-40 eggs (hernandesi and douglasii bear live young).;Tiny, short-horned copy.
 blainvillii;6-11;;Coast horned. Two rows of side fringe scales, pointed chin scales in several rows, dark neck blotches. California.
 cornutum;6-13;;Texas horned. Two long central horns, two rows of side fringe, pale line down the back, dark bars from the eye.
 douglasii;3-7;cx=shorthorn;Pygmy short-horned. Horns reduced to nubs pointing up, deep notch at rear of head. Pacific Northwest.
@@ -186,7 +186,7 @@ lugubris;3-5;;Mourning gecko, introduced. All-female, small, W marks on back, cl
 @Phelsuma;limb=4 scal=granular lid=n pads=y fold=n coll=none belly=plain patt=spots dcol=green hab=tree;2 sticky eggs.;Dull green.
 grandis;10-14;;Madagascar giant day gecko, introduced. Bright green, red line from nostril to eye, red back spots. Keys.
 laticauda;4-7;;Gold dust day gecko, introduced. Yellow dust on the neck, three red bars on the lower back.
-@Ctenosaura;limb=4 scal=spinytail lid=y pads=n fold=n coll=none belly=plain patt=bands dcol=grey hab=rock;12-50 eggs.;Young bright green.
+@Ctenosaura;limb=4 scal=spinytail lid=y pads=n fold=y coll=none belly=plain patt=bands dcol=grey hab=rock;12-50 eggs.;Young bright green.
 macrolopha;20-35;;Sonoran spiny-tailed iguana, introduced. Rings of spines on tail. Arizona-Sonora Desert Museum grounds.
 similis;20-45;cx=ctenosaura;Black spiny-tailed iguana, introduced. Rings of spines on tail, dark bands. SW Florida.
 pectinata;20-35;cx=ctenosaura;Mexican spiny-tailed iguana, introduced. Rings of spines on tail; adults often blotched black and pale, with weaker bands than the black spiny-tailed iguana. Miami, Brownsville.
