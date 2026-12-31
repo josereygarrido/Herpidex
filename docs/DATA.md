@@ -29,10 +29,20 @@
 | Geology | Macrostrat, fetched live | CC BY 4.0 |
 | Photos, calls | iNaturalist observers | CC0, CC BY, CC BY-SA, CC BY-NC or CC BY-NC-SA, shown with each |
 | Silhouettes | PhyloPic, listed in `data/curated/silhouettes/credits.json` | CC0 or CC BY 4.0, credited in the app |
-| Background text | Wikipedia, shortened | CC BY-SA 4.0, linked on each page |
+| Habitat, breeding, diagnosis, ranks (global, national, state) and IUCN category | NatureServe Explorer, long passages shortened | CC BY 4.0, linked on each page |
+| Federal listings | USFWS ECOS | Public domain |
+| State action plan listings | USGS Species of Greatest Conservation Need database, [doi 10.5066/P9OLCQR1](https://doi.org/10.5066/P9OLCQR1) | Public domain |
+| State legal categories | `data/curated/state_law.json`: Georgia, North Carolina, South Carolina and Virginia, each linked to the agency list or rule | Facts only. Other states are marked as not sourced yet |
+| Family characters | AmphibiaWeb family accounts | CC BY-NC 4.0; short quotes with a link |
+| Satellite and topographic basemaps | USGS The National Map, fetched live | Public domain |
+| Street basemap, address and landmark search | OpenStreetMap tiles and Nominatim, fetched live when asked | © OpenStreetMap contributors, ODbL |
 | Fonts | Londrina Solid, Alegreya Sans | SIL Open Font License |
 
 USGS frog call recordings are used there by permission of their owners, so the app links to the USGS Frog Quiz instead of copying them.
+
+## Sources for characters
+
+`pipeline/24_evidence.py` looks for each character of the key in the quoted descriptions, the NatureServe diagnoses, the papers in `sourced.txt` and the AmphibiaWeb family accounts, one clause at a time. The matches were then read by eye and the wrong ones are listed in the script. A character with a match shows a Source button. The key marks the others "Unsourced".
 
 ## When an introduced species is listed
 

@@ -8,5 +8,6 @@
   },
   "server": {
     "errorPath": "update.html"
-  }
+  },
+  "appendUserAgent": "Herpidex/1.3 (+https://github.com/josereygarrido/Herpidex)"
 }

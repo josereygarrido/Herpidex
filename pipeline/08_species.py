@@ -64,20 +64,5 @@ for o in out:
             for x, y in US: o[k] = o[k].replace(x, y)
 keep = {r['sci'] for r in ssar if not r.get('alien') or meta[r['sci']]['kind'] != 'none'}
 print('species', len(out), 'missing traits', sorted(keep-seen), 'extra', sorted(seen-keep)); print('errors', len(err), collections.Counter(e.split(' ', 2)[-1] for e in err).most_common(60))
-try: W = json.load(open(ROOT/'data/raw/wiki.json'))
-except FileNotFoundError: W = {}
 cx = collections.Counter(o.get('x') for o in out); print('one-member complexes', [k for k, v in cx.items() if v == 1])
-def clip(s, n):
-    s = re.sub(r'\s+', ' ', s); 
-    if len(s) <= n: return s
-    s = s[:n]; return s[:s.rfind('. ')+1] or s+'…'
-bg = {}
-for o in out:
-    w = W.get(o['n'])
-    if not w: continue
-    S = w['sec']; f = lambda *ks: next((S[k] for k in S if any(q in k for q in ks) and len(S[k]) > 60), None); b = {'u': w['url'], 'rev': w['rev'], 'lead': clip(S['lead'], 420)}
-    for k, ks, n in (('desc', ('description', 'identification', 'appearance', 'characteristic'), 900), ('hab', ('habitat',), 420), ('rep', ('reproduc', 'breeding', 'life cycle', 'life history'), 600), ('ety', ('etymology', 'taxonomy and etym'), 360)):
-        v = f(*ks)
-        if v: b[k] = clip(v, n)
-    bg[o['n']] = b
-json.dump({'chars': C, 'sp': out}, open(ROOT/'app/public/data/species.json', 'w'), separators=(',', ':'), ensure_ascii=False); json.dump(bg, open(ROOT/'app/public/data/background.json', 'w'), separators=(',', ':'), ensure_ascii=False); print('background', len(bg))
+json.dump({'chars': C, 'sp': out}, open(ROOT/'app/public/data/species.json', 'w'), separators=(',', ':'), ensure_ascii=False)
