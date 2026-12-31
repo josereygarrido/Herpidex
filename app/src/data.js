@@ -24,9 +24,6 @@ export async function load() {
   DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} }));
 }
 
-/** Belly, vent or plastron photos of the species in `L` that show this answer. A species that varies is used only for the color in its photo. */
-export const undersides = (L, ch, st) => L.map(s => ({ s, u: DB.under[s.n], v: s.t[ch] || [] })).filter(({ u, v }) => u && v.includes(st) && (u.st ? u.st === st : v.length === 1)).map(({ s, u }) => ({ ...u, src: u.f, big: u.url, n: s.n }));
-
 /* ---- area rasters ---- */
 /** Reads one row's runs. The watershed file stores each id as the difference from the run before it. */
 function runs(L, r) { const next = reader(L.b, L.off[r]), n = next(); let id = 0; return { n, len: next, id: L.delta ? () => { const v = next(); return id += v % 2 ? -(v + 1) / 2 : v / 2; } : next }; }

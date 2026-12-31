@@ -6,6 +6,7 @@ import * as Cite from './cite.js';
 import * as Y from './layers.js';
 import * as Life from './life.js';
 import * as Notes from './notes.js';
+import * as Pics from './pics.js';
 import { animal, edge, rock, icon } from './art.js';
 
 const { DB } = D, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -18,7 +19,7 @@ const store = {
 const GR = ['salamander', 'frog', 'caecilian', 'turtle', 'crocodilian', 'lizard', 'snake'];
 const GN = { salamander: 'Salamanders', frog: 'Frogs and toads', caecilian: 'Caecilians', turtle: 'Turtles', crocodilian: 'Crocodilians', lizard: 'Lizards', snake: 'Snakes' };
 const ST = { AL: 'Alabama', AZ: 'Arizona', AR: 'Arkansas', CA: 'California', CO: 'Colorado', CT: 'Connecticut', DE: 'Delaware', DC: 'District of Columbia', FL: 'Florida', GA: 'Georgia', ID: 'Idaho', IL: 'Illinois', IN: 'Indiana', IA: 'Iowa', KS: 'Kansas', KY: 'Kentucky', LA: 'Louisiana', ME: 'Maine', MD: 'Maryland', MA: 'Massachusetts', MI: 'Michigan', MN: 'Minnesota', MS: 'Mississippi', MO: 'Missouri', MT: 'Montana', NE: 'Nebraska', NV: 'Nevada', NH: 'New Hampshire', NJ: 'New Jersey', NM: 'New Mexico', NY: 'New York', NC: 'North Carolina', ND: 'North Dakota', OH: 'Ohio', OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina', SD: 'South Dakota', TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont', VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming' };
-const S = { loc: store.get('loc'), res: null, sel: new Set(store.get('sel') || []), inv: store.get('inv') ?? true, scope: 'here', within: store.get('within') || { k: 'mi', mi: 10 }, grp: 'all', use: 'picks', key: { mode: 'step', g: null, ans: [], skip: [] }, maps: { scope: 'all', g: 'all', on: new Set() }, mview: store.get('mview') || 'full', base: store.get('base') || 'none', lay: new Set(store.get('lay') || []) };
+const S = { loc: store.get('loc'), res: null, sel: new Set(store.get('sel') || []), inv: store.get('inv') ?? true, scope: 'here', within: store.get('within') || { k: 'mi', mi: 10 }, grp: 'all', use: 'picks', key: { mode: 'whole', g: null, ans: [], skip: [] }, maps: { scope: 'all', g: 'all', on: new Set() }, mview: store.get('mview') || 'full', base: store.get('base') || 'none', lay: new Set(store.get('lay') || []) };
 
 const title = s => /[a-z]/.test(s) ? s : s.toLowerCase().replace(/(^|[\s/(-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(And|Of|The)\b/g, m => m.toLowerCase()).replace(/\bUsa\b/, "USA");
 const mi = km => { const m = km * .6214; return m < 1 ? 'under a mile' : `${m < 10 ? m.toFixed(1) : Math.round(m)} mi (${Math.round(km)} km)`; };
@@ -248,40 +249,49 @@ const useSeg = () => S.sel.size && S.res ? `<div class="seg"><button class="chip
 const nothing = t => `<div class="body pad"><div class="sec"><h2>Nothing to ${t} yet</h2><p style="margin:8px 0 16px">Choose a place first. Then pick species there, or use the whole list.</p><a class="btn full" href="#here">Choose a place</a></div></div>`;
 
 /* ---------- tab 2: the key ---------- */
-/* Features a normal portrait does not show need a photo picked by eye. Undersides come from a species in play, and every photo is a real animal. */
+/* A picture stands for an answer only when it shows that feature on a species still in play, or on a labeled relative of the same genus. */
 const ZL = [], zput = L => ZL.push(L) - 1;
-const HIDDEN = new Set(['vent', 'belly', 'plas', 'hinge', 'pupil', 'anal', 'pit', 'groove', 'spade', 'gill', 'rows']), UNDER = new Set(['vent', 'belly', 'plas']);
-const having = (ch, st, L) => L.filter(s => (st === '_' ? !s.t[ch] : s.t[ch]?.includes(st)) && DB.photos.p[s.n]?.a).sort((a, b) => (a.t[ch]?.length || 0) - (b.t[ch]?.length || 0));
-const lead = s => { const p = D.photosOf(s.n)[0]; return { src: `thumb/${slug(s.n)}.webp`, big: p.url('large'), n: s.n, by: p.by, lic: p.lic }; };
-/** Photos of one answer: a species in play first, then the example picked for the key. */
-function pics(g, ch, st, L) {
-  const f = DB.features[g]?.[ch]?.[st], pick = f && { ...f, src: f.f, big: f.url }, own = UNDER.has(ch) ? D.undersides(L, ch, st) : HIDDEN.has(ch) ? [] : having(ch, st, L).slice(0, 12).map(lead);
-  const all = UNDER.has(ch) ? [...own, ...own.length ? [] : [pick]] : [pick, ...own]; return all.filter((p, i, a) => p && a.findIndex(q => q?.n === p.n) === i);
-}
-/** One answer's photo as a button that magnifies it, followed by the other species in play that show it. */
+/** One answer's picture. It opens one photo per species in play, then the species that still need one. */
 function shot(g, ch, st, label, L, ans, cls = '') {
-  const P = pics(g, ch, st, L); if (!P.length) return `<span class="pic none ${cls}">${animal(g)}<em>No photo yet</em></span>`;
-  const z = zput(P.map(p => ({ ...p, ans, cap: `<b>${esc(label)}</b>. ${briefN(p.n)}, photo ${esc(p.by)}, ${p.lic}` })));
-  return `<button class="pic ${cls}" data-z="${z}:0" aria-label="Magnify: ${esc(label)}"><img src="${P[0].src}" alt=""><span class="mag">${icon('find')}</span></button>`;
+  if (ch === 'dist') { const s = L.find(x => x.t.dist?.includes(st)) || L[0]; return `<span class="pic ${cls}">${mini(s.n)}<span class="pn">${brief(s)}</span></span>`; }
+  const got = L.map(s => Pics.photo(s, ch, st)).filter(Boolean).sort((a, b) => !!b.own - !!a.own || !!b.at - !!a.at), miss = L.filter(s => !got.some(p => p.n === s.n)), kin = got.length ? null : Pics.relative(L, ch, st), P = kin ? [kin] : got;
+  const need = miss.length && st !== '_' ? [{ need: miss, ch, ans, cap: `<b>${esc(label)}</b>. Pic needed` }] : []; if (!P.length && !need.length) return `<span class="pic none ${cls}">${animal(g)}</span>`;
+  const by = p => p.own ? 'your photo' : `photo ${esc(p.by)}, ${p.lic}`, nm = p => p.genus ? `Genus <i>${esc(p.genus)}</i>, shown by ${briefN(p.n)}` : briefN(p.n);
+  const z = zput([...P.map(p => ({ ...p, ans, cap: `<b>${esc(label)}</b>. ${nm(p)}, ${by(p)}` })), ...need]);
+  return P.length ? `<button class="pic ${cls}" data-z="${z}:0" aria-label="Magnify: ${esc(label)}"><span class="im"><img src="${P[0].src}" alt="" loading="lazy"><span class="mag">${icon('find')}</span>${P.length > 1 ? `<span class="n">${P.length}</span>` : ''}</span><span class="pn">${nm(P[0])}</span></button>` : `<button class="pic none ${cls}" data-z="${z}:0" aria-label="Pic needed: ${esc(label)}">${animal(g)}<em>Pic needed</em></button>`;
+}
+/** Species picked by hand can live outside the searched area. Then where the animal was found comes first. */
+function placed(L, chars) {
+  const by = S.res?.by, st = s => { const r = by.get(s.n); return r ? r.st === 1 ? 'maybe' : 'in' : drawn(s.n) || s.r.k.startsWith('dots') ? 'out' : null; };
+  if (!by || !L.some(s => st(s) === 'out')) return [L, chars];
+  return [L.map(s => { const x = st(s); return x ? { ...s, t: { ...s.t, dist: [x] } } : s; }), { dist: { q: `Where was it found? Searched area: ${S.loc.label}`, w: 1000, states: { in: 'Known from the searched area', maybe: 'Possible in the searched area', out: 'Mapped only outside it' } }, ...chars }];
+}
+const need = L => `<div class="sec" id="need"><details data-needs><summary>Pics needed (${Pics.needs(L).reduce((t, q) => t + q.left, 0).toLocaleString('en-US')})</summary><div></div></details></div>`;
+const wireNeed = L => { const d = $('[data-needs]', V.key); if (d) d.ontoggle = e => { if (e.target === d && d.open && !d.lastElementChild.innerHTML) Pics.table(d.lastElementChild, L, { icon, say }); }; };
+/** Opens the table at one feature. */
+function toNeed(ch) {
+  const d = $('[data-needs]', V.key); if (!d) return; d.open = true; if (!d.lastElementChild.innerHTML) d.ontoggle({ target: d }); const q = $$('details[data-key]', d).find(x => x.dataset.key.endsWith(' ' + ch)); if (q) q.open = true; requestAnimationFrame(() => (q || d).scrollIntoView({ block: 'start' }));
 }
 function key() {
   ZL.length = 0;
   const W = working(); if (!W.length) { V.key.innerHTML = `<div class="head pad"><h1>Key</h1>${edge(5)}</div>${nothing('key out')}`; return; }
-  const k = S.key, gs = GR.filter(g => W.some(s => s.g === g)); if (!k.g && gs.length === 1) k.g = gs[0]; const L = W.filter(s => s.g === k.g), chars = k.g && DB.chars[k.g].chars;
+  const k = S.key, gs = GR.filter(g => W.some(s => s.g === g)); if (!k.g && gs.length === 1) k.g = gs[0]; const [L, chars] = k.g ? placed(W.filter(s => s.g === k.g), DB.chars[k.g].chars) : [[], null];
   const groups = gs.length > 1 ? `<div class="chips" style="margin-top:14px">${gs.map(g => `<button class="chip" data-kg="${g}" aria-pressed="${k.g === g}">${animal(g)}${GN[g]} (${W.filter(s => s.g === g).length})</button>`).join('')}</div>` : '';
-  const modes = `<div class="seg">${[['step', 'Step by step'], ['side', 'Side by side'], ['whole', 'Whole key']].map(([m, t]) => `<button class="chip" data-mode="${m}" aria-pressed="${k.mode === m}">${t}</button>`).join('')}</div>`;
-  V.key.innerHTML = `<div class="head pad"><h1>Tell them apart</h1><p>${picking() ? 'Your picks' : `Species of ${esc(S.loc?.label)}`}</p>${useSeg()}${edge(5)}</div><div class="body pad">${k.g ? groups + modes + (k.mode === 'step' ? step(L, chars) : k.mode === 'side' ? side(L, chars) : whole(L, chars)) : `<h2 class="q">What kind of animal is it?</h2>${groups}`}</div>`;
+  const modes = `<div class="seg">${[['whole', 'Whole key'], ['step', 'Step by step'], ['side', 'Side by side']].map(([m, t]) => `<button class="chip" data-mode="${m}" aria-pressed="${k.mode === m}">${t}</button>`).join('')}</div>`;
+  V.key.innerHTML = `<div class="head pad"><h1>Tell them apart</h1><p>${picking() ? 'Your picks' : `Species of ${esc(S.loc?.label)}`}</p>${useSeg()}${edge(5)}</div><div class="body pad">${k.g ? groups + modes + (k.mode === 'step' ? step(L, chars) : k.mode === 'side' ? side(L, chars) : whole(L, chars)) + need(L) : `<h2 class="q">What kind of animal is it?</h2>${groups}`}</div>`;
+  wireNeed(L); if (chars?.dist) base().then(() => minis(V.key));
 }
 /** The citation card of one answer: papers of the species in play, the pictured one first. */
-const src = (ch, st, L, label) => () => Cite.body(ch, st, L.map(s => s.n), label), proven = (ch, st, L) => L.some(s => Cite.proof(s.n, ch, st).length);
+const srcMark = (f, has) => f ? Cite.mark(f, has) : '';
+const src = (ch, st, L, label) => ch === 'dist' ? null : () => Cite.body(ch, st, L.map(s => s.n), label), proven = (ch, st, L) => L.some(s => Cite.proof(s.n, ch, st).length);
 function step(L, chars) {
-  const k = S.key; let C = L; for (const a of k.ans) C = C.filter(s => { const v = K.states(chars[a.ch], s, a.ch); return !v || v.includes(a.st); });
+  const k = S.key; k.ans = k.ans.filter(a => chars[a.ch]); let C = L; for (const a of k.ans) C = C.filter(s => { const v = K.states(chars[a.ch], s, a.ch); return !v || v.includes(a.st); });
   const best = K.rank(chars, C, new Set([...k.ans.map(a => a.ch), ...k.skip]))[0], ans = a => esc(K.label(chars[a.ch], a.st));
   const trail = k.ans.length || k.skip.length ? `<div class="trail">${k.ans.map((a, i) => `<button data-undo="${i}" aria-label="Undo: ${ans(a)}">${ans(a)}${icon('x')}</button>`).join('')}<button data-restart>Start over</button></div>` : '';
   if (C.length < 2 || !best) return trail + end(C, L);
   const m = D.mrca(C.map(s => s.n)), o = [...best.m].filter(([, b]) => b.length).sort((a, b) => b[1].length - a[1].length);
-  const opt = ([st, b]) => { const p = pics(k.g, best.ch, st, b)[0], l = K.label(best.def, st); return `<div class="opt" ${Cite.card(src(best.ch, st, b, l))}>${shot(k.g, best.ch, st, l, b, [best.ch, st])}<button class="tx" data-ans="${esc(st)}" data-ch="${best.ch}"><b>${esc(l)}</b><small>${b.length} species${p ? `. Shown: ${briefN(p.n)}, photo ${esc(p.by)}, ${p.lic}` : ''}</small><span class="this">${icon('check')} Choose</span></button>${Cite.mark(src(best.ch, st, b, l), proven(best.ch, st, b))}</div>`; };
-  return `${trail}<h2 class="q">${esc(best.def.q)}</h2><p class="soft" style="margin:-8px 0 12px">Tap a picture to magnify it, the words to choose, or Source for the paper.</p><div class="opts">${o.map(opt).join('')}</div><p style="margin-top:14px"><button class="btn" data-skip="${best.ch}">I can’t see that</button></p><h3 style="margin-top:24px">Still possible: ${C.length} of ${L.length}</h3>${m ? `<p class="soft">Their last shared ancestor: ${D.ageText(m)}.</p>` : ''}<div class="left">${C.map(s => `<a href="${link(s.n)}">${thumb(s)}${brief(s)}</a>`).join('')}</div>`;
+  const opt = ([st, b]) => { const l = K.label(best.def, st); return `<div class="opt" ${best.ch === 'dist' ? '' : Cite.card(src(best.ch, st, b, l))}>${shot(k.g, best.ch, st, l, b, [best.ch, st])}<button class="tx" data-ans="${esc(st)}" data-ch="${best.ch}"><b>${esc(l)}</b><small>${b.length} species</small><span class="this">${icon('check')} Choose</span></button>${srcMark(src(best.ch, st, b, l), proven(best.ch, st, b))}</div>`; };
+  return `${trail}<h2 class="q">${esc(best.def.q)}</h2><p class="soft" style="margin:-8px 0 12px">Tap a picture to see it on each species, the words to choose, or Source for the paper.</p><div class="opts">${o.map(opt).join('')}</div><p style="margin-top:14px"><button class="btn" data-skip="${best.ch}">I can’t see that</button></p><h3 style="margin-top:24px">Still possible: ${C.length} of ${L.length}</h3>${m ? `<p class="soft">Their last shared ancestor: ${D.ageText(m)}.</p>` : ''}<div class="left">${C.map(s => `<a href="${link(s.n)}">${thumb(s)}${brief(s)}</a>`).join('')}</div>`;
 }
 function whereText(s) { if (!S.res) return ''; const r = S.res.by.get(s.n); const k = s.r.k; if (r) return r.st === 1 ? 'Possible here.' : r.st === 3 ? 'Introduced here.' : r.st === 4 ? 'Record within 15 miles.' : k.startsWith('dots') ? 'Recorded here.' : 'Mapped here.'; const d = D.nearestRange(s.n, S.res.lat, S.res.lng); return !d ? 'No published range map.' : d.old ? 'Not recorded from this state.' : `Nearest ${k.startsWith('dots') ? 'record' : 'range'}: ${mi(d.km)} ${D.compass(d.b)}.`; }
 function end(C) {
@@ -295,14 +305,14 @@ function side(L, chars) {
   const R = K.rank(chars, L), same = Object.entries(chars).filter(([c, d]) => d.w && !d.soft && !R.some(r => r.ch === c) && L[0].t[c]), N = [];
   (function walk(t) { if (t.kids.length) { N.push(t); t.kids.forEach(walk); } })(D.subtree(L.map(s => s.n))); N.sort((a, b) => a.age - b.age); const mx = Math.max(...N.map(n => n.age), .01);
   const card = s => `<div class="card">${show(s)}<h3><a href="${link(s.n)}">${full(s)}</a></h3><p>${sizeText(s)}</p><p style="margin-top:4px">${prose(s.d, s.n.split(' ')[0])}</p></div>`;
-  const line = r => ([st, b]) => `<div>${shot(S.key.g, r.ch, st, K.label(r.def, st), b, null, 'sm')}<span><dt>${esc(K.label(r.def, st))} ${Cite.mark(src(r.ch, st, b, K.label(r.def, st)), proven(r.ch, st, b))}</dt><dd>${b.length === L.length ? 'all of them' : b.map(brief).join(', ')}</dd></span></div>`;
+  const line = r => ([st, b]) => `<div>${shot(S.key.g, r.ch, st, K.label(r.def, st), b, null, 'sm')}<span><dt>${esc(K.label(r.def, st))} ${srcMark(src(r.ch, st, b, K.label(r.def, st)), proven(r.ch, st, b))}</dt><dd>${b.length === L.length ? 'all of them' : b.map(brief).join(', ')}</dd></span></div>`;
   return `${L.length > 12 ? `<p class="flag">That is ${L.length} species. Pick a handful on the first tab for a clearer comparison. The first 12 are shown.</p>` : ''}<div class="cards">${L.slice(0, 12).map(card).join('')}</div><div class="duo"><div class="sec"><h2>What separates them</h2>${R.filter(r => !r.def.soft).map(r => `<div class="chr"><h3>${esc(r.def.q)}</h3><dl>${[...r.m].filter(x => x[1].length).map(line(r)).join('')}</dl></div>`).join('') || '<p>Compare the notes above and the maps.</p>'}${same.length ? `<p class="soft" style="margin-top:12px">Shared by all: ${same.map(([c, d]) => esc(L[0].t[c].map(x => d.states[x]).join(' or ').toLowerCase())).join('; ')}.</p>` : ''}</div>
 <div class="sec"><h2>When they split</h2><ul class="splits">${N.slice(0, 40).map(t => `<li><span>${some(t.kids[0])} from ${some(t.kids[1])}</span><b>${t.flag ? 'not dated' : `${t.age >= 10 ? Math.round(t.age) : t.age.toFixed(1)} Ma`}</b><span class="bar ${t.flag ? 'un' : ''}" style="width:${Math.max(1, t.age / mx * 100)}%"></span></li>`).join('')}</ul><p class="soft small" style="margin-top:8px">Ma: million years ago. Dashed bars have no date.</p></div></div>`;
 }
 function whole(L, chars) {
   if (L.length < 2) return end(L); const Q = K.wholeKey(chars, L); if (!Q.length) return end(L);
   const to = o => o.to.end ? o.to.end.map(s => `<a href="${link(s.n)}">${full(s)}</a>`).join('') : `<a href="#key" data-to="${o.to.n}">go to ${o.to.n}</a>`;
-  return `<p class="soft" style="margin-top:14px">${L.length} species, ${Q.length} steps, using only the characters that split this set. Tap a picture to magnify it.</p>${Q.map(c => `<div class="coup" id="c${c.n}"><h3>${c.n}. ${esc(c.q)}</h3><p class="soft small">${c.all.length} species. Last shared ancestor: ${D.ageText(D.mrca(c.all.map(s => s.n)))}</p><ul>${c.opts.map(o => `<li>${shot(S.key.g, c.ch, o.st, o.label, o.to.end || o.to.all, null, 'sm')}<span>${esc(o.label)} ${Cite.mark(src(c.ch, o.st, o.to.end || o.to.all, o.label), proven(c.ch, o.st, o.to.end || o.to.all))}</span><span>${to(o)}</span></li>`).join('')}</ul></div>`).join('')}`;
+  return `<p class="soft" style="margin-top:14px">${L.length} species, ${Q.length} steps, using only the characters that split this set. Tap a picture to see it on each species.</p>${Q.map(c => `<div class="coup" id="c${c.n}"><h3>${c.n}. ${esc(c.q)}</h3><p class="soft small">${c.all.length} species. Last shared ancestor: ${D.ageText(D.mrca(c.all.map(s => s.n)))}</p><ul>${c.opts.map(o => `<li>${shot(S.key.g, c.ch, o.st, o.label, o.to.end || o.to.all, null, 'sm')}<span>${esc(o.label)} ${srcMark(src(c.ch, o.st, o.to.end || o.to.all, o.label), proven(c.ch, o.st, o.to.end || o.to.all))}</span><span>${to(o)}</span></li>`).join('')}</ul></div>`).join('')}`;
 }
 const answer = (ch, st) => { S.key.ans.push({ ch, st }); key(); $('.trail', V.key)?.scrollIntoView({ block: 'start' }); say($('.q,.end h2', V.key)?.textContent || ''); };
 V.key.addEventListener('click', e => {
@@ -333,7 +343,7 @@ function zoomIn(L, i) {
   let d = $('#zoom'); if (!d) { d = document.createElement('dialog'); d.id = 'zoom'; document.body.append(d); d.addEventListener('close', () => { if (history.state?.zoom) history.back(); }); }
   const draw = () => {
     const z = L[i], many = L.length > 1; d.setAttribute('aria-label', 'Magnified picture');
-    d.innerHTML = `<form method="dialog"><button aria-label="Close picture">${icon('x')}</button></form><div class="zw"><img src="${z.big}" data-alt="${z.src}" alt=""></div>${many ? `<button class="zg p" aria-label="Previous picture" ${i ? '' : 'disabled'}>${icon('prev')}</button><button class="zg n" aria-label="Next picture" ${i < L.length - 1 ? '' : 'disabled'}>${icon('next')}</button>` : ''}<div class="zc"><p>${z.cap}${many ? ` <span class="soft">${i + 1} of ${L.length}</span>` : ''}</p>${z.ans ? `<button class="btn full" data-choose>Choose this</button>` : ''}</div>`;
+    d.innerHTML = `<form method="dialog"><button aria-label="Close picture">${icon('x')}</button></form><div class="zw">${z.need ? `<div class="zn"><h2>Pic needed</h2><ul>${z.need.map(s => `<li>${full(s)}</li>`).join('')}</ul><button class="btn full" data-toneed>Add a photo</button></div>` : `<img src="${z.big}" data-alt="${z.src}" alt="">`}</div>${many ? `<button class="zg p" aria-label="Previous picture" ${i ? '' : 'disabled'}>${icon('prev')}</button><button class="zg n" aria-label="Next picture" ${i < L.length - 1 ? '' : 'disabled'}>${icon('next')}</button>` : ''}<div class="zc"><p>${z.cap}${many ? ` <span class="soft">${i + 1} of ${L.length}</span>` : ''}</p>${z.ans ? `<button class="btn full" data-choose>Choose this</button>` : ''}</div>`;
     const im = $('.zw img', d), w = $('.zw', d); let k = 1;
     const set = (n, x, y) => { k = n; if (n === 1) { im.removeAttribute('style'); return; } im.style.cssText = `width:${n * 100}%;height:auto;object-fit:initial`; w.scrollTo(x * im.offsetWidth - w.clientWidth / 2, y * im.offsetHeight - w.clientHeight / 2); };
     if (im) {
@@ -342,6 +352,7 @@ function zoomIn(L, i) {
     }
     const go = n => { i += n; draw(); }; if (many) { $('.zg.p', d).onclick = () => go(-1); $('.zg.n', d).onclick = () => go(1); }
     d.onkeydown = e => { if (e.key === 'ArrowLeft' && i) go(-1); if (e.key === 'ArrowRight' && i < L.length - 1) go(1); };
+    if (z.need) $('[data-toneed]', d).onclick = () => { addEventListener('popstate', () => setTimeout(() => toNeed(z.ch)), { once: true }); d.close(); };
     if (z.ans) $('[data-choose]', d).onclick = () => { d.close(); answer(...z.ans); };
   };
   draw(); d.showModal(); history.pushState({ zoom: 1 }, '');
@@ -630,7 +641,7 @@ addEventListener('hashchange', () => { if (location.hash !== seen) { seen = loca
 let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (['tree', 'maps'].includes(route()[0])) render(); }, 200); });
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => { if (['maps', 'sp'].includes(route()[0])) render(); });
 V.here.innerHTML = `<div id="boot"><div>${animal('salamander')}<p>Unrolling the maps…</p></div></div>`; tabs();
-D.load().then(Life.restore).then(() => {
-  V.here.innerHTML = ''; if (S.loc?.layer === 'huc8') S.loc = null; if (S.loc) locate(S.loc, false); seen = location.hash; render(); window.HX = { S, DB, D, K, Cite, Life, locate }; Notes.mount({ icon, say, title: () => { const [r, id] = route(); return r === 'sp' ? plain(DB.by.get(id.replace('_', ' ')) || { c: 'Species', n: id }) : ({ here: 'Species list', key: 'Key', tree: 'Tree', maps: 'Maps', place: 'Place', life: 'Life list', about: 'Sources' })[r] + (S.loc ? `, ${S.loc.label}` : ''); } });
+Promise.all([D.load(), Pics.load()]).then(Life.restore).then(() => {
+  V.here.innerHTML = ''; if (S.loc?.layer === 'huc8') S.loc = null; if (S.loc) locate(S.loc, false); seen = location.hash; render(); window.HX = { S, DB, D, K, Cite, Life, Pics, locate }; Notes.mount({ icon, say, species: working, group: GN, title: () => { const [r, id] = route(); return r === 'sp' ? plain(DB.by.get(id.replace('_', ' ')) || { c: 'Species', n: id }) : ({ here: 'Species list', key: 'Key', tree: 'Tree', maps: 'Maps', place: 'Place', life: 'Life list', about: 'Sources' })[r] + (S.loc ? `, ${S.loc.label}` : ''); } });
   if (window.Capacitor?.isNativePlatform?.()) import('@capacitor/app').then(({ App }) => App.addListener('backButton', ({ canGoBack }) => { if (canGoBack) history.back(); else App.exitApp(); }));
 }).catch(e => { V.here.innerHTML = `<div id="boot"><div><h2>The maps did not load</h2><p>${esc(e.message)}. Close Herpidex and open it again.</p></div></div>`; });
