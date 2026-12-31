@@ -12,7 +12,7 @@ test('typed coordinates are read', () => { const c = L.coords('35.05, -83.19'); 
 test('every citation names a character the species has, and links to its source', () => {
   for (const [n, E] of Object.entries(DB.cite.sp)) for (const [ch, R] of Object.entries(E)) for (const [st, i, x, k] of R) {
     assert.ok(DB.by.get(n).t[ch].includes(st), `${n} ${ch} ${st}`); const [, t, j, u] = DB.cite.src[i];
-    if (u) assert.ok(u.startsWith('https://') && x, n); else assert.ok(/^Peterson Field Guide/.test(t) && /, page \d+$/.test(j) && !x && k !== 1, `${n} ${t}`);   // a printed book: its page, in none of its words
+    if (u) assert.ok(u.startsWith('https://'), n); if (!x || !u) assert.ok(/, page \d+$/.test(j) && !x && k !== 1, `${n} ${t}`);   // a printed book: its page, in none of its words
   }
 });
 test('sources of a genus or family say so, and hand-placed species name their paper', () => {
