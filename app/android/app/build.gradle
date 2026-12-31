@@ -22,8 +22,25 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // The permanent key comes from the GitHub build. Builds without it use the usual temporary debug key.
+    def permanentKey = System.getenv('HERPIDEX_KEYSTORE')
+    if (permanentKey) {
+        signingConfigs {
+            permanent {
+                storeFile file(permanentKey)
+                storeType 'PKCS12'
+                storePassword System.getenv('HERPIDEX_KEY_PASSWORD')
+                keyAlias 'herpidex'
+                keyPassword System.getenv('HERPIDEX_KEY_PASSWORD')
+            }
+        }
+    }
     buildTypes {
+        debug {
+            if (permanentKey) signingConfig signingConfigs.permanent
+        }
         release {
+            if (permanentKey) signingConfig signingConfigs.permanent
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }

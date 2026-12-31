@@ -5,6 +5,8 @@ on:
     tags: ['v*']
   pull_request:
   workflow_dispatch:
+    inputs:
+      google: { type: boolean, default: false, description: Show Sign in with Google (test builds) }
 permissions:
   contents: read
 jobs:
@@ -22,9 +24,32 @@ jobs:
         working-directory: app
       - run: npm run build && npx cap sync android
         working-directory: app
-      - run: ./gradlew --no-daemon assembleDebug
+        env: { VITE_GOOGLE: "${{ inputs.google && '1' || '' }}" }
+      # Pull requests from forks get no secrets, so they build with a temporary key. A release must have the permanent one
+      - name: Build and sign the app
         working-directory: app/android
+<<<<<<< HEAD
       - name: Check that nothing of Play services runs on its own
+=======
+        env:
+          KEY_BASE64: ${{ secrets.HERPIDEX_KEY_BASE64 }}
+          HERPIDEX_KEY_PASSWORD: ${{ secrets.HERPIDEX_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEY_BASE64" ]; then
+            export HERPIDEX_KEYSTORE="$RUNNER_TEMP/herpidex.p12"
+            trap 'rm -f "$HERPIDEX_KEYSTORE"' EXIT
+            (umask 077; printf '%s' "$KEY_BASE64" | base64 -d > "$HERPIDEX_KEYSTORE")
+          elif [[ "$GITHUB_REF" == refs/tags/v* ]]; then
+            echo "::error::The permanent signing key is missing from the repository secrets"; exit 1
+          else
+            echo "::warning::Signed with a temporary key, so this build cannot update an installed Herpidex"
+          fi
+          ./gradlew --no-daemon assembleDebug
+      - name: Show which key signed the app
+        run: |
+          "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs app/android/app/build/outputs/apk/debug/app-debug.apk
+      - name: Check that the app itself asks nothing of Play services
+>>>>>>> origin/claude/project-thread-mr8d8o
         run: |
           M=$(find app/android/app/build/intermediates -name AndroidManifest.xml -path '*merged_manifest*' | head -1); echo "$M"
           # Google sign-in adds screens and a version tag. A provider or a receiver would start with the app and tie it to Play services
