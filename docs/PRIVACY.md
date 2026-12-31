@@ -2,13 +2,19 @@
 
 Last changed December 31, 2026.
 
-Herpidex has no server, no ads and no usage tracking. The developer receives none of your records.
+The published policy is at https://josereygarrido.netlify.app/privacy/. This copy says the same about the app, and both change together.
+
+Herpidex has no server, no ads and no usage tracking. The developer cannot see your records, and gets them only if you choose to send them.
 
 ## On your phone
-Your life list, picks, places, editor notes, recordings and added photos are saved on your phone. They leave it when you export or email them, or when you turn on the backup below. Android's own phone backup may also copy app data to your Google account if you have it on in your phone's settings.
+Your life list, picks, places, editor notes, screenshots, voice recordings and added photos are saved on your phone. They leave it when you export, share or email them, or when you turn on the backup below. Android's own phone backup may also copy app data to your Google account if you have it on in your phone's settings.
+
+Herpidex uses your location when you ask for the species where you are, and the microphone when you record a note. Android asks for your permission first.
+
+When you email or save your notes, the location stored inside added photos is left out unless you tick the box that keeps it. The notes go to the address you enter.
 
 ## Backup with Google (optional)
-If you tap "Sign in with Google", Herpidex saves a copy in a hidden folder of your own Google Drive. The copy holds:
+In versions that offer it, if you tap "Sign in with Google", Herpidex saves a copy in a hidden folder of your own Google Drive. The copy holds:
 - your life list with exact coordinates, dates, companions and notes
 - your picks and the place you are looking at
 - your editor notes, with their screenshots and recordings
@@ -22,11 +28,11 @@ Herpidex's use of information received from Google APIs follows the [Google API 
 
 ## Other services the app contacts
 - iNaturalist and Amazon S3, for photos and calls
-- OpenStreetMap Nominatim, which receives the words you type in an address or landmark search
-- Macrostrat, which receives the coordinates of the place you look at, to show its geology
+- OpenStreetMap Nominatim, which receives the words you type in an address or landmark search, and the area around the place you are looking at, rounded to whole degrees, to put nearby results first
+- Macrostrat, which receives the coordinates of the place you look at, rounded to about 100 meters, to show its geology
 - USGS and OpenStreetMap map tiles, when you turn on a basemap, which shows them the area in view
 
-Each of them sees your internet address, as any website does.
+Each of them sees your internet address, as any website does. Links in the app open other websites, which have their own policies. A life list link to Google Maps includes that entry's coordinates.
 
 ## Questions
-Open an issue at https://github.com/josereygarrido/herpidex/issues. Leave exact locations of animals out of it, because issues are public.
+Open an issue at https://github.com/josereygarrido/herpidex/issues. Leave exact locations of animals and anything private out of it, because issues are public.

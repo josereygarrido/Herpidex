@@ -95,7 +95,7 @@ function search(q) {
 /** Addresses, roads, mountains, forests and parks from OpenStreetMap, asked for only when the person taps the row (its usage policy forbids search-as-you-type). */
 let asked = 0;
 async function lookUp(q) {
-  const wait = 1100 - (Date.now() - asked); if (wait > 0) await new Promise(r => setTimeout(r, wait)); asked = Date.now(); const near = S.res ? `&viewbox=${S.res.lng - 2},${S.res.lat + 2},${S.res.lng + 2},${S.res.lat - 2}` : '';
+  const wait = 1100 - (Date.now() - asked); if (wait > 0) await new Promise(r => setTimeout(r, wait)); asked = Date.now(); const R = S.res && [Math.round(S.res.lng), Math.round(S.res.lat)], near = R ? `&viewbox=${R[0] - 2.5},${R[1] + 2.5},${R[0] + 2.5},${R[1] - 2.5}` : ''; // whole degrees, so the search service never learns the exact site
   const r = await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=us&limit=10&polygon_geojson=1&polygon_threshold=0.003${near}&q=${encodeURIComponent(q)}`, { signal: AbortSignal.timeout(15000) }); if (!r.ok) throw new Error(r.status);
   return (await r.json()).map(x => {
     const lat = +x.lat, lng = +x.lon, g = x.geojson, P = g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : null, [s, n, w, e] = x.boundingbox.map(Number), label = x.name || x.display_name.split(',').slice(0, 2).join(','), big = P && (n - s > .015 || e - w > .015);
@@ -127,7 +127,7 @@ const cleanLith = s => (s || '').replace(/(Major|Minor|Incidental|Indeterminate[
 const yrs = m => { const f = x => x >= 100 ? Math.round(x) : x >= 1 ? +(+x).toFixed(1) : null, a = +m.t_age, b = +m.b_age; return b < 1 ? `${Math.round(b * 1000)} thousand years old or younger` : a < .02 ? `up to ${f(b)} million years old` : `${f(b)} to ${f(a) ?? 'under 1'} million years old`; };
 async function rocks(lat, lng) {
   const key = `geo.${lat.toFixed(3)},${lng.toFixed(3)}`, old = store.get(key); if (old) return old;
-  const r = await fetch(`https://macrostrat.org/api/v2/geologic_units/map?lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}`, { signal: AbortSignal.timeout(12000) });
+  const r = await fetch(`https://macrostrat.org/api/v2/geologic_units/map?lat=${lat.toFixed(3)}&lng=${lng.toFixed(3)}`, { signal: AbortSignal.timeout(12000) });
   const a = (await r.json()).success.data.filter(x => x.name), fine = a.filter(x => ![7, 154].includes(+x.source_id)), use = fine.length ? fine : a;
   const loose = use.filter(x => +x.b_age <= 2.7).sort((x, y) => x.b_age - y.b_age)[0], bed = use.find(x => +x.t_age > 2.5) || a.find(x => +x.t_age > 2.5);
   const g = [loose, bed].filter(Boolean).map(x => ({ name: x.name, lith: cleanLith(x.lith), age: x.best_int_name && x.best_int_name !== 'None' ? x.best_int_name : x.b_int_name, t_age: x.t_age, b_age: x.b_age, color: HEX.test(x.color) ? x.color : '#b9a37c' }));
