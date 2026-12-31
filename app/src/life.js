@@ -1,9 +1,16 @@
 // The life list: what was seen, where, when and with whom. It stays on the device until the person exports it.
+import { keep, kept, forget } from './keep.js';
 import { DB } from './data.js';
 import { give } from './device.js';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), KEY = 'hx.life';
 export const all = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
-const put = L => localStorage.setItem(KEY, JSON.stringify(L));
+const put = L => { const t = Date.now(); localStorage.setItem(KEY, JSON.stringify(L)); localStorage.setItem(KEY + '.t', t); return keep('life', { t, L }); };
+/** Take the copy on disk when it is newer than what the web view still had. */
+export async function restore() { const k = await kept('life'); if (k?.L && k.t > +(localStorage.getItem(KEY + '.t') || 0)) { localStorage.setItem(KEY, JSON.stringify(k.L)); localStorage.setItem(KEY + '.t', k.t); } }
+/** Keep a half-written entry, and put it back on that species' page. */
+let hold; export const draft = f => { clearTimeout(hold); hold = setTimeout(() => keep('entry', { n: f.dataset.life, q: Object.fromEntries(new FormData(f)) }), 250); };
+export const done = () => { clearTimeout(hold); return forget('entry'); };
+export async function resume(el, n) { const k = await kept('entry'), f = el?.querySelector('.lifeform'); if (k?.n !== n || !f) return; for (const [a, v] of Object.entries(k.q)) if (f.elements[a]) f.elements[a].value = v; f.closest('details').open = true; }
 export const of = n => all().filter(x => x.n === n);
 export function add(x) { const L = all(); L.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), ...x }); put(L); }
 export const remove = id => put(all().filter(x => x.id !== id));
