@@ -4,9 +4,15 @@ const [apk, out] = process.argv.slice(2), adb = (...a) => execFileSync('adb', a,
 const shot = n => execFileSync('sh', ['-c', `adb exec-out screencap -p > "${out}/${n}.png"`]);
 const t0 = Date.now(), step = s => console.log(`${((Date.now() - t0) / 1000).toFixed(0)} s: ${s}`), tryAdb = (...a) => { try { return adb(...a); } catch (e) { return String(e.message).slice(0, 300); } };
 setTimeout(() => { console.error('gave up after 6 minutes'); try { shot('x-timeout'); } catch { } console.error(tryAdb('logcat', '-d', '-t', '150', '*:W')); process.exit(1); }, 360000).unref();
+// Say why the app went away: its own errors, and what the system did to it
+const why = e => { console.error(e); try { shot('x-failed'); } catch { } console.error(tryAdb('logcat', '-d', '-t', '6000').split('\n').filter(l => /AndroidRuntime|Fatal|ActivityManager: (Killing|Process|Force)|herpidex.*(relaunch|died)|WebViewUpdate|RenderProcess|Config changes/i.test(l)).slice(-60).map(l => l.slice(0, 260)).join('\n')); process.exit(1); };
+process.on('uncaughtException', why); process.on('unhandledRejection', why);
 const engine = tryAdb('shell', 'dumpsys', 'webviewupdate').match(/Current WebView package.*?([\d.]+)\)/)?.[1]; step('web view: ' + engine);
 adb('shell', 'settings', 'put', 'global', 'hide_error_dialogs', '1'); // the emulator's own "isn't responding" boxes would swallow key presses
-adb('install', '-r', '-g', apk); step('installed'); adb('shell', 'settings', 'put', 'secure', 'location_mode', '3'); adb('emu', 'geo', 'fix', '-83.197', '35.053'); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`);
+adb('install', '-r', '-g', apk); step('installed');
+// On its first start Android 12 and later restarts every open screen once, when it applies the wallpaper colors
+for (let i = 0; i < 20 && engine && parseInt(engine) >= 108 && !tryAdb('shell', 'cmd', 'overlay', 'list').includes('[x] com.android.systemui:accent'); i++) await wait(2000); step('settled');
+ adb('shell', 'settings', 'put', 'secure', 'location_mode', '3'); adb('emu', 'geo', 'fix', '-83.197', '35.053'); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`);
 step('started');
 if (parseInt(engine) < 108) { // too old to run the app: it must say so instead of showing a blank page
   let ui = ''; for (let i = 0; i < 12 && !ui.includes('Android System WebView'); i++) { await wait(3000); tryAdb('shell', 'uiautomator', 'dump', '/sdcard/ui.xml'); ui = tryAdb('shell', 'cat', '/sdcard/ui.xml'); }
@@ -25,6 +31,6 @@ await p.evaluate(() => document.querySelector('#rows').scrollIntoView()); await 
 for (const [h, s] of [['key', '4-key'], ['tree', '5-tree'], ['maps', '6-maps'], ['sp/Desmognathus_ocoee', '7-species'], ['place', '9-place']]) { await go(h); shot(s); }
 await go('here'); await go('key'); adb('shell', 'input', 'keyevent', '4'); await wait(1000); const back = await p.evaluate(() => location.hash); console.log('after Back:', back);
 adb('shell', 'svc', 'wifi', 'disable'); adb('shell', 'svc', 'data', 'disable'); await wait(2000); adb('shell', 'am', 'force-stop', PK); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`); await wait(6000); shot('8-offline');
-const q = await (await d.webView({ pkg: PK })).page(); await q.waitForFunction(() => HX?.S?.res?.list?.length > 50); const off = await q.evaluate(() => HX.S.res.list.length); console.log('species offline:', off);
+const q = await (await d.webView({ pkg: PK })).page(); await q.waitForFunction(() => window.HX?.S?.res?.list?.length > 50); const off = await q.evaluate(() => HX.S.res.list.length); console.log('species offline:', off);
 adb('shell', 'svc', 'wifi', 'enable'); adb('shell', 'svc', 'data', 'enable'); await d.close();
 assert.deepEqual(errs, []); assert.equal(off, n); assert.ok(back !== '#key'); assert.ok(located, 'the phone location button did not work');
