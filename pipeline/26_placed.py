@@ -31,6 +31,42 @@ add(['Sonora annulata'], 'Wood and others 2014', 'Fuzzy boundaries: color and ge
 add(['Aspidoscelis tesselatus'], 'Singhal and others 2026', 'The evolutionary origins of the parthenogenetic lizard Aspidoscelis tesselatus', 'Journal of Heredity', '10.1093/jhered/esag077', 'likely arose from a single hybrid speciation event between A. scalaris and A. marmoratus')
 add(['Aspidoscelis neomexicanus'], 'Ho and others 2025', 'Ancestral chromosome-level assemblies reveal posthybridization genome evolution in the New Mexico Whiptail Lizard (Aspidoscelis neomexicanus)', 'Genome Biology and Evolution 17', '10.1093/gbe/evaf228', 'A. marmoratus and A. arizonae, the parental species of the unisexual A. neomexicanus')
 add(['Aspidoscelis laredoensis'], 'Barley and others 2022', 'Genetic diversity and the origins of parthenogenesis in the teiid lizard Aspidoscelis laredoensis', 'Molecular Ecology 31', '10.1111/mec.16213', 'a diploid unisexual lizard species from the vicinity of the Rio Grande River')
+NS = lambda n, on, u, says: P.__setitem__(n, ['NatureServe Explorer', f'Taxonomic comments on {n}, {on}', 'read December 2026, CC BY 4.0', 'https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.'+u, says])
+b = json.load(open(ROOT/'app/public/data/background.json')); ID = lambda n: b[n]['u'].split('GLOBAL.2.')[1]
+for n, on, says in (
+    ('Necturus louisianensis', 'with Chabarria and others 2018', 'Limited samples in a study by Chabarria et al. (2018) were consistent with either taxonomic interpretation'),
+    ('Masticophis piceus', "on O'Connell and Smith 2018", 'recognized populations west of the Cochise Filter Barrier (the boundary between the Sonoran and Chihuahuan Deserts) as a distinct species, M. piceus'),
+    ('Masticophis fuliginosus', "on O'Connell and Smith 2018", 'O’Connell and Smith (2018) support recognizing M. fuliginosus as a species'),
+    ('Sonora episcopa', 'on Cox and others 2018', 'Previously listed as a subspecies or synonym of Sonora semiannulata, S. episcopa was elevated to species status by Cox et al. (2018)'),
+    ('Sonora taylori', 'on Cox and others 2018', 'Previously listed as a subspecies or synonym of Sonora semiannulata, S. taylori was elevated to species status by Cox et al. (2018)'),
+    ('Agkistrodon conanti', 'on Burbrink and Guiher 2015', 'This species comprises the previously recognized subspecies Agkistrodon piscivorus conanti'),
+    ('Crotalus ornatus', 'on Anderson and Greenbaum 2012', 'supporting recognition of Crotalus molossus for populations west of the Cochise Filter Barrier (from the Sonoran Desert west), and C. ornatus for eastern populations'),
+    ('Heterodon kennerlyi', 'on Smith and others 2003', 'Smith et al. (2003) elevated Heterodon nasicus kennerlyi to species status'),
+    ('Storeria victa', 'on Christman 1980 and Pyron and others 2016', 'Christman (1980) presented evidence, allopatry with no morphological convergence in proximal populations, to suggest species status for S. victa. This is supported by genomic sequence data (Pyron et al. 2016)'),
+    ('Tantilla atriceps', 'on Cole and Hardy 1981', 'This species formerly was included as a subspecies of Tantilla planiceps'),
+    ('Tantilla cucullata', 'on Dixon and others 2000', 'T. cucullata and T. diabola are synonymous and, as a single taxon (restricted to Texas), are specifically distinct from Tantilla rubra (now restricted to Mexico)'),
+    ('Urosaurus microscutatus', 'on Gottscho 2015', 'U. nigricaudus and U. microscutatus (considered conspecific with U. nigricaudus by Aguirre et al. 1999) are reciprocally monophyletic and exhibit limited evidence of admixture'),
+    ('Kinosternon steindachneri', 'on Iverson and others 2013 and Bourque 2012, 2016', 'recognize K. steindachneri as a full species. Additional nuclear DNA sampling is warranted'),
+    ('Graptemys sabinensis', 'on Lindeman 2013', 'sabinensis has been considered a subspecies of Graptemys ouachitensis by most authors since Vogt (1980)'),
+    ('Plethodon ainsworthi', 'on Pierson and others 2020', 'Tentatively removed from the synonymy of Plethodon mississippi by Pierson et al. (2020) (who considered it possibly extinct)'),
+    ('Plethodon grobmani', 'on Highton and others 1989', 'This taxon was formerly included in P. glutinosus and recognized as a distinct species by Highton et al. (1989)'),
+): NS(n, on, ID(n), says)
+NS('Kinosternon hippocrepis', 'on Reid and others 2025', '106182', 'Reid et al. (2025) propose restoring the Mississippi mud turtle to species status (Kinosternon hippocrepis)')
+NS('Rena segrega', 'on Pinto 2010 and Wallach and others 2014', '105688', 'Wallach et al. (2014) followed Pinto (2010) in recognizing R. segrega as a species')
+NS('Lampropeltis nigrita', 'on Drost 2020', '1342254', 'Drost (2020) treats nigrita as a color form of L. splendida based on color pattern and mtDNA data')
+add(['Ameiva praesignis'], 'Ugueto and Harvey 2011', 'Revision of Ameiva ameiva Linnaeus (Squamata: Teiidae) in Venezuela: recognition of four species and status of introduced populations in southern Florida, USA', 'Herpetological Monographs 25', '10.1655/herpmonographs-d-10-00007.1', 'Recognition of Four Species')
+add(['Phrynosoma ornatissimum'], 'Montanucci 2015', 'A taxonomic revision of the Phrynosoma douglasii species complex (Squamata: Phrynosomatidae)', 'Zootaxa 4015', '10.11646/zootaxa.4015.1.1', 'the resurrection of P. brevirostris Girard 1858a and P. ornatissimum Girard 1858a as species distinct from P. hernandesi')
+add(['Lepidochelys kempii'], 'Bowen and others 1997', 'Global phylogeography of the ridley sea turtles (Lepidochelys spp.) as inferred from mitochondrial DNA sequences', 'Genetica 101', '10.1023/a:1018382415005', 'These data confirm a fundamental partition between L. olivacea and L. kempi')
+SV = ('Hernández-Jiménez and others 2021', 'Phylogenetic relationships based on morphological data and taxonomy of the genus Salvadora Baird & Girard, 1853 (Reptilia, Colubridae)', 'European Journal of Taxonomy 764', '10.5852/ejt.2021.764.1473')
+add(['Salvadora lineata'], *SV, 'Salvadora grahamiae differs from S. lineata by having inconspicuous or absent lateral lines')
+add(['Salvadora deserticola'], *SV, 'It differs from S. deserticola by having a divided loreal and 75–103 subcaudals')
+add(['Tantilla oolitica'], 'Telford 1966', 'Variation among the Southeastern Crowned Snakes, genus Tantilla', 'Bulletin of the Florida Museum of Natural History 10', '10.58782/flmnh.xpsh6584', 'The three southeastern species of Tantilla probably were derived from a common precursor of the early Pleistocene')
+BC = ('Barley and Cole 2025', 'Speciation by hybridization: the mind-boggling nature, educational, and research value of the largest group of unisexual vertebrates', 'BioScience 75')
+for n, says in (('exsanguis', 'the first was the cross between a female A. burti and a male A. arizonae'), ('sonorae', 'in this case the second cross was between A. preopatae and a male A. burti'), ('velox', 'an initial cross in which the female was A. burti and the male was A. arizonae'),
+                ('uniparens', 'derived from reciprocal initial crosses between a male A. burti and a female A. arizonae'), ('neotesselatus', 'The second cross between A. tesselatus and A. sexlineatus (♂) resulted in A. neotesselatus'),
+                ('neavesi', 'resulted from the crossing of the triploid A. exsanguis (♀) x A. arizonae (♂)'), ('priscillae', 'resulted from the crossing of A. velox (♀) x A. arizonae (♂)'), ('townsendae', 'resulted from the crossing of A. exsanguis (♀) x A. gularis (♂)')):
+    add(['Aspidoscelis '+n], *BC, '10.1093/biosci/biaf010', says)
+add(['Eretmochelys imbricata'], 'Vilaça and others 2021', 'Divergence and hybridization in sea turtles: inferences from genome data show evidence of ancient gene flow between species', 'Molecular Ecology 30', '10.1111/mec.16113', 'loggerheads and hawksbills as sister species instead of loggerheads/olive ridleys as sister species')
 json.dump(P, open(ROOT/'data/curated/placed.json', 'w'), ensure_ascii=False, indent=1)
 
 G = json.load(open(ROOT/'data/curated/grafts.json')); F = ROOT/'app/public/data/tree.json'; T = json.load(open(F))

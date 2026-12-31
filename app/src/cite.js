@@ -33,7 +33,7 @@ export function body(ch, st, list, label) {
   return `<p class="ct">${esc(label)}</p>${shown.length ? `<ul>${shown.map(x => entry(...x, ch)).join('')}</ul>${got.length > 4 ? `<p class="soft">Papers cover ${got.length} of the ${list.length} species.</p>` : ''}` : `<p><b>No paper linked yet.</b> General knowledge, needs checking.</p>${s ? `<p>Check ${accounts(s)}</p>` : ''}`}`;
 }
 /** The paper behind a species the published tree leaves out. */
-export const placed = n => { const r = DB.cite.rel?.[n], s = DB.by.get(n); return r == null ? '' : `<p class="cites">${esc(s.c)} (<i>${esc(n)}</i>): ${r ? `“${esc(r[1])}” ${refLine(DB.cite.src[r[0]])}` : 'no paper linked for its place yet.'}</p>`; };
+export const placed = n => { const r = DB.cite.rel?.[n], s = DB.by.get(n); return r == null ? '' : `<p class="cites">${esc(s.c)} (<i>${esc(n)}</i>): ${r ? `“${esc(r[1])}” ${refLine(DB.cite.src[r[0]])}` : 'no paper was found that settles its place. Searched December 2026.'}</p>`; };
 const CARDS = []; export const clearCards = () => { CARDS.length = 0; };
 /** Attributes that make any element show a citation card; `make` builds the HTML when it opens. */
 export const card = make => `data-cite="${CARDS.push(make) - 1}"`;
