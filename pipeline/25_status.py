@@ -10,18 +10,32 @@ def clip(t, n):
     if len(t) <= n: return t
     c = t[:n]; k = max((m.end() for m in re.finditer(r'[a-z)\]]\. (?=[A-Z])', c)), default=0); return c[:k].strip() if k > 60 else c[:c.rfind(' ')]+' …'
 # federal: exact species, its subspecies and named populations
+# names the ESA list still uses for species of this app, checked by eye against every listed amphibian and reptile
+OLD = {'Eumeces egregius': 'Plestiodon egregius', 'Neoseps reynoldsi': 'Plestiodon reynoldsi', 'Gambelia silus': 'Gambelia sila', 'Rana chiricahuensis': 'Lithobates chiricahuensis', 'Rana sevosa': 'Lithobates sevosus',
+       'Bufo houstonensis': 'Anaxyrus houstonensis', 'Batrachoseps aridus': 'Batrachoseps major aridus'}
+OLD['Lampropeltis extenuat'] = 'Lampropeltis extenuata'
+ELSEWHERE = {'Trachemys scripta callirostris', 'Caiman crocodilus apaporiensis'}   # subspecies that never occur in the US
+US_ONLY = {'Caretta caretta': 'Northwest Atlantic|North Pacific', 'Chelonia mydas': 'the North Atlantic|East Pacific', 'Crocodylus acutus': r'^U\.S\.A'}   # listings by population: only those of the lower 48
 E = collections.defaultdict(list)
 for cn, sn, st, desc, date in json.load(open(ROOT/'data/raw/ecos.json'))['data']:
     if not sn or st not in ('Endangered', 'Threatened', 'Proposed Threatened', 'Proposed Endangered', 'Under Review', 'Similarity of Appearance (Threatened)', 'Candidate', 'Recovery'): continue
     v = re.sub(r'\(=[^)]*\)\s*', '', sn['value']); w = v.split()
+    if v in ELSEWHERE or any(k == ' '.join(w[:2]) and not re.search(q, desc or '') for k, q in US_ONLY.items()): continue
+    old = v; v = next((v.replace(k, x, 1) for k, x in OLD.items() if v.startswith(k)), v); w = v.split()
     if len(w) > 1: E[' '.join(w[:2])].append([st, v if len(w) > 2 else '', clean(desc) or '', date or '', sn['url']])
 # action plans: the newest list of each state
 rows = list(csv.DictReader(open(ROOT/'data/raw/sgcn_species_all_records.csv', encoding='utf-8', errors='replace'))); new = collections.defaultdict(int)
 for r in rows: new[r['source_state_initials']] = max(new[r['source_state_initials']], int(r['source_year']))
 G = collections.defaultdict(dict)
-for r in rows:
-    y = int(r['source_year']); s = r['source_state_initials']; w = r['validated_scientific_name'].split()
-    if s in CONUS and y == new[s] and len(w) > 1: n = ' '.join(w[:2]); G[n][s] = min(G[n].get(s, 9), len(w)-2)   # 0: the species itself, 1: only a subspecies
+GENUS = {'Coluber': 'Masticophis', 'Rana': 'Lithobates', 'Bufo': 'Anaxyrus', 'Hyla': 'Dryophytes', 'Eumeces': 'Plestiodon', 'Cnemidophorus': 'Aspidoscelis', 'Elaphe': 'Pantherophis', 'Clemmys': 'Glyptemys', 'Regina': 'Liodytes'}
+for r in rows:   # a state's own name counts as well as the checked one, and older genera are tried too
+    y = int(r['source_year']); s = r['source_state_initials']
+    if s not in CONUS or y != new[s]: continue
+    for k in ('validated_scientific_name', 'source_scientific_name', 'source_scientific_name_edited', 'process_scientific_name_cleaned'):
+        w = re.sub(r'\([^)]*\)', ' ', r[k] or '').split()
+        if len(w) < 2 or not w[1].isalpha() or w[1] in ('sp', 'spp'): continue
+        sub = int(len(w) > 2 and w[2].isalpha() and w[2].islower() and w[2] not in ('ssp', 'subsp', 'pop', 'population', 'complex'))
+        for g in {w[0], GENUS.get(w[0], w[0])}: n = f'{g} {w[1].lower()}'; G[n][s] = min(G[n].get(s, 9), sub)
 out, bg, none = {}, {}, []
 RANK = re.compile(r'^(?:S|N|G|T)?')
 for s in SP:
@@ -56,7 +70,7 @@ for s in SP:
     L = [x for x in E.get(n, [])] or [x+[m] for m in names[1:] for x in E.get(m, []) if x[0] in ('Endangered', 'Threatened') and s['r'].get('k') != 'old'][:4]
     if L: o['f'] = L
     for m in names:
-        if m in G and (m == n or s['r'].get('k') != 'old'): o['w'] = G[m]; break
+        if m in G and (m == n or s['r'].get('k') != 'old'): o['w'] = {**G[m], **o.get('w', {})}
     if o: out[n] = o
 json.dump({'date': datetime.date.today().isoformat(), 'swap': {k: v for k, v in sorted(new.items()) if k in CONUS}, 'law': json.load(open(ROOT/'data/curated/state_law.json')), 'sp': out}, open(P/'status.json', 'w'), ensure_ascii=False, separators=(',', ':')); json.dump(bg, open(P/'background.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('status', len(out), 'S ranks', sum('s' in o for o in out.values()), 'IUCN', collections.Counter(o.get('i') for o in out.values()), 'federal', sum('f' in o for o in out.values()), 'plans', sum('w' in o for o in out.values()), 'background', len(bg)); print('no NatureServe record', none)
