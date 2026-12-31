@@ -21,6 +21,9 @@ if (parseInt(engine) < 108) { // too old to run the app: it must say so instead 
   shot('1-update-needed'); assert.ok(ui.includes('Android System WebView'), 'no update message on an old web view'); step('update message shown'); process.exit(0);
 }
 const [d] = await _android.devices(); step('connected'); d.setDefaultTimeout(60000); const view = await d.webView({ pkg: PK }), p = await view.page(), errs = []; step('attached'); p.on('pageerror', e => errs.push(String(e)));
+// Which programs hold the Play services font provider: Android closes them when Play services restarts
+const holders = () => { const L = tryAdb('shell', 'dumpsys', 'activity', 'providers').split('\n'), i = L.findIndex(l => /ContentProviderRecord.*FontsProvider/.test(l)); if (i < 0) return []; const E = L.findIndex((l, j) => j > i && /^\s*\* ContentProviderRecord/.test(l)); return L.slice(i, E < 0 ? i + 60 : E).filter(l => /->|proc|Connection/.test(l)).map(l => l.trim()); };
+console.log('font provider at start:', holders().join(' | '));
 const go = async h => { await p.evaluate(x => { location.hash = x; }, h); await wait(2500); };
 await p.waitForFunction(() => window.HX && document.querySelector('#demo')); await wait(1500); shot('1-start');
 const fix = setInterval(() => { try { adb('emu', 'geo', 'fix', '-83.197', '35.053'); } catch { } }, 2000);
@@ -40,4 +43,17 @@ await go('here'); await go('key'); adb('shell', 'input', 'keyevent', '4'); await
 adb('shell', 'svc', 'wifi', 'disable'); adb('shell', 'svc', 'data', 'disable'); await wait(2000); adb('shell', 'am', 'force-stop', PK); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`); await wait(6000); shot('8-offline');
 const q = await (await d.webView({ pkg: PK })).page(); await q.waitForFunction(() => window.HX?.S?.res?.list?.length > 50); const off = await q.evaluate(() => HX.S.res.list.length); console.log('species offline:', off);
 adb('shell', 'svc', 'wifi', 'enable'); adb('shell', 'svc', 'data', 'enable'); await d.close();
+console.log('font provider at the end:', holders().join(' | '));
+// Restart Play services while a note and a life list entry are half written: nothing typed may be lost
+const e = await _android.devices().then(x => x[0]); const r = await (await e.webView({ pkg: PK })).page(); await r.evaluate(() => { location.hash = 'sp/Desmognathus_monticola'; }); await wait(2500);
+await r.evaluate(() => { const f = document.querySelector('.lifeform'); f.elements.note.value = 'half entry'; f.elements.note.dispatchEvent(new Event('input', { bubbles: true })); document.querySelector('#ed .tab').click(); });
+await r.waitForFunction(() => document.querySelector('#ed textarea'), null, { timeout: 20000 }); await r.evaluate(() => { const t = document.querySelector('#ed textarea'); t.value = 'half note'; t.dispatchEvent(new Event('input')); }); await wait(1500);
+const pid = () => tryAdb('shell', 'pidof', PK).trim(), before = pid(); await e.close().catch(() => { });
+tryAdb('root'); await wait(4000); adb('wait-for-device'); const gms = tryAdb('shell', 'pidof', 'com.google.android.gms.persistent').trim(); console.log('restart Play services:', gms, tryAdb('shell', 'kill', '-9', gms)); await wait(6000);
+const after = pid(); console.log(`app before ${before}, after ${after}: ${before === after ? 'stayed open' : 'was closed by Android'}`);
+if (before === after) tryAdb('shell', 'am', 'force-stop', PK); // close it the hard way, so what was typed is tested either way
+adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`); await wait(6000);
+const z = await _android.devices().then(x => x[0]), u = await (await z.webView({ pkg: PK })).page(); await u.waitForFunction(() => window.HX && document.querySelector('#ed textarea'), null, { timeout: 30000 }); shot('13-restored');
+assert.equal(await u.evaluate(() => document.querySelector('#ed textarea').value), 'half note'); await u.evaluate(() => { location.hash = 'sp/Desmognathus_monticola'; }); await wait(2500);
+assert.equal(await u.evaluate(() => document.querySelector('.lifeform').elements.note.value), 'half entry'); assert.equal(await u.evaluate(() => HX.Life.all().length), 1); step('nothing typed was lost'); await z.close();
 assert.deepEqual(errs, []); assert.equal(off, n); assert.ok(back !== '#key'); assert.ok(located, 'the phone location button did not work');

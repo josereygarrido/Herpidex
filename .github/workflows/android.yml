@@ -24,6 +24,11 @@ jobs:
         working-directory: app
       - run: ./gradlew --no-daemon assembleDebug
         working-directory: app/android
+      - name: Check that the app itself asks nothing of Play services
+        run: |
+          M=$(find app/android/app/build/intermediates -name AndroidManifest.xml -path '*merged_manifest*' | head -1); echo "$M"
+          ! grep -nE 'EmojiCompatInitializer|com\.google\.android\.gms' "$M"
+          cd app/android && ./gradlew --no-daemon -q :app:dependencies --configuration debugRuntimeClasspath | grep -E 'gms|emoji2|firebase' | sort -u || true
       - run: cp app/android/app/build/outputs/apk/debug/app-debug.apk herpidex.apk
       - uses: actions/upload-artifact@v4
         with: { name: herpidex-apk, path: herpidex.apk }
