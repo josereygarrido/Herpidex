@@ -26,3 +26,9 @@ test('status is present and names known species', () => {
 test('no Wikipedia text or links', async () => { for (const f of ['background.json', 'status.json', 'evidence.json', 'species.json']) assert.ok(!/wikipedia/i.test(await readFile(new URL('../public/data/' + f, import.meta.url), 'utf8')), f); });
 test('a drawn area lists what a circle of the same size lists', () => { const a = D.polyArea([D.ringAround(35.053, -83.19, 16.09)]), A = new Set(D.speciesInMask(a.mask).map(s => s.n)); assert.ok(Math.abs(a.km2 / (Math.PI * 16.09 ** 2) - 1) < .1); assert.ok(A.has('Desmognathus ocoee') && A.size > 60); });
 test('federal listings under old names reach the species', () => { for (const [n, k] of [['Anaxyrus houstonensis', 'Endangered'], ['Gambelia sila', 'Endangered'], ['Lithobates chiricahuensis', 'Threatened'], ['Lithobates sevosus', 'Endangered'], ['Plestiodon reynoldsi', 'Threatened'], ['Gopherus agassizii', 'Threatened'], ['Dermochelys coriacea', 'Endangered']]) assert.ok(DB.status.sp[n].f?.some(f => f[0] === k), n); });
+
+test('every lower 48 state has a dated legal source, and its species are in the guide', () => {
+  const { law } = read('status.json'), names = new Set(read('species.json').sp.map(s => s.n));
+  assert.equal(Object.keys(law).length, 48);
+  for (const [q, L] of Object.entries(law)) { assert.ok(L.by && L.y && /^https:/.test(L.u), q); for (const [n, v] of Object.entries(L.sp)) assert.ok(names.has(n) && v, `${q} ${n}`); }
+});
