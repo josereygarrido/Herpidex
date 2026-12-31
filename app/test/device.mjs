@@ -3,7 +3,7 @@ import { _android } from 'playwright-core'; import { execFileSync } from 'node:c
 const [apk, out] = process.argv.slice(2), adb = (...a) => execFileSync('adb', a, { encoding: 'utf8', timeout: 90000 }), wait = ms => new Promise(r => setTimeout(r, ms)), PK = 'org.herpidex.app'; mkdirSync(out, { recursive: true });
 const shot = n => execFileSync('sh', ['-c', `adb exec-out screencap -p > "${out}/${n}.png"`]);
 const t0 = Date.now(), step = s => console.log(`${((Date.now() - t0) / 1000).toFixed(0)} s: ${s}`), tryAdb = (...a) => { try { return adb(...a); } catch (e) { return String(e.message).slice(0, 300); } };
-setTimeout(() => { console.error('gave up after 6 minutes'); try { shot('x-timeout'); } catch { } console.error(tryAdb('logcat', '-d', '-t', '150', '*:W')); process.exit(1); }, 360000).unref();
+setTimeout(() => { console.error('gave up after 9 minutes'); try { shot('x-timeout'); } catch { } console.error(tryAdb('logcat', '-d', '-t', '150', '*:W')); process.exit(1); }, 540000).unref();
 // Say why the app went away: its own errors, and what the system did to it
 const why = e => { console.error(e); try { shot('x-failed'); } catch { } console.error(tryAdb('logcat', '-d', '-t', '6000').split('\n').filter(l => /AndroidRuntime|Fatal|ActivityManager: (Killing|Process|Force)|herpidex.*(relaunch|died)|WebViewUpdate|RenderProcess|Config changes/i.test(l)).slice(-60).map(l => l.slice(0, 260)).join('\n')); process.exit(1); };
 process.on('uncaughtException', why); process.on('unhandledRejection', why);
@@ -12,6 +12,8 @@ adb('shell', 'settings', 'put', 'global', 'hide_error_dialogs', '1'); // the emu
 adb('install', '-r', '-g', apk); step('installed');
 // On its first start Android 12 and later restarts every open screen once, when it applies the wallpaper colors
 for (let i = 0; i < 20 && engine && parseInt(engine) >= 108 && !tryAdb('shell', 'cmd', 'overlay', 'list').includes('[x] com.android.systemui:accent'); i++) await wait(2000); step('settled');
+// A new emulator also updates Google Play services once, and Android then closes every app whose web view has used its fonts. Start after that.
+{ let pid = '', same = 0; for (let i = 0; i < 50 && same < 10; i++) { const now = tryAdb('shell', 'pidof', 'com.google.android.gms.persistent').trim(); same = now && now === pid ? same + 1 : 0; pid = now; await wait(3000); } step(`Play services steady: ${same >= 10}`); }
  adb('shell', 'settings', 'put', 'secure', 'location_mode', '3'); adb('emu', 'geo', 'fix', '-83.197', '35.053'); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`);
 step('started');
 if (parseInt(engine) < 108) { // too old to run the app: it must say so instead of showing a blank page
