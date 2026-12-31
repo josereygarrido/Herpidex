@@ -2,10 +2,14 @@ import './style.css';
 import * as D from './data.js';
 import * as K from './key.js';
 import * as G from './geo.js';
+import * as Cite from './cite.js';
+import * as Y from './layers.js';
+import * as Life from './life.js';
+import * as Notes from './notes.js';
 import { animal, edge, rock, icon } from './art.js';
 
 const { DB } = D, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const V = Object.fromEntries(['here', 'key', 'tree', 'maps', 'place', 'sp', 'about'].map(k => [k, $('#v-' + k)]));
+const V = Object.fromEntries(['here', 'key', 'tree', 'maps', 'place', 'sp', 'life', 'about'].map(k => [k, $('#v-' + k)]));
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), slug = n => n.replace(' ', '_');
 const store = {
   get: k => { try { return JSON.parse(localStorage.getItem('hx.' + k)); } catch { return null; } },
@@ -14,7 +18,7 @@ const store = {
 const GR = ['salamander', 'frog', 'caecilian', 'turtle', 'crocodilian', 'lizard', 'snake'];
 const GN = { salamander: 'Salamanders', frog: 'Frogs and toads', caecilian: 'Caecilians', turtle: 'Turtles', crocodilian: 'Crocodilians', lizard: 'Lizards', snake: 'Snakes' };
 const ST = { AL: 'Alabama', AZ: 'Arizona', AR: 'Arkansas', CA: 'California', CO: 'Colorado', CT: 'Connecticut', DE: 'Delaware', DC: 'District of Columbia', FL: 'Florida', GA: 'Georgia', ID: 'Idaho', IL: 'Illinois', IN: 'Indiana', IA: 'Iowa', KS: 'Kansas', KY: 'Kentucky', LA: 'Louisiana', ME: 'Maine', MD: 'Maryland', MA: 'Massachusetts', MI: 'Michigan', MN: 'Minnesota', MS: 'Mississippi', MO: 'Missouri', MT: 'Montana', NE: 'Nebraska', NV: 'Nevada', NH: 'New Hampshire', NJ: 'New Jersey', NM: 'New Mexico', NY: 'New York', NC: 'North Carolina', ND: 'North Dakota', OH: 'Ohio', OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina', SD: 'South Dakota', TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont', VA: 'Virginia', WA: 'Washington', WV: 'West Virginia', WI: 'Wisconsin', WY: 'Wyoming' };
-const S = { loc: store.get('loc'), res: null, sel: new Set(store.get('sel') || []), inv: store.get('inv') ?? true, aq: store.get('aq2') ?? true, poss: store.get('poss2') ?? true, within: store.get('within') || { k: 'mi', mi: 10 }, grp: 'all', use: 'picks', key: { mode: 'step', g: null, ans: [], skip: [] }, maps: { scope: 'all', g: 'all', on: new Set() } };
+const S = { loc: store.get('loc'), res: null, sel: new Set(store.get('sel') || []), inv: store.get('inv') ?? true, scope: 'here', within: store.get('within') || { k: 'mi', mi: 10 }, grp: 'all', use: 'picks', key: { mode: 'step', g: null, ans: [], skip: [] }, maps: { scope: 'all', g: 'all', on: new Set() }, mview: store.get('mview') || 'full', base: store.get('base') || 'none', lay: new Set(store.get('lay') || []) };
 
 const title = s => /[a-z]/.test(s) ? s : s.toLowerCase().replace(/(^|[\s/(-])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(And|Of|The)\b/g, m => m.toLowerCase()).replace(/\bUsa\b/, "USA");
 const mi = km => { const m = km * .6214; return m < 1 ? 'under a mile' : `${m < 10 ? m.toFixed(1) : Math.round(m)} mi (${Math.round(km)} km)`; };
@@ -40,16 +44,17 @@ function areasAt(lat, lng) {
   return o;
 }
 function locate(loc, go = true) {
-  S.loc = loc; store.set('loc', loc);
-  if (loc.layer) {
+  const was = S.loc; S.loc = loc;
+  S.scope = 'here'; if (loc.poly) { const a = D.polyArea(loc.poly); if (!a) { S.loc = was; return tell('That area is outside the lower 48 states.'); } S.res = { area: a, segs: a.segs, box: a.box, lat: a.lat, lng: a.lng, wide: true, list: D.speciesInMask(a.mask) }; if (!S.res.list.length) S.res.list = D.speciesAt(a.lat, a.lng); }
+  else if (loc.layer) {
     const L = DB[loc.layer], hit = loc.f === 'i' ? u => u === loc.v : loc.f === 'pre' ? u => L.u[u][0].startsWith(loc.v) : u => L.u[u][loc.f] === loc.v;
-    const a = D.scanArea(L, hit); S.res = { area: a, lat: a.lat, lng: a.lng, wide: true, list: D.speciesInMask(a.mask) };
+    const a = D.scanArea(L, hit); S.res = { area: a, segs: a.segs, box: a.box, lat: a.lat, lng: a.lng, wide: true, list: D.speciesInMask(a.mask) };
   } else {
-    const { lat, lng } = loc, at = areasAt(lat, lng), w = S.within.k === 'mi' ? null : at.find(x => x[0] === S.within.k); let list, wide = true;
-    if (w) list = D.speciesInMask(D.scanArea(DB[w[2]], w[3]).mask); else { list = D.speciesInMask(D.circle(lat, lng, S.within.mi * 1.609), true); wide = S.within.mi > 10; if (!list.length) list = D.speciesAt(lat, lng); }
-    S.res = { lat, lng, at, wide, list };
+    const { lat, lng } = loc, at = areasAt(lat, lng), w = S.within.k === 'mi' ? null : at.find(x => x[0] === S.within.k); let list, wide = true, fall = false, a;
+    if (w) { a = D.scanArea(DB[w[2]], w[3]); list = D.speciesInMask(a.mask); } else { a = D.polyArea([D.ringAround(lat, lng, S.within.mi * 1.609)]); list = D.speciesInMask(D.circle(lat, lng, S.within.mi * 1.609), true); wide = S.within.mi > 10; if (!list.length) { list = D.speciesAt(lat, lng); fall = true; } }
+    S.res = { lat, lng, at, wide, list, fall, segs: a?.segs, box: a?.box, name: w ? w[1] : `${S.within.mi} mi around` };
   }
-  S.res.by = new Map(S.res.list.map(x => [x.n, x])); S.res.parca = D.parcaAt(S.res.lat, S.res.lng); V.place.innerHTML = '';
+  store.set('loc', loc); S.res.by = new Map(S.res.list.map(x => [x.n, x])); S.res.parca = D.parcaAt(S.res.lat, S.res.lng); V.place.innerHTML = '';
   Object.assign(S.key, { ans: [], skip: [], g: null }); S.grp = 'all'; S.maps = { scope: 'all', g: 'all', on: new Set() };
   here(); if (go) V.here.scrollTop = 0; if (route()[0] === 'place') place();
 }
@@ -84,16 +89,33 @@ function search(q) {
   const out = [], words = q.split(/[\s,]+/).filter(Boolean); if (!words.length) return []; for (const x of index()) { const i = x.k.indexOf(q); if (i < 0) { if (words.length > 1 && x.w < .6 && x.k.startsWith(words[0]) && words.every(w => x.k.split(/[\s,]+/).some(v => v.startsWith(w)))) out.push([3 + x.w + x.k.length * .012, x]); continue; } out.push([(i === 0 ? 0 : /[\s(]/.test(x.k[i - 1]) ? 2 : 5) + x.w + (x.k.length - q.length) * .012, x]); }
   const seen = new Set(); return out.sort((a, b) => a[0] - b[0]).map(x => x[1]).filter(x => !x.sp || !seen.has(x.sp) && seen.add(x.sp)).slice(0, 12);
 }
-const finder = () => `<div class="find"><div class="pad"><div class="brand"><strong><img src="icon.svg" alt="" width="38" height="38">Herpidex</strong><a href="#about">Sources</a></div><div class="box"><label for="q">${icon('find')}<span class="vh">Search for a place, ecoregion, watershed or species</span><input id="q" type="search" placeholder="City, county, state, watershed…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list" enterkeyhint="search"></label><button class="btn" id="gps" aria-label="Use my location">${icon('gps')}</button></div></div><ul class="hits" id="hits" role="listbox" aria-label="Matches" hidden></ul><p class="pad small" id="msg" role="status"></p></div>`;
+/** Addresses, roads, mountains, forests and parks from OpenStreetMap, asked for only when the person taps the row (its usage policy forbids search-as-you-type). */
+let asked = 0;
+async function lookUp(q) {
+  const wait = 1100 - (Date.now() - asked); if (wait > 0) await new Promise(r => setTimeout(r, wait)); asked = Date.now(); const near = S.res ? `&viewbox=${S.res.lng - 2},${S.res.lat + 2},${S.res.lng + 2},${S.res.lat - 2}` : '';
+  const r = await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=us&limit=10&polygon_geojson=1&polygon_threshold=0.003${near}&q=${encodeURIComponent(q)}`, { signal: AbortSignal.timeout(15000) }); if (!r.ok) throw new Error(r.status);
+  return (await r.json()).map(x => {
+    const lat = +x.lat, lng = +x.lon, g = x.geojson, P = g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : null, [s, n, w, e] = x.boundingbox.map(Number), label = x.name || x.display_name.split(',').slice(0, 2).join(','), big = P && (n - s > .015 || e - w > .015);
+    return { t: x.display_name.replace(/, United States$/, ''), s: `${String(x.type).replace(/_/g, ' ').replace(/^yes$/, String(x.category))}${big ? ', whole area' : ''}`, loc: big ? { poly: P.flat().filter(R => R.length > 3).map(R => R.map(([a, b]) => [+a.toFixed(4), +b.toFixed(4)])), label } : { lat, lng, label } };
+  }).filter(x => x.loc.poly || D.unitNear(DB.county, x.loc.lat, x.loc.lng) >= 0);
+}
+/* One player for every call button. */
+const AU = new Audio(); let auBtn = null; const auOff = () => { if (auBtn) { auBtn.innerHTML = icon('play'); auBtn.setAttribute('aria-pressed', false); } auBtn = null; }; AU.onended = AU.onerror = () => { if (auBtn && AU.error) say('This call needs a connection.'); auOff(); };
+const callBtn = s => DB.calls[s.n]?.length ? `<button class="call" data-call="${esc(s.n)}" aria-pressed="false" aria-label="Play the call of ${esc(s.c)}">${icon('play')}</button>` : '';
+document.addEventListener('click', e => { const b = e.target.closest('[data-call]'); if (!b) return; e.preventDefault(); e.stopPropagation(); const same = auBtn === b; AU.pause(); auOff(); if (same) return; auBtn = b; b.innerHTML = icon('stop'); b.setAttribute('aria-pressed', true); AU.src = DB.calls[b.dataset.call][0][0]; AU.play().catch(() => auOff()); }, true);
+const finder = () => `<div class="find"><div class="pad"><div class="brand"><strong><img src="icon.svg" alt="" width="38" height="38">Herpidex</strong><span><a href="#life">Life list</a><a href="#about">Sources</a></span></div><div class="box"><label for="q">${icon('find')}<span class="vh">Search for a species or a place</span><input id="q" type="search" placeholder="Species, address, mountain, watershed…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list" enterkeyhint="search"></label><button class="btn" id="gps" aria-label="Use my location">${icon('gps')}</button></div></div><ul class="hits" id="hits" role="listbox" aria-label="Matches" hidden></ul><p class="pad small" id="msg" role="status"></p></div>`;
 function wireFinder() {
   const q = $('#q'), h = $('#hits'); let L = [], at = -1;
   const mark = i => { at = i; $$('li', h).forEach((e, k) => { e.setAttribute('aria-selected', k === i); if (k === i) e.scrollIntoView({ block: 'nearest' }); }); if (i >= 0) q.setAttribute('aria-activedescendant', 'hit' + i); else q.removeAttribute('aria-activedescendant'); };
   const open = on => { h.hidden = !on; q.setAttribute('aria-expanded', on); };
-  const show = () => { L = search(q.value); open(q.value.trim().length > 1); h.innerHTML = L.length ? L.map((x, i) => `<li id="hit${i}" role="option" aria-selected="false" data-i="${i}"><span>${esc(x.t)}</span><small>${esc(x.s)}</small></li>`).join('') : '<li>Nothing by that name. Try a county or the nearest town.</li>'; mark(L.length ? 0 : -1); };
-  const take = i => { const x = L[i]; if (!x) return; open(false); q.blur(); if (x.sp) location.hash = link(x.sp); else if (x.s === 'Outside the lower 48') tell('Those coordinates are outside the lower 48 states.'); else locate(x.loc); };
+  let net = null; const li = (x, i) => `<li id="hit${i}" role="option" aria-selected="false" data-i="${i}"><span>${esc(x.t)}</span>${x.sp ? callBtn(DB.by.get(x.sp)) : ''}<small>${esc(x.s)}</small></li>`;
+  const fill = foot => { open(q.value.trim().length > 1); h.innerHTML = L.map(li).join('') + foot; };
+  const show = () => { net = null; L = search(q.value); if (/[a-z]/i.test(q.value)) L.push({ t: `Look up “${q.value.trim()}”`, s: 'Addresses, roads, peaks, forests', net: 1 }); fill(L.length ? '' : '<li>Nothing by that name.</li>'); mark(L.length ? 0 : -1); };
+  const ask = async () => { const w = q.value.trim(), me = net = {}; h.innerHTML = '<li>Looking up…</li>'; let F, bad; try { F = await lookUp(w); } catch { bad = 1; } if (net !== me || !h.isConnected) return; L = F || []; fill(bad ? '<li>The place search needs a connection.</li>' : L.length ? '<li class="osm">© OpenStreetMap contributors</li>' : '<li>Nothing found. Try a nearby town.</li>'); mark(L.length ? 0 : -1); };
+  const take = i => { const x = L[i]; if (!x) return; if (x.net) return ask(); open(false); q.blur(); if (x.sp) location.hash = link(x.sp); else if (x.s === 'Outside the lower 48') tell('Those coordinates are outside the lower 48 states.'); else locate(x.loc); };
   q.oninput = show; q.onfocus = () => q.value && show(); q.onblur = () => open(false);
   q.onkeydown = e => { if (e.key === 'ArrowDown') { e.preventDefault(); mark(Math.min(at + 1, L.length - 1)); } else if (e.key === 'ArrowUp') { e.preventDefault(); mark(Math.max(at - 1, 0)); } else if (e.key === 'Enter') { e.preventDefault(); take(at); } else if (e.key === 'Escape') open(false); };
-  h.onpointerdown = e => e.preventDefault(); h.onclick = e => take(+e.target.closest('li')?.dataset.i); $('#gps').onclick = gps;
+  h.onpointerdown = e => e.preventDefault(); h.onclick = e => { if (!e.target.closest('[data-call]')) take(+e.target.closest('li')?.dataset.i); }; $('#gps').onclick = gps;
 }
 
 /* ---------- geology ---------- */
@@ -121,11 +143,14 @@ async function geology() {
 /* ---------- tab 1 ---------- */
 const alien = s => s.al || s.st === 3;
 const everyone = () => S.res ? S.res.list.map(x => ({ ...DB.by.get(x.n), st: x.st, share: x.share })).filter(s => s.n) : [];
-const local = () => everyone().filter(s => (S.inv || !alien(s)) && (S.aq || !s.aq) && (S.poss || s.st !== 1)).sort((a, b) => GR.indexOf(a.g) - GR.indexOf(b.g) || a.n.localeCompare(b.n));
+const local = () => everyone().filter(s => S.inv || !alien(s)).sort((a, b) => GR.indexOf(a.g) - GR.indexOf(b.g) || a.n.localeCompare(b.n));
+/** What the main list shows: the species here, or all of the lower 48. */
+const listed = () => S.scope === 'us' ? DB.sp.filter(s => S.inv || !alien(s)).map(s => ({ ...s, st: S.res?.by.get(s.n)?.st, share: S.res?.by.get(s.n)?.share })).sort((a, b) => GR.indexOf(a.g) - GR.indexOf(b.g) || a.n.localeCompare(b.n)) : local();
 const INV = '<span class="inv" role="img" aria-label="Introduced">!</span>';
 const pickBtn = s => `<button class="pick" data-pick="${esc(s.n)}" aria-pressed="${S.sel.has(s.n)}" aria-label="Pick ${esc(s.c)}"><span>${icon('check')}</span></button>`;
-const status = s => s.st === 1 ? 'Possible' : s.st === 4 && s.r.k !== 'old' ? 'Record within 15 miles' : S.res.wide && s.share < .12 ? 'Small part of this area' : '';
-const row = s => `<li><a href="${link(s.n)}">${thumb(s)}<span class="nm"><b>${esc(s.c)}${alien(s) ? INV : ''}</b><i>(${esc(s.n)})</i>${status(s) ? `<small>${status(s)}</small>` : ''}</span></a>${pickBtn(s)}</li>`;
+const pct = x => { const p = x * 100; return p >= 99.5 ? '100%' : p < 1 ? 'under 1%' : `${Math.round(p)}%`; };
+const status = s => S.scope === 'us' ? (s.st ? `At ${esc(S.loc.label)}` : '') : [s.st === 1 ? 'Possible' : s.st === 4 && s.r.k !== 'old' ? 'Record within 15 miles' : '', S.res.fall || !s.share ? '' : `Covers ${pct(s.share)} of this area`].filter(Boolean).join('. ');
+const row = s => `<li><a href="${link(s.n)}">${thumb(s)}<span class="nm"><b>${esc(s.c)}${alien(s) ? INV : ''}</b><i>(${esc(s.n)})</i>${status(s) ? `<small>${status(s)}</small>` : ''}</span></a>${callBtn(s)}${pickBtn(s)}</li>`;
 function byPlace(L) {
   const { lat, lng, by } = S.res, m = new Map(); for (const s of L) if (s.x && s.st !== 1) { const k = s.g + s.x; if (!m.has(k)) m.set(k, []); m.get(k).push(s); }
   return [...m.values()].map(a => {
@@ -142,21 +167,21 @@ function welcome() {
   V.here.innerHTML = `${finder()}<div class="hello pad">${animal('salamander')}<h1>Find the herps of any place</h1><p>Amphibians and reptiles of the lower 48.</p><div class="chips"><button class="btn full" id="gps2">${icon('gps')} Use my location</button><button class="btn" id="demo">Try Highlands, NC</button></div></div>`;
   wireFinder(); $('#gps2').onclick = gps; $('#demo').onclick = () => locate(search('Highlands, NC').find(x => x.loc && !x.loc.layer).loc);
 }
-/** Where the list is drawn from: a circle, or an area the point sits in. */
+/** Where the list is drawn from: a circle around a point, or an area. */
 function within() {
-  const at = S.res.at || areasAt(S.res.lat, S.res.lng), k = S.loc.layer ? 'area' : at.some(x => x[0] === S.within.k) ? S.within.k : 'mi', o = (v, t) => `<option value="${v}" ${v === k ? 'selected' : ''}>${esc(t)}</option>`, grp = (l, q) => { const a = at.filter(x => q.test(x[0])); return a.length ? `<optgroup label="${l}">${a.map(x => o(x[0], x[1])).join('')}</optgroup>` : ''; };
-  return `<div class="within"><label for="within">Within</label><select id="within">${S.loc.layer ? o('area', S.loc.label) : ''}${o('mi', 'A distance')}${grp('Watershed', /^h/)}${grp('County and state', /^(co|st)$/)}${grp('Ecoregion, level IV to I', /^e/)}</select>${k === 'mi' ? `<span class="miles"><input id="miles" type="number" inputmode="decimal" min="1" max="250" step="1" value="${S.within.mi}" aria-label="Miles"> mi</span>` : ''}</div>`;
+  const own = S.loc.layer || S.loc.poly, at = S.res.at || areasAt(S.res.lat, S.res.lng), k = own ? 'area' : at.some(x => x[0] === S.within.k) ? S.within.k : 'mi', pt = k === 'mi', o = (v, t) => `<option value="${v}" ${v === k ? 'selected' : ''}>${esc(t)}</option>`, grp = (l, q) => { const a = at.filter(x => q.test(x[0])); return a.length ? `<optgroup label="${l}">${a.map(x => o(x[0], x[1])).join('')}</optgroup>` : ''; };
+  return `<div class="within"><div class="two" role="group" aria-label="Search around a point or in an area"><button data-how="mi" aria-pressed="${pt}">Point</button><button data-how="ar" aria-pressed="${!pt}">Area</button></div>${pt ? `<label class="miles">Within <input id="miles" type="number" inputmode="decimal" min="1" max="250" step="1" value="${S.within.mi}"> mi</label>` : `<select id="within" aria-label="Area">${own ? o('area', S.loc.label) : ''}${grp('Watershed', /^h/)}${grp('County and state', /^(co|st)$/)}${grp('Ecoregion, level IV to I', /^e/)}</select>`}<button class="btn sm" data-draw>${icon('lasso')} Draw an area</button></div>`;
 }
 function wireWithin() {
-  const go = w => { S.within = w; store.set('within', w); const { lat, lng } = S.res, c = near(lat, lng); locate(S.loc.layer ? { lat, lng, label: `Near ${c[0]}, ${c[1]}` } : S.loc, false); };
-  $('#within').onchange = e => e.target.value !== 'area' && go({ ...S.within, k: e.target.value }); const m = $('#miles'); if (m) m.onchange = () => go({ k: 'mi', mi: Math.min(250, Math.max(1, Math.round(+m.value) || 10)) });
+  const go = w => { S.within = w; store.set('within', w); const { lat, lng } = S.res, c = near(lat, lng); locate(S.loc.layer || S.loc.poly ? { lat, lng, label: `Near ${c[0]}, ${c[1]}` } : S.loc, false); };
+  const w = $('#within'), m = $('#miles'); if (w) w.onchange = () => w.value !== 'area' && go({ ...S.within, k: w.value }); if (m) m.onchange = () => go({ k: 'mi', mi: Math.min(250, Math.max(1, Math.round(+m.value) || 10)) });
+  $$('[data-how]', V.here).forEach(b => { b.onclick = () => b.getAttribute('aria-pressed') === 'false' && go({ ...S.within, k: b.dataset.how === 'mi' ? 'mi' : 'co' }); }); $('[data-draw]', V.here).onclick = () => { S.draw = true; location.hash = 'maps'; };
 }
-const FILT = [['inv', 'Invasive', 'inv'], ['aq', 'Fully aquatic', 'aq2'], ['poss', 'Possible', 'poss2']];
 function here() {
   if (!S.res) return welcome();
   const cu = DB.county.u[D.unitNear(DB.county, S.res.lat, S.res.lng)];
-  V.here.innerHTML = `${finder()}<div class="list pad"><div class="top"><h1>${esc(S.loc.label)}</h1>${within()}<div class="filt" role="group" aria-label="Show">${FILT.map(([k, t]) => `<button class="tog" data-f="${k}" aria-pressed="${S[k]}"><span>${icon('check')}</span>${t}${k === 'inv' ? INV : ''}</button>`).join('')}</div><h2 class="count"><span id="cnt"></span> species<small id="hid"></small></h2><div class="chips" id="gchips"></div></div>
-<div id="rows"></div><div id="alike"></div>${unmapped(cu)}<div class="sec"><button class="btn" id="save">${icon('save')} <span>Save photos for offline</span></button></div></div>`;
+  V.here.innerHTML = `${finder()}<div class="list pad"><div class="top"><h1>${esc(S.loc.label)}</h1>${within()}<div class="filt" role="group" aria-label="Show"><div class="two"><button data-scope2="here" aria-pressed="${S.scope !== 'us'}">Species here</button><button data-scope2="us" aria-pressed="${S.scope === 'us'}">All species</button></div><button class="tog" data-f="inv" aria-pressed="${S.inv}"><span>${icon('check')}</span>Invasive${INV}</button></div><h2 class="count"><span id="cnt"></span> species<small id="hid"></small></h2><div class="chips" id="gchips"></div></div>
+<div id="rows"></div><div id="alike"></div><div id="unm">${unmapped(cu)}</div><div class="sec"><button class="btn" id="save">${icon('save')} <span>Save photos for offline</span></button></div></div>`;
   wireFinder(); wireWithin(); rows(); $('#save').onclick = keep;
 }
 /* ---------- tab 5: the place ---------- */
@@ -178,11 +203,11 @@ function unmapped(cu) {
   return `<div class="sec"><details><summary>${L.length} more in ${esc(ST[st] || st)}, no map yet</summary><ul class="rows">${L.map(s => row({ ...s, st: 0 })).join('')}</ul></details></div>`;
 }
 function rows() {
-  const L = local(), g = GR.filter(x => L.some(s => s.g === x)); if (!g.includes(S.grp)) S.grp = 'all'; $('#cnt').textContent = L.length; const all = everyone().length, bp = byPlace(L); $('#hid').textContent = all > L.length ? `${all - L.length} hidden` : '';
+  const us = S.scope === 'us', L = listed(), g = GR.filter(x => L.some(s => s.g === x)); if (!g.includes(S.grp)) S.grp = 'all'; $('#cnt').textContent = L.length; const all = us ? DB.sp.length : everyone().length, bp = us ? [] : byPlace(L); $('#hid').textContent = all > L.length ? `${all - L.length} hidden` : '';
   $('#alike').innerHTML = bp.length ? `<div class="sec"><details><summary>Look-alikes to check by range (${bp.length})</summary><ul class="place">${bp.map(placeLine).join('')}</ul></details></div>` : '';
   $('#gchips').innerHTML = [['all', 'All'], ...g.map(x => [x, GN[x]])].map(([k, t]) => `<button class="chip" data-g="${k}" aria-pressed="${S.grp === k}">${k === 'all' ? '' : animal(k)}${t}</button>`).join('');
-  $('#rows').innerHTML = g.filter(x => S.grp === 'all' || S.grp === x).map((x, i) => { const a = L.filter(s => s.g === x), all = a.every(s => S.sel.has(s.n)); return `<div class="gh">${animal(x)}<h2>${GN[x]} <small>${a.length}</small></h2><button class="btn" data-all="${x}">${all ? 'Clear' : 'Pick all'}</button></div><ul class="rows${i > 1 ? ' far' : ''}">${a.map(row).join('')}</ul>`; }).join('') || '<p class="none">Nothing to show. Turn a filter back on or widen the distance.</p>';
-  bar();
+  $('#rows').innerHTML = g.filter(x => S.grp === 'all' || S.grp === x).map((x, i) => { const a = L.filter(s => s.g === x), all = a.every(s => S.sel.has(s.n)); return `<div class="gh">${animal(x)}<h2>${GN[x]} <small>${a.length}</small></h2><button class="btn" data-all="${x}">${all ? 'Clear' : 'Pick all'}</button></div><ul class="rows${i > 1 ? ' far' : ''}">${a.map(row).join('')}</ul>`; }).join('') || '<p class="none">Nothing to show. Turn Invasive back on or widen the distance.</p>';
+  $('#unm').hidden = us; bar();
 }
 let ct;
 async function copy(e) {
@@ -208,12 +233,13 @@ function bar() {
 }
 function setPick(ns, on) { for (const n of ns) if (on) S.sel.add(n); else S.sel.delete(n); Object.assign(S.key, { ans: [], skip: [], g: null }); S.use = 'picks'; store.set('sel', [...S.sel]); bar(); }
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-pick],[data-all],[data-clear],[data-g],[data-use],[data-f]'); if (!t) return; const d = t.dataset;
+  const t = e.target.closest('[data-pick],[data-all],[data-clear],[data-g],[data-use],[data-f],[data-scope2]'); if (!t) return; const d = t.dataset;
   if (d.pick) setPick([d.pick], !S.sel.has(d.pick));
-  else if (d.all) { const a = local().filter(s => s.g === d.all).map(s => s.n); setPick(a, !a.every(n => S.sel.has(n))); rows(); }
+  else if (d.all) { const a = listed().filter(s => s.g === d.all).map(s => s.n); setPick(a, !a.every(n => S.sel.has(n))); rows(); }
   else if ('clear' in d) { setPick([...S.sel], false); if ($('#rows')) rows(); }
   else if (d.g) { S.grp = d.g; rows(); }
-  else if (d.f) { const f = FILT.find(x => x[0] === d.f); S[d.f] = !S[d.f]; store.set(f[2], S[d.f]); t.setAttribute('aria-pressed', S[d.f]); rows(); }
+  else if (d.f) { S.inv = !S.inv; store.set('inv', S.inv); t.setAttribute('aria-pressed', S.inv); rows(); }
+  else if (d.scope2) { S.scope = d.scope2; $$('[data-scope2]').forEach(b => b.setAttribute('aria-pressed', b === t)); rows(); }
   else if (d.use) { S.use = d.use; Object.assign(S.key, { ans: [], skip: [], g: null }); render(); }
 });
 const picking = () => S.sel.size > 0 && S.use === 'picks';
@@ -246,14 +272,16 @@ function key() {
   const modes = `<div class="seg">${[['step', 'Step by step'], ['side', 'Side by side'], ['whole', 'Whole key']].map(([m, t]) => `<button class="chip" data-mode="${m}" aria-pressed="${k.mode === m}">${t}</button>`).join('')}</div>`;
   V.key.innerHTML = `<div class="head pad"><h1>Tell them apart</h1><p>${picking() ? 'Your picks' : `Species of ${esc(S.loc?.label)}`}</p>${useSeg()}${edge(5)}</div><div class="body pad">${k.g ? groups + modes + (k.mode === 'step' ? step(L, chars) : k.mode === 'side' ? side(L, chars) : whole(L, chars)) : `<h2 class="q">What kind of animal is it?</h2>${groups}`}</div>`;
 }
+/** The citation card of one answer: papers of the species in play, the pictured one first. */
+const src = (ch, st, L, label) => () => Cite.body(ch, st, L.map(s => s.n), label), proven = (ch, st, L) => L.some(s => Cite.proof(s.n, ch, st).length);
 function step(L, chars) {
   const k = S.key; let C = L; for (const a of k.ans) C = C.filter(s => { const v = K.states(chars[a.ch], s, a.ch); return !v || v.includes(a.st); });
   const best = K.rank(chars, C, new Set([...k.ans.map(a => a.ch), ...k.skip]))[0], ans = a => esc(K.label(chars[a.ch], a.st));
   const trail = k.ans.length || k.skip.length ? `<div class="trail">${k.ans.map((a, i) => `<button data-undo="${i}" aria-label="Undo: ${ans(a)}">${ans(a)}${icon('x')}</button>`).join('')}<button data-restart>Start over</button></div>` : '';
   if (C.length < 2 || !best) return trail + end(C, L);
   const m = D.mrca(C.map(s => s.n)), o = [...best.m].filter(([, b]) => b.length).sort((a, b) => b[1].length - a[1].length);
-  const opt = ([st, b]) => { const p = pics(k.g, best.ch, st, b)[0], l = K.label(best.def, st); return `<div class="opt">${shot(k.g, best.ch, st, l, b, [best.ch, st])}<button class="tx" data-ans="${esc(st)}" data-ch="${best.ch}"><b>${esc(l)}</b><small>${b.length} species${p ? `. Shown: ${briefN(p.n)}, photo ${esc(p.by)}, ${p.lic}` : ''}</small><span class="this">${icon('check')} Choose</span></button></div>`; };
-  return `${trail}<h2 class="q">${esc(best.def.q)}</h2><p class="soft" style="margin:-8px 0 12px">Tap a picture to magnify it. Tap the words to choose.</p><div class="opts">${o.map(opt).join('')}</div><p style="margin-top:14px"><button class="btn" data-skip="${best.ch}">I can’t see that</button></p><h3 style="margin-top:24px">Still possible: ${C.length} of ${L.length}</h3>${m ? `<p class="soft">Their last shared ancestor: ${D.ageText(m)}.</p>` : ''}<div class="left">${C.map(s => `<a href="${link(s.n)}">${thumb(s)}${brief(s)}</a>`).join('')}</div>`;
+  const opt = ([st, b]) => { const p = pics(k.g, best.ch, st, b)[0], l = K.label(best.def, st); return `<div class="opt" ${Cite.card(src(best.ch, st, b, l))}>${shot(k.g, best.ch, st, l, b, [best.ch, st])}<button class="tx" data-ans="${esc(st)}" data-ch="${best.ch}"><b>${esc(l)}</b><small>${b.length} species${p ? `. Shown: ${briefN(p.n)}, photo ${esc(p.by)}, ${p.lic}` : ''}</small><span class="this">${icon('check')} Choose</span></button>${Cite.mark(src(best.ch, st, b, l), proven(best.ch, st, b))}</div>`; };
+  return `${trail}<h2 class="q">${esc(best.def.q)}</h2><p class="soft" style="margin:-8px 0 12px">Tap a picture to magnify it, the words to choose, or Source for the paper.</p><div class="opts">${o.map(opt).join('')}</div><p style="margin-top:14px"><button class="btn" data-skip="${best.ch}">I can’t see that</button></p><h3 style="margin-top:24px">Still possible: ${C.length} of ${L.length}</h3>${m ? `<p class="soft">Their last shared ancestor: ${D.ageText(m)}.</p>` : ''}<div class="left">${C.map(s => `<a href="${link(s.n)}">${thumb(s)}${brief(s)}</a>`).join('')}</div>`;
 }
 function whereText(s) { if (!S.res) return ''; const r = S.res.by.get(s.n); const k = s.r.k; if (r) return r.st === 1 ? 'Possible here.' : r.st === 3 ? 'Introduced here.' : r.st === 4 ? 'Record within 15 miles.' : k.startsWith('dots') ? 'Recorded here.' : 'Mapped here.'; const d = D.nearestRange(s.n, S.res.lat, S.res.lng); return !d ? 'No published range map.' : d.old ? 'Not recorded from this state.' : `Nearest ${k.startsWith('dots') ? 'record' : 'range'}: ${mi(d.km)} ${D.compass(d.b)}.`; }
 function end(C) {
@@ -267,14 +295,14 @@ function side(L, chars) {
   const R = K.rank(chars, L), same = Object.entries(chars).filter(([c, d]) => d.w && !d.soft && !R.some(r => r.ch === c) && L[0].t[c]), N = [];
   (function walk(t) { if (t.kids.length) { N.push(t); t.kids.forEach(walk); } })(D.subtree(L.map(s => s.n))); N.sort((a, b) => a.age - b.age); const mx = Math.max(...N.map(n => n.age), .01);
   const card = s => `<div class="card">${show(s)}<h3><a href="${link(s.n)}">${full(s)}</a></h3><p>${sizeText(s)}</p><p style="margin-top:4px">${prose(s.d, s.n.split(' ')[0])}</p></div>`;
-  const line = r => ([st, b]) => `<div>${shot(S.key.g, r.ch, st, K.label(r.def, st), b, null, 'sm')}<span><dt>${esc(K.label(r.def, st))}</dt><dd>${b.length === L.length ? 'all of them' : b.map(brief).join(', ')}</dd></span></div>`;
+  const line = r => ([st, b]) => `<div>${shot(S.key.g, r.ch, st, K.label(r.def, st), b, null, 'sm')}<span><dt>${esc(K.label(r.def, st))} ${Cite.mark(src(r.ch, st, b, K.label(r.def, st)), proven(r.ch, st, b))}</dt><dd>${b.length === L.length ? 'all of them' : b.map(brief).join(', ')}</dd></span></div>`;
   return `${L.length > 12 ? `<p class="flag">That is ${L.length} species. Pick a handful on the first tab for a clearer comparison. The first 12 are shown.</p>` : ''}<div class="cards">${L.slice(0, 12).map(card).join('')}</div><div class="duo"><div class="sec"><h2>What separates them</h2>${R.filter(r => !r.def.soft).map(r => `<div class="chr"><h3>${esc(r.def.q)}</h3><dl>${[...r.m].filter(x => x[1].length).map(line(r)).join('')}</dl></div>`).join('') || '<p>Compare the notes above and the maps.</p>'}${same.length ? `<p class="soft" style="margin-top:12px">Shared by all: ${same.map(([c, d]) => esc(L[0].t[c].map(x => d.states[x]).join(' or ').toLowerCase())).join('; ')}.</p>` : ''}</div>
 <div class="sec"><h2>When they split</h2><ul class="splits">${N.slice(0, 40).map(t => `<li><span>${some(t.kids[0])} from ${some(t.kids[1])}</span><b>${t.flag ? 'not dated' : `${t.age >= 10 ? Math.round(t.age) : t.age.toFixed(1)} Ma`}</b><span class="bar ${t.flag ? 'un' : ''}" style="width:${Math.max(1, t.age / mx * 100)}%"></span></li>`).join('')}</ul><p class="soft small" style="margin-top:8px">Ma: million years ago. Dashed bars have no date.</p></div></div>`;
 }
 function whole(L, chars) {
   if (L.length < 2) return end(L); const Q = K.wholeKey(chars, L); if (!Q.length) return end(L);
   const to = o => o.to.end ? o.to.end.map(s => `<a href="${link(s.n)}">${full(s)}</a>`).join('') : `<a href="#key" data-to="${o.to.n}">go to ${o.to.n}</a>`;
-  return `<p class="soft" style="margin-top:14px">${L.length} species, ${Q.length} steps, using only the characters that split this set. Tap a picture to magnify it.</p>${Q.map(c => `<div class="coup" id="c${c.n}"><h3>${c.n}. ${esc(c.q)}</h3><p class="soft small">${c.all.length} species. Last shared ancestor: ${D.ageText(D.mrca(c.all.map(s => s.n)))}</p><ul>${c.opts.map(o => `<li>${shot(S.key.g, c.ch, o.st, o.label, o.to.end || o.to.all, null, 'sm')}<span>${esc(o.label)}</span><span>${to(o)}</span></li>`).join('')}</ul></div>`).join('')}`;
+  return `<p class="soft" style="margin-top:14px">${L.length} species, ${Q.length} steps, using only the characters that split this set. Tap a picture to magnify it.</p>${Q.map(c => `<div class="coup" id="c${c.n}"><h3>${c.n}. ${esc(c.q)}</h3><p class="soft small">${c.all.length} species. Last shared ancestor: ${D.ageText(D.mrca(c.all.map(s => s.n)))}</p><ul>${c.opts.map(o => `<li>${shot(S.key.g, c.ch, o.st, o.label, o.to.end || o.to.all, null, 'sm')}<span>${esc(o.label)} ${Cite.mark(src(c.ch, o.st, o.to.end || o.to.all, o.label), proven(c.ch, o.st, o.to.end || o.to.all))}</span><span>${to(o)}</span></li>`).join('')}</ul></div>`).join('')}`;
 }
 const answer = (ch, st) => { S.key.ans.push({ ch, st }); key(); $('.trail', V.key)?.scrollIntoView({ block: 'start' }); say($('.q,.end h2', V.key)?.textContent || ''); };
 V.key.addEventListener('click', e => {
@@ -324,7 +352,7 @@ addEventListener('popstate', () => { const d = $('#zoom'); if (d?.open) d.close(
 /* ---------- tab 3: the tree ---------- */
 function tree() {
   const W = working().filter(s => DB.tip.has(s.n)); if (!W.length) { V.tree.innerHTML = `<div class="head sun pad"><h1>Family tree</h1>${edge(9)}</div>${nothing('draw')}`; return; }
-  V.tree.innerHTML = `<div class="head sun pad"><h1>How they are related</h1><p>${picking() ? 'Only your picks' : `Only the ${W.length} species of ${esc(S.loc.label)}`}. Tap a joint to see when the lines parted.</p>${useSeg()}${edge(9)}</div><p class="note" id="node" role="status">Tap a joint in the tree.</p><div class="body"><div class="tw" id="tw"></div><div class="pad"><p class="soft small" style="margin-top:12px">Solid lines are dated: frogs from Portik and others 2023, salamanders from Stewart and Wiens 2025, lizards and snakes from Title and others 2024, turtles from Thomson and others 2021, joined with TimeTree dates. The span in brackets is the 95% range. Dashed lines have no date: the trees leave those species out, so they sit beside their closest relative.</p></div></div>`;
+  V.tree.innerHTML = `<div class="head sun pad"><h1>How they are related</h1><p>${picking() ? 'Only your picks' : `Only the ${W.length} species of ${esc(S.loc.label)}`}. Tap a joint to see when the lines parted.</p>${useSeg()}${edge(9)}</div><p class="note" id="node" role="status">Tap a joint in the tree.</p><div class="body"><div class="tw" id="tw"></div><div class="pad"><p class="soft small" style="margin-top:12px">Solid lines are dated. Frogs: ${Cite.refLine(Cite.TREES.frog)}. Salamanders: ${Cite.refLine(Cite.TREES.salamander)}. Lizards and snakes: ${Cite.refLine(Cite.TREES.squamate)}. Turtles: ${Cite.refLine(Cite.TREES.turtle)}. Joined with ${Cite.refLine(Cite.TREES.time)}. The span in brackets is the 95% range. Dashed lines have no date: the trees leave those species out, so they sit beside their closest relative.</p></div></div>`;
   if (W.length > 1) drawTree(W); else $('#tw').innerHTML = '<p class="pad" style="padding-block:20px">Pick one more species to see how the two are related.</p>';
 }
 const wrap = c => { if (c.length < 24) return [c]; const m = c.length / 2, i = [...c].map((x, i) => x === ' ' ? i : -1).filter(i => i > 0).sort((a, b) => Math.abs(a - m) - Math.abs(b - m))[0]; return i ? [c.slice(0, i), c.slice(i + 1)] : [c]; };
@@ -358,31 +386,36 @@ function shape(n) {
     SH.set(n, { intro: G.path(G.shapes(r, DB.grid, s => s === 3)), sure: G.path(dots.length ? [] : G.shapes(r, DB.grid, s => s === 2)), all: G.path(all), dots, box: B }); }
   return SH.get(n);
 }
-function fit(b, w, h, pad = 1.15) { const bw = Math.max(b[2] - b[0], 14) * pad, bh = Math.max(b[3] - b[1], 10) * pad, k = Math.min(w / bw, h / bh); return { k, x: w / 2 - (b[0] + b[2]) / 2 * k, y: h / 2 - (b[1] + b[3]) / 2 * k }; }
+function fit(b, w, h, pad = 1.15, min = 14) { const bw = Math.max(b[2] - b[0], min) * pad, bh = Math.max(b[3] - b[1], min * .7) * pad, k = Math.min(w / bw, h / bh); return { k, x: w / 2 - (b[0] + b[2]) / 2 * k, y: h / 2 - (b[1] + b[3]) / 2 * k }; }
 /* Many species at once: how many of them each spot holds, in six flat inks. */
 const RS = 1.6, RW = Math.round((FULL[2] - FULL[0]) * RS), RH = Math.round((FULL[3] - FULL[1]) * RS); let CELL;
 const RAMP = { light: ['#e3ecb9', '#bfd98a', '#8cbf6a', '#4f9d5d', '#23734f', '#0f4a3a'], dark: ['#274536', '#2f6a4a', '#3f8f58', '#74b45f', '#b5d56e', '#f3f0a0'] };
 const isDark = () => matchMedia('(prefers-color-scheme:dark)').matches;
-function tally(names) {
+function tally(names, mask) {
   const { nx, ny } = DB.grid, c = new Uint16Array(nx * ny); let max = 0;
   for (const n of names) { const a = DB.ranges.get(n); for (let i = 0; i < a.length; i += 3) if (a[i + 2] < 4 || a[i + 2] === 6) for (let k = a[i], e = k + a[i + 1]; k < e; k++) c[k]++; }
-  for (const x of c) if (x > max) max = x; return { c, max, step: Math.max(1, Math.ceil(max / 6)), n: names.length };
+  if (mask) for (let i = 0; i < c.length; i++) if (!mask[i]) c[i] = 0; let min = 1e9; for (const x of c) { if (x > max) max = x; if (x && x < min) min = x; } const from = mask && min < 1e9 ? min : 1; return { c, max, from, step: Math.max(1, Math.ceil((max - from + 1) / 6)), n: names.length };
 }
 function richness(t) {
   if (!CELL) { CELL = new Int32Array(RW * RH).fill(-1); const { nx, ny, w, n, d } = DB.grid; for (let y = 0, o = 0; y < RH; y++) for (let x = 0; x < RW; x++, o++) { const [a, b] = G.unproj(FULL[0] + (x + .5) / RS, FULL[1] + (y + .5) / RS), c = Math.floor((a - w) / d), q = Math.floor((n - b) / d); if (c >= 0 && c < nx && q >= 0 && q < ny) CELL[o] = q * nx + c; } }
   const cv = document.createElement('canvas'); cv.width = RW; cv.height = RH; const g = cv.getContext('2d'), im = g.createImageData(RW, RH), px = new Uint32Array(im.data.buffer), ink = RAMP[isDark() ? 'dark' : 'light'].map(h => { const v = parseInt(h.slice(1), 16); return (255 << 24 | (v & 255) << 16 | (v >> 8 & 255) << 8 | v >> 16) >>> 0; });
-  for (let o = 0; o < px.length; o++) { const k = CELL[o] < 0 ? 0 : t.c[CELL[o]]; if (k) px[o] = ink[Math.min(5, Math.floor((k - 1) / t.step))]; }
+  for (let o = 0; o < px.length; o++) { const k = CELL[o] < 0 ? 0 : t.c[CELL[o]]; if (k) px[o] = ink[Math.min(5, Math.floor((k - t.from) / t.step))]; }
   g.putImageData(im, 0, 0); return cv;
 }
-function paint(cv, v, L, mini, rich) {
+let PARCA; const parcaPath = () => PARCA ??= (() => { const p = new Path2D(); for (const q of DB.parcas) for (const poly of q.g) for (const R of poly) { R.forEach(([a, b], i) => { const [x, y] = G.proj(a, b); if (i) p.lineTo(x, y); else p.moveTo(x, y); }); p.closePath(); } return p; })();
+function paint(cv, v, L, mini, rich, more = {}) {
   const r = Math.min(devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight; if (!w) return; if (cv.width !== Math.round(w * r) || cv.height !== Math.round(h * r)) { cv.width = Math.round(w * r); cv.height = Math.round(h * r); }
   const c = cv.getContext('2d'), dark = matchMedia('(prefers-color-scheme:dark)').matches, px = 1 / v.k, line = (p, col, lw, a = 1) => { c.globalAlpha = a; c.strokeStyle = col; c.lineWidth = lw * px; c.stroke(p); c.globalAlpha = 1; };
-  c.setTransform(r, 0, 0, r, 0, 0); c.clearRect(0, 0, w, h); c.setTransform(r * v.k, 0, 0, r * v.k, r * v.x, r * v.y); c.lineJoin = c.lineCap = 'round'; c.fillStyle = dark ? '#1b2c25' : '#f6f8ee'; c.fill(BASE.coast, 'evenodd');
-  if (rich) { c.save(); c.clip(BASE.coast, 'evenodd'); c.imageSmoothingEnabled = v.k < 3; c.drawImage(rich, FULL[0], FULL[1], FULL[2] - FULL[0], FULL[3] - FULL[1]); c.restore(); }
-  if (v.k > 3.2 && !mini) line(BASE.county, dark ? '#fff' : '#14231c', 1, .16);
-  c.globalCompositeOperation = dark ? 'screen' : 'multiply'; for (const { n, c: col } of L) { const s = shape(n); c.fillStyle = col; c.globalAlpha = .26; c.fill(s.all, 'evenodd'); c.globalAlpha = L.length > 1 ? .5 : .68; c.fill(s.sure, 'evenodd'); c.fillStyle = PINK; c.fill(s.intro, 'evenodd'); } c.globalCompositeOperation = 'source-over';
-  if (!mini || v.k > 2) line(BASE.river, dark ? '#3f8ea2' : '#1f7f95', 1.1, .75); line(BASE.state, dark ? '#8fa79a' : '#14231c', mini ? .8 : 1.2); line(BASE.coast, dark ? '#8fa79a' : '#14231c', mini ? 1.2 : 2); if (!mini) for (const { n, c: col } of L) { line(shape(n).sure, col, 2); line(shape(n).intro, PINK, 1.6); }
+  c.setTransform(r, 0, 0, r, 0, 0); c.clearRect(0, 0, w, h); c.setTransform(r * v.k, 0, 0, r * v.k, r * v.x, r * v.y); c.lineJoin = c.lineCap = 'round'; const tiles = more.base && more.base !== 'none'; if (tiles) { Y.drawTiles(c, more.base, v, w, h, r, more.again); c.setTransform(r * v.k, 0, 0, r * v.k, r * v.x, r * v.y); } else { c.fillStyle = dark ? '#1b2c25' : '#f6f8ee'; c.fill(BASE.coast, 'evenodd'); }
+  if (rich) { c.save(); c.clip(BASE.coast, 'evenodd'); c.imageSmoothingEnabled = v.k < 3; c.globalAlpha = tiles ? .6 : 1; c.drawImage(rich, FULL[0], FULL[1], FULL[2] - FULL[0], FULL[3] - FULL[1]); c.restore(); }
+  if (v.k > 3.2 && !mini && !tiles) line(BASE.county, dark ? '#fff' : '#14231c', 1, .16);
+  c.globalCompositeOperation = tiles ? 'source-over' : dark ? 'screen' : 'multiply'; for (const { n, c: col } of L) { const s = shape(n); c.fillStyle = col; c.globalAlpha = .26; c.fill(s.all, 'evenodd'); c.globalAlpha = L.length > 1 ? .5 : .68; c.fill(s.sure, 'evenodd'); c.fillStyle = PINK; c.fill(s.intro, 'evenodd'); } c.globalCompositeOperation = 'source-over';
+  const pale = tiles && more.base === 'sat'; if ((!mini || v.k > 2) && !tiles) line(BASE.river, dark ? '#3f8ea2' : '#1f7f95', 1.1, .75); line(BASE.state, pale || !tiles && dark ? '#b9cbbf' : '#14231c', mini ? .8 : 1.2); if (!tiles) line(BASE.coast, dark ? '#8fa79a' : '#14231c', mini ? 1.2 : 2); if (!mini) for (const { n, c: col } of L) { line(shape(n).sure, col, 2); line(shape(n).intro, PINK, 1.6); }
   for (const { n, c: col } of L) { const p = new Path2D(), q = (mini ? 3.4 : 5) * px; for (const [x, y] of shape(n).dots) { p.moveTo(x + q, y); p.arc(x, y, q, 0, 7); } c.fillStyle = col; c.fill(p); line(p, dark ? '#fff' : '#14231c', mini ? .8 : 1.2); }
+  if (more.ov) { const o = more.ov, f = v.k / o.v.k; c.setTransform(r, 0, 0, r, 0, 0); c.imageSmoothingEnabled = false; c.drawImage(o.cv, v.x - o.v.x * f, v.y - o.v.y * f, o.cv.width * f, o.cv.height * f); c.setTransform(r * v.k, 0, 0, r * v.k, r * v.x, r * v.y); }
+  if (more.parca) { c.globalAlpha = .16; c.fillStyle = Y.LAYERS.pa.c; c.fill(parcaPath(), 'evenodd'); c.globalAlpha = 1; line(parcaPath(), Y.LAYERS.pa.c, 1.6); }
+  if (more.pin) { const [x, y] = more.pin, q = new Path2D(); q.arc(x, y, 6 * px, 0, 7); line(q, '#fff', 4.5); line(q, '#d63f1d', 2.4); }
+  if (more.lasso?.length > 1) { const q = new Path2D(); more.lasso.forEach(([x, y], i) => i ? q.lineTo(x, y) : q.moveTo(x, y)); q.closePath(); c.globalAlpha = .18; c.fillStyle = '#d63f1d'; c.fill(q); line(q, '#d63f1d', 2.6); }
   if (S.res) { const [x, y] = G.proj(S.res.lng, S.res.lat), dot = new Path2D(); dot.arc(x, y, (mini ? 4 : 7) * px, 0, 7); c.fillStyle = '#ffd257'; c.fill(dot); line(dot, '#14231c', mini ? 1.6 : 2.6); }
 }
 const names = a => a.map(x => ST[x] || x).join(', '), srcText = s => {
@@ -394,42 +427,86 @@ const names = a => a.map(x => ST[x] || x).join(', '), srcText = s => {
   return r.k === 'map' ? `Map from ${esc(r.s)}.` : [dots, old].filter(Boolean).join(' ');
 };
 const INKS = 8;
+/** The chosen area as a range-cell mask. */
+const cellsOf = segs => { const m = new Uint8Array(DB.grid.nx * DB.grid.ny); segs.forEach((q, y) => { for (let i = 0; i < q.length; i += 2) for (let c = Math.floor(q[i] / 5); c <= Math.floor((q[i] + q[i + 1] - 1) / 5); c++) m[Math.floor(y / 5) * DB.grid.nx + c] = 1; }); return m; };
+const boxOf = b => { const B = [1e9, 1e9, -1e9, -1e9]; for (let i = 0; i <= 6; i++) for (const [a, c] of [[b[0] + (b[2] - b[0]) * i / 6, b[1]], [b[0] + (b[2] - b[0]) * i / 6, b[3]], [b[0], b[1] + (b[3] - b[1]) * i / 6], [b[2], b[1] + (b[3] - b[1]) * i / 6]]) { const [x, y] = G.proj(a, c); B[0] = Math.min(B[0], x); B[1] = Math.min(B[1], y); B[2] = Math.max(B[2], x); B[3] = Math.max(B[3], y); } return B; };
 async function maps() {
   const M = S.maps, P = [...S.sel].map(n => DB.by.get(n)).filter(Boolean), H = local(); if (M.scope === 'all' && !H.length) M.scope = P.length ? 'picks' : 'us'; if (M.scope === 'picks' && !P.length) M.scope = H.length ? 'all' : 'us';
   const byG = (a, b) => GR.indexOf(a.g) - GR.indexOf(b.g) || a.c.localeCompare(b.c), every = { all: H, picks: P, us: DB.sp }[M.scope].slice().sort(byG), gs = GR.filter(g => every.some(s => s.g === g)); if (!gs.includes(M.g)) M.g = 'all';
-  const W = every.filter(s => M.g === 'all' || s.g === M.g), R = W.filter(s => drawn(s.n)), none = W.length - R.length, place = esc(S.loc?.label || 'your place'), few = R.length <= INKS; for (const n of M.on) if (!R.some(s => s.n === n)) M.on.delete(n);
-  const shown = () => few ? R.filter(s => !M.on.has(s.n)).map(s => s.n) : [...M.on], color = new Map(), ink = n => { if (!color.has(n)) { const used = new Set(shown().filter(x => x !== n).map(x => color.get(x))); color.set(n, INK.find(c => !used.has(c)) || INK[0]); } return color.get(n); };
-  const on = () => { const L = shown(); for (const n of [...color.keys()]) if (!L.includes(n)) color.delete(n); return L.map(n => ({ n, c: ink(n) })); };
-  const scopes = [['all', `Everything here (${H.length})`, H.length], ['picks', `My ${P.length} pick${P.length > 1 ? 's' : ''}`, P.length], ['us', `Lower 48 (${DB.sp.length})`, 1]].filter(x => x[2]).map(([k, t]) => `<button class="chip" data-scope="${k}" aria-pressed="${M.scope === k}">${t}</button>`).join('');
-  const line = s => { const m = drawn(s.n); return `<li data-find="${esc(plain(s).toLowerCase())}"><a href="${link(s.n)}">${m ? `<canvas class="mini" data-mini="${esc(s.n)}" role="img" aria-label="Range of ${esc(plain(s))}"></canvas>` : `<span class="mini none">No published map</span>`}<span class="nm"><b>${esc(s.c)}${alien(s) ? INV : ''}</b><i>(${esc(s.n)})</i><small>${whereText(s)}</small></span></a>${m ? `<button class="onmap" data-m="${esc(s.n)}" aria-label="${esc(plain(s))} on the big map"><span></span></button>` : ''}</li>`; };
+  const W = every.filter(s => M.g === 'all' || s.g === M.g), R = W.filter(s => drawn(s.n)), none = W.length - R.length, place = esc(S.loc?.label || 'your place'), few = R.length <= INKS; for (const n of M.on) if (!R.some(s => s.n === n)) M.on.delete(n); if (M.one && !R.some(s => s.n === M.one)) M.one = null;
+  const shown = () => M.one ? [M.one] : few ? R.filter(s => !M.on.has(s.n)).map(s => s.n) : [...M.on], color = new Map(), ink = n => { if (!color.has(n)) { const used = new Set(shown().filter(x => x !== n).map(x => color.get(x))); color.set(n, INK.find(c => !used.has(c)) || INK[0]); } return color.get(n); };
+  const on = () => { const L = shown(); for (const n of [...color.keys()]) if (!L.includes(n)) color.delete(n); return L.map(n => ({ n, c: ink(n) })); }, canArea = !!S.res?.segs, area = () => canArea && S.mview === 'area' && !M.one, shade = () => !few && !M.on.size && !M.one;
+  const scopes = [['all', `Everything here (${H.length})`, H.length], ['picks', `My ${P.length} pick${P.length > 1 ? 's' : ''}`, P.length], ['us', `All species (${DB.sp.length})`, 1]].filter(x => x[2]).map(([k, t]) => `<button class="chip" data-scope="${k}" aria-pressed="${M.scope === k}">${t}</button>`).join('');
+  const line = s => { const m = drawn(s.n); return `<li data-find="${esc(plain(s).toLowerCase())}">${mini(s.n)}<a href="${link(s.n)}"><span class="nm"><b>${esc(s.c)}${alien(s) ? INV : ''}</b><i>(${esc(s.n)})</i><small>${whereText(s)}</small></span></a>${m ? `<button class="onmap" data-m="${esc(s.n)}" aria-label="${esc(plain(s))} on the big map"><span></span></button>` : ''}</li>`; };
   const what = M.g === 'all' ? 'species' : GN[M.g].toLowerCase(), head = M.scope === 'us' ? `${W.length} ${what} of the lower 48` : M.scope === 'picks' ? `Where your ${W.length > 1 ? `${W.length} picks live` : 'pick lives'}` : `Where all ${W.length} ${what} here live`;
-  V.maps.innerHTML = `<div class="mapbox"><canvas id="map" role="img" aria-label="Range map of ${R.length} species"></canvas><div class="mc"><button data-z="1.6" aria-label="Zoom in">+</button><button data-z=".625" aria-label="Zoom out">−</button><button data-fit aria-label="Fit the ranges">${icon('maps')}</button>${S.res ? `<button data-me aria-label="Go to ${place}">${icon('gps')}</button>` : ''}</div></div><div class="legend" id="legend" role="status"></div>
-<div class="body pad"><div class="sec"><h1 style="font-size:32px">${head}</h1><div class="seg">${scopes}</div>${gs.length > 1 ? `<div class="chips gr">${[['all', 'All'], ...gs.map(g => [g, GN[g]])].map(([g, t]) => `<button class="chip" data-mg="${g}" aria-pressed="${M.g === g}">${g === 'all' ? '' : animal(g)}${t}</button>`).join('')}</div>` : ''}<p class="soft" style="margin-top:10px">Tap the square beside a species to ${few ? 'hide or show it' : 'draw it alone in color'}. Yellow dot: ${place}. Pale ink: map from before the species was split. Pink: introduced.${none ? ` ${none} of these ${none > 1 ? 'have' : 'has'} no published map.` : ''}</p>${W.length > 14 ? `<label class="sift">${icon('find')}<span class="vh">Find a species in this list</span><input id="sift" type="search" placeholder="Find a species in this list" autocomplete="off"></label>` : ''}</div>
+  const layGroups = Object.entries(Y.LAYERS).reduce((m, [k, l]) => ((m[l.g] ??= []).push([k, l]), m), {});
+  V.maps.innerHTML = `<div class="mapbox"><canvas id="map" role="img" aria-label="Range map of ${R.length} species"></canvas><div class="mc"><button data-z="1.6" aria-label="Zoom in">+</button><button data-z=".625" aria-label="Zoom out">−</button><button data-fit aria-label="Fit the ranges">${icon('maps')}</button>${S.res ? `<button data-me aria-label="Go to ${place}">${icon('gps')}</button>` : ''}<button data-lay aria-label="Basemaps and layers" aria-expanded="false">${icon('layers')}</button></div>
+<div class="lay" id="lay" hidden><h3>Basemap</h3><div class="chips">${Object.entries(Y.BASEMAPS).map(([k, b]) => `<button class="chip" data-base="${k}" aria-pressed="${S.base === k}">${b.t}</button>`).join('')}</div>${Object.entries(layGroups).map(([g, L]) => `<h3>${g}</h3><div class="chips">${L.map(([k, l]) => `<button class="chip" data-layer="${k}" aria-pressed="${S.lay.has(k)}"><i class="ln" style="background:${l.c}"></i>${l.t}</button>`).join('')}</div>`).join('')}<p class="small" id="layz"></p></div>
+<div class="find2"><button class="btn sm" data-here>${icon('find')} Search this area</button><button class="btn sm" data-lasso aria-pressed="false">${icon('lasso')} Draw</button></div><p class="by" id="by"></p></div>
+<div class="legend" id="legend" role="status"></div><div class="probe" id="probe" aria-live="off"></div>
+<div class="body pad"><div class="sec"><h1 style="font-size:32px">${head}</h1><div class="seg">${scopes}</div>${canArea ? `<div class="two" role="group" aria-label="How much of the ranges to show"><button data-mv="full" aria-pressed="${S.mview !== 'area'}">Full ranges</button><button data-mv="area" aria-pressed="${S.mview === 'area'}">This area only</button></div>` : ''}${gs.length > 1 ? `<div class="chips gr">${[['all', 'All'], ...gs.map(g => [g, GN[g]])].map(([g, t]) => `<button class="chip" data-mg="${g}" aria-pressed="${M.g === g}">${g === 'all' ? '' : animal(g)}${t}</button>`).join('')}</div>` : ''}<div class="filt"><button class="tog" data-mf aria-pressed="${S.inv}"><span>${icon('check')}</span>Invasive${INV}</button></div><p class="soft" style="margin-top:10px">Tap a small map to see that species on the big one, or its name for its page. Squares ${few ? 'hide or show a species' : 'draw several at once'}. Yellow dot: ${esc(S.res?.name && S.mview === 'area' ? `${S.loc.label}, ${S.res.name}` : S.loc?.label || 'your place')}. Pale ink: map from before the species was split. Pink: introduced.${none ? ` ${none} of these ${none > 1 ? 'have' : 'has'} no published map.` : ''}</p>${W.length > 14 ? `<label class="sift">${icon('find')}<span class="vh">Find a species in this list</span><input id="sift" type="search" placeholder="Find a species in this list" autocomplete="off"></label>` : ''}</div>
 ${gs.filter(g => M.g === 'all' || g === M.g).map(g => { const a = W.filter(s => s.g === g); return `<section class="far"><div class="gh">${animal(g)}<h2>${GN[g]} <small>${a.length}</small></h2></div><ul class="rows maprows">${a.map(line).join('')}</ul></section>`; }).join('')}</div>`;
-  await base(); const cv = $('#map'); if (!cv || route()[0] !== 'maps') return; let v, raf, rich, T; const mid = () => [cv.clientWidth / 2, cv.clientHeight / 2];
+  await base(); const cv = $('#map'); if (!cv || route()[0] !== 'maps') return; let v, raf, rich, T, Ta, ov, ot, pin = null, lasso = null, drawing = false, hov; const mid = () => [cv.clientWidth / 2, cv.clientHeight / 2], names = R.map(s => s.n);
+  const mask = canArea ? cellsOf(S.res.segs) : null, tal = () => area() ? Ta ??= tally(names, mask) : T ??= tally(names);
   const uni = () => { const q = on().map(x => shape(x.n).box).filter(b => b[2] > b[0]); return q.length ? q.reduce((a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[2], b[2]), Math.max(a[3], b[3])]) : FULL; };
-  const marks = extra => {
-    const L = on(); $$('.onmap', V.maps).forEach(b => { const x = L.find(o => o.n === b.dataset.m); b.setAttribute('aria-pressed', !!x); b.firstElementChild.style.background = x ? x.c : ''; });
-    $('#legend').innerHTML = extra || (L.length ? `${L.map(x => `<span><i class="ink" style="background:${x.c}"></i><span>${brief(DB.by.get(x.n))}</span></span>`).join('')}${few ? '' : '<button class="btn" data-every>Show all together</button>'}` : few ? '<span>Nothing drawn. Tap a square below.</span>' : `<span>Species at each spot:</span>${RAMP[isDark() ? 'dark' : 'light'].map((c, i) => [c, i * T.step + 1, Math.min(T.max, (i + 1) * T.step)]).filter(x => x[1] <= T.max).map(([c, a, b]) => `<span><i class="ink" style="background:${c}"></i>${a === b ? a : `${a}–${b}`}</span>`).join('')}`);
+  const marks = () => {
+    const L = on(), t = shade() ? tal() : null; $$('.onmap', V.maps).forEach(b => { const x = L.find(o => o.n === b.dataset.m); b.setAttribute('aria-pressed', !!x); b.firstElementChild.style.background = x ? x.c : ''; });
+    $('#legend').innerHTML = drawing ? '<span>Draw around an area with your finger or mouse.</span><button class="btn" data-lasso>Cancel</button>' : L.length ? `${L.map(x => `<span><i class="ink" style="background:${x.c}"></i><span>${brief(DB.by.get(x.n))}</span></span>`).join('')}${!few || M.one ? '<button class="btn" data-every>Show all together</button>' : ''}` : few ? '<span>Nothing drawn. Tap a square below.</span>' : `<span>Species at each spot:</span>${RAMP[isDark() ? 'dark' : 'light'].map((c, i) => [c, t.from + i * t.step, Math.min(t.max, t.from + (i + 1) * t.step - 1)]).filter(x => x[1] <= t.max).map(([c, a, b]) => `<span><i class="ink" style="background:${c}"></i>${a === b ? a : `${a}–${b}`}</span>`).join('')}`;
+    $('#by').innerHTML = S.base === 'none' ? '' : Y.tilesFailed() > 3 ? 'The basemap needs a connection' : Y.BASEMAPS[S.base].by;
   };
-  const draw = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => paint(cv, v, on(), false, !few && !M.on.size ? rich ??= richness(T) : null)); }, all = () => { v = fit(uni(), cv.clientWidth, cv.clientHeight, on().length ? 1.3 : 1.02); draw(); };
-  const zoom = (f, x, y) => { const k = Math.min(60, Math.max(.35, v.k * f)); f = k / v.k; v = { k, x: x - (x - v.x) * f, y: y - (y - v.y) * f }; draw(); };
-  const me = () => { const [x, y] = G.proj(S.res.lng, S.res.lat), [a, b] = mid(), k = 5; v = { k, x: a - x * k, y: b - y * k }; draw(); };
-  if (!few) T = tally(R.map(s => s.n)); marks(); all();
-  const spot = (x, y) => { // tap a place on the shared map: how many of these species, and a way to go there
-    const [lng, lat] = G.unproj((x - v.x) / v.k, (y - v.y) / v.k), u = D.unitNear(DB.county, lat, lng); if (u < 0) return marks(); const { nx, w, n, d } = DB.grid, k = T.c[Math.floor((n - lat) / d) * nx + Math.floor((lng - w) / d)] || 0, c = near(lat, lng);
-    marks(`<span><span><b>${k}</b> of these ${T.n} near ${esc(c[0])}, ${esc(c[1])}</span></span><button class="btn" data-there="${lat.toFixed(4)},${lng.toFixed(4)}">List this place</button>`);
+  /* boundaries and the chosen area are worked out for the settled view, then follow the finger */
+  const overlay = () => {
+    const w = cv.clientWidth, h = cv.clientHeight, lay = [...S.lay].filter(k => k !== 'pa'); if (!w || !lay.length && !area()) { ov = null; return; } let o = {};
+    if (area()) { const dark = isDark(), t = shade() ? tal() : null, a = S.base === 'none' ? 255 : 165, rgb = RAMP[dark ? 'dark' : 'light'].map(x => { const q = parseInt(x.slice(1), 16); return (a << 24 | (q & 255) << 16 | (q >> 8 & 255) << 8 | q >> 16) >>> 0; }), bg = dark ? [12, 23, 20] : [240, 243, 232]; o = { segs: S.res.segs, veil: ((S.base === 'none' ? 225 : 120) << 24 | bg[2] << 16 | bg[1] << 8 | bg[0]) >>> 0, cells: t && (i => t.c[i] ? rgb[Math.min(5, Math.floor((t.c[i] - t.from) / t.step))] : 0) }; }
+    ov = { cv: Y.overlay(v, w, h, new Set(lay), o), v: { ...v } };
   };
+  const frame = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => paint(cv, v, on(), false, shade() && !area() ? rich ??= richness(tal()) : null, { base: S.base, again: () => { frame(); if (S.base !== 'none' && $('#by') && Y.tilesFailed() > 3) marks(); }, ov, parca: S.lay.has('pa'), pin: pin && G.proj(pin[0], pin[1]), lasso })); };
+  const draw = (now = false) => { if (!cv.isConnected) return; clearTimeout(ot); if (now) overlay(); else ot = setTimeout(() => { if (!cv.isConnected) return; overlay(); frame(); zoomNote(); }, 110); frame(); };
+  const zoomNote = () => { const e = $('#layz'); if (e) e.textContent = [...S.lay].filter(k => (Y.LAYERS[k]?.min || 0) > v.k).map(k => `Zoom in to see ${Y.LAYERS[k].t}.`).join(' '); };
+  const all = () => { v = area() ? fit(boxOf(S.res.box), cv.clientWidth, cv.clientHeight, 1.12, 1) : fit(uni(), cv.clientWidth, cv.clientHeight, on().length ? 1.3 : 1.02); draw(true); zoomNote(); };
+  const zoom = (f, x, y) => { const k = Math.min(4000, Math.max(.35, v.k * f)); f = k / v.k; v = { k, x: x - (x - v.x) * f, y: y - (y - v.y) * f }; draw(); };
+  const me = () => { const [x, y] = G.proj(S.res.lng, S.res.lat), [a, b] = mid(), k = Math.max(5, v.k); v = { k, x: a - x * k, y: b - y * k }; draw(); };
+  marks(); if (S.keepV) { v = S.keepV; S.keepV = null; draw(true); } else all();
+  /* what is under the pointer: areas of the layers that are on, and every species in play there */
+  const geoAt = (x, y) => G.unproj((x - v.x) / v.k, (y - v.y) / v.k), pbox = $('#probe');
+  const units = (lng, lat) => [...S.lay].map(k => { const l = Y.LAYERS[k]; if (k === 'pa') { const q = D.parcaAt(lat, lng).inside[0]; return q ? { k, t: 'PARCA', name: q.n, loc: { poly: q.g.flat(), label: `${q.n}${/parca/i.test(q.n) ? '' : ' PARCA'}` } } : null; } if (!l?.src) return null; const u = D.unitAt(DB[l.src], lat, lng); if (u < 0) return null; const code = l.code(u), name = l.src === 'huc' ? D.hucName(code) || code : l.src === 'eco' ? title(DB.eco.u[u][{ e1: 7, e2: 5, e3: 3, e4: 1 }[k]] || '') : `${DB.county.u[u][1]}, ${DB.county.u[u][2]}`; return { k, t: l.t, name: name + (l.src === 'county' ? '' : ` (${code})`), loc: l.loc(u, name) }; }).filter(Boolean);
+  let U = [];
+  const probe = (lng, lat) => {
+    const { nx, ny, w, n, d } = DB.grid, r = Math.floor((n - lat) / d), c = Math.floor((lng - w) / d); if (!Number.isFinite(lng) || r < 0 || c < 0 || r >= ny || c >= nx || D.unitNear(DB.county, lat, lng) < 0) { if (!pin) pbox.innerHTML = ''; return; }
+    const cell = r * nx + c, L = area() && !mask[cell] ? [] : D.speciesInCell(M.one ? [M.one] : names, cell), q = near(lat, lng); U = units(lng, lat);
+    pbox.innerHTML = `<p><b>${L.length} species</b> near ${esc(q[0])}, ${esc(q[1])} <span class="small soft">${lat.toFixed(4)}, ${lng.toFixed(4)}</span></p>${U.length ? `<p class="small">${U.map((x, i) => `<i class="ln" style="background:${Y.LAYERS[x.k].c}"></i>${esc(x.t)}: ${pin ? `<button data-unit="${i}">${esc(x.name)}</button>` : esc(x.name)}`).join('<br>')}</p>` : ''}${pin ? `<div class="chips"><button class="btn sm" data-there="${lat.toFixed(4)},${lng.toFixed(4)}">Search this point</button><button class="btn sm" data-unpin>Close</button></div>` : ''}<ul>${L.map(x => { const s = DB.by.get(x); return `<li><a href="${link(x)}">${esc(s.c)}</a>${alien(s) ? INV : ''}</li>`; }).join('')}</ul>`;
+  };
+  const lassoMode = on2 => { drawing = on2; lasso = null; $$('[data-lasso]', V.maps).forEach(b => b.setAttribute('aria-pressed', on2)); cv.style.cursor = on2 ? 'crosshair' : ''; marks(); frame(); };
+  if (S.draw) { S.draw = false; lassoMode(true); }
+  const take = (rings, label) => { S.keepV = v; S.mview = 'area'; store.set('mview', 'area'); locate({ poly: rings, label }, false); maps(); };
+  const mapName = (lng, lat, w) => { const c = near(lat, lng); return `${w} near ${c[0]}, ${c[1]}`; };
   V.maps.onclick = e => {
-    const t = e.target.closest('[data-z],[data-fit],[data-me],[data-m],[data-scope],[data-mg],[data-every],[data-there]'); if (!t) return; const d = t.dataset;
-    if (d.z) zoom(+d.z, ...mid()); else if ('fit' in d) all(); else if ('me' in d) me(); else if (d.scope) { S.maps = { scope: d.scope, g: 'all', on: new Set() }; maps(); } else if (d.mg) { M.g = d.mg; M.on.clear(); maps(); }
+    const t = e.target.closest('[data-z],[data-fit],[data-me],[data-m],[data-scope],[data-mg],[data-every],[data-there],[data-lay],[data-base],[data-layer],[data-here],[data-lasso],[data-mv],[data-mf],[data-unit],[data-unpin]'); if (!t || t.tagName === 'I') return; const d = t.dataset;
+    if (d.z) zoom(+d.z, ...mid()); else if ('fit' in d) all(); else if ('me' in d) me(); else if (d.scope) { S.maps = { scope: d.scope, g: 'all', on: new Set() }; maps(); } else if (d.mg) { M.g = d.mg; M.on.clear(); M.one = null; maps(); }
+    else if ('mf' in d) { S.inv = !S.inv; store.set('inv', S.inv); V.here.innerHTML = ''; maps(); }
+    else if ('lay' in d) { const p = $('#lay'); p.hidden = !p.hidden; t.setAttribute('aria-expanded', !p.hidden); zoomNote(); }
+    else if (d.base) { S.base = d.base; store.set('base', S.base); $$('[data-base]', V.maps).forEach(b => b.setAttribute('aria-pressed', b === t)); marks(); draw(true); }
+    else if (d.layer) { if (S.lay.has(d.layer)) S.lay.delete(d.layer); else S.lay.add(d.layer); store.set('lay', [...S.lay]); t.setAttribute('aria-pressed', S.lay.has(d.layer)); draw(true); zoomNote(); if (pin) probe(...pin); }
+    else if ('here' in d) { const w = cv.clientWidth, h = cv.clientHeight, R1 = [], c = geoAt(w / 2, h / 2); for (let i = 0; i < 12; i++) R1.push(geoAt(w * i / 12, 0)); for (let i = 0; i < 12; i++) R1.push(geoAt(w, h * i / 12)); for (let i = 0; i < 12; i++) R1.push(geoAt(w - w * i / 12, h)); for (let i = 0; i < 12; i++) R1.push(geoAt(0, h - h * i / 12)); if (R1.every(q => Number.isFinite(q[0] + q[1]))) take([R1.map(q => q.map(z => +z.toFixed(4)))], mapName(...c, 'Map view')); }
+    else if ('lasso' in d) lassoMode(!drawing);
+    else if (d.mv) { S.mview = d.mv; store.set('mview', d.mv); $$('[data-mv]', V.maps).forEach(b => b.setAttribute('aria-pressed', b === t)); M.one = null; marks(); all(); V.maps.scrollTo({ top: 0, behavior: 'instant' }); }
+    else if (d.unit) { const x = U[+d.unit]; S.mview = 'area'; store.set('mview', 'area'); locate(x.loc, false); maps(); }
+    else if ('unpin' in d) { pin = null; pbox.innerHTML = ''; frame(); }
     else if (d.there) { const [lat, lng] = d.there.split(',').map(Number), c = near(lat, lng); locate({ lat, lng, label: `Near ${c[0]}, ${c[1]}` }); location.hash = 'here'; }
-    else if ('every' in d) { M.on.clear(); marks(); all(); } else { if (M.on.has(d.m)) M.on.delete(d.m); else { if (!few && M.on.size >= INKS) M.on.delete([...M.on][0]); M.on.add(d.m); } marks(); if (few) draw(); else { all(); if (M.on.size === 1) V.maps.scrollTo({ top: 0, behavior: 'instant' }); } }
+    else if ('every' in d) { M.on.clear(); M.one = null; marks(); all(); } else if (d.m) { const was = M.one; M.one = null; if (M.on.has(d.m) && !(was && was !== d.m)) M.on.delete(d.m); else { if (!few && M.on.size >= INKS) M.on.delete([...M.on][0]); M.on.add(d.m); } marks(); if (few || area()) draw(true); else { all(); if (M.on.size === 1) V.maps.scrollTo({ top: 0, behavior: 'instant' }); } }
   };
   const Q = $('#sift'); if (Q) Q.oninput = () => { const w = Q.value.trim().toLowerCase().split(/\s+/); $$('.maprows', V.maps).forEach(u => { let n = 0; for (const li of u.children) { const ok = w.every(x => li.dataset.find.includes(x)); li.hidden = !ok; n += ok; } u.parentElement.hidden = !n; }); };
-  const F = new Map(); let down; cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); F.set(e.pointerId, [e.offsetX, e.offsetY]); down = F.size === 1 ? [e.offsetX, e.offsetY] : null; }; cv.onpointercancel = e => F.delete(e.pointerId);
-  cv.onpointerup = e => { F.delete(e.pointerId); if (down && Math.hypot(e.offsetX - down[0], e.offsetY - down[1]) < 6 && !few && !M.on.size) spot(e.offsetX, e.offsetY); };
-  cv.onpointermove = e => { const a = F.get(e.pointerId); if (!a) return; const b = [e.offsetX, e.offsetY]; if (F.size === 1) { v.x += b[0] - a[0]; v.y += b[1] - a[1]; draw(); } else { const q = [...F].find(([k]) => k !== e.pointerId)[1], d0 = Math.hypot(a[0] - q[0], a[1] - q[1]), d1 = Math.hypot(b[0] - q[0], b[1] - q[1]); if (d0 > 5) zoom(d1 / d0, (b[0] + q[0]) / 2, (b[1] + q[1]) / 2); } F.set(e.pointerId, b); };
+  const F = new Map(); let down; cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); if (drawing) { lasso = [[(e.offsetX - v.x) / v.k, (e.offsetY - v.y) / v.k]]; return; } F.set(e.pointerId, [e.offsetX, e.offsetY]); down = F.size === 1 ? [e.offsetX, e.offsetY] : null; };
+  cv.onpointercancel = e => { F.delete(e.pointerId); if (drawing) lasso = null; };
+  cv.onpointerup = e => {
+    if (drawing && lasso) { const L = lasso.map(([x, y]) => G.unproj(x, y)).filter(q => Number.isFinite(q[0] + q[1])), xs = lasso.map(q => q[0] * v.k), ys = lasso.map(q => q[1] * v.k); if (L.length < 4 || Math.max(...xs) - Math.min(...xs) < 14 || Math.max(...ys) - Math.min(...ys) < 14) { lasso = null; frame(); return; } drawing = false; const c = L.reduce((a, q) => [a[0] + q[0] / L.length, a[1] + q[1] / L.length], [0, 0]); return take([L.map(q => q.map(z => +z.toFixed(4)))], mapName(...c, 'Drawn area')); }
+    F.delete(e.pointerId); if (down && Math.hypot(e.offsetX - down[0], e.offsetY - down[1]) < 6) { pin = geoAt(e.offsetX, e.offsetY); if (!Number.isFinite(pin[0])) pin = null; else probe(...pin); frame(); }
+  };
+  cv.onpointermove = e => {
+    if (drawing) { if (lasso) { const q = lasso.at(-1), x = (e.offsetX - v.x) / v.k, y = (e.offsetY - v.y) / v.k; if (Math.hypot(x - q[0], y - q[1]) * v.k > 4) { lasso.push([x, y]); frame(); } } return; }
+    const a = F.get(e.pointerId); if (!a) { if (e.pointerType === 'mouse' && !pin && !hov) { const x = e.offsetX, y = e.offsetY; hov = requestAnimationFrame(() => { hov = 0; if (cv.isConnected) probe(...geoAt(x, y)); }); } return; }
+    const b = [e.offsetX, e.offsetY]; if (F.size === 1) { v = { ...v, x: v.x + b[0] - a[0], y: v.y + b[1] - a[1] }; draw(); } else { const q = [...F].find(([k]) => k !== e.pointerId)[1], d0 = Math.hypot(a[0] - q[0], a[1] - q[1]), d1 = Math.hypot(b[0] - q[0], b[1] - q[1]); if (d0 > 5) zoom(d1 / d0, (b[0] + q[0]) / 2, (b[1] + q[1]) / 2); } F.set(e.pointerId, b);
+  };
   cv.onwheel = e => { e.preventDefault(); zoom(Math.exp(-e.deltaY * .0016), e.offsetX, e.offsetY); };
   minis(V.maps);
 }
@@ -440,30 +517,34 @@ function minis(root) {
 
 /* ---------- species page ---------- */
 const sizeText = s => { const [a, b] = s.s, what = { frog: 'body', lizard: 'snout to vent', turtle: 'shell' }[s.g] || 'total length'; return `${inches(a)}–${inches(b)} in (${a}–${b} cm) ${what}`; };
+/** A photo with the species' range map beside it. The map opens the big map. */
+const mini = (n, c = '') => drawn(n) ? `<button class="tomap ${c}" data-tomap="${esc(n)}" aria-label="${esc(plain(DB.by.get(n)))} on the big map"><canvas class="mini" data-mini="${esc(n)}"></canvas></button>` : `<span class="mini none ${c}">No published map</span>`;
+const sidePics = s => `<span class="pair"><a href="${link(s.n)}" tabindex="-1" aria-hidden="true">${thumb(s)}</a>${mini(s.n)}</span>`;
+const dates = (...g) => `<p class="cites">Split dates: ${Cite.refLine(Cite.treeFor(...g))}</p>`;
 function doubles(s) {
   const o = DB.sp.filter(x => x.g === s.g && x.x === s.x && x.n !== s.n), pt = S.res; if (!o.length) return '';
   const L = o.map(x => ({ x, d: pt ? D.nearestRange(x.n, pt.lat, pt.lng) : null })).sort((a, b) => (a.d?.km ?? 1e9) - (b.d?.km ?? 1e9) || a.x.n.localeCompare(b.x.n));
-  const li = z => `<li>${thumb(z.x)}<div><a href="${link(z.x.n)}">${full(z.x)}</a><p>${whereText(z.x)} Split ${D.ageText(D.mrca([s.n, z.x.n]))}.</p><p class="soft">${esc(z.x.d)}</p></div></li>`;
-  return `<div class="sec"><h2>Look-alikes to check by range</h2>${pt ? `<p class="soft">Distances from ${esc(S.loc.label)}.</p>` : ''}<ul class="alike">${L.slice(0, 5).map(li).join('')}</ul>${L.length > 5 ? `<details><summary>${L.length - 5} more</summary><ul class="alike">${L.slice(5).map(li).join('')}</ul></details>` : ''}</div>`;
+  const li = z => `<li>${sidePics(z.x)}<div><a href="${link(z.x.n)}">${full(z.x)}</a><p>${whereText(z.x)} Split ${D.ageText(D.mrca([s.n, z.x.n]))}.</p><p class="soft">${esc(z.x.d)}</p></div></li>`;
+  return `<div class="sec"><h2>Look-alikes to check by range</h2>${pt ? `<p class="soft">Distances from ${esc(S.loc.label)}.</p>` : ''}<ul class="alike">${L.slice(0, 5).map(li).join('')}</ul>${L.length > 5 ? `<details><summary>${L.length - 5} more</summary><ul class="alike">${L.slice(5).map(li).join('')}</ul></details>` : ''}${dates(s.g)}</div>`;
 }
 function similar(s) {
   const def = Object.entries(DB.chars[s.g].chars).filter(([, d]) => d.w && !d.soft), gen = n => n.split(' ')[0], pool = (S.res ? local() : DB.sp).filter(x => x.g === s.g && x.n !== s.n && !(s.x && x.x === s.x));
   const sc = pool.map(x => { const df = def.filter(([c, d]) => { const a = K.states(d, s, c), b = K.states(d, x, c); return a && b && !a.some(q => b.includes(q)); }).sort((a, b) => b[1].w - a[1].w); return { x, df, v: df.reduce((t, [, d]) => t + d.w, 0) + (gen(x.n) === gen(s.n) ? 0 : 2.5) }; }).sort((a, b) => a.v - b.v).slice(0, 4); if (!sc.length) return '';
-  const say1 = (x, [c, d]) => { const f = o => K.states(d, o, c).map(q => K.label(d, q).toLowerCase()).join(' or '); return `<b>${esc(d.q.replace(/\?.*/, ''))}:</b> ${esc(f(x))} (this one: ${esc(f(s))})`; };
-  return `<div class="sec"><h2>Easily confused${S.res ? ' here' : ''}</h2><ul class="alike">${sc.map(({ x, df }) => `<li>${thumb(x)}<div><a href="${link(x.n)}">${full(x)}</a><p>${df.length ? df.slice(0, 3).map(q => say1(x, q)).join('. ') + '.' : 'Compare the notes and the maps.'} Split ${D.ageText(D.mrca([s.n, x.n]))}.</p><p class="soft">${esc(x.d)}</p></div></li>`).join('')}</ul></div>`;
+  const say1 = (x, [c, d]) => { const f = o => K.states(d, o, c).map(q => K.label(d, q).toLowerCase()).join(' or '); return `<b>${esc(d.q.replace(/\?.*/, ''))}:</b> ${esc(f(x))} (this one: ${esc(f(s))})${Cite.proof(x.n, c).length + Cite.proof(s.n, c).length ? ` ${Cite.mark(() => Cite.body(c, null, [x.n, s.n], d.q), 1)}` : ''}`; };
+  return `<div class="sec"><h2>Easily confused${S.res ? ' here' : ''}</h2><ul class="alike">${sc.map(({ x, df }) => `<li>${sidePics(x)}<div><a href="${link(x.n)}">${full(x)}</a><p>${df.length ? df.slice(0, 3).map(q => say1(x, q)).join('. ') + '.' : 'Compare the notes and the maps.'} Split ${D.ageText(D.mrca([s.n, x.n]))}.</p><p class="soft">${esc(x.d)}</p></div></li>`).join('')}</ul>${dates(s.g)}</div>`;
 }
 function kin(s) {
   const T = DB.tree, under = (k, p) => { while (k >= 0 && k !== p) k = T[k][0]; return k === p; }; let p = T[DB.tip.get(s.n)]?.[0] ?? -1, sis = [];
   while (p >= 0 && !(sis = DB.sp.filter(o => o.n !== s.n && under(DB.tip.get(o.n), p))).length) p = T[p][0]; if (!sis.length) return '';
-  const a = o => `<a href="${link(o.n)}">${full(o)}</a>`; return `<div class="sec"><h2>Closest relatives</h2><p>${sis.length <= 4 ? sis.map(a).join(', ') : `A group of ${sis.length} species that includes ${a(sis[0])}`}. Split ${D.ageText({ i: p, age: T[p][1], flag: T[p][2] })}.</p></div>`;
+  const a = o => `<a href="${link(o.n)}">${full(o)}</a>`; return `<div class="sec"><h2>Closest relatives</h2><p>${sis.length <= 4 ? sis.map(a).join(', ') : `A group of ${sis.length} species that includes ${a(sis[0])}`}. Split ${D.ageText({ i: p, age: T[p][1], flag: T[p][2] })}.</p>${T[p][2] === 1 ? `<p class="cites">The published tree leaves out one of them, so it is placed by its named relatives. Tree: ${Cite.refLine(Cite.treeFor(s.g))}</p>` : dates(s.g)}</div>`;
 }
 function voice(s) {
   if (s.g !== 'frog') return ''; const call = DB.calls[s.n] || [];
   return `<div class="sec"><h2>Voice</h2><p>${esc(s.call ? s.call[0].toUpperCase() + s.call.slice(1) + '.' : 'No call is described.')}</p>${call.map(c => `<audio controls preload="none" src="${esc(c[0])}"></audio><p class="small soft">Recorded by <a href="https://www.inaturalist.org/observations/${c[3]}" target="_blank" rel="noopener">${esc(c[2])}</a>, ${D.LIC[c[1]] || esc(c[1])}</p>`).join('')}<p style="margin-top:12px"><a class="btn" href="https://www.pwrc.usgs.gov/frogquiz/index.cfm?fuseaction=main.lookup" target="_blank" rel="noopener">${icon('play')} USGS call lookup</a></p><p class="soft small" style="margin-top:6px">USGS recordings belong to their recordists, so they play on the USGS site. It covers mostly eastern species.</p></div>`;
 }
 function facts(s) {
-  const def = DB.chars[s.g].chars, one = (q, a) => `<div><dt>${esc(q)}</dt><dd>${esc(a)}</dd></div>`;
-  return `<dl class="facts">${one('Size', sizeText(s))}${Object.entries(s.t).filter(([c]) => def[c] && c !== 'hab' && c !== 'venom').map(([c, v]) => one(def[c].q.replace(/ \(.*\)/, ''), c === 'rows' ? v.join('/') : v.map(x => K.label(def[c], x)).join(' or '))).join('')}${s.t.hab ? one('Habitat', s.t.hab.map(x => def.hab.states[x]).join(', ')) : ''}</dl>`;
+  const def = DB.chars[s.g].chars, one = (q, a, c) => { const f = () => Cite.body(c, null, [s.n], q); return `<div ${c ? Cite.card(f) : ''}><dt>${esc(q)}</dt><dd>${esc(a)}${c && Cite.proof(s.n, c).length ? ` ${Cite.mark(f, 1)}` : ''}</dd></div>`; };
+  return `<dl class="facts">${one('Size', sizeText(s))}${Object.entries(s.t).filter(([c]) => def[c] && c !== 'hab' && c !== 'venom').map(([c, v]) => one(def[c].q.replace(/ \(.*\)/, ''), c === 'rows' ? v.join('/') : v.map(x => K.label(def[c], x)).join(' or '), c)).join('')}${s.t.hab ? one('Habitat', s.t.hab.map(x => def.hab.states[x]).join(', '), 'hab') : ''}</dl>`;
 }
 function belly(s) {
   const u = DB.under[s.n]; if (!u) return ''; const t = s.g === 'turtle' ? 'Plastron' : 'Belly', z = zput([{ src: u.f, big: u.url, cap: `<b>${t}</b>. ${full(s)}, photo ${esc(u.by)}, ${u.lic}` }]);
@@ -490,19 +571,35 @@ async function literature(s, id) {
   const n = 12, free = d.a.filter(a => a[5]).length; f.innerHTML = `<h2>Research articles</h2>${d.a.length ? `<p class="soft small">${d.a.length} ${d.a.length === 1 ? 'article' : 'articles'}${free === d.a.length ? ', free to read.' : `${free ? `, ${free} marked free to read. The others` : '. The links'} open the publisher’s page, which may show only the summary.`}</p><ol class="arts">${d.a.slice(0, n).map(article).join('')}</ol>${d.a.length > n ? `<button class="btn" data-arts>Show all ${d.a.length}</button>` : ''}` : '<p class="soft">No article with this name in its title was found.</p>'}<p style="margin-top:12px">${out('https://scholar.google.com/scholar?q=' + encodeURIComponent(`"${s.n}"`), 'Search Google Scholar for more')}</p>`;
   const b = $('[data-arts]', f); if (b) b.onclick = () => { $('.arts', f).insertAdjacentHTML('beforeend', d.a.slice(n).map(article).join('')); b.remove(); };
 }
+const lifeLoc = () => S.res && !S.loc.layer && !S.loc.poly ? { lat: S.res.lat, lng: S.res.lng, label: S.loc.label.replace(/^-?\d.*/, '') } : null;
+/* ---------- conservation status ---------- */
+const RK = { 1: 'critically imperiled', 2: 'imperiled', 3: 'vulnerable', 4: 'apparently secure', 5: 'secure', H: 'possibly gone', X: 'presumed gone', NR: 'unranked', NA: 'not a target for conservation', U: 'unrankable' };
+const rankText = r => { const c = r.replace(/T.*/, '').replace(/\*|\?|Q|C|[BNM](?=$|,)/g, ''), m = c.match(/^[GNS](NR|NA)/) ? [c.slice(1, 3)] : [...c.replace(/[GNS]/g, '')].filter(x => RK[x]); return [...new Set(m)].map(x => RK[x]).join(' to '); };
+const IU = { LC: 'Least Concern', NT: 'Near Threatened', VU: 'Vulnerable', EN: 'Endangered', CR: 'Critically Endangered', EW: 'Extinct in the Wild', EX: 'Extinct', DD: 'Data Deficient', NE: 'Not Evaluated' };
+function protection(s) {
+  const D1 = DB.status, x = D1?.sp[s.n] || {}, cu = S.res && DB.county.u[D.unitNear(DB.county, S.res.lat, S.res.lng)], st = cu?.[2], one = (t, big, more = '') => `<div><dt>${t}</dt><dd><b>${big}</b>${more ? `<small>${more}</small>` : ''}</dd></div>`, ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+  const plan = q => { const w = x.w || {}; return !D1?.swap[q] ? '' : q in w ? `Species of Greatest Conservation Need${w[q] ? ' (a subspecies)' : ''}, ${D1.swap[q]} plan` : `Not found in the ${D1.swap[q]} action plan list`; }, law = q => { const L = D1?.law?.[q]; return !L ? '' : `${L.sp[s.n] ? `State ${esc(L.sp[s.n])}` : 'Not state listed'}${L.t?.[s.n] ? `, action plan Tier ${esc(L.t[s.n])}` : ''} (${ext(L.u, `${esc(L.by)}, ${esc(L.y)}`)})`; }, sr = q => x.s?.[q] ? `${esc(x.s[q].replace('*', ''))}, ${x.s[q].endsWith('*') ? 'introduced' : rankText(x.s[q])}` : 'No state rank';
+  const fed = (x.f || []).map(([k, sub, desc, date, u]) => `${ext(u, esc(k))}${sub ? ` (<i>${esc(sub)}</i>)` : ''}${desc && !/^Wherever found$/.test(desc) ? `: ${esc(desc)}` : ''}${date ? `, ${esc(date.slice(-4))}` : ''}`), listed1 = (x.f || []).filter(f => /^(Endangered|Threatened)$/.test(f[0]));
+  const every = Object.keys({ ...x.s, ...x.w }).sort();
+  return `<div class="sec"><h2>Conservation status</h2><dl class="stat">${st && (x.s?.[st] || st in (x.w || {}) || D1?.law?.[st]?.sp[s.n] || S.res.by.has(s.n)) ? one(esc(ST[st] || st), sr(st), [law(st) || 'State legal category: source not added yet', plan(st)].filter(Boolean).join('. ')) : ''}${one('Federal (ESA)', listed1.length ? [...new Set(listed1.map(f => f[0]))].join(', ') + (listed1.every(f => f[1]) ? ' (subspecies)' : '') : x.f ? esc(x.f[0][0]) : 'Not listed', fed.join('<br>'))}${one('IUCN Red List', x.i ? `${IU[x.i] || ''} (${esc(x.i)})` : 'No category found', ext(`https://www.iucnredlist.org/search?query=${encodeURIComponent(s.n)}&searchType=species`, 'Red List page'))}${one('Global rank', x.g ? `${esc(x.g)}, ${rankText(x.g)}` : 'Unranked', [x.gy ? `Reviewed ${x.gy}` : '', x.nr ? `United States ${esc(x.nr)}` : ''].filter(Boolean).join('. '))}</dl>${every.length ? `<details><summary>All states (${every.length})</summary><ul class="ref states">${every.map(q => `<li><b>${esc(ST[q] || q)}</b> ${[law(q), sr(q), plan(q)].filter(Boolean).join('. ')}</li>`).join('')}</ul></details>` : ''}<p class="cites">Ranks and IUCN category: ${ext('https://explorer.natureserve.org' + (x.u || ''), 'NatureServe Explorer')}, CC BY 4.0${x.as ? `, as <i>${esc(x.as)}</i>` : ''}. Federal: ${ext('https://ecos.fws.gov/ecp/', 'USFWS ECOS')}. Action plans: ${ext('https://doi.org/10.5066/P9OLCQR1', 'USGS SGCN database')}. ${D1 ? `Read ${esc(D1.date)}.` : ''}</p></div>`;
+}
 async function species(id) {
   const n = id.replace('_', ' '), s = DB.by.get(n), back = `<button class="btn" data-back>${icon('back')} Back</button>`; if (!s) { V.sp.innerHTML = `<div class="bar">${back}</div>${nothing('show')}`; return; }
   const P = DB.photos.p[n] || {}, kinds = [['a', 'Adults'], ['j', 'Young'], ['l', s.g === 'frog' ? 'Tadpoles' : 'Larvae'], ['e', 'Eggs']].filter(([k]) => P[k]?.length), has = drawn(n);
   V.sp.innerHTML = `<div class="bar">${back}<button class="btn" data-pick="${esc(n)}" aria-pressed="${S.sel.has(n)}">${S.sel.has(n) ? 'Picked' : 'Pick'}</button></div><div class="body"><div id="slides">${show(s, 24, kinds[0]?.[0] || 'a')}</div><div class="pad">${kinds.length > 1 ? `<div class="kinds">${kinds.map(([k, t], i) => `<button class="chip" data-kind="${k}" aria-pressed="${!i}">${t} (${P[k].length})</button>`).join('')}</div>` : ''}
-<div class="names"><h1>${esc(s.c)}${s.al ? INV : ''}</h1><p class="sci">(${esc(s.n)})</p><p class="soft">${esc(s.a)}. ${esc(s.f)}${s.t.venom ? '. <b>Venomous</b>' : ''}</p></div><p class="lead">${prose(s.d, s.n.split(' ')[0])}</p>${S.res ? `<p class="flag"><b>${esc(S.loc.label)}:</b> ${whereText(s)}</p>` : ''}
+<div class="names"><h1>${esc(s.c)}${s.al ? INV : ''}</h1><p class="sci">(${esc(s.n)})</p><p class="soft">${esc(s.a)}. ${esc(s.f)}${s.t.venom ? '. <b>Venomous</b>' : ''}</p></div><p class="lead">${prose(s.d, s.n.split(' ')[0])}</p>${S.res ? `<p class="flag"><b>${esc(S.loc.label)}:</b> ${whereText(s)}</p>` : ''}<div id="lifehere">${Life.form(n, lifeLoc(), icon)}</div>
 <div class="duo"><div><div class="sec"><h2>How to identify it</h2>${belly(s)}${facts(s)}<p class="soft small" style="margin-top:12px">${cited(s, 'd') ? `Summary at the top from ${cited(s, 'd')}. The table was compiled for this app. Use it as a guide.` : 'Compiled for this app. Use it as a guide.'}</p></div>${s.x ? doubles(s) : ''}${similar(s)}</div>
-<div><div class="sec"><h2>Range</h2>${has ? `<canvas class="mini" data-mini="${esc(n)}" role="img" aria-label="Range map" style="margin-top:10px"></canvas>` : ''}<p class="soft small" style="margin-top:8px">${srcText(s)}</p></div>${voice(s)}<div class="sec"><h2>${s.g === 'frog' ? 'Eggs and tadpoles' : s.g === 'salamander' ? 'Eggs and larvae' : 'Eggs and young'}</h2>${young(s)}</div>${kin(s)}</div></div>
-<div id="lit" class="txt"></div><div class="sec txt" id="bg"></div><div class="sec"><h2>Name and sources</h2><p>Named by ${esc(s.a)}. Names follow the SSAR checklist.</p>${s.ref?.length ? `<ul class="ref">${s.ref.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><div class="sec txt" id="arts"></div></div></div>`;
+<div><div class="sec"><h2>Range</h2>${has ? mini(n, 'wide') : ''}<p class="soft small" style="margin-top:8px">${srcText(s)}</p></div>${protection(s)}${voice(s)}<div class="sec"><h2>${s.g === 'frog' ? 'Eggs and tadpoles' : s.g === 'salamander' ? 'Eggs and larvae' : 'Eggs and young'}</h2>${young(s)}</div>${kin(s)}</div></div>
+<div id="lit" class="txt"></div><div class="sec txt" id="bg"></div><div class="sec"><h2>Name and sources</h2><p>Named by ${esc(s.a)}. Names follow the SSAR checklist. Accounts: ${Cite.accounts(s)}.</p>${s.ref?.length ? `<ul class="ref">${s.ref.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><div class="sec txt" id="arts"></div></div></div>`;
   literature(s, id); V.sp.scrollTop = 0; if (has) base().then(() => minis(V.sp));
   const w = (await D.need('background.json').catch(() => ({})))[n], e = $('#bg'); if (!w || !e || route()[1] !== id) return;
-  e.innerHTML = `<h2>Background</h2><p>${esc(w.lead)}</p>${[['desc', 'Description'], ['hab', 'Habitat'], ['rep', 'Breeding'], ['ety', 'Name']].filter(([k]) => w[k]).map(([k, t]) => `<details><summary>${t}</summary><p>${esc(w[k])}</p></details>`).join('')}<p class="soft small">Shortened from <a href="${esc(w.u)}" target="_blank" rel="noopener">Wikipedia</a>, CC BY-SA 4.0.</p>`;
+  const ns = 'https://explorer.natureserve.org' + w.u, P4 = [['desc', 'Diagnosis'], ['hab', 'Habitat'], ['rep', 'Breeding'], ['phe', 'Season'], ['eco', 'Ecology'], ['tax', 'Taxonomy']].filter(([k]) => w[k]);
+  e.innerHTML = `<h2>Natural history</h2>${w.as ? `<p class="soft small">NatureServe keeps this species under <i>${esc(w.as)}</i>.</p>` : ''}${P4.map(([k, t], i) => `<details ${i < 2 ? 'open' : ''}><summary>${t}</summary><p>${esc(w[k])}</p></details>`).join('')}${w.ref ? `<details><summary>Papers cited above (${w.ref.length})</summary><ul class="ref">${w.ref.map(x => `<li>${esc(x)} <a href="https://scholar.google.com/scholar?q=${encodeURIComponent(x.replace(/^.*?\b(1[89]|20)\d\d[a-z]?\. /, '').slice(0, 150))}" target="_blank" rel="noopener">Find it</a></li>`).join('')}</ul></details>` : ''}<p class="soft small">From <a href="${esc(ns)}" target="_blank" rel="noopener">NatureServe Explorer</a>${w.by ? ` (${esc(w.by)})` : ''}, CC BY 4.0. Long passages are shortened.</p>`;
 }
+document.addEventListener('submit', e => { const f = e.target.closest('[data-life]'); if (!f) return; e.preventDefault(); const q = Object.fromEntries(new FormData(f)), n = f.dataset.life; Life.add({ n, w: q.w.trim(), ...Life.coords(q.w), d: q.d, who: q.who.trim(), note: q.note.trim() }); $('#lifehere').innerHTML = Life.form(n, lifeLoc(), icon); say('Added to your life list'); $('#lifehere summary').focus(); });
 document.addEventListener('click', e => {
+  const u = e.target.closest('#lifehere [data-unlife]'); if (u) { Life.remove(u.dataset.unlife); $('#lifehere').innerHTML = Life.form(route()[1].replace('_', ' '), lifeLoc(), icon); }
+  const tm = e.target.closest('[data-tomap]'); if (tm) { const n = tm.dataset.tomap, h = local().some(s => s.n === n); S.maps = { scope: h ? 'all' : 'us', g: 'all', on: new Set([n]), one: n }; V.maps.scrollTop = 0; if (route()[0] === 'maps') maps(); else location.hash = 'maps'; return; }
   const k = e.target.closest('[data-kind]'); if (k) { $('#slides').innerHTML = show(DB.by.get(route()[1].replace('_', ' ')), 24, k.dataset.kind); $$('[data-kind]', V.sp).forEach(b => b.setAttribute('aria-pressed', b === k)); }
   const m = e.target.closest('[data-more]'); if (m) { const q = m.parentNode, on = m.getAttribute('aria-expanded') === 'false'; $('.more', q).hidden = !on; $('.end', q).hidden = on; m.setAttribute('aria-expanded', on); m.textContent = on ? 'Show less' : 'Read all of it'; }
   if (e.target.closest('[data-back]')) { if (history.length > 1) history.back(); else location.hash = 'here'; }
@@ -512,7 +609,7 @@ function about() {
   const n = Object.values(DB.photos.p).reduce((t, p) => t + Object.values(p).reduce((a, b) => a + b.length, 0), 0);
   V.about.innerHTML = `<div class="bar"><button class="btn" data-back>${icon('back')} Back</button></div><div class="body pad txt"><div class="sec"><h1>Sources and limits</h1><p>Herpidex is a free, non-commercial field aid that narrows down what an animal can be.</p></div>
 <div class="sec"><h2>How the lists are made</h2><p><b>Range maps</b> are published maps, redrawn on a grid of about 3 miles. Many USGS maps date from 2001 to 2013, so expect some gaps at the edges. Museum specimens and repeated observations within 15 miles fill those in. They are never drawn as a range.</p><p><b>Introduced species</b> carry a pink mark. They are listed in counties where the USGS calls them established, or where they were found in at least 3 different years with 5 or more records. Those records are USGS reports, museum specimens and observations in GBIF, which include research-grade iNaturalist records.</p><p><b>Recently split species</b> are listed near their own records. Elsewhere on the older map they are marked “Possible”.</p><p><b>Characters and sizes</b> were compiled for this app. Facts with a named source on the page come from that source. The rest is general knowledge and needs checking.</p><p><b>Dates</b> come from published trees and carry wide error. Dashed joints have no date.</p><p><b>PARCAs</b> shown are only those cleared for public release.</p></div>
-<div class="sec"><h2>Data credits</h2><ul class="ref"><li>Names: SSAR, Scientific and Standard English Names of Amphibians and Reptiles of North America North of Mexico</li><li>${[...new Set(DB.sp.flatMap(s => s.r.k === 'map' ? [s.r.s] : []))].map(x => 'Ranges: ' + esc(x)).join('</li><li>')}</li><li>Specimens: tables in Pyron and Beamer 2022 and 2023; specimens cited in papers and type specimens, through GBIF</li><li>Introduced species: USGS Nonindigenous Aquatic Species database, and GBIF</li><li>Museum specimens: collections that share their records through GBIF</li><li>State records: NatureServe Explorer</li><li>Eggs and larvae: USGS guides by Gregoire (2005) and by Parmelee, Knutson and Lyon (2002)</li><li>Species descriptions: open papers and Plazi treatments, linked on each species page</li><li>Quoted descriptions: public-domain books and journals scanned by the Internet Archive, and Plazi treatments through GBIF (CC0)</li><li>Research articles: the public links in the Amphibian and Reptile Conservancy document library, Crossref and Europe PMC</li><li>Trees: Portik, Streicher and Wiens 2023, doi 10.1016/j.ympev.2023.107907; Stewart and Wiens 2025; Title and others 2024; Thomson, Spinks and Shaffer 2021; TimeTree</li><li>Ecoregions: US EPA. Watersheds: USGS Watershed Boundary Dataset. Counties and places: US Census Bureau. Rivers: Natural Earth</li><li>PARCAs: Amphibian and Reptile Conservancy</li><li>Geology: Macrostrat, CC BY 4.0</li><li>Photos and calls: iNaturalist observers, each credited on the picture, under the Creative Commons license shown</li><li>Silhouettes: PhyloPic. <i>Desmognathus ochrophaeus</i> by Graham Montgomery and <i>Alligator mississippiensis</i> by Edwin Price, CC BY 4.0; <i>Desmognathus fuscus</i> (logo) by Beth Reinke, <i>Hyla versicolor</i> by Will Booker, <i>Terrapene carolina</i> by Andy Wilson, <i>Crotaphytus collaris</i> and <i>Dermophis mexicanus</i> by Jose Carlos Arenas-Monroy, <i>Crotalus viridis</i> by Blair Perry, CC0</li><li>Background text: Wikipedia, CC BY-SA 4.0</li></ul><p>${DB.sp.length} species, ${n.toLocaleString('en-US')} photos.</p></div>
+<div class="sec"><h2>Data credits</h2><ul class="ref"><li>Names: SSAR, Scientific and Standard English Names of Amphibians and Reptiles of North America North of Mexico</li><li>${[...new Set(DB.sp.flatMap(s => s.r.k === 'map' ? [s.r.s] : []))].map(x => 'Ranges: ' + esc(x)).join('</li><li>')}</li><li>Specimens: tables in Pyron and Beamer 2022 and 2023; specimens cited in papers and type specimens, through GBIF</li><li>Introduced species: USGS Nonindigenous Aquatic Species database, and GBIF</li><li>Museum specimens: collections that share their records through GBIF</li><li>State records: NatureServe Explorer</li><li>Eggs and larvae: USGS guides by Gregoire (2005) and by Parmelee, Knutson and Lyon (2002)</li><li>Species descriptions: open papers and Plazi treatments, linked on each species page</li><li>Quoted descriptions: public-domain books and journals scanned by the Internet Archive, and Plazi treatments through GBIF (CC0)</li><li>Research articles: the public links in the Amphibian and Reptile Conservancy document library, Crossref and Europe PMC</li><li>Trees: Portik, Streicher and Wiens 2023, doi 10.1016/j.ympev.2023.107907; Stewart and Wiens 2025; Title and others 2024; Thomson, Spinks and Shaffer 2021; TimeTree</li><li>Ecoregions: US EPA. Watersheds: USGS Watershed Boundary Dataset. Counties and places: US Census Bureau. Rivers: Natural Earth</li><li>PARCAs: Amphibian and Reptile Conservancy</li><li>Geology: Macrostrat, CC BY 4.0</li><li>Photos and calls: iNaturalist observers, each credited on the picture, under the Creative Commons license shown</li><li>Silhouettes: PhyloPic. <i>Desmognathus ochrophaeus</i> by Graham Montgomery and <i>Alligator mississippiensis</i> by Edwin Price, CC BY 4.0; <i>Desmognathus fuscus</i> (logo) by Beth Reinke, <i>Hyla versicolor</i> by Will Booker, <i>Terrapene carolina</i> by Andy Wilson, <i>Crotaphytus collaris</i> and <i>Dermophis mexicanus</i> by Jose Carlos Arenas-Monroy, <i>Crotalus viridis</i> by Blair Perry, CC0</li><li>Status, habitat, breeding and diagnoses: NatureServe Explorer, CC BY 4.0. Federal listings: USFWS ECOS. State action plans: USGS Species of Greatest Conservation Need database</li><li>Family characters: AmphibiaWeb, CC BY-NC 4.0</li><li>Basemaps: USGS The National Map; OpenStreetMap contributors. Address and landmark search: OpenStreetMap Nominatim</li></ul><p>${DB.sp.length} species, ${n.toLocaleString('en-US')} photos.</p></div>
 <div class="sec"><h2>In the field</h2><p>Leave rocks and logs as you found them, clean boots and nets between sites, and keep exact spots of rare species to yourself.</p></div></div>`;
 }
 
@@ -520,9 +617,11 @@ function about() {
 function route() { const [a, b] = location.hash.slice(1).split('/'); return [V[a] ? a : 'here', decodeURIComponent(b || '')]; }
 const TABS = [['here', 'Species'], ['key', 'Key'], ['tree', 'Tree'], ['maps', 'Maps'], ['place', 'Place']]; let tab = 'here';
 function tabs() { const n = S.sel.size; $('#tabs').innerHTML = TABS.map(([k, t]) => `<a href="#${k}" ${tab === k ? 'aria-current="page"' : ''}>${icon(k)}${t}${k === 'key' && n ? `<b aria-label="${n} picked">${n}</b>` : ''}</a>`).join(''); }
+const life = () => Life.page(V.life, { icon, link, say, back: `<button class="btn" data-back>${icon('back')} Back</button>` });
 function render() {
+  Cite.clearCards(); AU.pause(); auOff();
   const [r, id] = route(); if (TABS.some(t => t[0] === r)) tab = r; for (const k in V) V[k].hidden = k !== r;
-  if (r === 'here') { if (!V.here.innerHTML) here(); } else ({ key, tree, maps, place, sp: () => species(id), about })[r](); bar();
+  if (r === 'here') { if (!V.here.innerHTML) here(); } else ({ key, tree, maps, place, sp: () => species(id), life, about })[r](); bar();
 }
 let seen = ''; // closing the photo viewer restores the same address: do not redraw then
 addEventListener('hashchange', () => { if (location.hash !== seen) { seen = location.hash; render(); } });
@@ -530,6 +629,6 @@ let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() 
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => { if (['maps', 'sp'].includes(route()[0])) render(); });
 V.here.innerHTML = `<div id="boot"><div>${animal('salamander')}<p>Unrolling the maps…</p></div></div>`; tabs();
 D.load().then(() => {
-  V.here.innerHTML = ''; if (S.loc?.layer === 'huc8') S.loc = null; if (S.loc) locate(S.loc, false); seen = location.hash; render(); window.HX = { S, DB, D, K, locate };
+  V.here.innerHTML = ''; if (S.loc?.layer === 'huc8') S.loc = null; if (S.loc) locate(S.loc, false); seen = location.hash; render(); window.HX = { S, DB, D, K, Cite, Life, locate }; Notes.mount({ icon, say, title: () => { const [r, id] = route(); return r === 'sp' ? plain(DB.by.get(id.replace('_', ' ')) || { c: 'Species', n: id }) : ({ here: 'Species list', key: 'Key', tree: 'Tree', maps: 'Maps', place: 'Place', life: 'Life list', about: 'Sources' })[r] + (S.loc ? `, ${S.loc.label}` : ''); } });
   if (window.Capacitor?.isNativePlatform?.()) import('@capacitor/app').then(({ App }) => App.addListener('backButton', ({ canGoBack }) => { if (canGoBack) history.back(); else App.exitApp(); }));
 }).catch(e => { V.here.innerHTML = `<div id="boot"><div><h2>The maps did not load</h2><p>${esc(e.message)}. Close Herpidex and open it again.</p></div></div>`; });

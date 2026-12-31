@@ -21,7 +21,7 @@ export async function load() {
   const [sp, tree, rj, rb, ej, eb, cj, cb, hj, hb, places, parcas] = await Promise.all([get('species.json'), get('tree.json'), get('ranges.json'), get('ranges.bin', 'b'), get('eco.json'), get('eco.bin', 'b'), get('county.json'), get('county.bin', 'b'), get('huc12.json'), get('huc12.bin', 'b'), get('places.json'), get('parcas.json')]);
   DB.chars = sp.chars; DB.sp = sp.sp; DB.by = new Map(sp.sp.map(s => [s.n, s])); DB.tree = tree; DB.grid = rj; DB.ranges = unpackRanges(rj, rb);
   DB.eco = { ...ej, b: eb }; DB.county = { ...cj, b: cb }; DB.huc = { ...hj, b: hb, delta: true }; DB.places = places; DB.parcas = parcas; DB.tip = new Map(); tree.forEach((n, i) => n[3] && DB.tip.set(n[3], i));
-  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({}));
+  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} }));
 }
 
 /** Belly, vent or plastron photos of the species in `L` that show this answer. A species that varies is used only for the color in its photo. */
@@ -38,24 +38,47 @@ export function unitAt(L, lat, lng) {
 export function hucName(code) { if (code.length < 12) return DB.huc.n[code.length]?.[code] || ''; const U = DB.huc.u; let lo = 0, hi = U.length - 1; while (lo <= hi) { const m = (lo + hi) >> 1; if (U[m][0] === code) return U[m][1]; if (U[m][0] < code) lo = m + 1; else hi = m - 1; } return ''; }
 export function unitNear(L, lat, lng) { for (let k = 0; k < 8; k++) for (const [a, b] of [[0, 0], [k, 0], [-k, 0], [0, k], [0, -k], [k, k], [-k, -k], [k, -k], [-k, k]]) { const u = unitAt(L, lat + a * RES, lng + b * RES); if (u >= 0) return u; } return -1; }
 
-/** Species of a whole area: every range cell the area touches, plus how much of the area each species covers. */
-export function scanArea(L, hit) {
-  const { nx, ny, d } = DB.grid, k = Math.round(d / RES), mask = new Uint8Array(nx * ny), eco = new Map(); let sx = 0, sy = 0, n = 0, box = [999, 999, -999, -999]; const row = new Int32Array(6000);
-  for (let r = 0; r < L.off.length; r++) {
-    const q = runs(L, r); let m = q.n, x = 0, any = false;
-    while (m--) {
-      const len = q.len(), id = q.id();
-      if (id && hit(id - 1)) {
-        if (!any && r % 3 === 1) { row.fill(0); const e = reader(DB.eco.b, DB.eco.off[r]); let w = e(), z = 0; while (w--) { const l = e(), i = e(); if (i) row.fill(i, z, z + l); z += l; } }
-        any = true; const gr = Math.floor(r / k); for (let c = Math.floor(x / k); c <= Math.floor((x + len - 1) / k); c++) if (gr < ny && c < nx) mask[gr * nx + c] = 1;
-        if (r % 3 === 1) for (let c = x; c < x + len; c += 3) if (row[c]) eco.set(row[c] - 1, (eco.get(row[c] - 1) || 0) + 1);
-        const la = TOP - (r + .5) * RES, lo = LEFT + (x + len / 2) * RES; sx += lo * len; sy += la * len; n += len; box = [Math.min(box[0], LEFT + x * RES), Math.min(box[1], la), Math.max(box[2], LEFT + (x + len) * RES), Math.max(box[3], la)];
-      }
-      x += len;
+/** An area as rows of 0.01-degree runs: `segs[r]` is a flat list of [start, length, …]. Gives the range cells it touches, its middle, box, ecoregions and size. */
+function measure(segs) {
+  const { nx, ny, d } = DB.grid, k = Math.round(d / RES), mask = new Uint8Array(nx * ny), eco = new Map(), row = new Int32Array(6000); let sx = 0, sy = 0, n = 0, box = [999, 999, -999, -999];
+  segs.forEach((q, r) => {
+    const near3 = r % 3 === 1 || segs.length && Object.keys(segs).length < 9; if (near3) { row.fill(0); const e = reader(DB.eco.b, DB.eco.off[r]); let w = e(), z = 0; while (w--) { const l = e(), i = e(); if (i) row.fill(i, z, z + l); z += l; } }
+    const gr = Math.floor(r / k), la = TOP - (r + .5) * RES;
+    for (let i = 0; i < q.length; i += 2) {
+      const x = q[i], len = q[i + 1]; for (let c = Math.floor(x / k); c <= Math.floor((x + len - 1) / k); c++) if (gr < ny && c < nx) mask[gr * nx + c] = 1;
+      if (near3) for (let c = x; c < x + len; c += 3) if (row[c]) eco.set(row[c] - 1, (eco.get(row[c] - 1) || 0) + 1);
+      sx += (LEFT + (x + len / 2) * RES) * len; sy += la * len; n += len; box = [Math.min(box[0], LEFT + x * RES), Math.min(box[1], la), Math.max(box[2], LEFT + (x + len) * RES), Math.max(box[3], la)];
     }
-  }
-  return { mask, lat: sy / n, lng: sx / n, box, eco: [...eco].sort((a, b) => b[1] - a[1]).map(e => e[0]), km2: n * 1.236 * Math.cos(sy / n * Math.PI / 180) };
+  });
+  return { mask, segs, lat: sy / n, lng: sx / n, box, eco: [...eco].sort((a, b) => b[1] - a[1]).map(e => e[0]), km2: n * 1.236 * Math.cos(sy / n * Math.PI / 180) };
 }
+/** A mapped area: every unit of the raster `L` that passes `hit`. */
+export function scanArea(L, hit) {
+  const segs = []; for (let r = 0; r < L.off.length; r++) { const q = runs(L, r), o = []; let m = q.n, x = 0; while (m--) { const len = q.len(), id = q.id(); if (id && hit(id - 1)) o.push(x, len); x += len; } if (o.length) segs[r] = o; }
+  return measure(segs);
+}
+/** A drawn or searched outline: rings of [lng, lat], filled even-odd, kept to the lower 48. */
+export function polyArea(rings) {
+  const segs = [], rows = DB.county.off.length, wide = Math.round((-66.9 - LEFT) / RES);
+  for (const R of rings) for (const [x, y] of R) { const r = Math.floor((TOP - y) / RES), c = Math.floor((x - LEFT) / RES); if (r >= 0 && r < rows && c >= 0 && c < wide) (segs[r] ??= []).push(c, 1); } // keeps slivers thinner than one step
+  const cross = new Map(); for (const R of rings) for (let i = 0, j = R.length - 1; i < R.length; j = i++) {
+    const [x1, y1] = R[j], [x2, y2] = R[i]; if (y1 === y2) continue; const hi = Math.max(y1, y2), lo = Math.min(y1, y2);
+    for (let r = Math.max(0, Math.ceil((TOP - hi) / RES - .5)); r < rows; r++) { const y = TOP - (r + .5) * RES; if (y <= lo) break; if (!cross.has(r)) cross.set(r, []); cross.get(r).push(x1 + (y - y1) * (x2 - x1) / (y2 - y1)); }
+  }
+  for (const [r, X] of cross) { X.sort((a, b) => a - b); for (let i = 0; i + 1 < X.length; i += 2) { const a = Math.max(0, Math.round((X[i] - LEFT) / RES)), b = Math.min(wide, Math.round((X[i + 1] - LEFT) / RES)); if (b > a) (segs[r] ??= []).push(a, b - a); } }
+  segs.forEach((q, r) => { const P = []; for (let i = 0; i < q.length; i += 2) P.push([q[i], q[i] + q[i + 1]]); P.sort((a, b) => a[0] - b[0]); const o = []; for (const [a, b] of P) if (o.length && a <= o.at(-1)[1]) o.at(-1)[1] = Math.max(o.at(-1)[1], b); else o.push([a, b]); segs[r] = o.flatMap(([a, b]) => [a, b - a]); });
+  return Object.keys(segs).length ? measure(segs) : null;
+}
+/** The outline of a circle, for drawing and clipping. */
+export const ringAround = (lat, lng, km) => Array.from({ length: 73 }, (_, i) => { const t = i / 36 * Math.PI; return [lng + km * Math.sin(t) / (111.32 * Math.cos(lat * RAD)), lat + km * Math.cos(t) / 110.95]; });
+/** Unit numbers (0 = none) of a raster on a coarse window: rows r0.. and columns c0.. taken every `step`. */
+export function windowOf(L, r0, c0, h, w, step) {
+  const o = new Int32Array(h * w); for (let y = 0; y < h; y++) { const r = r0 + y * step; if (r < 0 || r >= L.off.length) continue; const q = runs(L, r); let n = q.n, x = 0; while (n--) { const len = q.len(), id = q.id(); if (id) { const a = Math.max(0, Math.ceil((x - c0) / step)), b = Math.min(w, Math.ceil((x + len - c0) / step)); if (b > a) o.fill(id, y * w + a, y * w + b); } x += len; } }
+  return o;
+}
+export const GEO = { RES, TOP, LEFT };
+/** Species recorded or mapped in one range cell, out of `names`. */
+export function speciesInCell(names, i) { return names.filter(n => { const a = DB.ranges.get(n); if (!a) return false; const s = statusAt(a, i); return s && s !== 5; }); }
 /** Every range cell that a circle around a point touches. */
 export function circle(lat, lng, km) {
   const { nx, ny, d, w, n } = DB.grid, mask = new Uint8Array(nx * ny), ky = 110.95, kx = 111.32 * Math.cos(lat * RAD), dr = Math.ceil(km / ky / d) + 1, dc = Math.ceil(km / kx / d) + 1, r0 = Math.floor((n - lat) / d), c0 = Math.floor((lng - w) / d);
