@@ -20,7 +20,7 @@ quercicus;2-3;crest=weak dors=stripe vent=pale call="loud peeping like a baby ch
 retiformis;3-6;par=large crest=none dors=net dcol=green vent=pale call="wheezy buzz, 1-3 seconds";Sonoran green. Black net enclosing round yellow-green spots. S-central Arizona.
 speciosus;5-9;par=oval crest=none dors=spots dcol=olive vent=pale call="rapid loud explosive trills, about 1 second each";Texas. No stripe, no crests, two sharp black digging tubercles on each hind foot, widely spaced oval parotoids.
 terrestris;4-11;par=kidney crest=strong vent=spot call="high shrill trill, 2-8 seconds" cx=amtoad;Southern. Pronounced knobs at the rear of the crests.
-williamsi;4-6;crest=none dors=stripe vent=spot call="soft chirps" cx=westtoad;Dixie Valley toad. Small, olive with rusty warts, large hearing disc. One hot-spring marsh in Churchill County, Nevada.
+williamsi;4-6;crest=none dors=stripe vent=spot call="no advertisement call, only a chirping release call from a male held by another male" cx=westtoad;Dixie Valley toad. Small, olive with rusty warts, large hearing disc. One hot-spring marsh in Churchill County, Nevada.
 woodhousii;6-13;par=oval crest=strong dors=stripe vent=pale call="nasal sheep-like waaah, 1-3 seconds" cx=amtoad;Woodhouse's. Large, pale stripe reaching the snout, long parotoids touching crests, belly mostly plain.
 @Incilius;skin=warty par=oval crest=strong pads=none fold=none pupil=horiz spade=small dors=plain dcol=brown vent=pale hab=open;Long strings of small black eggs.;Small and dark, sometimes with bars on the tail muscle.
 alvarius;10-19;par=kidney crest=weak skin=smooth dcol=olive call="weak low toot";Sonoran Desert toad. Very large, smooth leathery olive skin, big glands on the hind legs, white wart at corner of the mouth.

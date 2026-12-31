@@ -1,63 +1,15 @@
 """Which paper supports which key character. -> app/public/data/evidence.json
 A species' own quoted description or NatureServe diagnosis counts as support for a character only when one clause names the body part and
 the same state beside each other. Clauses that compare it with another species are skipped, because the words may describe the other one.
-Whatever is left has no source, and the app says so."""
+Passages read by eye in library scans (data/curated/library.json) are added after that. Whatever is left has no source, and the app says so."""
 import json, re, collections, html
 from grid import ROOT
 P = ROOT/'app/public/data'; J = json.load(open(P/'species.json')); SP, C = J['sp'], J['chars']
-COL = {'black': r'black(?!ish[- ](?:brown|gr[ae]y))|jet', 'brown': r'brown|chestnut|umber|chocolate', 'red': r'\bred(?:dish)?\b|vermil+ion|crimson|scarlet|chestnut|salmon', 'orange': r'orange', 'yellow': r'yellow|\btan\b|buff|ochr', 'grey': r'gr[ae]y|\bash|slate|cinereous|plumbeous|lead[- ]colou?r', 'olive': r'olive|olivaceous', 'green': r'green|olivaceous-green', 'pale': r'pinkish|whit(?:e|ish)|pale|flesh|cream', 'pink': r'pink', 'blue': r'blue|bluish'}
-PAT = {'plain': r'unicolou?r|uniform|immaculate|without (?:any )?(?:spots|markings)|unspotted|unmarked', 'spots': r'spot(?:s|ted)\b|ocell', 'bands': r'(?:cross|transverse)[- ]?(?:bands?|bars?|blotches)|\bbanded\b|annul', 'stripe': r'\bstripe[sd]?\b|\bvittat?e?\b|longitudinal (?:lines?|bands?|stripes?)|\blines?\b', 'blotch': r'blotch', 'mottle': r'mottl|marbl', 'flecks': r'fleck|specks?|speckl|punctulat', 'net': r'reticul|net-?work|lichen', 'diamond': r'diamond|rhomb|lozenge', 'saddle': r'saddle'}
-UND = r'\b(?:(?:beneath|below)(?! (?:the|which|this|a|an|it|each|and behind)\b)|abdom\w+|belly|bell(?:y|ies)|vent(?:er|ral surfaces?|rally)|under(?:side|surface|neath| (?:parts|surface|side))|lower (?:surfaces?|parts)|inferior surfaces?)\b'
-TOP = r'\b(?:above(?! (?:the|which|this|a|an|it|each|and behind)\b)|back|dors(?:um|al (?:surfaces?|colou?r\w*|ground|pattern)|ally)|upper (?:surfaces?|parts)|ground[- ]colou?r|body)\b'
-VENT = {'pale': r'whit(?:e|ish)|pale|cream|light', 'dark': r'dark|dusky|slate|brown', 'blk': r'black(?!ish)|indigo', 'grey': COL['grey'], 'brown': r'brown', 'salt': r'salt[- ]and[- ]pepper', 'mott': PAT['mottle'], 'spot': r'\bspot', 'yel': r'yellow', 'orange': r'orange', 'red': r'\bred|vermil|crimson', 'pink': r'pink|salmon|coral', 'plain': r'immaculate|uniform|unspotted|unmarked|without (?:spots|markings)', 'check': r'checker|tessell?at', 'blot': r'blotch', 'stripe': r'\bstripe|\blines?\b', 'bars': r'\bbars?\b'}
-R = {  # group -> character -> (body part, {state: words}); a body part of None means the words name it themselves
- 'salamander': {'gill': (None, {'y': r'(?:external|persistent|three|bushy) (?:pairs? of )?(?:external )?(?:gills|branchi\w+)|(?:gills|branchi\w+) (?:persistent|external|present|three)'}),
-  'feet': (None, {'5': r'(?:posterior|hind)[^.;]{0,40}(?:five|5)[- ](?:toe|digit)\w*|(?:toes|digits) (?:five|4[-–/ ]5)', '4': r'(?:hind|posterior)[^.;]{0,40}(?:four|4)[- ](?:toe|digit)\w*|toes 4[-–]4|four toes on (?:all|each)'}),
-  'groove': (None, {'y': r'naso-?labial groove'}), 'jaw': (None, {'y': r'(?:line|stripe|bar)[^.;]{0,40}(?:from|between)(?: the)? (?:posterior )?(?:corner of the |edge of the )?(?:eye|orbit)[^.;]{0,30}(?:jaw|mouth)'}),
-  'tail': (r'\btails?\b', {'rnd': r'\bround(?:ed|ish)?\b|terete|cylindrical|conical', 'keel': r'\bkeel|carinat|trigonal|triangular|knife-edged', 'fin': r'\bfin(?:ned|s)?\b', 'cons': r'constrict'}),
-  'build': (r'\b(?:body|species|salamander|form|habit|build)\b', {'rob': r'stout|robust|thick|heavy', 'slim': r'slender|elongated?|slim', 'worm': r'eel-like|worm-like|vermiform', 'flat': r'depressed|flattened'}), 'dors': (TOP, PAT), 'dcol': (TOP, COL), 'vent': (UND, VENT)},
- 'frog': {'pupil': (r'pupils?', {'horiz': r'horizontal', 'vert': r'vertical|erect', 'round': r'round'}), 'skin': (r'\bskin|\babove\b|\bback\b|\bdors\w+|upper surface', {'warty': r'\bwart|tubercul', 'smooth': r'smooth', 'rough': r'rough|rugose|pustul', 'granular': r'granul'}),
-  'par': (r'parotoids?|paratoids?|parotids?|parotid glands?', {'none': r'\bno\b|absent|wanting|indistinct', 'oval': r'oval|ovate|ellipt|ovoid', 'round': r'\bround|circular|globular', 'kidney': r'reniform|kidney', 'triang': r'triang'}), 'crest': (r'(?:cranial |bony |supra-?orbital )?(?:crests?|ridges)', {'none': r'\bno\b|absent|without|wanting', 'strong': r'strong|prominent|well[- ]developed|elevated|high', 'weak': r'weak|low|indistinct|slight', 'boss': r'\bboss'}),
-  'pads': (r'toe-?tips?|digit\w*|fingers?|toes?|dis[ck]s?', {'none': r'\bno dis[ck]s|without dis[ck]s|not dilated', 'small': r'small dis[ck]s?|slightly dilated|dis[ck]s? small', 'large': r'large dis[ck]s?|dis[ck]s? (?:very )?large|well[- ]developed dis[ck]s'}), 'fold': (r'dorso-?lateral (?:folds?|ridges?)|(?:glandular|lateral) folds?', {'none': r'\bno\b|absent|without', 'full': r'continuous|prominent|extending', 'broken': r'broken|interrupted|discontinuous|inset', 'weak': r'indistinct|weak'}),
-  'eyemask': (None, {'y': r'(?:dark|black|brown) (?:mask|vitta|patch)[^.;]{0,50}(?:eye|tympan|orbit)|(?:mask|patch)[^.;]{0,30}through the eye'}), 'spade': (r'spades?|metatarsal (?:tubercle|shovel|process)|cuneiform', {'sickle': r'sickle|elongate|falciform|long', 'round': r'round|wedge|cuneiform|short'}), 'dors': (TOP, PAT), 'dcol': (TOP, COL), 'vent': (UND, VENT)},
- 'turtle': {'hinge': (r'hinged?|movable|lobes?', {'1': r'(?:one|single) hinge|anterior lobe (?:only )?movable', '2': r'two hinges|both lobes|double[- ]hinged|lobes movable'}), 'keel': (r'carapace|shell|\bkeel\w*|carin\w+', {'1': r'(?:median|vertebral|single|one|dorsal|mid-?dorsal) (?:keel|carin\w+)|\bunicarinate', '3': r'(?:three|3) (?:\w+ )?(?:keel|carin|ridge)\w*|tricarinate', '0': r'keelless|without (?:a )?keel|no keel|smooth', 'knob': r'\bknobs?|tubercular|protuberan'}),
-  'head': (r'\bhead|\bneck|orbit\w*|\beyes?\b|temporal', {'stripes': r'\bstripe|\blines?\b', 'spots': r'\bspot|dots?\b', 'blotch': r'blotch|postorbital (?:mark|bar|spot)|crescent', 'net': r'reticul|marbl|mottl', 'plain': r'uniform|unmarked'}), 'dors': (r'carapace|\bshell|above|scutes?|costals?|shields?', {'stripe': r'stripe|radiat|\blines?\b|\brays?\b', 'spots': r'\bspot', 'net': r'reticul|network', 'blotch': r'blotch', 'rings': r'concentric|annul', 'plain': r'uniform|immaculate|unicolou?r'}),
-  'plas': (r'plastron|sternum|beneath|below', {'plain': r'immaculate|uniform|plain|unmarked|without (?:spots|markings)|(?:is )?yellow(?:ish)?(?=[,.;]|$)', 'dark': r'(?:central|dark|dusky|black) (?:figure|blotch|pattern)', 'blotch': r'blotch|black spots?', 'small': r'small|narrow|cruciform|cross'}), 'dcol': (r'carapace|\bshell|above', COL)},
- 'lizard': {'limb': (None, {'0': r'limbless|legless|no (?:external )?limbs|without limbs|limbs (?:absent|wanting)'}), 'pads': (r'digits?|toes?|fingers?', {'y': r'dilat|expanded|lamellae broad'}), 'scal': (r'scales?|back|dorsal\w*|above', {'keeled': r'keel|carinat', 'spiny': r'mucronat|spinous|spiny|pointed', 'shiny': r'smooth|gloss|polished', 'granular': r'granul', 'tubercle': r'tuberc'}),
-  'fold': (r'(?:lateral|gular|side|throat)?[- ]?\bfolds?\b', {'y': r'lateral|gular|present|distinct|strong'}), 'coll': (r'collars?', {'1': r'(?:one|single|a) (?:\w+ ){0,2}(?:black )?collar|black collar|collar black', '2': r'(?:two|double|pair)'}), 'belly': (UND, {'blue': r'blue', 'bars': r'\bbars?\b', 'mott': PAT['mottle'], 'yel': r'yellow', 'pink': r'pink|salmon|\bred', 'grey': COL['grey'], 'plain': r'immaculate|uniform|unmarked|whit(?:e|ish)(?=[,.;]|$)', 'spot': r'black (?:spot|blotch|patch)'}), 'patt': (TOP, {**PAT, 'bars': r'cross-?bars|tessell|checker'}), 'dcol': (TOP, COL)},
- 'snake': {'rattle': (None, {'y': r'\brattle'}), 'pit': (None, {'y': r'(?:loreal |deep )?pit (?:between|in front of|present)|\bloreal pit'}), 'pupil': (r'pupils?', {'vert': r'vertical|ellipt', 'round': r'round|circular'}), 'scale': (r'scales?|dorsal (?:rows|scales)', {'keeled': r'(?<!feebly )(?<!weakly )(?<!slightly )(?<!faintly )(?:carinat|keeled)', 'weak': r'(?:feebly|weakly|slightly|faintly|obsoletely) (?:carinat|keeled)', 'smooth': r'smooth|without keels?|not (?:carinat|keeled)|perfectly plain'}),
-  'anal': (r'\banal(?: (?:plate|shield|scute|scutella|scale))?|post-?abdominal scutella', {'1': r'entire|undivided|single|not divided', '2': r'(?<!un)(?<!not )divided|bifid|double'}), 'snout': (r'snout|rostral|rostrum|muzzle', {'up': r'recurved|upturned|turned up|trihedral', 'point': r'pointed|elongat'}), 'patt': (TOP, {**PAT, 'diamond': PAT['diamond'], 'blotch': r'blotch|saddle|quadrate spots|dorsal spots', 'collar': r'\bcollar|occipital ring|neck[- ]ring', 'ring3': r'\brings?\b|annul'}), 'belly': (UND, {**VENT, 'dark': r'dark|dusky|slate', 'ring': r'encircl|\brings?\b|annul'}), 'dcol': (TOP, COL), 'rows': (None, {})}}
-OTHER = re.compile(r'(?i)\b(?:tail|head|throat|chin|neck|limbs?|legs?|feet|sides?|flanks?|lips?|labials?|eyes?|iris|tongue|gular|beneath|below|abdom\w+|belly|venter|above|back|dorsum|plastron|carapace|sternum|snout|occiput|temples?|toes?|fingers?|young|juveniles?|larva\w*)\b')
-CMP = re.compile(r'(?i)distinguish|differ|whereas|unlike|instead of|versus|\bvs\b|compared|rather than|resembl|\bthan (?:in|that|those)|(?:from|in|of|to) [A-Z]\. [a-z]{3,}|young|juvenile|larva|hatchling|tadpole|eggs?\b')
-NEG = re.compile(r'(?i)\b(?:not|never|lacks?|lacking|without|no|absent|wanting)\b')
-def clauses(t):
-    t = re.sub(r'<[^>]+>', '', html.unescape(t)); t = re.sub(r'\s+', ' ', t)
-    for s in re.split(r'(?<=[a-z)\]”"0-9])[.;](?=\s)|[—]', t):
-        s = s.strip(' ,.;:')
-        if 12 < len(s) < 420: yield s
-def hit(cl, body, rx, st):
-    if CMP.search(cl) or re.search(r'(?i)\binch|\d lines|lines? long|\bmm\b.*\bmm\b', cl): return None
-    for m in re.finditer('(?i)(?<![a-z])(?:'+rx+')', cl):
-        if NEG.search(cl[max(0, m.start()-22):m.start()]) and not re.match(r'(?i)no|with|not|un|im|key', m[0]): continue
-        if body is None: return m
-        for b in re.finditer('(?i)'+body, cl):
-            if b.start() <= m.start() < b.end() and b.end() >= m.end(): continue
-            a, z = (b.end(), m.start()) if b.end() <= m.start() else (m.end(), b.start())
-            if z-a > 45: continue
-            if OTHER.search(cl[a:z]): continue
-            # "tail brown above, belly yellow": a new part named just before the body word owns it
-            return m
-    return None
-def trim(cl, m):
-    if len(cl) <= 230: return cl
-    a, z = max(0, m.start()-115), min(len(cl), m.end()+115)
-    while a and cl[a-1] != ' ': a -= 1
-    while z < len(cl) and cl[z-1] != ' ': z += 1
-    return ('… ' if a else '')+cl[a:z].strip()+(' …' if z < len(cl) else '')
+from matcher import *
 # Characters that hold for a whole family, from AmphibiaWeb's family pages (CC BY-NC 4.0)
 FAM = {('Plethodontidae', 'groove', 'y'): 'naso-labial groove present', 
  ('Sirenidae', 'gill', 'y'): 'external gills', ('Proteidae', 'gill', 'y'): 'external gills present', ('Amphiumidae', 'feet', 'tiny'): 'Highly reduced limbs', ('Hylidae', 'pupil', 'horiz'): 'horizontal pupils', ('Ascaphidae', 'pupil', 'vert'): 'pupil vertically elliptical'}
-src, no, out, N = [], {}, {}, collections.Counter()
+src, no, out = [], {}, {}
 def sid(rec):
     k = json.dumps(rec, ensure_ascii=False)
     if k not in no: no[k] = len(src); src.append(rec)
@@ -92,8 +44,7 @@ for s in SP:
     for ch, vals in s['t'].items():
         for st in vals:
             w = FAM.get((s['f'], ch, st))
-            if w and not any(e[0] == st for e in E.get(ch, [])): E.setdefault(ch, []).append([st, sid(['AmphibiaWeb', s['f']+' family account', 'CC BY-NC 4.0', f"https://amphibiaweb.org/lists/{s['f']}.shtml"]), w, 2])
-    for ch in E: N[s['g'], ch] += 1
+            if w and not any(e[0] == st for e in E.get(ch, [])): E.setdefault(ch, []).append([st, sid(['AmphibiaWeb', s['f']+' family account', 'CC BY-NC 4.0', f"https://amphibiaweb.org/lists/{s['f']}.shtml"]), w, 2, 'its family'])
     if E: out[s['n']] = E
 # Read by eye on 2026-12-31: matches about another animal, another body part, or too weak to support the character
 DENY = '''Ambystoma opacum dcol vent|Anaxyrus americanus crest|Aneides ferreus build vent dcol|Aspidoscelis gularis belly|Clonophis kirtlandii patt dcol|Crotalus pricei dcol
@@ -104,10 +55,93 @@ Smilisca baudinii dors|Sonora occipitalis patt|Spea intermontana fold|Stereochil
 for w in DENY:
     g, x, *cs = w.split()
     for c in cs: out.get(f'{g} {x}', {}).pop(c, None)
+# Read by eye in the Biodiversity Heritage Library on 2026-12-31: passages about one species, and statements about a whole genus or family. library.json keeps the
+# work, the page and the words. A name other than today's goes with the passage, because old names often covered what are now several species.
+LB = json.load(open(ROOT/'data/curated/library.json')); by = {s['n']: s for s in SP}
+def page(p): w, n = LB['pages'][p]; who, t, j = LB['works'][w]; return sid([who, t, ', '.join(x for x in (j, n and 'page '+n) if x), f'https://www.biodiversitylibrary.org/page/{p}'])
+def put(n, ch, st, p, words, kind, note, most):
+    assert st in by[n]['t'].get(ch, []), (n, ch, st)
+    L = out.setdefault(n, {}).setdefault(ch, []); i = page(p); have = [e for e in L if e[0] == st and e[3] != 2]
+    if len(have) < most and all(e[1] != i for e in have): L.append([st, i, words, kind]+([note] if note else []))
+FX = {(n, ch) for n, ch, v in json.load(open(ROOT/'data/curated/corrections.json'))}
+def dropped(n, ch, st): return (n, ch) in FX and st not in by[n]['t'].get(ch, [])        # quoted for a value that was corrected since
+for n, ch, st, w, p, old in LB['species']: dropped(n, ch, st) or put(n, ch, st, p, w, 1, old, 2)
+# Species accounts of the Catalogue of American Amphibians and Reptiles (ssar.json): a short quotation with the account it comes from, under the name the account uses
+SR = json.load(open(ROOT/'data/curated/ssar.json'))
+for n, ch, st, w, i, old in SR['species']:
+    if dropped(n, ch, st): continue
+    assert st in by[n]['t'].get(ch, []), (n, ch, st)
+    L = out.setdefault(n, {}).setdefault(ch, []); k = sid(SR['works'][i])
+    if sum(e[0] == st and e[3] < 2 for e in L) < 2 and all(e[1] != k for e in L): L.append([st, k, w, 1]+([old] if old else []))
+for names, label, ch, st, w, i in SR['groups']:
+    for n in names:
+        L = out.setdefault(n, {}).setdefault(ch, [])
+        if not any(e[0] == st for e in L): L.append([st, sid(SR['works'][i]), w, 2, label])
+# Read in the two Peterson guides (guides.json): the page that states the character, in no words of the guide's own. `none` marks a character the full account leaves out,
+# which is weaker: an account that describes the animal and names no collar, crest or mask. Kind 3 says so in the app.
+GD = json.load(open(ROOT/'data/curated/guides.json'))
+def guide(b, p): who, t, pub = GD['works'][b]; return sid([who, t, f'{pub}, page {p}', ''])
+for n, ch, st, b, p, old in GD['species']:
+    assert st in by[n]['t'].get(ch, []), (n, ch, st)
+    L = out.setdefault(n, {}).setdefault(ch, [])
+    if not any(e[0] == st and e[3] != 2 for e in L): L.append([st, guide(b, p), '', 0]+([old] if old else []))
+for sel, label, ch, st, w, p in LB['groups']:
+    for s in SP:
+        if (s['n'].split()[0] in sel or '='+s['f'] in sel) and st in s['t'].get(ch, []) and not any(e[0] == st for e in out.get(s['n'], {}).get(ch, [])): put(s['n'], ch, st, p, w, 2, label, 1)
+for names, label, ch, st, b, p in GD['groups']:
+    for n in names:
+        L = out.setdefault(n, {}).setdefault(ch, [])
+        if not any(e[0] == st for e in L): L.append([st, guide(b, p), '', 2, label])
+for n, ch, st, b, p, old in GD['none']:
+    L = out.setdefault(n, {}).setdefault(ch, [])
+    if not any(e[0] == st for e in L): L.append([st, guide(b, p), '', 3]+([old] if old else []))
+# Where it lives, from the habitat comments in NatureServe Explorer, quoted
+for s in SP:
+    g = ROOT/'data/raw/natureserve'/(s['n'].replace(' ', '_')+'.json')
+    if not g.exists() or 'hab' not in s['t']: continue
+    d = json.load(open(g)); hc = html.unescape(re.sub(r'<[^>]+>', ' ', (d.get('animalCharacteristics') or {}).get('habitatComments') or (d.get('speciesCharacteristics') or {}).get('habitatComments') or ''))
+    for st in s['t']['hab']:
+        L = out.setdefault(s['n'], {}).setdefault('hab', [])
+        if any(e[0] == st and e[3] < 2 for e in L): continue
+        got = next(((c, m) for c in clauses(hc) if not HNO.search(c) and (m := re.search('(?i)'+HAB[st], c))), None)
+        if got: L.append([st, sid(['NatureServe', 'NatureServe Explorer: '+d['scientificName'], 'habitat comments, CC BY 4.0', 'https://explorer.natureserve.org'+d['nsxUrl']]), trim(*got), 1])
+# Description papers and the larval handbook, read one by one (papers.json). A quotation where the paper is open; the page and no words where it is a printed book
+PP = json.load(open(ROOT/'data/curated/papers.json'))
+for n, ch, st, w, k, old in PP['species']:
+    if dropped(n, ch, st): continue
+    assert st in by[n]['t'].get(ch, []), (n, ch, st)
+    L = out.setdefault(n, {}).setdefault(ch, []); i = sid(PP['works'][k])
+    if sum(e[0] == st and e[3] < 2 for e in L) < 2 and all(e[1] != i or e[0] != st for e in L): L.append([st, i, w, 1 if w else 0]+([old] if old else []))
+for names, label, ch, st, w, k in PP['groups']:
+    for n in names:
+        L = out.setdefault(n, {}).setdefault(ch, [])
+        if not any(e[0] == st for e in L): L.append([st, sid(PP['works'][k]), w, 2, label])
+# A species split from another in recent years: what the older accounts say of the species it was part of, where the key gives both the same value. It is labelled as that species.
+for n, P0 in PP['split'].items():
+    for ch, vals in by[n]['t'].items():
+        for st in vals:
+            L = out.setdefault(n, {}).setdefault(ch, [])
+            if any(e[0] == st for e in L): continue
+            got = next(((p, e) for p in P0 for e in out.get(p, {}).get(ch, []) if e[0] == st), None)
+            if got: p, e = got; L.append([st, e[1], e[2], 3, p] if e[3] == 3 else [st, e[1], e[2], 2, e[4] if e[3] == 2 else f'{p}, which it was split from'])
 out = {n: E for n, E in out.items() if E}
-used = sorted({e[1] for E in out.values() for L in E.values() for e in L}); ren = {a: b for b, a in enumerate(used)}
+# The paper behind each species the published trees leave out (26_placed.py), or 0 where none could be read
+GR, PL = json.load(open(ROOT/'data/curated/grafts.json')), json.load(open(ROOT/'data/curated/placed.json'))
+rel = {n: [sid(PL[n][:4]), PL[n][4]] if n in PL else 0 for k in ('sister', 'mrca', 'hybrid', 'stem') for n in GR[k] if n in by}; assert set(PL) <= set(rel), set(PL)-set(rel)
+used = sorted({v[0] for v in rel.values() if v} | {e[1] for E in out.values() for L in E.values() for e in L}); ren = {a: b for b, a in enumerate(used)}
 for E in out.values():
     for L in E.values():
         for e in L: e[1] = ren[e[1]]
-json.dump({'src': [src[i] for i in used], 'sp': out}, open(P/'evidence.json', 'w'), ensure_ascii=False, separators=(',', ':'))
-tot = sum(len([c for c in s['t'] if c in R.get(s['g'], {})]) for s in SP); print('species', len(out), 'of', len(SP), 'character entries', sum(N.values()), 'of', tot, 'sources', len(used)); print(N.most_common())
+for v in rel.values():
+    if v: v[0] = ren[v[0]]
+json.dump({'src': [src[i] for i in used], 'sp': out, 'rel': rel}, open(P/'evidence.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+N = collections.Counter((by[n]['g'], c) for n, E in out.items() for c in E); own = sum(any(e[3] < 2 for e in L) for E in out.values() for L in E.values()); need = collections.Counter((s['g'], c) for s in SP for c in s['t'] if c not in ('hab', 'venom'))
+print('hand-placed', len(rel), 'with a paper', sum(map(bool, rel.values())))
+print(len(out), 'of', len(SP), 'species;', sum(N.values()), 'of', sum(need.values()), 'characters have a source,', own, 'of them for the species itself;', len(used), 'pages and papers,', len({tuple(src[i][:2]) for i in used}), 'works')
+T = collections.Counter(); W = collections.Counter()
+for s in SP:
+    for c, v in s['t'].items():
+        if c == 'venom': continue
+        for st in v: K = {e[3] for e in out.get(s['n'], {}).get(c, []) if e[0] == st}; k = 'own' if K & {0, 1} else 'group' if 2 in K else 'not mentioned' if 3 in K else 'none'; T[k] += 1; W[s['g'], c] += k == 'none'
+print('states', dict(T), 'none by character', sorted(((v, *k) for k, v in W.items() if v), reverse=True))
+print('least covered', sorted(((round(N[k]/v, 2), *k, v) for k, v in need.items()))[:25])

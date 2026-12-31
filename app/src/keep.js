@@ -5,3 +5,10 @@ const run = async (mode, f) => { const d = await open(); return new Promise((ok,
 export const keep = (k, v) => globalThis.indexedDB ? run('readwrite', s => s.put(v, k)).catch(e => console.warn('not kept', k, e)) : Promise.resolve();
 export const kept = k => globalThis.indexedDB ? run('readonly', s => s.get(k)).catch(() => null) : Promise.resolve(null);
 export const forget = k => globalThis.indexedDB ? run('readwrite', s => s.delete(k)).catch(() => { }) : Promise.resolve();
+/* What was deleted and when, so that a backup does not bring it back. */
+const GONE = 'hx.gone', read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+export const gone = () => read(GONE) || {};
+export const bury = (id, t = Date.now()) => localStorage.setItem(GONE, JSON.stringify({ ...gone(), [id]: t }));
+export const setGone = g => localStorage.setItem(GONE, JSON.stringify(g));
+/** Says that a record changed. The backup listens when it is on. */
+export const changed = () => globalThis.dispatchEvent?.(new Event('hx:changed'));

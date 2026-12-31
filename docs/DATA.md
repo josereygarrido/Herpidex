@@ -32,7 +32,9 @@
 | Habitat, breeding, diagnosis, ranks (global, national, state) and IUCN category | NatureServe Explorer, long passages shortened | CC BY 4.0, linked on each page |
 | Federal listings | USFWS ECOS | Public domain |
 | State action plan listings | USGS Species of Greatest Conservation Need database, [doi 10.5066/P9OLCQR1](https://doi.org/10.5066/P9OLCQR1) | Public domain |
-| State legal categories | `data/curated/state_law.json`: Georgia, North Carolina, South Carolina and Virginia, each linked to the agency list or rule | Facts only. Other states are marked as not sourced yet |
+| State legal categories | `data/curated/state_law.json`: all 48 states, each linked to the agency list or rule, with its date | Facts only. Kentucky, West Virginia, North Dakota, Utah and Montana have no state endangered list that names amphibians or reptiles |
+| Characters and habitat | Peterson field guides, eastern (4th ed., 2016) and western (4th ed., 2018); Petranka 1998, *Salamanders of the United States and Canada*; Altig and McDiarmid 2015, *Handbook of Larval Amphibians*; SSAR *Catalogue of American Amphibians and Reptiles*; Missouri Department of Conservation field guide | Facts in our words with the printed page. No text or pictures from the books are in this repository |
+| Names compared | Amphibian Species of the World, AmphibiaWeb, Reptile Database through GBIF and Catalogue of Life | Differences only, each linked |
 | Family characters | AmphibiaWeb family accounts | CC BY-NC 4.0; short quotes with a link |
 | Satellite and topographic basemaps | USGS The National Map, fetched live | Public domain |
 | Street basemap, address and landmark search | OpenStreetMap tiles and Nominatim, fetched live when asked | © OpenStreetMap contributors, ODbL |
@@ -42,7 +44,19 @@ USGS frog call recordings are used there by permission of their owners, so the a
 
 ## Sources for characters
 
-`pipeline/24_evidence.py` looks for each character of the key in the quoted descriptions, the NatureServe diagnoses, the papers in `sourced.txt` and the AmphibiaWeb family accounts, one clause at a time. The matches were then read by eye and the wrong ones are listed in the script. A character with a match shows a Source button. The key marks the others "Unsourced".
+`pipeline/24_evidence.py` looks for each character of the key in the quoted descriptions, the NatureServe diagnoses, the papers in `sourced.txt` and the AmphibiaWeb family accounts, one clause at a time. The matches were then read by eye and the wrong ones are listed in the script. `data/curated/library.json` adds passages from page scans in the Biodiversity Heritage Library, each read by eye against its page, with the work, the page and the name used there. Old names often covered what are now several species, so the source card shows the old name. Statements about a whole genus or family are used only where no passage covers the species itself, and the card says so. A character with a match shows a Source button. The others are marked "No source found".
+
+As of 2026-12-31 the key holds 8,175 character states: 4,256 for the species itself and 2,622 for its genus or family. For another 845 the only backing is an account of the whole animal that says nothing against the answer, and the card says so. For 452 no source was found. `data/curated/corrections.json` lists the values that changed. Where the literature contradicted a character it was corrected: skin folds (collared, leopard and horned lizards, desert iguana, Gila monster, spiny-tailed iguanas), head width (garter, patch-nosed and glossy snakes, where authors disagree, so both answers fit), the collar of the reticulate collared lizard and the anal plate of the thornscrub hook-nosed snake.
+
+`pipeline/26_placed.py` holds the paper behind each species the published trees leave out. Species without one say so under Closest relatives.
+
+## Photos of features
+
+`data/curated/shows.json` says which photo shows which feature of a species. Each was picked by looking at the photo, and `pipeline/27_shows.py` puts a small copy in the app. A pair with no such photo stays "Pic needed": 2,403 on 2026-12-31. Portraits rarely show vents, bellies, jaws, facial pits and anal plates, so most of those are still open.
+
+## Frog calls
+
+`data/curated/calls_extra.json` holds recordings chosen by hand. iNaturalist files the three Pacific chorus frogs as one species, so those recordings come only from places where the published maps show one of them. No openly licensed recording was found for 16 frogs in December 2026.
 
 ## When an introduced species is listed
 

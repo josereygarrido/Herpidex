@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFile } from 'node:fs/promises';
 globalThis.fetch = async f => { try { const b = await readFile(new URL('../public/' + f, import.meta.url)); return { ok: true, json: async () => JSON.parse(b), arrayBuffer: async () => b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) }; } catch { return { ok: false, status: 404 }; } };
-const D = await import('../src/data.js'), K = await import('../src/key.js'), G = await import('../src/geo.js'); await D.load(); const { DB } = D;
+const D = await import('../src/data.js'), K = await import('../src/key.js'), G = await import('../src/geo.js'), Pics = await import('../src/pics.js'); await D.load(); const { DB } = D;
 const here = (la, ln, re) => D.speciesAt(la, ln).filter(s => s.st === 2 && re.test(s.n)).map(s => s.n.split(' ')[1]).sort();
 test('Desmognathus by place', () => {
   const m = new Map(D.speciesAt(36.1, -81.82).map(q => [q.n, q.st])); assert.equal(m.get('Desmognathus lycos'), 4); assert.ok(m.has('Desmognathus orestes')); // published specimen nearby; mapped only before a split
@@ -34,6 +34,26 @@ test('published records draw as spots', () => { const q = G.spots(DB.ranges.get(
 test('belly photos', async () => {
   const names = Object.keys(DB.under); assert.ok(names.length > 230, String(names.length));
   for (const n of names) { const u = DB.under[n]; assert.ok(DB.by.has(n), n); assert.ok(u.by && u.lic && u.url && (u.obs || u.id), n); assert.ok((await readFile(new URL('../public/' + u.f, import.meta.url))).length > 2000, n); }
-  const L = DB.sp.filter(s => s.g === 'snake'), q = D.undersides(L, 'belly', 'check'); assert.ok(q.length && q.every(x => DB.by.get(x.n).t.belly.includes('check')));
-  assert.ok(!D.undersides(DB.sp.filter(s => s.g === 'lizard'), 'belly', 'plain').some(x => x.n === 'Phrynosoma blainvillii')); // that photo shows a spotted belly
+  const L = DB.sp.filter(s => s.g === 'snake'), q = L.filter(s => Pics.photo(s, 'belly', 'check')); assert.ok(q.length && q.every(s => s.t.belly.includes('check')));
+  assert.equal(Pics.photo(DB.by.get('Phrynosoma blainvillii'), 'belly', 'plain'), null); // that photo shows a spotted belly
+});
+test('a feature photo is of that species, or says which genus it stands for', () => {
+  for (const s of DB.sp) for (const [ch, v] of Object.entries(s.t)) for (const st of v) { const p = Pics.photo(s, ch, st); if (p) assert.equal(p.n, s.n); }
+  const L = DB.sp.filter(s => s.n.startsWith('Plethodon ')), r = Pics.relative(L, 'gill', 'n'); assert.equal(r.genus, 'Plethodon'); assert.equal(Pics.relative(L, 'vent', 'mott'), null); assert.equal(Pics.relative(DB.sp.filter(s => s.n.startsWith('Rana ')), 'pads', 'none')?.genus ?? 'Rana', 'Rana');
+});
+test('the table of missing photos lists each species and form once, and exports as a spreadsheet', () => {
+  const L = DB.sp.filter(s => s.n.startsWith('Desmognathus ')), Q = Pics.needs(L), k = Q.flatMap(q => q.rows.map(r => Pics.id(r.s.n, q.ch, r.st))); assert.ok(k.length > 50); assert.equal(new Set(k).size, k.length); assert.ok(Q.every(q => q.ch !== 'hab'));
+  const [[name, csv]] = Pics.files(); assert.equal(name, 'pics-needed.csv'); assert.equal(csv.split('\r\n').length - 1, Pics.needs(DB.sp).reduce((t, q) => t + q.rows.length, 0));
+});
+test('a location inside a photo is noticed', () => {
+  const tiff = tag => [0x49, 0x49, 42, 0, 8, 0, 0, 0, 1, 0, tag & 255, tag >> 8, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0], jpg = t => Uint8Array.from([255, 216, 255, 225, 0, 30, 69, 120, 105, 102, 0, 0, ...t, 255, 218, 0, 0]); assert.ok(Pics.hasPlace(jpg(tiff(0x8825)))); assert.ok(!Pics.hasPlace(jpg(tiff(0x0112))));
+});
+
+test('every checked photo belongs to its species, shows an answer that species has, and is on the phone', async () => {
+  const { access } = await import('node:fs/promises'); let n = 0;
+  for (const [name, F] of Object.entries(DB.shows)) {
+    const s = DB.by.get(name); assert.ok(s, name); const ids = new Set(D.photosOf(name).map(p => p.id));
+    for (const [ch, M] of Object.entries(F)) for (const [st, id] of Object.entries(M)) { assert.ok(s.t[ch]?.includes(st), `${name} ${ch} ${st}`); assert.ok(ids.has(id), `${name} ${id}`); const p = Pics.photo(s, ch, st); assert.ok(p?.by && p.lic && p.n === name, name); await access(new URL(`../public/${p.src}`, import.meta.url)); n++; }
+  }
+  assert.ok(n > 2500, String(n));
 });

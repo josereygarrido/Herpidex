@@ -5,6 +5,8 @@ on:
     tags: ['v*']
   pull_request:
   workflow_dispatch:
+    inputs:
+      google: { type: boolean, default: false, description: Show Sign in with Google (test builds) }
 permissions:
   contents: read
 jobs:
@@ -22,6 +24,7 @@ jobs:
         working-directory: app
       - run: npm run build && npx cap sync android
         working-directory: app
+        env: { VITE_GOOGLE: "${{ inputs.google && '1' || '' }}" }
       # Pull requests from forks get no secrets, so they build with a temporary key. A release must have the permanent one
       - name: Build and sign the app
         working-directory: app/android
@@ -42,10 +45,16 @@ jobs:
       - name: Show which key signed the app
         run: |
           "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs app/android/app/build/outputs/apk/debug/app-debug.apk
-      - name: Check that the app itself asks nothing of Play services
+      - name: Check that nothing of Play services runs on its own
         run: |
           M=$(find app/android/app/build/intermediates -name AndroidManifest.xml -path '*merged_manifest*' | head -1); echo "$M"
-          ! grep -nE 'EmojiCompatInitializer|com\.google\.android\.gms' "$M"
+          # Google sign-in adds screens and a version tag. A provider or a receiver would start with the app and tie it to Play services
+          python3 - "$M" <<'PY'
+          import sys, xml.etree.ElementTree as E
+          A = '{http://schemas.android.com/apk/res/android}name'; app = E.parse(sys.argv[1]).getroot().find('application')
+          bad = [e.get(A) for t in ('provider', 'receiver') for p in app.iter(t) for e in p.iter() if any(k in (e.get(A) or '') for k in ('com.google', 'EmojiCompatInitializer'))]
+          print('from Google:', [(e.tag, e.get(A)) for e in app.iter() if 'com.google' in (e.get(A) or '')]); sys.exit(f'starts with the app: {bad}' if bad else 0)
+          PY
           cd app/android && ./gradlew --no-daemon -q :app:dependencies --configuration debugRuntimeClasspath | grep -E 'gms|emoji2|firebase' | sort -u || true
       - run: cp app/android/app/build/outputs/apk/debug/app-debug.apk herpidex.apk
       - uses: actions/upload-artifact@v4

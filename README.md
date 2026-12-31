@@ -7,7 +7,7 @@ Install it from the [latest release](https://github.com/josereygarrido/Herpidex/
 ## What it does
 
 - **Species.** The species list for your location, or for a city, county, state, ecoregion, watershed or pair of coordinates. Choose a radius in miles, or search the watershed (HUC6 to HUC12), county, state or ecoregion (levels I to IV) around the point. Introduced species carry a pink mark and can be switched off.
-- **Key.** A key built on the spot from the species you picked or everything at that place, with photos of each feature and the age of each split.
+- **Key.** A key built on the spot from the species you picked or everything at that place, with photos of each feature on the species still in play and the age of each split. It opens on the whole key. Features without a photo of that species say "Pic needed", and a table lists them, takes photos from the phone and exports them with the editor notes, without their location unless you ask for it.
 - **Tree.** The phylogeny of just those species.
 - **Maps.** Every species at that place, together or one at a time. Darker green means more species. Introduced ranges are pink. Add a satellite, topographic or OpenStreetMap basemap, watersheds, ecoregions, counties and public PARCAs. Touch the map for the species at that spot. Draw an area, or search the area in view.
 - **Place.** Coordinates to copy, the EPA ecoregion, watershed, geology, and the public PARCA you are in, or the nearest one and its direction.
@@ -24,9 +24,9 @@ Lists, keys, trees and maps work with no signal. Photos, calls, basemaps, addres
 - Museum specimens and repeated observations within 25 km fill gaps in the maps, and place species whose only map is older than a split. They add a species to a list and are never drawn as a range.
 - Many USGS maps date from 2001 to 2013, so they can include places where the species is gone.
 - Recently split species often have no map of their own. They show spots for specimens in published papers, the older map in pale ink, or "no published range map".
-- The character table was compiled for this app from general herpetological knowledge. It has not been checked against specimens or, for most species, against the original description. Treat the key as a guide. A Source button opens the description that supports a character; the rest are marked Unsourced.
+- The character table was first compiled from general knowledge, then checked against books, papers and species accounts, not against specimens. Of 8,175 character states, 4,256 have a source for the species itself and 2,622 have one for its genus or family. For another 845 the only backing is an account of the whole animal that says nothing against the answer, and the card says so. For 452 no source was found; those are marked "No source found". Treat the key as a guide.
 - [`range_rules.json`](data/curated/range_rules.json) records which published map belongs to which species. `pipeline/13_check_states.py` compares the maps with the state records in NatureServe Explorer; it changes nothing.
-- Facts in [`sourced.txt`](data/curated/sourced.txt) come from a named publication, linked on the species page. Everything in `data/curated/traits/` is general knowledge and still needs checking.
+- Facts in [`sourced.txt`](data/curated/sourced.txt) come from a named publication, linked on the species page. The first draft of the characters is in `data/curated/traits/`; `corrections.json` lists the values the literature changed.
 - Dashed branches in the tree have no published date.
 - Newer revisions are shown as notes. Names stay with the SSAR checklist.
 - Quotes from old books were read from scans by machine. Check spellings and numbers against the linked page. Most descriptions printed after 1930 are linked, not quoted.

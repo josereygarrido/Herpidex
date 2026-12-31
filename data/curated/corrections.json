@@ -1,0 +1,3181 @@
+[
+[
+"Acris blanchardi",
+"dcol",
+[
+"green",
+"brown"
+]
+],
+[
+"Actinemys marmorata",
+"dors",
+[
+"net",
+"plain"
+]
+],
+[
+"Actinemys marmorata",
+"plas",
+[
+"blotch",
+"plain"
+]
+],
+[
+"Actinemys pallida",
+"dcol",
+[
+"olive",
+"brown"
+]
+],
+[
+"Actinemys pallida",
+"dors",
+[
+"net",
+"plain"
+]
+],
+[
+"Actinemys pallida",
+"plas",
+[
+"blotch",
+"plain"
+]
+],
+[
+"Agama picticauda",
+"dcol",
+[
+"black",
+"brown",
+"grey"
+]
+],
+[
+"Ambystoma bishopi",
+"vent",
+[
+"blk",
+"salt"
+]
+],
+[
+"Ambystoma californiense",
+"vent",
+[
+"grey"
+]
+],
+[
+"Ameiva praesignis",
+"dcol",
+[
+"grey"
+]
+],
+[
+"Amphiuma tridactylum",
+"dcol",
+[
+"brown"
+]
+],
+[
+"Anaxyrus americanus",
+"dors",
+[
+"blotch",
+"plain"
+]
+],
+[
+"Anaxyrus canorus",
+"dors",
+[
+"blotch"
+]
+],
+[
+"Anaxyrus exsul",
+"dors",
+[
+"flecks",
+"stripe",
+"plain"
+]
+],
+[
+"Anaxyrus exsul",
+"skin",
+[
+"smooth",
+"warty"
+]
+],
+[
+"Anaxyrus exsul",
+"vent",
+[
+"spot",
+"mott"
+]
+],
+[
+"Anaxyrus hemiophrys",
+"dors",
+[
+"spots",
+"stripe"
+]
+],
+[
+"Anaxyrus houstonensis",
+"dors",
+[
+"spots",
+"mottle",
+"stripe"
+]
+],
+[
+"Anaxyrus microscaphus",
+"dcol",
+[
+"grey",
+"pink"
+]
+],
+[
+"Anaxyrus microscaphus",
+"skin",
+[
+"smooth",
+"warty"
+]
+],
+[
+"Anaxyrus terrestris",
+"dors",
+[
+"spots"
+]
+],
+[
+"Anaxyrus williamsi",
+"dcol",
+[
+"olive"
+]
+],
+[
+"Anaxyrus williamsi",
+"dors",
+[
+"stripe",
+"flecks"
+]
+],
+[
+"Anaxyrus williamsi",
+"vent",
+[
+"mott"
+]
+],
+[
+"Aneides aeneus",
+"build",
+[
+"flat"
+]
+],
+[
+"Aneides caryaensis",
+"build",
+[
+"flat"
+]
+],
+[
+"Aneides ferreus",
+"vent",
+[
+"pale"
+]
+],
+[
+"Anniella alexanderae",
+"belly",
+[
+"grey"
+]
+],
+[
+"Anniella campi",
+"belly",
+[
+"yel"
+]
+],
+[
+"Anniella campi",
+"dcol",
+[
+"yellow",
+"grey"
+]
+],
+[
+"Anniella grinnelli",
+"dcol",
+[
+"grey"
+]
+],
+[
+"Anniella stebbinsi",
+"dcol",
+[
+"brown"
+]
+],
+[
+"Anolis chlorocyanus",
+"belly",
+[
+"yel",
+"plain"
+]
+],
+[
+"Anolis cybotes",
+"patt",
+[
+"stripe",
+"bands",
+"spots"
+]
+],
+[
+"Anolis garmani",
+"patt",
+[
+"plain",
+"bands"
+]
+],
+[
+"Arizona elegans",
+"rows",
+[
+"25-35"
+]
+],
+[
+"Arizona occidentalis",
+"rows",
+[
+"25-29"
+]
+],
+[
+"Ascaphus montanus",
+"eyemask",
+[
+"y"
+]
+],
+[
+"Ascaphus montanus",
+"skin",
+[
+"rough"
+]
+],
+[
+"Aspidoscelis gularis",
+"belly",
+[
+"blue"
+]
+],
+[
+"Aspidoscelis laredoensis",
+"dcol",
+[
+"green"
+]
+],
+[
+"Aspidoscelis neotesselatus",
+"dcol",
+[
+"grey"
+]
+],
+[
+"Aspidoscelis scalaris",
+"belly",
+[
+"plain",
+"blue"
+]
+],
+[
+"Aspidoscelis tesselatus",
+"dcol",
+[
+"yellow",
+"pale"
+]
+],
+[
+"Aspidoscelis tesselatus",
+"patt",
+[
+"bars",
+"spots"
+]
+],
+[
+"Aspidoscelis tigris",
+"patt",
+[
+"bars",
+"spots",
+"net"
+]
+],
+[
+"Batrachoseps attenuatus",
+"vent",
+[
+"blk"
+]
+],
+[
+"Batrachoseps campi",
+"build",
+[
+"rob"
+]
+],
+[
+"Batrachoseps campi",
+"dcol",
+[
+"grey",
+"brown"
+]
+],
+[
+"Batrachoseps campi",
+"dors",
+[
+"blotch"
+]
+],
+[
+"Batrachoseps diabolicus",
+"vent",
+[
+"blk",
+"dark"
+]
+],
+[
+"Batrachoseps gabrieli",
+"dcol",
+[
+"black"
+]
+],
+[
+"Batrachoseps gabrieli",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Batrachoseps gabrieli",
+"vent",
+[
+"dark",
+"blk"
+]
+],
+[
+"Batrachoseps gavilanensis",
+"dcol",
+[
+"grey",
+"brown"
+]
+],
+[
+"Batrachoseps luciae",
+"dcol",
+[
+"red",
+"brown"
+]
+],
+[
+"Batrachoseps major",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Batrachoseps major",
+"vent",
+[
+"grey",
+"pale"
+]
+],
+[
+"Batrachoseps robustus",
+"vent",
+[
+"grey",
+"blk"
+]
+],
+[
+"Batrachoseps simatus",
+"dcol",
+[
+"black"
+]
+],
+[
+"Batrachoseps simatus",
+"vent",
+[
+"dark",
+"blk"
+]
+],
+[
+"Batrachoseps stebbinsi",
+"dcol",
+[
+"red",
+"brown"
+]
+],
+[
+"Batrachoseps wrighti",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Boa constrictor",
+"patt",
+[
+"blotch",
+"bands"
+]
+],
+[
+"Cemophora lineri",
+"patt",
+[
+"blotch"
+]
+],
+[
+"Chamaeleo calyptratus",
+"patt",
+[
+"stripe",
+"spots"
+]
+],
+[
+"Chrysemys picta",
+"dors",
+[
+"net",
+"stripe",
+"plain"
+]
+],
+[
+"Coleonyx reticulatus",
+"scal",
+[
+"tubercle"
+]
+],
+[
+"Contia longicauda",
+"patt",
+[
+"stripe",
+"plain"
+]
+],
+[
+"Crotalus adamanteus",
+"rows",
+[
+"27-29"
+]
+],
+[
+"Crotalus ornatus",
+"dcol",
+[
+"yellow",
+"grey",
+"olive",
+"green"
+]
+],
+[
+"Crotalus ornatus",
+"patt",
+[
+"bands"
+]
+],
+[
+"Crotalus stephensi",
+"dcol",
+[
+"brown",
+"grey"
+]
+],
+[
+"Crotalus stephensi",
+"patt",
+[
+"bands",
+"blotch"
+]
+],
+[
+"Cryptobranchus alleganiensis",
+"dcol",
+[
+"grey",
+"brown"
+]
+],
+[
+"Ctenosaura similis",
+"dcol",
+[
+"grey",
+"brown",
+"black"
+]
+],
+[
+"Desmognathus abditus",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus adatsihi",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus adatsihi",
+"dcol",
+[
+"brown",
+"yellow"
+]
+],
+[
+"Desmognathus aeneus",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus aeneus",
+"dcol",
+[
+"brown",
+"yellow"
+]
+],
+[
+"Desmognathus aeneus",
+"vent",
+[
+"mott"
+]
+],
+[
+"Desmognathus apalachicolae",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus aureatus",
+"dcol",
+[
+"brown",
+"black"
+]
+],
+[
+"Desmognathus aureatus",
+"hab",
+[
+"stream"
+]
+],
+[
+"Desmognathus auriculatus",
+"dors",
+[
+"spots"
+]
+],
+[
+"Desmognathus balsameus",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus balsameus",
+"dcol",
+[
+"brown",
+"black"
+]
+],
+[
+"Desmognathus campi",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus carolinensis",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus imitator",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus imitator",
+"dcol",
+[
+"brown",
+"black"
+]
+],
+[
+"Desmognathus imitator",
+"vent",
+[
+"dark",
+"grey"
+]
+],
+[
+"Desmognathus intermedius",
+"hab",
+[
+"stream"
+]
+],
+[
+"Desmognathus intermedius",
+"vent",
+[
+"dark",
+"blk"
+]
+],
+[
+"Desmognathus marmoratus",
+"dcol",
+[
+"brown",
+"black"
+]
+],
+[
+"Desmognathus marmoratus",
+"hab",
+[
+"stream"
+]
+],
+[
+"Desmognathus marmoratus",
+"vent",
+[
+"dark",
+"blk"
+]
+],
+[
+"Desmognathus ochrophaeus",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus ochrophaeus",
+"dcol",
+[
+"brown",
+"yellow",
+"red"
+]
+],
+[
+"Desmognathus ochrophaeus",
+"vent",
+[
+"grey",
+"dark"
+]
+],
+[
+"Desmognathus ocoee",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus orestes",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus organi",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus pascagoula",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus perlapsus",
+"build",
+[
+"rob"
+]
+],
+[
+"Desmognathus perlapsus",
+"vent",
+[
+"mott",
+"dark"
+]
+],
+[
+"Desmognathus santeetlah",
+"dcol",
+[
+"brown",
+"olive"
+]
+],
+[
+"Desmognathus valtos",
+"dors",
+[
+"blotch",
+"plain"
+]
+],
+[
+"Desmognathus wrighti",
+"build",
+[
+"rob"
+]
+],
+[
+"Dicamptodon aterrimus",
+"vent",
+[
+"dark"
+]
+],
+[
+"Dicamptodon copei",
+"build",
+[
+"slim"
+]
+],
+[
+"Dicamptodon copei",
+"dors",
+[
+"blotch"
+]
+],
+[
+"Dicamptodon copei",
+"gill",
+[
+"y"
+]
+],
+[
+"Dicamptodon copei",
+"vent",
+[
+"grey"
+]
+],
+[
+"Drymarchon couperi",
+"head",
+[
+"wide"
+]
+],
+[
+"Drymarchon melanurus",
+"belly",
+[
+"blk",
+"dark"
+]
+],
+[
+"Drymobius margaritiferus",
+"patt",
+[
+"net"
+]
+],
+[
+"Dryophytes avivoca",
+"dors",
+[
+"blotch",
+"mottle"
+]
+],
+[
+"Dryophytes chrysoscelis",
+"dors",
+[
+"blotch",
+"mottle"
+]
+],
+[
+"Dryophytes femoralis",
+"eyemask",
+[
+"y"
+]
+],
+[
+"Dryophytes wrightorum",
+"dors",
+[
+"plain",
+"spots",
+"stripe"
+]
+],
+[
+"Eleutherodactylus campi",
+"dors",
+[
+"spots"
+]
+],
+[
+"Eleutherodactylus planirostris",
+"dcol",
+[
+"brown",
+"red"
+]
+],
+[
+"Elgaria panamintina",
+"belly",
+[
+"midline"
+]
+],
+[
+"Elgaria panamintina",
+"dcol",
+[
+"yellow"
+]
+],
+[
+"Eurycea chisholmensis",
+"dcol",
+[
+"brown",
+"grey"
+]
+],
+[
+"Eurycea chisholmensis",
+"dors",
+[
+"mottle",
+"plain"
+]
+],
+[
+"Eurycea chisholmensis",
+"tail",
+[
+"fin"
+]
+],
+[
+"Eurycea junaluska",
+"dors",
+[
+"spots",
+"flecks",
+"mottle"
+]
+],
+[
+"Eurycea junaluska",
+"vent",
+[
+"pale"
+]
+],
+[
+"Eurycea latitans",
+"build",
+[
+"rob"
+]
+],
+[
+"Eurycea latitans",
+"dors",
+[
+"spots"
+]
+],
+[
+"Eurycea latitans",
+"tail",
+[
+"fin",
+"keel"
+]
+],
+[
+"Eurycea nana",
+"dors",
+[
+"spots",
+"flecks"
+]
+],
+[
+"Eurycea naufragia",
+"dcol",
+[
+"grey"
+]
+],
+[
+"Eurycea naufragia",
+"dors",
+[
+"net"
+]
+],
+[
+"Eurycea neotenes",
+"build",
+[
+"rob"
+]
+],
+[
+"Eurycea neotenes",
+"tail",
+[
+"fin",
+"keel"
+]
+],
+[
+"Eurycea paludicola",
+"dcol",
+[
+"brown",
+"yellow"
+]
+],
+[
+"Eurycea pterophila",
+"dcol",
+[
+"brown",
+"yellow"
+]
+],
+[
+"Eurycea quadridigitata",
+"vent",
+[
+"grey",
+"yel"
+]
+],
+[
+"Eurycea rathbuni",
+"tail",
+[
+"fin"
+]
+],
+[
+"Eurycea robusta",
+"build",
+[
+"rob"
+]
+],
+[
+"Eurycea robusta",
+"tail",
+[
+"fin"
+]
+],
+[
+"Eurycea sosorum",
+"dcol",
+[
+"brown",
+"grey"
+]
+],
+[
+"Eurycea sosorum",
+"tail",
+[
+"fin",
+"keel"
+]
+],
+[
+"Eurycea subfluvicola",
+"tail",
+[
+"fin",
+"keel"
+]
+],
+[
+"Eurycea tonkawae",
+"dcol",
+[
+"brown",
+"olive"
+]
+],
+[
+"Eurycea tonkawae",
+"tail",
+[
+"fin",
+"keel"
+]
+],
+[
+"Eurycea tridentifera",
+"dcol",
+[
+"pale",
+"yellow"
+]
+],
+[
+"Eurycea tridentifera",
+"dors",
+[
+"spots"
+]
+],
+[
+"Eurycea troglodytes",
+"tail",
+[
+"fin",
+"keel"
+]
+],
+[
+"Eurycea tynerensis",
+"dors",
+[
+"stripe",
+"flecks",
+"mottle"
+]
+],
+[
+"Eurycea tynerensis",
+"hab",
+[
+"stream",
+"spring"
+]
+],
+[
+"Eurycea tynerensis",
+"tail",
+[
+"fin",
+"keel"
+]
+],
+[
+"Eurycea wallacei",
+"dors",
+[
+"spots"
+]
+],
+[
+"Eurycea wallacei",
+"tail",
+[
+"fin"
+]
+],
+[
+"Eurycea waterlooensis",
+"dors",
+[
+"spots",
+"plain"
+]
+],
+[
+"Eurycea waterlooensis",
+"tail",
+[
+"fin",
+"keel"
+]
+],
+[
+"Gekko badenii",
+"dcol",
+[
+"grey"
+]
+],
+[
+"Gekko badenii",
+"patt",
+[
+"bands"
+]
+],
+[
+"Glyptemys insculpta",
+"dors",
+[
+"rings"
+]
+],
+[
+"Glyptemys muhlenbergii",
+"plas",
+[
+"dark"
+]
+],
+[
+"Gopherus agassizii",
+"dors",
+[
+"rings"
+]
+],
+[
+"Gopherus flavomarginatus",
+"dors",
+[
+"blotch"
+]
+],
+[
+"Gopherus morafkai",
+"dors",
+[
+"rings"
+]
+],
+[
+"Graptemys barbouri",
+"dors",
+[
+"C"
+]
+],
+[
+"Graptemys barbouri",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys caglei",
+"dors",
+[
+"net"
+]
+],
+[
+"Graptemys caglei",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys ernsti",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Graptemys ernsti",
+"head",
+[
+"blotch",
+"mask"
+]
+],
+[
+"Graptemys ernsti",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys flavimaculata",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys geographica",
+"dors",
+[
+"net"
+]
+],
+[
+"Graptemys geographica",
+"plas",
+[
+"plain"
+]
+],
+[
+"Graptemys gibbonsi",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Graptemys gibbonsi",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys oculifera",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys ouachitensis",
+"dors",
+[
+"blotch"
+]
+],
+[
+"Graptemys ouachitensis",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys pearlensis",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Graptemys pearlensis",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys pseudogeographica",
+"dors",
+[
+"blotch"
+]
+],
+[
+"Graptemys pulchra",
+"dors",
+[
+"stripe",
+"net"
+]
+],
+[
+"Graptemys pulchra",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys sabinensis",
+"plas",
+[
+"seam"
+]
+],
+[
+"Graptemys versa",
+"dors",
+[
+"net"
+]
+],
+[
+"Graptemys versa",
+"plas",
+[
+"seam"
+]
+],
+[
+"Gyalopion quadrangulare",
+"belly",
+[
+"plain",
+"yel"
+]
+],
+[
+"Gyalopion quadrangulare",
+"patt",
+[
+"blotch"
+]
+],
+[
+"Gyrinophilus gulolineatus",
+"dors",
+[
+"spots"
+]
+],
+[
+"Gyrinophilus subterraneus",
+"dors",
+[
+"net",
+"mottle"
+]
+],
+[
+"Hemidactylium scutatum",
+"vent",
+[
+"spot"
+]
+],
+[
+"Hemidactylus frenatus",
+"patt",
+[
+"spots",
+"stripe"
+]
+],
+[
+"Hemidactylus frenatus",
+"scal",
+[
+"tubercle",
+"granular"
+]
+],
+[
+"Hemidactylus garnotii",
+"dcol",
+[
+"brown",
+"grey"
+]
+],
+[
+"Hemidactylus parvimaculatus",
+"dcol",
+[
+"brown"
+]
+],
+[
+"Holbrookia elegans",
+"patt",
+[
+"blotch"
+]
+],
+[
+"Holbrookia propinqua",
+"scal",
+[
+"keeled",
+"granular"
+]
+],
+[
+"Holbrookia subcaudalis",
+"belly",
+[
+"spot"
+]
+],
+[
+"Holbrookia subcaudalis",
+"hab",
+[
+"open"
+]
+],
+[
+"Hydromantes brunus",
+"dors",
+[
+"plain"
+]
+],
+[
+"Hydromantes platycephalus",
+"vent",
+[
+"dark"
+]
+],
+[
+"Hydromantes shastae",
+"dcol",
+[
+"brown",
+"grey",
+"green",
+"red"
+]
+],
+[
+"Hypsiglena chlorophaea",
+"patt",
+[
+"blotch"
+]
+],
+[
+"Hypsiglena chlorophaea",
+"rows",
+[
+"19-21"
+]
+],
+[
+"Incilius alvarius",
+"crest",
+[
+"strong"
+]
+],
+[
+"Indotyphlops braminus",
+"belly",
+[
+"pale"
+]
+],
+[
+"Kinosternon hirtipes",
+"keel",
+[
+"1"
+]
+],
+[
+"Kinosternon steindachneri",
+"head",
+[
+"spots",
+"net"
+]
+],
+[
+"Kinosternon stejnegeri",
+"dcol",
+[
+"brown"
+]
+],
+[
+"Kinosternon stejnegeri",
+"dors",
+[
+"plain",
+"spots"
+]
+],
+[
+"Lacerta bilineata",
+"belly",
+[
+"plate",
+"yel"
+]
+],
+[
+"Lampropeltis alterna",
+"belly",
+[
+"spot"
+]
+],
+[
+"Lampropeltis annulata",
+"belly",
+[
+"blk"
+]
+],
+[
+"Lampropeltis californiae",
+"belly",
+[
+"plain",
+"dark"
+]
+],
+[
+"Lampropeltis calligaster",
+"rows",
+[
+"21-27"
+]
+],
+[
+"Lampropeltis elapsoides",
+"belly",
+[
+"ring"
+]
+],
+[
+"Lampropeltis extenuata",
+"belly",
+[
+"blot"
+]
+],
+[
+"Lampropeltis getula",
+"rows",
+[
+"19-25"
+]
+],
+[
+"Lampropeltis knoblochi",
+"belly",
+[
+"ring"
+]
+],
+[
+"Lampropeltis knoblochi",
+"head",
+[
+"wide"
+]
+],
+[
+"Lampropeltis knoblochi",
+"rows",
+[
+"23-25"
+]
+],
+[
+"Lampropeltis multifasciata",
+"belly",
+[
+"ring"
+]
+],
+[
+"Lampropeltis multifasciata",
+"rows",
+[
+"21-23"
+]
+],
+[
+"Lampropeltis nigrita",
+"belly",
+[
+"blk"
+]
+],
+[
+"Lampropeltis nigrita",
+"rows",
+[
+"19-25"
+]
+],
+[
+"Lampropeltis pyromelana",
+"belly",
+[
+"ring"
+]
+],
+[
+"Lampropeltis pyromelana",
+"head",
+[
+"wide"
+]
+],
+[
+"Lampropeltis pyromelana",
+"rows",
+[
+"23-25"
+]
+],
+[
+"Lampropeltis splendida",
+"belly",
+[
+"blk"
+]
+],
+[
+"Lampropeltis splendida",
+"rows",
+[
+"19-25"
+]
+],
+[
+"Lampropeltis zonata",
+"belly",
+[
+"ring"
+]
+],
+[
+"Lampropeltis zonata",
+"rows",
+[
+"21-23"
+]
+],
+[
+"Leiocephalus schreibersii",
+"belly",
+[
+"grey",
+"blue"
+]
+],
+[
+"Leiocephalus schreibersii",
+"fold",
+[
+"y"
+]
+],
+[
+"Leiolepis belliana",
+"hab",
+[
+"sand",
+"open"
+]
+],
+[
+"Leiolepis rubritaeniata",
+"patt",
+[
+"net"
+]
+],
+[
+"Lithobates berlandieri",
+"dcol",
+[
+"brown",
+"green"
+]
+],
+[
+"Lithobates capito",
+"skin",
+[
+"warty"
+]
+],
+[
+"Lithobates capito",
+"vent",
+[
+"spot",
+"pale"
+]
+],
+[
+"Lithobates catesbeianus",
+"dors",
+[
+"plain",
+"net"
+]
+],
+[
+"Lithobates grylio",
+"dors",
+[
+"spots",
+"plain"
+]
+],
+[
+"Lithobates heckscheri",
+"dors",
+[
+"spots",
+"blotch"
+]
+],
+[
+"Lithobates heckscheri",
+"skin",
+[
+"rough"
+]
+],
+[
+"Lithobates okaloosae",
+"vent",
+[
+"grey",
+"mott"
+]
+],
+[
+"Lithobates onca",
+"fold",
+[
+"weak"
+]
+],
+[
+"Lithobates septentrionalis",
+"fold",
+[
+"weak",
+"none",
+"full"
+]
+],
+[
+"Lithobates sevosus",
+"skin",
+[
+"warty"
+]
+],
+[
+"Lithobates sevosus",
+"vent",
+[
+"spot"
+]
+],
+[
+"Lithobates tarahumarae",
+"vent",
+[
+"pale",
+"mott"
+]
+],
+[
+"Lithobates yavapaiensis",
+"skin",
+[
+"granular"
+]
+],
+[
+"Malaclemys terrapin",
+"keel",
+[
+"1",
+"knob"
+]
+],
+[
+"Malaclemys terrapin",
+"plas",
+[
+"dark",
+"plain"
+]
+],
+[
+"Masticophis bilineatus",
+"belly",
+[
+"yel",
+"pale"
+]
+],
+[
+"Masticophis fuliginosus",
+"dcol",
+[
+"brown",
+"grey",
+"yellow"
+]
+],
+[
+"Masticophis fuliginosus",
+"patt",
+[
+"stripe",
+"bands"
+]
+],
+[
+"Masticophis schotti",
+"belly",
+[
+"yel",
+"pale"
+]
+],
+[
+"Micrurus fulvius",
+"pupil",
+[
+"round",
+"vert"
+]
+],
+[
+"Micrurus tener",
+"pupil",
+[
+"round",
+"vert"
+]
+],
+[
+"Necturus alabamensis",
+"dors",
+[
+"spots",
+"plain"
+]
+],
+[
+"Necturus alabamensis",
+"hab",
+[
+"river",
+"stream"
+]
+],
+[
+"Necturus beyeri",
+"hab",
+[
+"river",
+"stream"
+]
+],
+[
+"Necturus lewisi",
+"hab",
+[
+"river",
+"stream"
+]
+],
+[
+"Necturus maculosus",
+"vent",
+[
+"spot",
+"grey"
+]
+],
+[
+"Necturus punctatus",
+"build",
+[
+"slim"
+]
+],
+[
+"Necturus punctatus",
+"hab",
+[
+"stream",
+"river"
+]
+],
+[
+"Nerodia erythrogaster",
+"rows",
+[
+"21-27"
+]
+],
+[
+"Nerodia floridana",
+"rows",
+[
+"27"
+]
+],
+[
+"Notophthalmus viridescens",
+"dcol",
+[
+"red",
+"olive",
+"orange"
+]
+],
+[
+"Pantherophis alleghaniensis",
+"belly",
+[
+"mott"
+]
+],
+[
+"Pantherophis emoryi",
+"rows",
+[
+"25-31"
+]
+],
+[
+"Pantherophis quadrivittatus",
+"dcol",
+[
+"black",
+"yellow",
+"grey",
+"brown"
+]
+],
+[
+"Pantherophis quadrivittatus",
+"patt",
+[
+"plain",
+"stripe",
+"blotch"
+]
+],
+[
+"Phaeognathus hubrichti",
+"vent",
+[
+"dark"
+]
+],
+[
+"Phrynosoma blainvillii",
+"belly",
+[
+"yel",
+"mott"
+]
+],
+[
+"Phyllodactylus nocticolus",
+"patt",
+[
+"spots"
+]
+],
+[
+"Pituophis ruthveni",
+"belly",
+[
+"blk",
+"spot"
+]
+],
+[
+"Pituophis ruthveni",
+"rows",
+[
+"33"
+]
+],
+[
+"Plestiodon gilberti",
+"patt",
+[
+"plain",
+"spots"
+]
+],
+[
+"Plestiodon obsoletus",
+"patt",
+[
+"net",
+"spots",
+"stripe",
+"plain"
+]
+],
+[
+"Plethodon albagula",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon amplus",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon amplus",
+"vent",
+[
+"grey"
+]
+],
+[
+"Plethodon angusticlavius",
+"vent",
+[
+"mott",
+"salt"
+]
+],
+[
+"Plethodon asupak",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Plethodon aureolus",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon caddoensis",
+"vent",
+[
+"dark"
+]
+],
+[
+"Plethodon chattahoochee",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon cheoah",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon cheoah",
+"dcol",
+[
+"black"
+]
+],
+[
+"Plethodon cheoah",
+"dors",
+[
+"spots"
+]
+],
+[
+"Plethodon chlorobryonis",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon cylindraceus",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon dunni",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon electromorphus",
+"dcol",
+[
+"black",
+"brown"
+]
+],
+[
+"Plethodon electromorphus",
+"dors",
+[
+"flecks"
+]
+],
+[
+"Plethodon fourchensis",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon grobmani",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon hoffmani",
+"dcol",
+[
+"black",
+"brown"
+]
+],
+[
+"Plethodon hoffmani",
+"dors",
+[
+"flecks"
+]
+],
+[
+"Plethodon hubrichti",
+"vent",
+[
+"dark"
+]
+],
+[
+"Plethodon idahoensis",
+"dcol",
+[
+"black",
+"brown"
+]
+],
+[
+"Plethodon jordani",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon jordani",
+"dors",
+[
+"spots",
+"plain"
+]
+],
+[
+"Plethodon kentucki",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon kiamichi",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon kisatchie",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon meridianus",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon meridianus",
+"vent",
+[
+"dark"
+]
+],
+[
+"Plethodon metcalfi",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon metcalfi",
+"dors",
+[
+"flecks",
+"plain"
+]
+],
+[
+"Plethodon mississippi",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon montanus",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon montanus",
+"vent",
+[
+"pale"
+]
+],
+[
+"Plethodon nettingi",
+"vent",
+[
+"dark"
+]
+],
+[
+"Plethodon ocmulgee",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon ouachitae",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon ouachitae",
+"dors",
+[
+"spots"
+]
+],
+[
+"Plethodon petraeus",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon petraeus",
+"dors",
+[
+"stripe",
+"spots"
+]
+],
+[
+"Plethodon punctatus",
+"dcol",
+[
+"black",
+"grey"
+]
+],
+[
+"Plethodon richmondi",
+"dcol",
+[
+"black",
+"brown"
+]
+],
+[
+"Plethodon richmondi",
+"dors",
+[
+"flecks"
+]
+],
+[
+"Plethodon savannah",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon sequoyah",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon serratus",
+"vent",
+[
+"mott"
+]
+],
+[
+"Plethodon sherando",
+"vent",
+[
+"salt",
+"mott"
+]
+],
+[
+"Plethodon shermani",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon shermani",
+"dors",
+[
+"spots",
+"plain"
+]
+],
+[
+"Plethodon stormi",
+"vent",
+[
+"grey"
+]
+],
+[
+"Plethodon teyahalee",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon variolatus",
+"build",
+[
+"slim"
+]
+],
+[
+"Plethodon yonahlossee",
+"build",
+[
+"slim"
+]
+],
+[
+"Pseudacris hypochondriaca",
+"dors",
+[
+"spots"
+]
+],
+[
+"Pseudacris maculata",
+"pads",
+[
+"none",
+"small"
+]
+],
+[
+"Pseudacris regilla",
+"dors",
+[
+"spots"
+]
+],
+[
+"Pseudacris sierra",
+"dors",
+[
+"spots"
+]
+],
+[
+"Pseudacris streckeri",
+"dors",
+[
+"spots",
+"blotch"
+]
+],
+[
+"Pseudemys alabamensis",
+"dcol",
+[
+"olive",
+"brown"
+]
+],
+[
+"Pseudemys alabamensis",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Pseudemys floridana",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Pseudemys gorzugi",
+"dors",
+[
+"C",
+"blotch"
+]
+],
+[
+"Pseudemys gorzugi",
+"plas",
+[
+"seam"
+]
+],
+[
+"Pseudemys nelsoni",
+"dcol",
+[
+"black"
+]
+],
+[
+"Pseudemys nelsoni",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Pseudemys nelsoni",
+"plas",
+[
+"blotch"
+]
+],
+[
+"Pseudemys peninsularis",
+"dcol",
+[
+"olive",
+"brown"
+]
+],
+[
+"Pseudemys peninsularis",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Pseudemys texana",
+"plas",
+[
+"seam"
+]
+],
+[
+"Pseudobranchus axanthus",
+"dors",
+[
+"stripe",
+"plain"
+]
+],
+[
+"Pseudobranchus axanthus",
+"hab",
+[
+"swamp",
+"pond"
+]
+],
+[
+"Pseudobranchus striatus",
+"hab",
+[
+"swamp",
+"pond"
+]
+],
+[
+"Pseudobranchus striatus",
+"vent",
+[
+"grey",
+"blk"
+]
+],
+[
+"Python sebae",
+"belly",
+[
+"spot",
+"mott"
+]
+],
+[
+"Rana muscosa",
+"dors",
+[
+"spots",
+"mottle"
+]
+],
+[
+"Rana sierrae",
+"dors",
+[
+"spots",
+"mottle"
+]
+],
+[
+"Rena segrega",
+"dcol",
+[
+"pink",
+"brown"
+]
+],
+[
+"Rhinella horribilis",
+"dors",
+[
+"blotch",
+"plain"
+]
+],
+[
+"Rhinella marina",
+"dors",
+[
+"blotch",
+"plain"
+]
+],
+[
+"Rhinophrynus dorsalis",
+"dors",
+[
+"stripe",
+"flecks"
+]
+],
+[
+"Rhyacotriton olympicus",
+"dors",
+[
+"plain",
+"flecks"
+]
+],
+[
+"Salvadora deserticola",
+"head",
+[
+"wide"
+]
+],
+[
+"Salvadora grahamiae",
+"head",
+[
+"wide"
+]
+],
+[
+"Salvadora hexalepis",
+"head",
+[
+"wide"
+]
+],
+[
+"Salvadora lineata",
+"head",
+[
+"wide"
+]
+],
+[
+"Scaphiopus hurterii",
+"crest",
+[
+"boss"
+]
+],
+[
+"Scaphiopus hurterii",
+"dcol",
+[
+"olive",
+"brown"
+]
+],
+[
+"Sceloporus arenicolus",
+"patt",
+[
+"stripe",
+"plain"
+]
+],
+[
+"Sceloporus becki",
+"patt",
+[
+"blotch"
+]
+],
+[
+"Sceloporus bimaculosus",
+"patt",
+[
+"spots"
+]
+],
+[
+"Sceloporus cyanogenys",
+"patt",
+[
+"bands",
+"spots"
+]
+],
+[
+"Sceloporus jarrovii",
+"patt",
+[
+"net",
+"spots"
+]
+],
+[
+"Sceloporus magister",
+"patt",
+[
+"bands",
+"spots"
+]
+],
+[
+"Sceloporus merriami",
+"fold",
+[
+"y"
+]
+],
+[
+"Sceloporus merriami",
+"scal",
+[
+"keeled"
+]
+],
+[
+"Sceloporus orcutti",
+"scal",
+[
+"keeled"
+]
+],
+[
+"Sceloporus virgatus",
+"belly",
+[
+"plain"
+]
+],
+[
+"Siren intermedia",
+"dors",
+[
+"plain",
+"flecks"
+]
+],
+[
+"Siren intermedia",
+"hab",
+[
+"swamp",
+"pond"
+]
+],
+[
+"Siren nettingi",
+"dcol",
+[
+"olive",
+"brown",
+"grey"
+]
+],
+[
+"Siren sphagnicola",
+"hab",
+[
+"swamp",
+"spring"
+]
+],
+[
+"Siren sphagnicola",
+"vent",
+[
+"grey"
+]
+],
+[
+"Sonora cincta",
+"rows",
+[
+"13"
+]
+],
+[
+"Sphaerodactylus elegans",
+"patt",
+[
+"spots"
+]
+],
+[
+"Sphaerodactylus elegans",
+"scal",
+[
+"granular"
+]
+],
+[
+"Sternotherus carinatus",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Sternotherus depressus",
+"keel",
+[
+"0"
+]
+],
+[
+"Sternotherus intermedius",
+"dcol",
+[
+"brown",
+"grey"
+]
+],
+[
+"Sternotherus intermedius",
+"dors",
+[
+"stripe",
+"spots"
+]
+],
+[
+"Sternotherus minor",
+"dors",
+[
+"stripe",
+"spots",
+"blotch"
+]
+],
+[
+"Sternotherus peltifer",
+"dcol",
+[
+"brown",
+"grey"
+]
+],
+[
+"Sternotherus peltifer",
+"dors",
+[
+"stripe",
+"spots"
+]
+],
+[
+"Storeria occipitomaculata",
+"head",
+[
+"wide"
+]
+],
+[
+"Tantilla cucullata",
+"belly",
+[
+"pale"
+]
+],
+[
+"Terrapene carolina",
+"head",
+[
+"spots"
+]
+],
+[
+"Terrapene ornata",
+"keel",
+[
+"0"
+]
+],
+[
+"Terrapene triunguis",
+"dcol",
+[
+"olive",
+"brown"
+]
+],
+[
+"Terrapene triunguis",
+"dors",
+[
+"plain",
+"spots"
+]
+],
+[
+"Terrapene triunguis",
+"head",
+[
+"spots"
+]
+],
+[
+"Terrapene triunguis",
+"plas",
+[
+"plain"
+]
+],
+[
+"Thamnophis atratus",
+"rows",
+[
+"19-21"
+]
+],
+[
+"Thamnophis butleri",
+"belly",
+[
+"yel"
+]
+],
+[
+"Thamnophis couchii",
+"patt",
+[
+"blotch",
+"stripe"
+]
+],
+[
+"Thamnophis eques",
+"dcol",
+[
+"olive",
+"brown"
+]
+],
+[
+"Thamnophis gigas",
+"belly",
+[
+"pale"
+]
+],
+[
+"Thamnophis hammondii",
+"rows",
+[
+"21"
+]
+],
+[
+"Trachemys gaigeae",
+"dors",
+[
+"net"
+]
+],
+[
+"Trachemys gaigeae",
+"plas",
+[
+"dark"
+]
+],
+[
+"Trachemys scripta",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Trachylepis quinquetaeniata",
+"scal",
+[
+"keeled"
+]
+],
+[
+"Trimorphodon lambda",
+"rows",
+[
+"21-27"
+]
+],
+[
+"Trimorphodon lyrophanes",
+"rows",
+[
+"21-27"
+]
+],
+[
+"Uma notata",
+"belly",
+[
+"spot",
+"pink"
+]
+],
+[
+"Uma rufopunctata",
+"belly",
+[
+"spot",
+"pink"
+]
+],
+[
+"Urosaurus graciosus",
+"patt",
+[
+"bands"
+]
+],
+[
+"Urspelerpes brucei",
+"vent",
+[
+"yel"
+]
+],
+[
+"Uta stansburiana",
+"patt",
+[
+"blotch",
+"spots"
+]
+],
+[
+"Varanus niloticus",
+"patt",
+[
+"bands"
+]
+],
+[
+"Xantusia bezyi",
+"dcol",
+[
+"yellow"
+]
+],
+[
+"Xantusia henshawi",
+"patt",
+[
+"blotch",
+"spots"
+]
+],
+[
+"Xantusia riversiana",
+"patt",
+[
+"net",
+"stripe"
+]
+],
+[
+"Xenopus tropicalis",
+"dcol",
+[
+"brown",
+"black"
+]
+]
+]
