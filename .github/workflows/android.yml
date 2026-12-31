@@ -28,9 +28,6 @@ jobs:
       # Pull requests from forks get no secrets, so they build with a temporary key. A release must have the permanent one
       - name: Build and sign the app
         working-directory: app/android
-<<<<<<< HEAD
-      - name: Check that nothing of Play services runs on its own
-=======
         env:
           KEY_BASE64: ${{ secrets.HERPIDEX_KEY_BASE64 }}
           HERPIDEX_KEY_PASSWORD: ${{ secrets.HERPIDEX_KEY_PASSWORD }}
@@ -48,8 +45,7 @@ jobs:
       - name: Show which key signed the app
         run: |
           "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs app/android/app/build/outputs/apk/debug/app-debug.apk
-      - name: Check that the app itself asks nothing of Play services
->>>>>>> origin/claude/project-thread-mr8d8o
+      - name: Check that nothing of Play services runs on its own
         run: |
           M=$(find app/android/app/build/intermediates -name AndroidManifest.xml -path '*merged_manifest*' | head -1); echo "$M"
           # Google sign-in adds screens and a version tag. A provider or a receiver would start with the app and tie it to Play services
