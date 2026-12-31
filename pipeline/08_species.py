@@ -6,7 +6,7 @@ NOTE = json.load(open(ROOT/'data/curated/range_rules.json'))['notes']; SPE = {r[
 def kv(s): return dict(re.findall(r'(\w+)=("[^"]*"|\S+)', s))
 def size(s): a, _, b = s.partition('-'); return [float(a), float(b or a)]
 GEN, seen = {}, set()
-for g in ('salamander', 'frog', 'turtle', 'crocodilian', 'lizard', 'snake'):
+for g in ('salamander', 'frog', 'turtle', 'crocodilian', 'lizard', 'snake', 'caecilian'):
     gen, d, eggs, larv = None, {}, '', ''
     for ln in open(ROOT/f'data/curated/traits/{g}.txt'):
         ln = ln.strip()
@@ -15,6 +15,7 @@ for g in ('salamander', 'frog', 'turtle', 'crocodilian', 'lizard', 'snake'):
             gen, tr, eggs, larv = (ln[1:].split(';')+['', ''])[:4]; d = kv(tr); GEN[gen] = 1; continue
         ep, sz, tr, note = ln.split(';', 3); n = f'{gen} {ep}'; seen.add(n)
         if n not in SPE: err.append('unknown '+n); continue
+        if SPE[n].get('alien') and meta[n]['kind'] == 'none': continue      # no population in the lower 48
         t = {**d, **kv(tr)}; r = SPE[n]; m = meta[n]; o = {'n': n, 'g': g, 'c': r['common'], 'f': r['family'], 'a': re.sub(r'\s+', ' ', html.unescape(r.get('auth') or '')), 's': size(sz), 'd': note.strip()}
         for k, v in {'turtle': {'hinge': '0', 'dors': 'plain'}, 'frog': {'eyemask': 'n'}}.get(g, {}).items(): t.setdefault(k, v)
         for k, f in (('cx', 'x'), ('call', 'call')):

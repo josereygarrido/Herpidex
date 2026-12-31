@@ -1,7 +1,7 @@
 """CC-licensed frog call recordings from iNaturalist (USGS call recordings are third-party copyright, so those are linked). -> data/raw/calls.json"""
 import requests, json, time
 from grid import ROOT
-P = json.load(open(ROOT/'data/raw/photos.json')); ssar = json.load(open(ROOT/'data/derived/ssar_names.json')); S = requests.Session(); S.headers['User-Agent'] = 'Mozilla/5.0 (field guide build script)'; out = {}
+P = json.load(open(ROOT/'data/raw/photos.json')); ssar = json.load(open(ROOT/'data/derived/ssar_names.json')); S = requests.Session(); S.headers['User-Agent'] = 'species-guide-builder/1.0 (automated)'; out = {}
 for r in ssar:
     e = P.get(r['sci'])
     if r['group'] != 'frog' or not e: continue

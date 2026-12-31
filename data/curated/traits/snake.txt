@@ -30,7 +30,7 @@ alterna;60-140;rows=23-27 head=wide dcol=grey hab=rock;Gray-banded. Grey with bl
 annulata;45-100;patt=ring3 cx=milk;Mexican milksnake. Broad red rings, black snout, black belly. S Texas.
 californiae;75-150;rows=23-25 patt=bands/stripe cx=king;California king. Dark brown or black with white bands (or stripe), pale on snout.
 calligaster;75-140;rows=25-27 patt=blotch dcol=brown hab=open cx=pking;Prairie king. About 60 brown blotches on grey-tan, two rows of side spots; belly with square marks.
-elapsoides;35-70;rows=17-19 patt=ring3 cx=milk;Scarlet king. Red snout, rings circle the body, red touches black, not yellow. Southeast.
+elapsoides;35-70;rows=17-19 patt=ring3 cx=milk;Scarlet king. Red snout, rings circle the body, red touches black. Southeast.
 extenuata;35-65;rows=19 patt=blotch dcol=grey hab=sand;Short-tailed king. Pencil-thin, 50-80 blotches split by orange patches. Central Florida sandhills.
 floridana;90-150;rows=23 patt=bands/flecks dcol=yellow cx=king;Florida king. Yellow-flecked with over 50 faint bands. S Florida.
 gentilis;40-90;patt=ring3 cx=milk;Western milk. Red, black and white rings, W of the Mississippi to the Rockies. Black snout with white flecks.
@@ -224,5 +224,8 @@ striatula;18-32;rows=17 scale=keeled;Rough earthsnake. Pointed snout, one intern
 valeriae;18-39;rows=15-17;Smooth earthsnake. Horizontal loreal touching the eye, two internasals, 6 upper lip scales.
 @Python;scale=smooth anal=1 pupil=vert head=wide patt=blotch belly=plain dcol=brown pit=y hab=swamp;20-80 eggs, coiled around by the female.;Same as adult.
 bivittatus;180-500;rows=60-75;Burmese python, introduced. Huge, giraffe-like brown blotches, arrowhead mark on the head. S Florida.
+sebae;200-500;belly=mott;Northern African rock python, introduced. Like the Burmese python with blotches that are uneven and often joined, and a peppered belly. W of Miami.
+@Boa;scale=smooth anal=1 pupil=vert head=tri patt=blotch belly=spot dcol=brown pit=n hab=forest;Live-bearing, 10-60 young.;Same as adult.
+constrictor;90-300;;Boa constrictor, introduced. Dark saddles on tan that turn reddish on the tail; dark line through the eye; no visible heat pits. Miami.
 @Indotyphlops;scale=smooth anal=1 pupil=eyeless head=same patt=plain belly=plain dcol=black pit=n hab=town;1-8 tiny eggs without mating.;Same as adult.
 braminus;11-17;rows=20;Brahminy blindsnake, introduced. Shiny black, worm-like, eyes only dots, tail spine. All-female.

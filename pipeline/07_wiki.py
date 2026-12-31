@@ -2,8 +2,8 @@
 import requests, json, re, time, mwparserfromhell as mw
 from grid import ROOT
 ssar = json.load(open(ROOT/'data/derived/ssar_names.json')); meta = json.load(open(ROOT/'data/derived/range_meta.json')); syn = json.load(open(ROOT/'data/curated/range_rules.json'))['synonyms']
-keep = [r['sci'] for r in ssar if not r.get('alien') or meta[r['sci']]['n1']+meta[r['sci']]['n2']]
-S = requests.Session(); S.headers['User-Agent'] = 'field-guide-build/1.0 (non-commercial script)'
+from names import kept; keep = [r['sci'] for r in kept()]
+S = requests.Session(); S.headers['User-Agent'] = 'species-guide-builder/1.0 (automated)'
 def ask(ts):
     for k in range(8):
         r = S.get('https://en.wikipedia.org/w/api.php', params=dict(action='query', prop='revisions|info', rvprop='content|ids', rvslots='main', redirects=1, titles='|'.join(ts), format='json', formatversion=2, inprop='url', maxlag=5), timeout=60)
@@ -35,7 +35,7 @@ def sections(w):
         t = plain(b)
         if len(t) > 40: d[plain(h).lower()] = t
     return d
-D = {}; todo = [(n, n) for n in keep]
+F = ROOT/'data/raw/wiki.json'; D = json.load(open(F)) if F.exists() else {}; todo = [(n, n) for n in keep if n not in D]
 for rnd in range(3):
     for i in range(0, len(todo), 40):
         b = todo[i:i+40]; R = ask([t for _, t in b]); time.sleep(4)

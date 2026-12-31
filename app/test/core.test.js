@@ -9,7 +9,7 @@ test('Desmognathus by place', () => {
 test('areas', () => {
   const i = D.unitAt(DB.county, 35.053, -83.197); assert.deepEqual(DB.county.u[i].slice(1), ['Macon County', 'NC']); assert.equal(DB.eco.u[D.unitAt(DB.eco, 35.053, -83.197)][2], '66');
   const nc = D.speciesInMask(D.scanArea(DB.county, u => DB.county.u[u][2] === 'NC').mask); assert.ok(nc.length > 160 && nc.filter(s => s.st === 2).length > 100, JSON.stringify([nc.length, nc.filter(s => s.st === 2).length]));
-  const h = DB.huc8.u.findIndex(u => u[1] === 'Upper Little Tennessee'), a = D.scanArea(DB.huc8, u => u === h); assert.ok(a.lat > 34.8 && a.lat < 35.6 && a.lng < -83 && a.lng > -84); assert.ok(D.speciesInMask(a.mask).some(s => s.n === 'Desmognathus ocoee'));
+  assert.equal(D.hucName('06010202'), 'Upper Little Tennessee'); const a = D.scanArea(DB.huc, u => DB.huc.u[u][0].startsWith('06010202')); assert.ok(a.lat > 34.8 && a.lat < 35.6 && a.lng < -83 && a.lng > -84); assert.ok(D.speciesInMask(a.mask).some(s => s.n === 'Desmognathus ocoee'));
 });
 test('PARCAs', () => { const p = D.parcaAt(35.053, -83.197); assert.ok(p.inside.length || p.near.km < 300); assert.ok(DB.parcas.length === 302); });
 test('nearest range', () => {

@@ -223,7 +223,7 @@ brucei;4-6;dors=stripe/plain dcol=yellow vent=pale;Patch-nosed. Tiny, yellow pat
 @Necturus;feet=4 gill=y groove=n jaw=n tail=fin build=rob hab=river aq=1;Pea-sized eggs hung singly beneath a submerged slab, guarded.;Small versions of the adult; stripes or spots by species.
 alabamensis;15-22;dors=plain dcol=brown vent=pale;Black Warrior. White unspotted belly; few or no spots on the back. Upper Black Warrior River.
 beyeri;16-25;dors=spots dcol=brown vent=spot cx=gulfwd;W Gulf. Tan with many small spots and net pattern, spotted belly. Louisiana, E Texas, S Mississippi.
-lewisi;16-28;dors=spots dcol=brown vent=spot;Neuse River. Strong round dark spots above and below; hatchlings dark-sided, not lined. Neuse and Tar rivers, NC.
+lewisi;16-28;dors=spots dcol=brown vent=spot;Neuse River. Strong round dark spots above and below; hatchlings with solid dark sides. Neuse and Tar rivers, NC.
 louisianensis;19-35;dors=spots/stripe dcol=yellow vent=pale;Red River. Light yellow-brown, stripe on each side of a wide tan back, central belly clear. Arkansas and Red river drainages.
 maculosus;20-49;dors=spots dcol=brown vent=mott/pale;Common. Very large, rusty brown, scattered blue-black blotches, dark bar through the eye, red gills. Hatchlings striped.
 moleri;14-22;dors=spots dcol=brown vent=spot cx=gulfwd;Apalachicola. Ochlockonee, Apalachicola-Flint to Choctawhatchee drainages.

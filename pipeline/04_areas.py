@@ -28,14 +28,22 @@ def county():
     G = shapely.from_wkb(g[k]); labs, off = write('county', G, list(f['GEOID'][k])); nm = {f['GEOID'][i]: (f['NAMELSAD'][i], f['STUSPS'][i]) for i in k}
     json.dump({'off': off, 'u': [[l, *nm[l]] for l in labs]}, open(OUT/'county.json', 'w'), separators=(',', ':'))
 def huc():
-    G, L = [], []
-    for fn in glob.glob(str(ROOT/'data/raw/wbd/h12_*.json')):
+    """One raster of 12-digit watersheds; HUC6, 8 and 10 are the first digits of the same codes."""
+    G, C, N = [], [], {}
+    for fn in sorted(glob.glob(str(ROOT/'data/raw/wbd/h12_*.json'))):
         for ft in json.load(open(fn))['features']:
-            if ft['geometry']: G.append(ft['geometry']); L.append(ft['properties']['huc12'][:8])
-    labs, off = write('huc8', G, L); nm = {}
-    for fn in glob.glob(str(ROOT/'data/raw/wbd/huc8_names*.json')):
-        for x in json.load(open(fn))['features']: nm[x['attributes']['huc8']] = (x['attributes']['name'], x['attributes']['states'])
-    print('huc8 without name', [l for l in labs if l not in nm][:5]); json.dump({'off': off, 'u': [[l, *nm.get(l, ('', ''))] for l in labs]}, open(OUT/'huc8.json', 'w'), separators=(',', ':'))
+            if ft['geometry']: c = ft['properties']['huc12']; G.append(json.dumps(ft['geometry'])); C.append(c); N[c] = ft['properties']['name'] or ''
+    G = shapely.from_geojson(G); labs = sorted(set(C)); no = {l: i+1 for i, l in enumerate(labs)}
+    A = rasterio.features.rasterize(((g, no[c]) for g, c in zip(G, C)), out_shape=(RY, RX), transform=TF, fill=0, dtype='int32'); buf, off = bytearray(), []
+    for row in A:                                    # ids as differences from the run before: neighbors have close numbers
+        off.append(len(buf)); c = np.flatnonzero(np.diff(row))+1; st = np.r_[0, c]; ln = np.diff(np.r_[st, RX]); v = row[st]; d = np.diff(np.r_[0, v]); p = np.empty(2*len(st), int); p[::2] = ln; p[1::2] = np.where(d < 0, -2*d-1, 2*d); buf += varint([len(st)])+varint(p)
+    (OUT/'huc12.bin').write_bytes(buf); nm = {}
+    for k in (6, 8, 10):
+        f = ROOT/f'data/raw/wbd/huc{k}_names_all.json'
+        d = {a: b[0] for a, b in json.load(open(f)).items()} if f.exists() else {x['attributes']['huc8']: x['attributes']['name'] for fn in glob.glob(str(ROOT/'data/raw/wbd/huc8_names_*[0-9].json'))+glob.glob(str(ROOT/'data/raw/wbd/huc8_names.json')) for x in json.load(open(fn))['features']}
+        have = sorted({l[:k] for l in labs}); print(k, len(have), 'without a name', [h for h in have if not d.get(h)][:6], sum(not d.get(h) for h in have)); nm[k] = {h: d.get(h, '') for h in have}
+    json.dump({'off': off, 'u': [[l, N[l]] for l in labs], 'n': nm}, open(OUT/'huc12.json', 'w'), separators=(',', ':'), ensure_ascii=False)
+    print('huc12', len(labs), 'units', len(buf)//1024, 'KB', os.path.getsize(OUT/'huc12.json')//1024, 'KB')
 def misc():
     z = zipfile.ZipFile(ROOT/'data/raw/census/2023_Gaz_place_national.zip'); rows = csv.reader(io.TextIOWrapper(z.open(z.namelist()[0]), 'utf-8'), delimiter='\t'); h = [x.strip() for x in next(rows)]
     P = []

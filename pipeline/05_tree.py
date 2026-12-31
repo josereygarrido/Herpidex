@@ -14,7 +14,7 @@ from concurrent.futures import ProcessPoolExecutor
 from grid import ROOT; from tree import *
 sys.setrecursionlimit(99999); R = ROOT/'data/raw/trees'
 ssar = json.load(open(ROOT/'data/derived/ssar_names.json')); meta = json.load(open(ROOT/'data/derived/range_meta.json')); GR = json.load(open(ROOT/'data/curated/grafts.json'))
-keep = [r for r in ssar if not r.get('alien') or meta[r['sci']]['n1']+meta[r['sci']]['n2']]; SSAR = {r['sci'] for r in ssar}
+from names import kept; keep = kept(); SSAR = {r['sci'] for r in ssar}
 G = {'Dryophytes':['Hyla'],'Lithobates':['Rana'],'Anaxyrus':['Bufo'],'Incilius':['Bufo'],'Masticophis':['Coluber'],'Sonora':['Chionactis','Chilomeniscus'],'Liodytes':['Regina','Seminatrix'],'Seminatrix':['Liodytes'],'Virginia':['Haldea'],'Haldea':['Virginia'],'Rena':['Leptotyphlops'],'Aspidoscelis':['Cnemidophorus'],'Actinemys':['Emys'],'Emydoidea':['Emys'],'Pantherophis':['Elaphe'],'Rhinella':['Bufo'],'Smilisca':['Pternohyla'],'Plestiodon':['Eumeces'],'Eurycea':['Haideotriton','Typhlomolge'],'Pseudacris':['Hyla']}
 SPELL = {'Graptemys nigrinoda':'ndelticola','Graptemys ouachitensis':'oouachitensis','Graptemys pseudogeographica':'ppseudogeographica','Terrapene ornata':'oluteola','Kinosternon stejnegeri':'arizonense','Pseudemys floridana':'cfloridana','Deirochelys reticularia':'rchrysea','Trachemys scripta':'sscripta'}
 SETS = [(('frog',), 'new/portik_2023.tre', 'new/portik_2023_100.tre'), (('salamander',), 'new/stewart_wiens_2025.tre', 'new/stewart_wiens_2025_200.tre'), (('snake', 'lizard'), 'new/title_2024.tre', 'new/title_2024_100.tre'), (('turtle',), 'turtle/bd.mcc.median_heights.tre', None)]
@@ -133,7 +133,7 @@ def join(a, *k):
     return o
 if __name__ == '__main__':
     fr, sa, sq, tu = [build(*s) for s in SETS]
-    cr = join(90, *[node(0., r['sci']) for r in keep if r['group'] == 'crocodilian'])
+    al = join(60, node(0., 'Alligator mississippiensis'), node(0., 'Caiman crocodilus')); al['f'] = 1; cr = join(90, al, node(0., 'Crocodylus acutus'))
     # frogs and salamanders: 251.1 and 251.2 Ma in the two amphibian trees; caecilians: 284 (Stewart and Wiens); the rest TimeTree
     am = join(284, join(251, fr, sa), node(0., 'Typhlonectes natans', 1)); root = join(352, am, join(280, sq, join(261, tu, cr))); flat = []
     def out(o, p):

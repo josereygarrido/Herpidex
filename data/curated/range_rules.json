@@ -628,7 +628,7 @@
   }
  },
  "not_this_species": {
-  "Plestiodon tetragrammus": "The USGS map under this name shows the Arizona Mountain Skink."
+  "Plestiodon tetragrammus": "The USGS map under this name shows Plestiodon callicephalus of Arizona."
  },
  "voucher_tables": {
   "auriculatus_S1": "Pyron and Beamer 2022 and 2023, specimen tables",
@@ -859,6 +859,49 @@
  "states_extra": {
   "Eleutherodactylus campi": [
    "TX"
+  ],
+  "Lampropeltis nigrita": [
+   "AZ"
   ]
- }
+ },
+ "gbif_names": {
+  "Pantherophis quadrivittatus": [
+   "Elaphe obsoleta quadrivittata",
+   "Pantherophis obsoletus quadrivittatus",
+   "Pantherophis alleghaniensis quadrivittatus",
+   "Elaphe quadrivittata"
+  ],
+  "Opheodrys carinatus": [
+   "Opheodrys aestivus carinatus"
+  ],
+  "Contia longicauda": [
+   "Contia longicaudae"
+  ],
+  "Lampropeltis occipitolineata": [
+   "Lampropeltis calligaster occipitolineata"
+  ]
+ },
+ "only_states": {
+  "Rhinella horribilis": [
+   "TX"
+  ]
+ },
+ "introduced_states": {
+  "Phrynosoma cornutum": [
+   "FL",
+   "SC"
+  ]
+ },
+ "native_despite_natureserve": {
+  "Sphaerodactylus notatus": [
+   "FL"
+  ],
+  "Necturus maculosus": [
+   "VT"
+  ]
+ },
+ "lumped_by_observers": [
+  "Pseudacris regilla",
+  "Aspidoscelis arizonae"
+ ]
 }

@@ -22,7 +22,7 @@ if (!located) { shot('x-no-location'); await p.evaluate(() => document.querySele
 await wait(5000); shot('2-here'); const n = await p.evaluate(() => HX.S.res.list.length); console.log('species here:', n);
 for (const s of ['Desmognathus ocoee', 'Desmognathus aeneus', 'Desmognathus monticola', 'Plethodon metcalfi']) await p.evaluate(x => document.querySelector(`[data-pick="${x}"]`).click(), s);
 await p.evaluate(() => document.querySelector('#rows').scrollIntoView()); await wait(1500); shot('3-list');
-for (const [h, s] of [['key', '4-key'], ['tree', '5-tree'], ['maps', '6-maps'], ['sp/Desmognathus_ocoee', '7-species']]) { await go(h); shot(s); }
+for (const [h, s] of [['key', '4-key'], ['tree', '5-tree'], ['maps', '6-maps'], ['sp/Desmognathus_ocoee', '7-species'], ['place', '9-place']]) { await go(h); shot(s); }
 await go('here'); await go('key'); adb('shell', 'input', 'keyevent', '4'); await wait(1000); const back = await p.evaluate(() => location.hash); console.log('after Back:', back);
 adb('shell', 'svc', 'wifi', 'disable'); adb('shell', 'svc', 'data', 'disable'); await wait(2000); adb('shell', 'am', 'force-stop', PK); adb('shell', 'am', 'start', '-W', '-n', `${PK}/.MainActivity`); await wait(6000); shot('8-offline');
 const q = await (await d.webView({ pkg: PK })).page(); await q.waitForFunction(() => HX?.S?.res?.list?.length > 50); const off = await q.evaluate(() => HX.S.res.list.length); console.log('species offline:', off);

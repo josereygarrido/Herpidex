@@ -1,0 +1,14 @@
+[
+ {
+  "sci": "Trachemys venusta",
+  "family": "Emydidae",
+  "order": "Testudines",
+  "group": "turtle",
+  "common": "Mesoamerican Slider",
+  "auth": "(Gray, 1856)",
+  "refs": [],
+  "subspecies": [],
+  "alien": true,
+  "extra": true
+ }
+]

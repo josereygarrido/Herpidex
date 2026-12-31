@@ -18,7 +18,11 @@ grinnelli;9-16;cx=legless;Bakersfield legless. Purple-grey belly. S San Joaquin 
 pulchra;9-18;belly=yel cx=legless;Northern California legless. Yellow belly. Central coast and Sierra foothills N of Tehachapi.
 stebbinsi;9-16;belly=yel cx=legless;Southern California legless. Yellow belly, more tail scales. S of the Transverse Ranges.
 @Anolis;limb=4 scal=granular lid=y pads=y fold=n coll=none belly=plain patt=plain dcol=green hab=tree;Single eggs laid every week or two in warm months.;Tiny copy of the adult.
-carolinensis;4-8;;Green anole. Green to brown, long wedge snout, pink dewlap.
+carolinensis;4-8;cx=greenanole;Green anole. Green to brown, long wedge snout, pink dewlap.
+allisoni;5-9;;Cuban blue anole, introduced. Males blue on the head and front half; ear opening with a groove behind it.
+chlorocyanus;5-8;;Hispaniolan green anole, introduced. Green with a long snout; the male dewlap is dark blue to black. SE Florida.
+garmani;8-13;;Jamaican giant anole, introduced. Large and green with a low crest of points down the back; yellow dewlap with an orange center. Miami.
+porcatus;4-8;cx=greenanole;Cuban green anole, introduced. So close to the native green anole that DNA is needed, and the two interbreed. Miami.
 distichus;4-6;dcol=grey patt=bands;Bark anole. Small, flat to the trunk, banded tail, short snout, pale yellow dewlap.
 cristatellus;4-8;dcol=brown;Crested anole, introduced. Males with tail crest; green-yellow dewlap edged in orange. Miami.
 cybotes;5-8;dcol=brown;Large-headed anole, introduced. Big head, pale yellow dewlap. S Florida.
@@ -121,11 +125,12 @@ reynoldsi;5-7;patt=plain dcol=pale hab=sand;Florida sand. Tiny limbs, one front 
 septentrionalis;5-9;;Prairie. Seven pale stripes, plain postnasal missing. N Plains.
 skiltonianus;5-9;;Western. Wide brown back stripe edged in cream, blue tail, blue-green belly.
 tetragrammus;5-8;;Four-lined. Pale side stripes that stop near mid-body, no middle stripe. S Texas.
-@Scincella;limb=4 scal=shiny lid=y pads=n fold=n coll=none belly=plain patt=stripe dcol=brown hab=forest;1-7 eggs, not guarded.;Same as adult.
+@Scincella;limb=4 scal=shiny lid=y pads=n fold=n coll=none belly=plain patt=stripe dcol=brown hab=forest;1-7 eggs, left unguarded.;Same as adult.
 lateralis;3-6;;Little brown skink. Tiny, coppery with dark side stripe, clear window in the lower eyelid.
 @Sphaerodactylus;limb=4 scal=keeled lid=n pads=y fold=n coll=none belly=plain patt=spots dcol=brown hab=forest;Single tiny egg.;Banded in elegans.
 notatus;2-3;;Reef gecko. Very tiny, small round pad on each toe, dark spots; females with three head stripes. S Florida.
 elegans;3-4;patt=net;Ashy gecko, introduced. White or yellow specks on brown; young with green bands and red tail. Florida Keys.
+argus;2-3;;Ocellated gecko, introduced. Small white eye-like spots on the neck and back, keeled scales. Key West.
 @Aspidoscelis;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plain patt=stripe dcol=brown hab=open;1-6 eggs (all-female species lay without mating).;Bold stripes, often blue tail.
 arizonae;5-8;belly=blue cx=whipblue;Arizona striped. Blue-washed. Grasslands of Cochise and Graham counties.
 burti;8-14;patt=stripe/spots;Canyon spotted. Large, reddish head, stripes fading into spots. S Arizona canyons.
@@ -160,12 +165,15 @@ wigginsi;3-6;cx=nightl;Wiggins' night. S San Diego and Imperial deserts.
 picticauda;9-15;;Peter's rock agama, introduced. Breeding males indigo with orange head and orange-black tail. Florida.
 @Chamaeleo;limb=4 scal=granular lid=turret pads=n fold=n coll=none belly=plain patt=bands dcol=green hab=tree;30-85 eggs.;Plain green.
 calyptratus;15-25;;Veiled chameleon, introduced. Tall head casque, grasping mitten feet. Florida.
+@Furcifer;limb=4 scal=granular lid=turret pads=n fold=n coll=none belly=plain patt=bands dcol=brown hab=tree;Large clutches, often 50 or more eggs, buried in soil.;Plain gray-brown.
+oustaleti;15-35;;Oustalet's chameleon, introduced. Very large; brown to gray-green, low helmet, a row of small points down the back. Miami-Dade County.
 @Basiliscus;limb=4 scal=keeled lid=y pads=n fold=n coll=none belly=plain patt=stripe dcol=brown hab=stream;2-18 eggs.;Same as adult.
 vittatus;11-17;;Brown basilisk, introduced. Males with triangular head crest; runs over water. S Florida.
 @Cyrtopodion;limb=4 scal=tubercle lid=n pads=n fold=n coll=none belly=plain patt=spots dcol=pale hab=town;1-2 eggs.;Same as adult.
 scabrum;4-6;;Rough-tailed gecko, introduced. No toe pads; keeled bumps on tail. Galveston, Texas.
 @Gekko;limb=4 scal=tubercle lid=n pads=y fold=n coll=none belly=plain patt=spots dcol=blue hab=town;1-2 hard sticky eggs.;Tail banded black and white.
 gecko;10-18;;Tokay gecko, introduced. Large, blue-grey with orange spots, loud to-kay call.
+badenii;7-11;scal=granular patt=plain dcol=yellow;Golden gecko, introduced. Plain gold to gray-green, without the orange spots of the Tokay gecko. SE Florida.
 @Hemidactylus;limb=4 scal=tubercle lid=n pads=y fold=n coll=none belly=plain patt=spots dcol=pale hab=town;1-2 hard-shelled eggs, communal.;Tail banded.
 frenatus;4-6;scal=granular;Common house gecko. Six rows of spiny bumps around the tail, smooth back. S Florida, Texas.
 garnotii;4-6;scal=granular belly=yel;Indo-Pacific gecko. All-female, smooth, yellow belly, orange-red under a flat tail with saw edge.
@@ -180,7 +188,8 @@ grandis;10-14;;Madagascar giant day gecko, introduced. Bright green, red line fr
 laticauda;4-7;;Gold dust day gecko, introduced. Yellow dust on the neck, three red bars on the lower back.
 @Ctenosaura;limb=4 scal=spinytail lid=y pads=n fold=n coll=none belly=plain patt=bands dcol=grey hab=rock;12-50 eggs.;Young bright green.
 macrolopha;20-35;;Sonoran spiny-tailed iguana, introduced. Rings of spines on tail. Arizona-Sonora Desert Museum grounds.
-similis;20-45;;Black spiny-tailed iguana, introduced. Rings of spines on tail, dark bands. SW Florida.
+similis;20-45;cx=ctenosaura;Black spiny-tailed iguana, introduced. Rings of spines on tail, dark bands. SW Florida.
+pectinata;20-35;cx=ctenosaura;Mexican spiny-tailed iguana, introduced. Rings of spines on tail; adults often blotched black and pale, with weaker bands than the black spiny-tailed iguana. Miami, Brownsville.
 @Iguana;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plain patt=bands dcol=green hab=tree;20-70 eggs.;Bright green.
 iguana;25-50;;Green iguana, introduced. Huge round scale below the ear, tall back spines, banded tail.
 @Podarcis;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plate patt=net dcol=green hab=town;2-8 eggs.;Same as adult.
@@ -188,13 +197,31 @@ muralis;5-7;dcol=brown;Common wall lizard, introduced. Flat, brown net, blue sid
 siculus;6-9;;Italian wall lizard, introduced. Green back with dark mid-stripe. New York, Kansas, S California.
 @Leiocephalus;limb=4 scal=keeled lid=y pads=n fold=n coll=none belly=plain patt=bands dcol=brown hab=town;3-7 eggs.;Same as adult.
 carinatus;8-13;;Northern curly-tailed, introduced. Curls its banded tail over the back. SE Florida.
+schreibersii;6-10;;Red-sided curly-tailed, introduced. Males with red and pale blue marks along the sides; tail curls less tightly. SE Florida.
 @Tarentola;limb=4 scal=tubercle lid=n pads=y fold=n coll=none belly=plain patt=bands dcol=grey hab=town;1-2 eggs.;Same as adult.
 mauritanica;5-8;;Moorish gecko, introduced. Stocky, very spiny, claws on only the third and fourth toes. San Diego.
+annularis;7-11;;Ringed wall gecko, introduced. Four white spots edged in black across the shoulders. Florida, S California.
 @Gonatodes;limb=4 scal=granular lid=n pads=n fold=n coll=none belly=plain patt=plain dcol=black hab=tree;Single egg.;Mottled.
 albogularis;3-5;;Yellow-headed gecko, introduced. Males with yellow head and dark body; round pupils, no pads. Keys.
 @Ameiva;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plate patt=spots dcol=green hab=open;2-7 eggs.;Brown with side stripe.
 ameiva;12-20;;Giant ameiva, introduced. Large, green or dusky with pale eye-like side spots. Miami.
+praesignis;12-18;dcol=black;Dusky giant ameiva, introduced. Dark gray to black with pale side spots and no green. Miami.
 @Cnemidophorus;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plate patt=stripe dcol=green hab=open;1-6 eggs.;Striped.
 lemniscatus;6-10;;Rainbow whiptail, introduced. Males blue-headed with green tail and yellow spots. Miami.
 @Salvator;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plate patt=bands dcol=black hab=open;10-70 eggs.;Bright green head for the first weeks.
 merianae;25-50;;Argentine black and white tegu, introduced. Very large, black and white beaded bands, two loreal scales.
+@Tupinambis;limb=4 scal=whip lid=y pads=n fold=y coll=none belly=plate patt=bands dcol=yellow hab=open;4-32 eggs.;Same as adult.
+teguixin;25-40;;Gold tegu, introduced. Glossy gold and black bands, one loreal scale between nostril and eye where the Argentine tegu has two. Miami.
+@Varanus;limb=4 scal=granular lid=y pads=n fold=y coll=none belly=plain patt=spots/bands dcol=grey hab=stream;12-60 eggs, often in termite mounds in Africa.;Brighter black and yellow.
+niloticus;30-70;;Nile monitor, introduced. Very large; gray-olive with yellow spots in bands, long neck, forked tongue, flattened tail. S Florida canals.
+@Leiolepis;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plain patt=spots dcol=brown hab=open;2-8 eggs in the burrow.;Striped.
+belliana;10-15;;Butterfly lizard, introduced. Flat-bodied burrower with yellow eye spots down the back and orange and black bars on the sides. Miami.
+rubritaeniata;9-14;;Red-banded butterfly lizard, introduced. Like the common butterfly lizard, with more broken orange and black bars on the sides. Lee County, Florida.
+@Chalcides;limb=4 scal=shiny lid=y pads=n fold=n coll=none belly=plain patt=spots dcol=brown hab=open;Live-bearing, 3-11 young.;Same as adult.
+ocellatus;8-13;;Ocellated skink, introduced. Stout with short legs; black spots with white centers across the back. Florida, Arizona.
+@Eutropis;limb=4 scal=shiny lid=y pads=n fold=n coll=none belly=plain patt=plain dcol=brown hab=town;Live-bearing, 2-10 young.;Same as adult.
+multifasciata;8-13;;Brown mabuya, introduced. Bronze-brown and glossy, each back scale with fine keels; some have orange sides. SE Florida.
+@Trachylepis;limb=4 scal=shiny lid=y pads=n fold=n coll=none belly=plain patt=stripe dcol=brown hab=rock;3-10 eggs.;Striped, with a bright blue tail.
+quinquetaeniata;6-10;;African five-lined skink, introduced. Females and young with pale stripes and a blue tail; adult males brown with a dark throat edge. E Florida.
+@Lacerta;limb=4 scal=granular lid=y pads=n fold=n coll=none belly=plate patt=flecks dcol=green hab=town;6-20 eggs.;Brown with pale stripes.
+bilineata;8-13;;Western green lacerta, introduced. Bright green with fine black flecks; breeding males blue on the throat. Topeka, Kansas.

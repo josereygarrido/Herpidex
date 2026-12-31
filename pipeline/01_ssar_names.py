@@ -46,8 +46,9 @@ have = {r['sci'] for r in rows}
 for r in al:
     r['group'] = OG(r['order']); r['alien'] = True
     if r['sci'] not in have: rows.append(r)
+rows += json.load(open(ROOT/'data/curated/extra_aliens.json'))          # established introductions the list does not have yet
 for r in rows: r['refs'] = list(dict.fromkeys(r['refs']))[:6]
-(ROOT/'data/derived/ssar_names.json').write_text(json.dumps(rows, ensure_ascii=False, indent=0))
+(ROOT/'data/derived/ssar_names.json').write_text(json.dumps(rows, ensure_ascii=False))
 import collections
 print(len(rows), collections.Counter((r['group'], r['alien']) for r in rows))
 print([r['sci'].split()[1] for r in rows if r['sci'].startswith('Desmog')])

@@ -1,0 +1,3 @@
+# epithet ; total length cm ; traits ; note
+@Typhlonectes;;Live-bearing, up to about 11 young.;Born as a small copy of the adult, with soft gills that soon fall off.
+natans;30-60;aq=1;Rio Cauca caecilian, introduced. A gray, legless amphibian shaped like an eel, with rings around the body and tiny eyes. Canals of Miami.

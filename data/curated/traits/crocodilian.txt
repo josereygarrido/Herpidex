@@ -2,3 +2,5 @@
 mississippiensis;180-430;;American alligator. Broad round snout; lower teeth hidden when the mouth is shut; black.
 @Crocodylus;snout=narrow dcol=olive;Hole or low mound nest in sand, 20-45 eggs.;Hatchling grey-olive with dark bands.
 acutus;200-430;;American crocodile. Narrow snout; fourth lower tooth shows when the mouth is shut; grey-olive. S Florida salt water.
+@Caiman;snout=broad dcol=olive;Mound nest of plants, 15-40 eggs.;Hatchling yellow-olive with dark bands.
+crocodilus;110-250;;Spectacled caiman, introduced. Curved bony ridge joins the front corners of the eyes; gray-olive. S Florida canals.

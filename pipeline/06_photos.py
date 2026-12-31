@@ -4,9 +4,9 @@ import requests, json, time, sys, pyogrio
 from grid import ROOT
 OUT = ROOT/'data/raw/photos.json'; DB = json.load(open(OUT)) if OUT.exists() else {}
 ssar = json.load(open(ROOT/'data/derived/ssar_names.json')); meta = json.load(open(ROOT/'data/derived/range_meta.json'))
-keep = [r for r in ssar if not r.get('alien') or meta[r['sci']]['n1']+meta[r['sci']]['n2']]
+from names import kept; keep = kept()
 keep.sort(key=lambda r: (not r['sci'].startswith('Desmognathus'), bool(r.get('alien'))))
-S = requests.Session(); S.headers['User-Agent'] = 'Mozilla/5.0 (field guide build script)'; last = 0
+S = requests.Session(); S.headers['User-Agent'] = 'species-guide-builder/1.0 (automated)'; last = 0
 LIC = 'cc-by,cc-by-nc,cc0,cc-by-sa,cc-by-nc-sa'; STAR = {'twpierson', 'maseldes', 'maxseldes', 'brycewade', 'bryce_wade'}
 ID = {}
 for f in ('Amphibia', 'Reptilia'):

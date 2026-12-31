@@ -6,6 +6,8 @@
 | Ranges | USGS Gap Analysis Project | Public domain |
 | Reptile ranges, once downloaded | GARD 1.7: Roll and others 2017; Caetano and others 2022, [doi 10.5061/dryad.9cnp5hqmb](https://doi.org/10.5061/dryad.9cnp5hqmb) | CC0; cite both papers |
 | Published specimens | Pyron and Beamer 2022 and 2023 specimen tables; specimens cited in papers and type specimens, through GBIF | Coordinates are not included here, only 5 km cells |
+| Introduced species | USGS Nonindigenous Aquatic Species database | Public domain; cite the database |
+| Museum specimens and observations | GBIF, as counts per 8 km square and year. Observations include research-grade iNaturalist records | Used to decide where a species has a population. No coordinates are included here |
 | State records | NatureServe Explorer | Decides where a species with an outdated map is listed; cite NatureServe |
 | Eggs and larvae | Gregoire 2005 and Parmelee, Knutson and Lyon 2002, USGS | Public domain, reworded |
 | Species descriptions | Plazi treatments on Zenodo (CC0) and open-access papers (CC BY) | Reworded; listed in `data/curated/sourced.txt` and linked in the app |
@@ -26,7 +28,21 @@
 | PARCAs | Amphibian and Reptile Conservancy; only areas marked as public | Credit ARC |
 | Geology | Macrostrat, fetched live | CC BY 4.0 |
 | Photos, calls | iNaturalist observers | CC0, CC BY, CC BY-SA, CC BY-NC or CC BY-NC-SA, shown with each |
+| Silhouettes | PhyloPic, listed in `data/curated/silhouettes/credits.json` | CC0 or CC BY 4.0, credited in the app |
 | Background text | Wikipedia, shortened | CC BY-SA 4.0, linked on each page |
 | Fonts | Londrina Solid, Alegreya Sans | SIL Open Font License |
 
 USGS frog call recordings are used there by permission of their owners, so the app links to the USGS Frog Quiz instead of copying them.
+
+## When an introduced species is listed
+
+A county counts when one of these is true. Failed, eradicated and extirpated introductions are left out.
+
+- The USGS calls the species established there, with a record since 1990 for the status or since 2000 for the species.
+- It was found there in at least 3 different years, with at least 5 records, the last in 2005 or later.
+
+Species native to other parts of the lower 48 follow the same rule where the USGS lists them as nonindigenous. Anywhere else more than 150 km from their native map, they need 5 years and 10 records, because single pets are often let go. In counties larger than 5,000 square km only the part within 25 km of the records is marked. The result is in `data/derived/established.json`.
+
+## Records that fill gaps in the maps
+
+A species is also listed within 25 km (15 miles) of museum specimens from two or more years, or of a square where it was observed in three or more years at least five times, when NatureServe records it as native in that state. This applies at the edge of a published map, in a state the map leaves out, and to species with no map or only a map from before a split. The lists mark such species "Record within 15 miles". These areas are never drawn as part of a range.

@@ -1,0 +1,58 @@
+{
+ "salamander": {
+  "species": "Desmognathus ochrophaeus",
+  "by": "Graham Montgomery",
+  "license": "CC BY 4.0",
+  "page": "https://www.phylopic.org/images/a2d873c4-0b5c-443f-9dd8-fd4fcd27759b",
+  "png": "https://images.phylopic.org/images/a2d873c4-0b5c-443f-9dd8-fd4fcd27759b/raster/1536x616.png"
+ },
+ "frog": {
+  "species": "Hyla versicolor",
+  "by": "Will Booker",
+  "license": "CC0",
+  "page": "https://www.phylopic.org/images/c07ce7b7-5fb5-484f-83a0-567bb0795e18",
+  "png": "https://images.phylopic.org/images/c07ce7b7-5fb5-484f-83a0-567bb0795e18/raster/378x466.png"
+ },
+ "turtle": {
+  "species": "Terrapene carolina",
+  "by": "Andy Wilson",
+  "license": "CC0",
+  "page": "https://www.phylopic.org/images/a5677c75-674e-46f6-8159-4cb3b0fb0fd5",
+  "png": "https://images.phylopic.org/images/a5677c75-674e-46f6-8159-4cb3b0fb0fd5/raster/1721x966.png"
+ },
+ "crocodilian": {
+  "species": "Alligator mississippiensis",
+  "by": "Edwin Price",
+  "license": "CC BY 4.0",
+  "page": "https://www.phylopic.org/images/7c1737a3-6f4e-408d-b8ef-eecd9f895ba6",
+  "png": "https://images.phylopic.org/images/7c1737a3-6f4e-408d-b8ef-eecd9f895ba6/raster/1536x824.png"
+ },
+ "lizard": {
+  "species": "Crotaphytus collaris",
+  "by": "Jose Carlos Arenas-Monroy",
+  "license": "CC0",
+  "page": "https://www.phylopic.org/images/06df4d38-f988-465d-9031-96e4ff0c9b7f",
+  "png": "https://images.phylopic.org/images/06df4d38-f988-465d-9031-96e4ff0c9b7f/raster/1536x677.png"
+ },
+ "snake": {
+  "species": "Crotalus viridis",
+  "by": "Blair Perry",
+  "license": "CC0",
+  "page": "https://www.phylopic.org/images/b58a7ca7-8d14-4d7b-88a5-f2b05de79c85",
+  "png": "https://images.phylopic.org/images/b58a7ca7-8d14-4d7b-88a5-f2b05de79c85/raster/2245x2727.png"
+ },
+ "caecilian": {
+  "species": "Dermophis mexicanus",
+  "by": "Jose Carlos Arenas-Monroy",
+  "license": "CC0",
+  "page": "https://www.phylopic.org/images/b2588f45-1947-4dc8-ba4f-31eaa10710e8",
+  "png": "https://images.phylopic.org/images/b2588f45-1947-4dc8-ba4f-31eaa10710e8/raster/2336x1112.png"
+ },
+ "logo": {
+  "species": "Desmognathus fuscus",
+  "by": "Beth Reinke",
+  "license": "CC0",
+  "page": "https://www.phylopic.org/images/36fd55bb-9078-4b60-9b8b-2cd8f7484cf3",
+  "png": "https://images.phylopic.org/images/36fd55bb-9078-4b60-9b8b-2cd8f7484cf3/raster/1200x1114.png"
+ }
+}

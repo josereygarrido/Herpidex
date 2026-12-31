@@ -15,7 +15,7 @@ microscaphus;5-8;crest=weak dors=mottle dcol=pink vent=pale call="musical trill,
 monfontanus;5-7;crest=none dors=stripe vent=spot call="soft chirps" cx=westtoad;Hot Creek toad. One canyon in Nye County, Nevada. Range is the practical character.
 nelsoni;4-7;crest=none dors=stripe vent=mott call="soft chirps" cx=westtoad;Amargosa. Narrow head, short legs whose elbow and knee do not meet. Oasis Valley, Nevada.
 nevadensis;5-7;crest=none dors=stripe vent=spot call="soft chirps" cx=westtoad;Railroad Valley toad. Nye County, Nevada. Range is the practical character.
-punctatus;4-8;par=round crest=none dors=spots dcol=grey vent=pale call="high clear trill, 4-10 seconds";Red-spotted. Flat, small round parotoids no bigger than the eye, red or buff warts. Eggs single, not in strings.
+punctatus;4-8;par=round crest=none dors=spots dcol=grey vent=pale call="high clear trill, 4-10 seconds";Red-spotted. Flat, small round parotoids no bigger than the eye, red or buff warts. Eggs laid one at a time.
 quercicus;2-3;crest=weak dors=stripe vent=pale call="loud peeping like a baby chick";Oak. Tiny; white to orange back stripe and 4-5 pairs of dark spots. Eggs in short bars of 3-6.
 retiformis;3-6;par=large crest=none dors=net dcol=green vent=pale call="wheezy buzz, 1-3 seconds";Sonoran green. Black net enclosing round yellow-green spots. S-central Arizona.
 speciosus;5-9;par=oval crest=none dors=spots dcol=olive vent=pale call="rapid loud explosive trills, about 1 second each";Texas. No stripe, no crests, two sharp black digging tubercles on each hind foot, widely spaced oval parotoids.
@@ -101,7 +101,7 @@ okaloosae;3-5;fold=full dors=plain dcol=green call="low chucks, about 5 per seco
 onca;4-9;fold=broken dcol=brown call="short low chuck then grunts" cx=leopard;Relict leopard. Short legs, folds end well before the groin. Lake Mead region.
 palustris;4-8;dors=square dcol=brown call="low steady snore, 1-2 seconds";Pickerel. Two rows of square brown blotches between the folds; bright yellow-orange groin and thighs.
 pipiens;5-11;dcol=green/brown call="long rattling snore with grunts" cx=leopard;Northern leopard. Round dark spots ringed with light, unbroken folds, white upper lip line, no pale eardrum spot.
-septentrionalis;5-7;fold=full/none dors=mottle dcol=green vent=pale call="cut-cut-cut, like a hammer on wood";Mink. Smells of rotten onion; toes webbed to the tip of the fifth; blotched, not barred, hind legs.
+septentrionalis;5-7;fold=full/none dors=mottle dcol=green vent=pale call="cut-cut-cut, like a hammer on wood";Mink. Smells of rotten onion; toes webbed to the tip of the fifth; hind legs blotched.
 sevosus;6-11;build=rob dcol=black call="deep snore" cx=gopher;Dusky gopher. Dark and warty with dark-flecked belly. Harrison County, Mississippi.
 sphenocephalus;5-13;dcol=green/brown call="chuckle and squeaky balloon" cx=leopard;Southern leopard. Pointed snout, unbroken folds, light spot at the centre of the eardrum, few spots on sides.
 sylvaticus;4-8;dors=plain dcol=brown eyemask=y call="soft duck-like quack" hab=forest;Wood. Dark robber's mask, white upper lip, tan to pink-brown. Eggs in large communal rafts.
@@ -132,3 +132,4 @@ multiplicata;4-6;dcol=brown call="slow rattling trill, over 1 second" cx=wspade;
 septentrionalis;4-14;call="raspy snore with clicks";Cuban treefrog, introduced. Largest treefrog here, huge pads, skin fused to the skull, faint X or blotches. Bluish leg bones in young.
 @Xenopus;skin=smooth par=none crest=none pads=none fold=none pupil=round spade=none dors=mottle dcol=olive vent=pale hab=pond aq=1;Single eggs on plants.;Clear, with two long barbels, head-down.
 laevis;5-14;call="metallic trill underwater";African clawed, introduced. Flat, no eyelids or tongue, black claws on three hind toes, stitch-like side marks.
+tropicalis;3-6;;Western clawed frog, introduced. Smaller than the African clawed frog, with a fourth claw on the hind foot and a longer tentacle below the eye. Tampa Bay area, Florida.

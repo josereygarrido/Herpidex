@@ -1,7 +1,7 @@
 """Openly licensed photos from observations whose notes mention the underside; candidates for the key's belly pictures, picked by eye afterwards. -> data/raw/undersides.json"""
 import requests, json, time
 from grid import ROOT
-SP = {s['n']: s for s in json.load(open(ROOT/'app/public/data/species.json'))['sp']}; S = requests.Session(); S.headers['User-Agent'] = 'Mozilla/5.0 (field guide build script)'; out = {}
+SP = {s['n']: s for s in json.load(open(ROOT/'app/public/data/species.json'))['sp']}; S = requests.Session(); S.headers['User-Agent'] = 'species-guide-builder/1.0 (automated)'; out = {}
 def get(u, **p):
     for k in range(4):
         r = S.get('https://api.inaturalist.org/v1/'+u, params=p, timeout=60)

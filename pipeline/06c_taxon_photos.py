@@ -2,7 +2,7 @@
 import requests, json, time
 from grid import ROOT
 P = json.load(open(ROOT/'data/raw/photos.json')); F = ROOT/'data/raw/taxon_photos.json'; D = json.load(open(F)) if F.exists() else {}
-S = requests.Session(); S.headers['User-Agent'] = 'Mozilla/5.0 (field guide build script)'; OK = {'cc-by', 'cc-by-nc', 'cc0', 'cc-by-sa', 'cc-by-nc-sa'}; ids = {v['t']: n for n, v in P.items() if v and n not in D}; L = list(ids)
+S = requests.Session(); S.headers['User-Agent'] = 'species-guide-builder/1.0 (automated)'; OK = {'cc-by', 'cc-by-nc', 'cc0', 'cc-by-sa', 'cc-by-nc-sa'}; ids = {v['t']: n for n, v in P.items() if v and n not in D}; L = list(ids)
 for i in range(0, len(L), 30):
     for k in range(4):
         r = S.get('https://api.inaturalist.org/v1/taxa/'+','.join(map(str, L[i:i+30])), timeout=60)

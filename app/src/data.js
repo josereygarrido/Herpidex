@@ -18,28 +18,32 @@ export function unpackRanges(meta, bytes) {
 }
 
 export async function load() {
-  const [sp, tree, rj, rb, ej, eb, cj, cb, hj, hb, places, parcas] = await Promise.all([get('species.json'), get('tree.json'), get('ranges.json'), get('ranges.bin', 'b'), get('eco.json'), get('eco.bin', 'b'), get('county.json'), get('county.bin', 'b'), get('huc8.json'), get('huc8.bin', 'b'), get('places.json'), get('parcas.json')]);
+  const [sp, tree, rj, rb, ej, eb, cj, cb, hj, hb, places, parcas] = await Promise.all([get('species.json'), get('tree.json'), get('ranges.json'), get('ranges.bin', 'b'), get('eco.json'), get('eco.bin', 'b'), get('county.json'), get('county.bin', 'b'), get('huc12.json'), get('huc12.bin', 'b'), get('places.json'), get('parcas.json')]);
   DB.chars = sp.chars; DB.sp = sp.sp; DB.by = new Map(sp.sp.map(s => [s.n, s])); DB.tree = tree; DB.grid = rj; DB.ranges = unpackRanges(rj, rb);
-  DB.eco = { ...ej, b: eb }; DB.county = { ...cj, b: cb }; DB.huc8 = { ...hj, b: hb }; DB.places = places; DB.parcas = parcas; DB.tip = new Map(); tree.forEach((n, i) => n[3] && DB.tip.set(n[3], i));
+  DB.eco = { ...ej, b: eb }; DB.county = { ...cj, b: cb }; DB.huc = { ...hj, b: hb, delta: true }; DB.places = places; DB.parcas = parcas; DB.tip = new Map(); tree.forEach((n, i) => n[3] && DB.tip.set(n[3], i));
   DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({}));
 }
 
 /* ---- area rasters ---- */
+/** Reads one row's runs. The watershed file stores each id as the difference from the run before it. */
+function runs(L, r) { const next = reader(L.b, L.off[r]), n = next(); let id = 0; return { n, len: next, id: L.delta ? () => { const v = next(); return id += v % 2 ? -(v + 1) / 2 : v / 2; } : next }; }
 export function unitAt(L, lat, lng) {
   const r = Math.floor((TOP - lat) / RES), c = Math.floor((lng - LEFT) / RES); if (r < 0 || r >= L.off.length || c < 0) return -1;
-  const next = reader(L.b, L.off[r]); let n = next(), x = 0; while (n--) { x += next(); const id = next(); if (c < x) return id - 1; } return -1;
+  const q = runs(L, r); let n = q.n, x = 0; while (n--) { x += q.len(); const id = q.id(); if (c < x) return id - 1; } return -1;
 }
+/** Name of a watershed from its 6-, 8-, 10- or 12-digit code. */
+export function hucName(code) { if (code.length < 12) return DB.huc.n[code.length]?.[code] || ''; const U = DB.huc.u; let lo = 0, hi = U.length - 1; while (lo <= hi) { const m = (lo + hi) >> 1; if (U[m][0] === code) return U[m][1]; if (U[m][0] < code) lo = m + 1; else hi = m - 1; } return ''; }
 export function unitNear(L, lat, lng) { for (let k = 0; k < 8; k++) for (const [a, b] of [[0, 0], [k, 0], [-k, 0], [0, k], [0, -k], [k, k], [-k, -k], [k, -k], [-k, k]]) { const u = unitAt(L, lat + a * RES, lng + b * RES); if (u >= 0) return u; } return -1; }
 
 /** Species of a whole area: every range cell the area touches, plus how much of the area each species covers. */
 export function scanArea(L, hit) {
   const { nx, ny, d } = DB.grid, k = Math.round(d / RES), mask = new Uint8Array(nx * ny), eco = new Map(); let sx = 0, sy = 0, n = 0, box = [999, 999, -999, -999]; const row = new Int32Array(6000);
   for (let r = 0; r < L.off.length; r++) {
-    const next = reader(L.b, L.off[r]); let m = next(), x = 0, any = false;
+    const q = runs(L, r); let m = q.n, x = 0, any = false;
     while (m--) {
-      const len = next(), id = next();
+      const len = q.len(), id = q.id();
       if (id && hit(id - 1)) {
-        if (!any && r % 3 === 1) { row.fill(0); const e = reader(DB.eco.b, DB.eco.off[r]); let q = e(), z = 0; while (q--) { const l = e(), i = e(); if (i) row.fill(i, z, z + l); z += l; } }
+        if (!any && r % 3 === 1) { row.fill(0); const e = reader(DB.eco.b, DB.eco.off[r]); let w = e(), z = 0; while (w--) { const l = e(), i = e(); if (i) row.fill(i, z, z + l); z += l; } }
         any = true; const gr = Math.floor(r / k); for (let c = Math.floor(x / k); c <= Math.floor((x + len - 1) / k); c++) if (gr < ny && c < nx) mask[gr * nx + c] = 1;
         if (r % 3 === 1) for (let c = x; c < x + len; c += 3) if (row[c]) eco.set(row[c] - 1, (eco.get(row[c] - 1) || 0) + 1);
         const la = TOP - (r + .5) * RES, lo = LEFT + (x + len / 2) * RES; sx += lo * len; sy += la * len; n += len; box = [Math.min(box[0], LEFT + x * RES), Math.min(box[1], la), Math.max(box[2], LEFT + (x + len) * RES), Math.max(box[3], la)];
@@ -49,13 +53,21 @@ export function scanArea(L, hit) {
   }
   return { mask, lat: sy / n, lng: sx / n, box, eco: [...eco].sort((a, b) => b[1] - a[1]).map(e => e[0]), km2: n * 1.236 * Math.cos(sy / n * Math.PI / 180) };
 }
+/** Every range cell that a circle around a point touches. */
+export function circle(lat, lng, km) {
+  const { nx, ny, d, w, n } = DB.grid, mask = new Uint8Array(nx * ny), ky = 110.95, kx = 111.32 * Math.cos(lat * RAD), dr = Math.ceil(km / ky / d) + 1, dc = Math.ceil(km / kx / d) + 1, r0 = Math.floor((n - lat) / d), c0 = Math.floor((lng - w) / d);
+  for (let r = Math.max(0, r0 - dr); r <= Math.min(ny - 1, r0 + dr); r++) for (let c = Math.max(0, c0 - dc); c <= Math.min(nx - 1, c0 + dc); c++) {
+    const x = Math.max(0, w + c * d - lng, lng - w - (c + 1) * d) * kx, y = Math.max(0, n - (r + 1) * d - lat, lat - n + r * d) * ky; if (x * x + y * y <= km * km) mask[r * nx + c] = 1;
+  }
+  return mask;
+}
 // Grid values: 2 mapped, 3 introduced, 4 near a published record, 1 on a map older than the species' split, 5 same but not recorded from that state (drawn, never listed), 6 both 4 and an older map.
 const ORDER = [2, 3, 4, 1], better = (a, b) => !a || ORDER.indexOf(b) < ORDER.indexOf(a) ? b : a;
-export function speciesInMask(mask) {
+export function speciesInMask(mask, slivers = false) {
   const P = new Int32Array(mask.length + 1); for (let i = 0; i < mask.length; i++) P[i + 1] = P[i] + mask[i]; const total = P[mask.length], out = [];
   for (const [n, a] of DB.ranges) { const c = [0, 0, 0, 0, 0, 0, 0]; for (let i = 0; i < a.length; i += 3) { const k = P[a[i] + a[i + 1]] - P[a[i]]; if (k) c[a[i + 2] === 6 ? 4 : a[i + 2]] += k; } if (!(c[1] + c[2] + c[3] + c[4]) || !DB.by.has(n)) continue;
     // Cells are about 5 km wide, so a big area's border touches ranges that lie outside it. Drop those slivers unless the area holds a fair part of the species' own range.
-    const top = ORDER.find(s => c[s]), k = c[top]; if (total > 60) { let own = 0; for (let i = 0; i < a.length; i += 3) if ((a[i + 2] === 6 ? 4 : a[i + 2]) === top) own += a[i + 1]; if (k / own < .1 && (top === 1 ? k / total < .03 : k <= 3)) continue; }
+    const top = ORDER.find(s => c[s]), k = c[top]; if (total > 60 && !slivers) { let own = 0; for (let i = 0; i < a.length; i += 3) if ((a[i + 2] === 6 ? 4 : a[i + 2]) === top) own += a[i + 1]; if (k / own < .1 && (top === 1 ? k / total < .03 : k <= 3)) continue; }
     out.push({ n, st: top, share: k / total }); }
   return out;
 }
