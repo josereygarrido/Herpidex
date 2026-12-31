@@ -1,0 +1,83 @@
+{
+ "_about": "Recordings chosen by hand. iNaturalist files the three Pacific chorus frogs together as Pseudacris regilla, so each of these comes from a place where the published maps show only one of them. The last item is that place.",
+ "calls": {
+  "Pseudacris sierra": [
+   [
+    "https://static.inaturalist.org/sounds/325967.wav",
+    "cc-by-nc",
+    "samzanita",
+    100350627,
+    "audio/x-wav",
+    "San Francisco, California"
+   ],
+   [
+    "https://static.inaturalist.org/sounds/1732530.m4a",
+    "cc-by-nc",
+    "Kellie Uyeda",
+    333451942,
+    "audio/mp4",
+    "Elkhorn, California"
+   ],
+   [
+    "https://static.inaturalist.org/sounds/1587484.mp3",
+    "cc-by-nc",
+    "philipmeyer",
+    302422599,
+    "audio/mpeg",
+    "Pacific Grove, California"
+   ]
+  ],
+  "Pseudacris hypochondriaca": [
+   [
+    "https://static.inaturalist.org/sounds/1044009.m4a",
+    "cc-by",
+    "Eric Alan Isaacson",
+    216446466,
+    "audio/mp4",
+    "San Diego, California"
+   ],
+   [
+    "https://static.inaturalist.org/sounds/890619.m4a",
+    "cc-by-nc",
+    "David Tokar",
+    198542348,
+    "audio/mp4",
+    "Redlands, California"
+   ],
+   [
+    "https://static.inaturalist.org/sounds/1098885.m4a",
+    "cc-by-nc",
+    "jkharasch",
+    223476770,
+    "audio/mp4",
+    "Thousand Oaks, California"
+   ]
+  ],
+  "Pseudacris regilla": [
+   [
+    "https://static.inaturalist.org/sounds/1488579.m4a",
+    "cc0",
+    "Collier Sparks",
+    284621766,
+    "audio/mp4",
+    "Seattle, Washington"
+   ],
+   [
+    "https://static.inaturalist.org/sounds/593780.mp3",
+    "cc-by",
+    "Tuoichen",
+    148206960,
+    "audio/mpeg",
+    "King County, Washington"
+   ],
+   [
+    "https://static.inaturalist.org/sounds/583904.m4a",
+    "cc-by-nc",
+    "Zach Hawn",
+    146384128,
+    "audio/mp4",
+    "Pierce County, Washington"
+   ]
+  ]
+ }
+}

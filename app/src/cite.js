@@ -30,14 +30,14 @@ const entry = (n, e, ch) => {
 /** Body of the citation card for one answer: papers for up to four species in play, or where to check. */
 export function body(ch, st, list, label) {
   const got = list.flatMap(n => proof(n, ch, st).map(e => [n, e])), shown = got.slice(0, 4), s = DB.by.get(list[0]);
-  return `<p class="ct">${esc(label)}</p>${shown.length ? `<ul>${shown.map(x => entry(...x, ch)).join('')}</ul>${got.length > 4 ? `<p class="soft">Papers cover ${got.length} of the ${list.length} species.</p>` : ''}` : `<p><b>No paper linked yet.</b> General knowledge, needs checking.</p>${s ? `<p>Check ${accounts(s)}</p>` : ''}`}`;
+  return `<p class="ct">${esc(label)}</p>${shown.length ? `<ul>${shown.map(x => entry(...x, ch)).join('')}</ul>${got.length > 4 ? `<p class="soft">Papers cover ${got.length} of the ${list.length} species.</p>` : ''}` : `<p><b>No source found.</b> The papers, books and species accounts searched in December 2026 do not state it, so treat it as unconfirmed.</p>${s ? `<p>Check ${accounts(s)}</p>` : ''}`}`;
 }
 /** The paper behind a species the published tree leaves out. */
 export const placed = n => { const r = DB.cite.rel?.[n], s = DB.by.get(n); return r == null ? '' : `<p class="cites">${esc(s.c)} (<i>${esc(n)}</i>): ${r ? `“${esc(r[1])}” ${refLine(DB.cite.src[r[0]])}` : 'no paper was found that settles its place. Searched December 2026.'}</p>`; };
 const CARDS = []; export const clearCards = () => { CARDS.length = 0; };
 /** Attributes that make any element show a citation card; `make` builds the HTML when it opens. */
 export const card = make => `data-cite="${CARDS.push(make) - 1}"`;
-export const mark = (make, has) => `<button class="src${has ? '' : ' un'}" ${card(make)} aria-label="${has ? 'Source' : 'No source linked yet'}">${has ? 'Source' : 'Unsourced'}</button>`;
+export const mark = (make, has) => `<button class="src${has ? '' : ' un'}" ${card(make)} aria-label="${has ? 'Source' : 'No source found'}">${has ? 'Source' : 'No source found'}</button>`;
 let box, tm, from;
 const shut = () => { clearTimeout(tm); if (box) box.hidden = true; from = null; };
 function open(el) {

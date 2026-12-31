@@ -79,5 +79,5 @@ for n, p in got.items():
     if p and not (have.get(n) == [i, 2] and f.exists()): cut(ImageOps.exif_transpose(Image.open(p)).convert('RGB'), box.get(str(i)), 1, 1.06, .3).resize((168, 168), Image.LANCZOS).save(f, 'WEBP', quality=70); have[n] = [i, 2]
 json.dump(have, open(log, 'w'))
 c = ROOT/'data/raw/calls.json'
-if c.exists(): json.dump({k: v for k, v in json.load(open(c)).items() if v}, open(ROOT/'app/public/data/calls.json', 'w'), separators=(',', ':'), ensure_ascii=False)
+if c.exists(): json.dump({k: v for k, v in {**json.load(open(c)), **json.load(open(ROOT/'data/curated/calls_extra.json'))['calls']}.items() if v}, open(ROOT/'app/public/data/calls.json', 'w'), separators=(',', ':'), ensure_ascii=False)
 print('species with photos', len(out), 'photos', sum(len(x) for v in out.values() for x in v.values()), 'thumbs', sum(1 for v in have.values() if v), 'few', [n for n, v in out.items() if len(v.get('a', [])) < 3])

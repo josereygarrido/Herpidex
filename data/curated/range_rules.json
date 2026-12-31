@@ -853,8 +853,11 @@
  },
  "notes": {
   "Aspidoscelis neavesi": "Laboratory-origin species; not known in the wild.",
-  "Aspidoscelis priscillae": "Laboratory-origin species; not known in the wild.",
-  "Aspidoscelis townsendae": "Laboratory-origin species; not known in the wild."
+  "Aspidoscelis priscillae": "Laboratory-origin species, so it has no wild range. Barley and Cole 2025, BioScience, doi:10.1093/biosci/biaf010.",
+  "Aspidoscelis townsendae": "Laboratory-origin species, so it has no wild range. Barley and Cole 2025, BioScience, doi:10.1093/biosci/biaf010.",
+  "Gopherus flavomarginatus": "No wild U.S. population. Captive and released animals live on the Armendaris and Ladder ranches in Sierra and Socorro counties; the wild range is the desert grassland of Chihuahua, Coahuila and Durango. U.S. Fish and Wildlife Service, Safe Harbor Agreement, 2023, pp. 4–9.",
+  "Hydrophis platurus": "Open sea of the tropical Pacific and Indian oceans. In California a rare stray on the beaches of San Diego, Orange and Ventura counties, mostly in strong El Niño years; the first was at San Clemente in 1972 (Pickwell, Bezy and Fitch 1983, California Fish and Game 69: 172–177).",
+  "Desmognathus cheaha": "Two separate areas: the Ridge and Valley, Talladega Uplands and nearby Piedmont of western Georgia and east-central Alabama, and the Red Hills of Alabama. Isolated in Autauga County, Alabama, and Escambia County, Florida, where it may be gone. Pyron and others 2023, Systematic Biology 72: 179–197, as summarized by Amphibian Species of the World."
  },
  "states_extra": {
   "Eleutherodactylus campi": [
@@ -862,6 +865,11 @@
   ],
   "Lampropeltis nigrita": [
    "AZ"
+  ],
+  "Desmognathus cheaha": [
+   "AL",
+   "FL",
+   "GA"
   ]
  },
  "gbif_names": {
