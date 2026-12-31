@@ -28,7 +28,7 @@ test('a drawn area lists what a circle of the same size lists', () => { const a 
 test('federal listings under old names reach the species', () => { for (const [n, k] of [['Anaxyrus houstonensis', 'Endangered'], ['Gambelia sila', 'Endangered'], ['Lithobates chiricahuensis', 'Threatened'], ['Lithobates sevosus', 'Endangered'], ['Plestiodon reynoldsi', 'Threatened'], ['Gopherus agassizii', 'Threatened'], ['Dermochelys coriacea', 'Endangered']]) assert.ok(DB.status.sp[n].f?.some(f => f[0] === k), n); });
 
 test('every lower 48 state has a dated legal source, and its species are in the guide', () => {
-  const { law } = read('status.json'), names = new Set(read('species.json').sp.map(s => s.n));
+  const { law } = DB.status;
   assert.equal(Object.keys(law).length, 48);
-  for (const [q, L] of Object.entries(law)) { assert.ok(L.by && L.y && /^https:/.test(L.u), q); for (const [n, v] of Object.entries(L.sp)) assert.ok(names.has(n) && v, `${q} ${n}`); }
+  for (const [q, L] of Object.entries(law)) { assert.ok(L.by && L.y && /^https:/.test(L.u), q); for (const [n, v] of Object.entries(L.sp)) assert.ok(DB.by.has(n) && v, `${q} ${n}`); }
 });
