@@ -45,8 +45,9 @@ export function hasPlace(b) {
 }
 /** Redraws the picture, which leaves out everything the camera wrote into the file, its location included. */
 async function clean(file) {
-  const im = await createImageBitmap(file, { imageOrientation: 'from-image' }), k = Math.min(1, 2400 / Math.max(im.width, im.height)), c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
-  c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); im.close(); return new Promise((ok, no) => c.toBlob(b => b ? ok(b) : no(new Error('unreadable')), 'image/jpeg', .9));
+  const im = new Image(), u = URL.createObjectURL(file); im.src = u; try { await im.decode(); } catch { throw new Error('unreadable'); } finally { URL.revokeObjectURL(u); } // an image element turns the picture upright on every web view
+  const W = im.naturalWidth, H = im.naturalHeight, k = Math.min(1, 2400 / Math.max(W, H)), c = document.createElement('canvas'); c.width = Math.round(W * k); c.height = Math.round(H * k);
+  c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); return new Promise((ok, no) => c.toBlob(b => b ? ok(b) : no(new Error('unreadable')), 'image/jpeg', .9));
 }
 const forgetUrl = k => { if (URLS.has(k)) { URL.revokeObjectURL(URLS.get(k)); URLS.delete(k); } };
 export async function add(k, file, by) {
