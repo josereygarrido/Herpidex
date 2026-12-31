@@ -48,6 +48,15 @@
 ]
 ],
 [
+"Agama picticauda",
+"dcol",
+[
+"black",
+"brown",
+"grey"
+]
+],
+[
 "Ambystoma bishopi",
 "vent",
 [
@@ -157,10 +166,24 @@
 ]
 ],
 [
+"Aneides ferreus",
+"vent",
+[
+"pale"
+]
+],
+[
 "Anniella alexanderae",
 "belly",
 [
 "grey"
+]
+],
+[
+"Anniella campi",
+"belly",
+[
+"yel"
 ]
 ],
 [
@@ -183,6 +206,14 @@
 "dcol",
 [
 "brown"
+]
+],
+[
+"Anolis chlorocyanus",
+"belly",
+[
+"yel",
+"plain"
 ]
 ],
 [
@@ -238,6 +269,13 @@
 ]
 ],
 [
+"Aspidoscelis laredoensis",
+"dcol",
+[
+"green"
+]
+],
+[
 "Aspidoscelis neotesselatus",
 "dcol",
 [
@@ -261,6 +299,52 @@
 ]
 ],
 [
+"Aspidoscelis tesselatus",
+"patt",
+[
+"bars",
+"spots"
+]
+],
+[
+"Aspidoscelis tigris",
+"patt",
+[
+"bars",
+"spots",
+"net"
+]
+],
+[
+"Batrachoseps campi",
+"dors",
+[
+"blotch"
+]
+],
+[
+"Batrachoseps diabolicus",
+"vent",
+[
+"blk",
+"dark"
+]
+],
+[
+"Batrachoseps gabrieli",
+"dcol",
+[
+"black"
+]
+],
+[
+"Batrachoseps gabrieli",
+"dors",
+[
+"stripe"
+]
+],
+[
 "Batrachoseps gavilanensis",
 "dcol",
 [
@@ -274,6 +358,21 @@
 [
 "red",
 "brown"
+]
+],
+[
+"Batrachoseps major",
+"dors",
+[
+"stripe"
+]
+],
+[
+"Batrachoseps major",
+"vent",
+[
+"grey",
+"pale"
 ]
 ],
 [
@@ -292,10 +391,26 @@
 ]
 ],
 [
+"Boa constrictor",
+"patt",
+[
+"blotch",
+"bands"
+]
+],
+[
 "Cemophora lineri",
 "patt",
 [
 "blotch"
+]
+],
+[
+"Chamaeleo calyptratus",
+"patt",
+[
+"stripe",
+"spots"
 ]
 ],
 [
@@ -348,11 +463,36 @@
 ]
 ],
 [
+"Crotalus stephensi",
+"dcol",
+[
+"brown",
+"grey"
+]
+],
+[
+"Crotalus stephensi",
+"patt",
+[
+"bands",
+"blotch"
+]
+],
+[
 "Cryptobranchus alleganiensis",
 "dcol",
 [
 "grey",
 "brown"
+]
+],
+[
+"Ctenosaura similis",
+"dcol",
+[
+"grey",
+"brown",
+"black"
 ]
 ],
 [
@@ -483,6 +623,42 @@
 ]
 ],
 [
+"Dicamptodon copei",
+"dors",
+[
+"blotch"
+]
+],
+[
+"Dicamptodon copei",
+"gill",
+[
+"y"
+]
+],
+[
+"Dicamptodon copei",
+"vent",
+[
+"grey"
+]
+],
+[
+"Drymarchon melanurus",
+"belly",
+[
+"blk",
+"dark"
+]
+],
+[
+"Drymobius margaritiferus",
+"patt",
+[
+"net"
+]
+],
+[
 "Dryophytes avivoca",
 "dors",
 [
@@ -531,6 +707,13 @@
 ],
 [
 "Elgaria panamintina",
+"belly",
+[
+"midline"
+]
+],
+[
+"Elgaria panamintina",
 "dcol",
 [
 "yellow"
@@ -561,6 +744,13 @@
 ],
 [
 "Eurycea latitans",
+"build",
+[
+"rob"
+]
+],
+[
+"Eurycea latitans",
 "dors",
 [
 "spots"
@@ -576,10 +766,25 @@
 ],
 [
 "Eurycea neotenes",
+"build",
+[
+"rob"
+]
+],
+[
+"Eurycea neotenes",
 "tail",
 [
 "fin",
 "keel"
+]
+],
+[
+"Eurycea paludicola",
+"dcol",
+[
+"brown",
+"yellow"
 ]
 ],
 [
@@ -644,6 +849,15 @@
 ],
 [
 "Eurycea tynerensis",
+"dors",
+[
+"stripe",
+"flecks",
+"mottle"
+]
+],
+[
+"Eurycea tynerensis",
 "tail",
 [
 "fin",
@@ -666,6 +880,13 @@
 ],
 [
 "Eurycea waterlooensis",
+"dors",
+[
+"spots"
+]
+],
+[
+"Eurycea waterlooensis",
 "tail",
 [
 "fin",
@@ -677,6 +898,13 @@
 "dcol",
 [
 "grey"
+]
+],
+[
+"Gekko badenii",
+"patt",
+[
+"bands"
 ]
 ],
 [
@@ -908,6 +1136,14 @@
 ],
 [
 "Hemidactylus frenatus",
+"patt",
+[
+"spots",
+"stripe"
+]
+],
+[
+"Hemidactylus frenatus",
 "scal",
 [
 "tubercle",
@@ -930,11 +1166,32 @@
 ]
 ],
 [
+"Holbrookia elegans",
+"patt",
+[
+"blotch"
+]
+],
+[
 "Holbrookia propinqua",
 "scal",
 [
 "keeled",
 "granular"
+]
+],
+[
+"Hydromantes brunus",
+"dors",
+[
+"plain"
+]
+],
+[
+"Hydromantes platycephalus",
+"vent",
+[
+"dark"
 ]
 ],
 [
@@ -966,6 +1223,13 @@
 "crest",
 [
 "strong"
+]
+],
+[
+"Indotyphlops braminus",
+"belly",
+[
+"pale"
 ]
 ],
 [
@@ -1004,6 +1268,13 @@
 [
 "plate",
 "yel"
+]
+],
+[
+"Lampropeltis alterna",
+"belly",
+[
+"spot"
 ]
 ],
 [
@@ -1086,6 +1357,13 @@
 ],
 [
 "Lampropeltis nigrita",
+"belly",
+[
+"blk"
+]
+],
+[
+"Lampropeltis nigrita",
 "rows",
 [
 "19-25"
@@ -1110,6 +1388,13 @@
 "rows",
 [
 "23-25"
+]
+],
+[
+"Lampropeltis splendida",
+"belly",
+[
+"blk"
 ]
 ],
 [
@@ -1139,6 +1424,20 @@
 [
 "grey",
 "blue"
+]
+],
+[
+"Leiocephalus schreibersii",
+"fold",
+[
+"y"
+]
+],
+[
+"Leiolepis rubritaeniata",
+"patt",
+[
+"net"
 ]
 ],
 [
@@ -1302,8 +1601,7 @@
 "vent",
 [
 "spot",
-"mott",
-"pale"
+"grey"
 ]
 ],
 [
@@ -1314,10 +1612,59 @@
 ]
 ],
 [
+"Nerodia floridana",
+"rows",
+[
+"27"
+]
+],
+[
+"Notophthalmus viridescens",
+"dcol",
+[
+"red",
+"olive",
+"orange"
+]
+],
+[
+"Pantherophis alleghaniensis",
+"belly",
+[
+"mott"
+]
+],
+[
 "Pantherophis emoryi",
 "rows",
 [
 "25-31"
+]
+],
+[
+"Pantherophis quadrivittatus",
+"dcol",
+[
+"black",
+"yellow",
+"grey",
+"brown"
+]
+],
+[
+"Pantherophis quadrivittatus",
+"patt",
+[
+"plain",
+"stripe",
+"blotch"
+]
+],
+[
+"Phaeognathus hubrichti",
+"vent",
+[
+"dark"
 ]
 ],
 [
@@ -1329,10 +1676,33 @@
 ]
 ],
 [
+"Phyllodactylus nocticolus",
+"patt",
+[
+"spots"
+]
+],
+[
+"Pituophis ruthveni",
+"belly",
+[
+"blk",
+"spot"
+]
+],
+[
 "Pituophis ruthveni",
 "rows",
 [
 "33"
+]
+],
+[
+"Plestiodon gilberti",
+"patt",
+[
+"plain",
+"spots"
 ]
 ],
 [
@@ -1368,10 +1738,24 @@
 ]
 ],
 [
+"Plethodon asupak",
+"dors",
+[
+"stripe"
+]
+],
+[
 "Plethodon aureolus",
 "build",
 [
 "slim"
+]
+],
+[
+"Plethodon caddoensis",
+"vent",
+[
+"dark"
 ]
 ],
 [
@@ -1475,6 +1859,14 @@
 ]
 ],
 [
+"Plethodon idahoensis",
+"dcol",
+[
+"black",
+"brown"
+]
+],
+[
 "Plethodon jordani",
 "build",
 [
@@ -1518,10 +1910,25 @@
 ]
 ],
 [
+"Plethodon meridianus",
+"vent",
+[
+"dark"
+]
+],
+[
 "Plethodon metcalfi",
 "build",
 [
 "slim"
+]
+],
+[
+"Plethodon metcalfi",
+"dors",
+[
+"flecks",
+"plain"
 ]
 ],
 [
@@ -1564,6 +1971,13 @@
 "build",
 [
 "slim"
+]
+],
+[
+"Plethodon ouachitae",
+"dors",
+[
+"spots"
 ]
 ],
 [
@@ -1619,6 +2033,21 @@
 ]
 ],
 [
+"Plethodon serratus",
+"vent",
+[
+"mott"
+]
+],
+[
+"Plethodon sherando",
+"vent",
+[
+"salt",
+"mott"
+]
+],
+[
 "Plethodon shermani",
 "build",
 [
@@ -1631,6 +2060,13 @@
 [
 "spots",
 "plain"
+]
+],
+[
+"Plethodon stormi",
+"vent",
+[
+"grey"
 ]
 ],
 [
@@ -1804,6 +2240,14 @@
 ]
 ],
 [
+"Rena segrega",
+"dcol",
+[
+"pink",
+"brown"
+]
+],
+[
 "Rhinella horribilis",
 "dors",
 [
@@ -1866,10 +2310,25 @@
 ]
 ],
 [
+"Sceloporus bimaculosus",
+"patt",
+[
+"spots"
+]
+],
+[
 "Sceloporus cyanogenys",
 "patt",
 [
 "bands",
+"spots"
+]
+],
+[
+"Sceloporus jarrovii",
+"patt",
+[
+"net",
 "spots"
 ]
 ],
@@ -1915,6 +2374,15 @@
 [
 "plain",
 "flecks"
+]
+],
+[
+"Siren nettingi",
+"dcol",
+[
+"olive",
+"brown",
+"grey"
 ]
 ],
 [
@@ -2052,6 +2520,13 @@
 ]
 ],
 [
+"Thamnophis butleri",
+"belly",
+[
+"yel"
+]
+],
+[
 "Thamnophis couchii",
 "patt",
 [
@@ -2154,6 +2629,21 @@
 ]
 ],
 [
+"Uta stansburiana",
+"patt",
+[
+"blotch",
+"spots"
+]
+],
+[
+"Varanus niloticus",
+"patt",
+[
+"bands"
+]
+],
+[
 "Xantusia bezyi",
 "dcol",
 [
@@ -2166,6 +2656,14 @@
 [
 "blotch",
 "spots"
+]
+],
+[
+"Xantusia riversiana",
+"patt",
+[
+"net",
+"stripe"
 ]
 ]
 ]
