@@ -873,6 +873,13 @@
 ]
 ],
 [
+"Drymarchon couperi",
+"head",
+[
+"wide"
+]
+],
+[
 "Drymarchon melanurus",
 "belly",
 [
@@ -1942,6 +1949,22 @@
 ]
 ],
 [
+"Micrurus fulvius",
+"pupil",
+[
+"round",
+"vert"
+]
+],
+[
+"Micrurus tener",
+"pupil",
+[
+"round",
+"vert"
+]
+],
+[
 "Necturus alabamensis",
 "dors",
 [
@@ -2703,6 +2726,34 @@
 ]
 ],
 [
+"Salvadora deserticola",
+"head",
+[
+"wide"
+]
+],
+[
+"Salvadora grahamiae",
+"head",
+[
+"wide"
+]
+],
+[
+"Salvadora hexalepis",
+"head",
+[
+"wide"
+]
+],
+[
+"Salvadora lineata",
+"head",
+[
+"wide"
+]
+],
+[
 "Scaphiopus hurterii",
 "crest",
 [
@@ -2905,6 +2956,13 @@
 [
 "stripe",
 "spots"
+]
+],
+[
+"Storeria occipitomaculata",
+"head",
+[
+"wide"
 ]
 ],
 [
