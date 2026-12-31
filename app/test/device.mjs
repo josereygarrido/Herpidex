@@ -46,6 +46,8 @@ await p.evaluate(() => { HX.S.base = 'topo'; HX.S.mview = 'area'; }); await go('
 // Back must leave the key. The app counts the presses that reach it, which tells a press the emulator lost from one the app ignored
 await go('here'); await go('key'); await p.evaluate(() => { window.backs = 0; document.addEventListener('backbutton', () => { window.backs++; }); }); let back = '#key';
 for (let k = 1; k <= 3 && back === '#key'; k++) {
+  // Another app's "isn't responding" box, opened before those boxes were turned off, holds the focus and takes the key press: close that app
+  const stuck = tryAdb('shell', 'dumpsys', 'window').match(/mCurrentFocus=.*Application Not Responding: ([\w.]+)/)?.[1]; if (stuck) { console.log('not responding:', stuck); assert.notEqual(stuck, PK); adb('shell', 'am', 'force-stop', stuck); await wait(2000); }
   const t1 = Date.now(); adb('shell', 'input', 'keyevent', '4'); while (back === '#key' && Date.now() - t1 < 6000) { await wait(250); back = await p.evaluate(() => location.hash); }
   const got = await p.evaluate(() => window.backs); console.log(`Back press ${k}: ${back}, ${Date.now() - t1} ms, presses that reached the app: ${got}`); if (back !== '#key') break;
   shot(`x-back-${k}`); console.log(tryAdb('shell', 'dumpsys', 'window').split('\n').filter(l => /mCurrentFocus|mFocusedApp|mInputMethodTarget/.test(l)).join('\n'), '\n' + tryAdb('logcat', '-d', '-t', '400').split('\n').filter(l => /ANR|InputDispatcher|OnBack|BackNav|Capacitor|WindowManager/.test(l)).slice(-25).map(l => l.slice(0, 220)).join('\n')); if (got) break; // it arrived and nothing happened: a fault of the app
