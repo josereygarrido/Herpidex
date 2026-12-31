@@ -5,6 +5,9 @@ from grid import ROOT
 API = 'https://explorer.natureserve.org/api/data/'; OUT = ROOT/'data/raw/natureserve'; OUT.mkdir(parents=True, exist_ok=True)
 S = requests.Session(); S.headers['User-Agent'] = 'Herpidex-build/1.3'
 syn = json.load(open(ROOT/'data/curated/range_rules.json'))['synonyms']; SP = json.load(open(ROOT/'app/public/data/species.json'))['sp']
+# the same animal under another name, or as a subspecies, checked by eye
+EQ = {'Virginia striatula': 101293, 'Seminatrix pygaea': 103894, 'Aspidoscelis arizonae': 962003, 'Kinosternon hippocrepis': 106182, 'Salvadora deserticola': 101286,
+      'Rena segrega': 103468, 'Opheodrys carinatus': 1070646, 'Phelsuma grandis': 680079}
 def call(fn, *a, **k):
     for t in range(5):
         try:
@@ -25,7 +28,8 @@ if __name__ == '__main__':
     for i, s in enumerate(SP):
         f = OUT/(s['n'].replace(' ', '_')+'.json')
         if f.exists(): continue
-        for n in [s['n'], *syn.get(s['n'], [])]:
+        x = {'uniqueId': f"ELEMENT_GLOBAL.2.{EQ[s['n']]}"} if s['n'] in EQ else None; n, how = s['n'], 'other name'
+        for n in [] if x else [s['n'], *syn.get(s['n'], [])]:
             x, how = find(n); time.sleep(.25)
             if x: break
         if not x: miss.append(s['n']); continue
