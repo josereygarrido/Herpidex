@@ -681,7 +681,7 @@ function protection(s) {
 }
 /* ---------- when it is seen: reports by month, life stage and state ---------- */
 const LAT = { ME: 45, VT: 44, NH: 43.7, WA: 47.4, MT: 47, ND: 47.5, MN: 46, MI: 44.3, WI: 44.5, OR: 44, ID: 44.4, SD: 44.4, WY: 43, NY: 43, MA: 42.3, CT: 41.6, RI: 41.6, IA: 42, NE: 41.5, PA: 41, OH: 40.3, IN: 40, IL: 40, NJ: 40, UT: 39.3, NV: 39.3, CO: 39, KS: 38.5, MO: 38.4, WV: 38.6, MD: 39, DE: 39, DC: 38.9, VA: 37.5, KY: 37.5, CA: 37, TN: 35.8, NC: 35.5, OK: 35.5, AR: 34.8, NM: 34.4, AZ: 34.3, SC: 33.9, GA: 32.7, AL: 32.8, MS: 32.7, LA: 31, TX: 31.5, FL: 28.5 };
-const STAGES = s => [['adult', 'Adults and young'], ['larva', s.g === 'frog' ? 'Tadpoles' : 'Larvae'], ['egg', 'Eggs'], ['sound', 'Calls recorded']], HUE = ['a', 'b', 'c'];
+const STAGES = s => [['adult', 'Adults and unmarked reports'], ['larva', s.g === 'frog' ? 'Tadpoles' : 'Larvae'], ['egg', 'Eggs'], ['sound', 'Calls recorded']], HUE = ['a', 'b', 'c'];
 const placeName = k => k === 'US' ? 'All states' : ST[k] || k;
 /** Opening choice: the searched state, then the states farthest north and south with 100 reports or more. */
 function startPlaces(s) {

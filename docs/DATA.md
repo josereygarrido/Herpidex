@@ -88,7 +88,7 @@ A species is also listed within 25 km (15 miles) of museum specimens from two or
 
 `pipeline/30_season.py` and `30b_season_inat.py` count research-grade iNaturalist observations by month, state and life stage. Each month is divided by all iNaturalist observations of anything in that state and month, after the target-group correction of Phillips and others 2009, [doi 10.1890/07-2153.1](https://doi.org/10.1890/07-2153.1). Each line is then a share of its own best month. A line needs 30 reports, or 15 for eggs, larvae or calls. Lines with under 200 reports are smoothed over 3 months. On a species row, "high" is 60% of the best month or more, "fair" 25%, "low" 5%, and "near 0" below that.
 
-This measures reports, not true detection probability, which needs repeated surveys. Life stage is marked on a small share of observations.
+This measures reports, not true detection probability, which needs repeated surveys. Life stage is marked on a small share of observations, so the first graph is every report not marked as an egg or larva.
 
 ## Checking the range maps
 
