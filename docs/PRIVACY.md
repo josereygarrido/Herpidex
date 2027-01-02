@@ -11,14 +11,14 @@ Your life list, picks, places, editor notes, screenshots, voice recordings and a
 
 Herpidex uses your location when you ask for the species where you are, and the microphone when you record a note. Android asks for your permission first.
 
-Photos you add are saved without the camera's hidden data (EXIF). If you tick the box that keeps the location, only the location goes back in. Your notes go to the address in the box, which starts as the developer's. You can change it before sending.
+From version 1.5.0, photos you add are saved without the camera's hidden data (EXIF). If you tick the box that keeps the location, only the location goes back in. In earlier versions, ticking that box when you email or save your notes sends the camera's original file, with all its hidden data. From version 1.5.0, your notes go to the address in the box, which starts as the developer's. You can change it before sending.
 
 ## Backup with Google (optional)
 In versions that offer it, if you tap "Sign in with Google", Herpidex saves a copy in a hidden folder of your own Google Drive. The copy holds:
 - your life list with exact coordinates, dates, companions and notes
 - your picks and the place you are looking at
 - your editor notes, with their screenshots and recordings
-- photos you added, including the original file when it holds a location
+- photos you added, with their location if you chose to keep it
 
 Herpidex asks Google for one permission, `drive.appdata`, which covers that folder and no other file in your Drive. It shows your email address on the backup screen so you can tell which account is in use, and keeps it on your phone. The data goes between your phone and Google only. It is used for the backup alone, and is never sold, shared or used for advertising.
 
