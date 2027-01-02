@@ -286,9 +286,9 @@ function key() {
   const W = working(); if (!W.length) { V.key.innerHTML = `<div class="head pad"><h1>Key</h1>${edge(5)}</div>${nothing('key out')}`; return; }
   const k = S.key, gs = GR.filter(g => W.some(s => s.g === g)); if (!k.g && gs.length === 1) k.g = gs[0]; const [L, chars] = k.g ? placed(W.filter(s => s.g === k.g), DB.chars[k.g].chars) : [[], null];
   const groups = gs.length > 1 ? `<div class="chips" style="margin-top:14px">${gs.map(g => `<button class="chip" data-kg="${g}" aria-pressed="${k.g === g}">${animal(g)}${GN[g]} (${W.filter(s => s.g === g).length})</button>`).join('')}</div>` : '';
-  const modes = `<div class="seg">${[['step', 'Step by step'], ['whole', 'Whole key'], ['side', 'Side by side']].map(([m, t]) => `<button class="chip" data-mode="${m}" aria-pressed="${k.mode === m}">${t}</button>`).join('')}</div>`;
-  V.key.innerHTML = `<div class="head pad"><h1>Tell them apart</h1><p>${picking() ? 'Your picks' : `Species of ${esc(S.loc?.label)}`}</p>${useSeg()}${edge(5)}</div><div class="body pad">${k.g ? groups + modes + (k.mode === 'step' ? step(L, chars) : k.mode === 'side' ? side(L, chars) : whole(L, chars)) + need(L) : `<h2 class="q">What kind of animal is it?</h2>${groups}`}</div>`;
-  wireNeed(L); spin(); if (chars?.dist) base().then(() => minis(V.key));
+  const modes = `<div class="seg">${[['step', 'Step by step'], ['whole', 'Whole key'], ['side', 'Side by side'], ['all', 'All features']].map(([m, t]) => `<button class="chip" data-mode="${m}" aria-pressed="${k.mode === m}">${t}</button>`).join('')}</div>`;
+  V.key.innerHTML = `<div class="head pad"><h1>Tell them apart</h1><p>${picking() ? 'Your picks' : `Species of ${esc(S.loc?.label)}`}</p>${useSeg()}${edge(5)}</div><div class="body pad">${k.g ? groups + modes + (k.mode === 'step' ? step(L, chars) : k.mode === 'side' ? side(L, chars) : k.mode === 'all' ? all(L, chars) : whole(L, chars)) + need(L) : `<h2 class="q">What kind of animal is it?</h2>${groups}`}</div>`;
+  wireNeed(L); wireAll(); spin(); if (chars?.dist) base().then(() => minis(V.key));
 }
 /** The citation card of one answer: papers of the species in play, the pictured one first. */
 const srcMark = (f, has) => f ? Cite.mark(f, has) : '';
@@ -307,11 +307,11 @@ const REEL = []; let HOLD = matchMedia('(prefers-reduced-motion:reduce)').matche
 function reel(g, ch, st, label, L, ans) {
   if (ch === 'dist') return shot(g, ch, st, label, L, ans);
   const by = p => p.own ? 'your photo' : `photo ${esc(p.by)}, ${p.lic}`, Z = [], it = L.map(s => ({ s, p: Pics.photo(s, ch, st) })).sort((a, b) => !!b.p - !!a.p || !!b.p?.own - !!a.p?.own);
-  for (const x of it) { const f = DB.photos.p[x.s.n]?.a && D.photosOf(x.s.n)[0]; x.src = x.p?.src || (f ? `thumb/${slug(x.s.n)}.webp` : ''); x.z = Z.push(x.p ? { ...x.p, ans, cap: `<b>${esc(label)}</b>. ${brief(x.s)}, ${by(x.p)}` } : { need: [x.s], ch, st, ans, cap: `<b>${esc(label)}</b>. ${brief(x.s)}` }) - 1; }
-  const z = zput(Z), i = REEL.push({ it, at: 0, z, until: 0, part: Pics.part(g, ch) }) - 1, a = it[0];
+  for (const x of it) { const f = DB.photos.p[x.s.n]?.a && D.photosOf(x.s.n)[0]; x.src = x.p?.src || (f ? `thumb/${slug(x.s.n)}.webp` : ''); x.z = Z.push(!x.p && DB.chars[g].chars[ch]?.genus && f ? { ...f, src: x.src, ans, cap: `<b>${esc(label)}</b>. ${brief(x.s)}` } : x.p ? { ...x.p, ans, cap: `<b>${esc(label)}</b>. ${brief(x.s)}, ${by(x.p)}` } : { need: [x.s], ch, st, ans, cap: `<b>${esc(label)}</b>. ${brief(x.s)}` }) - 1; }
+  const z = zput(Z), i = REEL.push({ it, at: 0, z, until: 0, part: DB.chars[g].chars[ch]?.genus ? '' : Pics.part(g, ch) }) - 1, a = it[0];
   return `<div class="reel" data-reel="${i}"><button class="pic" data-z="${z}:0" aria-label="Magnify: ${esc(label)}"><span class="im">${pane(a, REEL[i], g)}</span></button><ul tabindex="0" aria-label="${L.length} species: ${esc(label)}">${it.map((x, j) => `<li${j ? '' : ' class="on"'}><a href="${link(x.s.n)}">${esc(x.s.c)}</a></li>`).join('')}</ul></div>`;
 }
-const pane = (x, R, g) => `${x.src ? `<img src="${x.src}" alt="${esc(x.s.c)}">` : animal(g || x.s.g)}<span class="mag">${icon('find')}</span>${x.p ? '' : `<em>${esc(R.part)} pic needed</em>`}${R.it.length > 1 ? `<span class="n">${R.it.indexOf(x) + 1}/${R.it.length}</span>` : ''}`;
+const pane = (x, R, g) => `${x.src ? `<img src="${x.src}" alt="${esc(x.s.c)}">` : animal(g || x.s.g)}<span class="mag">${icon('find')}</span>${x.p || !R.part ? '' : `<em>${esc(R.part)} pic needed</em>`}${R.it.length > 1 ? `<span class="n">${R.it.indexOf(x) + 1}/${R.it.length}</span>` : ''}`;
 function turn(el, j, roll = true) {
   const R = REEL[+el.dataset.reel]; if (!R || j === R.at) return; R.at = j; const x = R.it[j], u = $('ul', el), li = u.children[j]; $('.im', el).innerHTML = pane(x, R); $('.pic', el).dataset.z = `${R.z}:${x.z}`; for (const c of u.children) c.classList.toggle('on', c === li);
   if (roll) { u.scrollTo({ top: li.offsetTop - (u.clientHeight - li.offsetHeight) / 2, behavior: 'smooth' }); }
@@ -325,7 +325,7 @@ function whereText(s) { if (!S.res) return ''; const r = S.res.by.get(s.n); cons
 function end(C) {
   if (!C.length) return `<div class="end"><h2>No species fits all those answers</h2><p>Undo one answer above, or start over.</p></div>`;
   const one = C.length === 1, m = one ? null : D.mrca(C.map(s => s.n));
-  return `<div class="end"><h2>${one ? full(C[0]) : `${C.length} species left, too alike for this key`}</h2>${one ? '' : `<p style="margin-top:4px">They last shared an ancestor ${D.ageText(m)}.</p>`}<div class="cards">${C.slice(0, 24).map(s => `<div class="card">${show(s, 5)}<h3><a href="${link(s.n)}">${full(s)}</a></h3><p style="margin-top:5px">${prose(s.d, s.n.split(' ')[0])}</p><p style="margin-top:5px"><b>${whereText(s)}</b></p></div>`).join('')}</div>${one && C[0].x ? doubles(C[0]) : ''}</div>`;
+  return `<div class="end"><h2>${one ? full(C[0]) : `${C.length} species left, too alike for this key`}</h2>${one ? '' : `<p style="margin-top:4px">They last shared an ancestor ${D.ageText(m)}.</p>${twins(C)}`}<div class="cards">${C.slice(0, 24).map(s => `<div class="card">${show(s, 5)}<h3><a href="${link(s.n)}">${full(s)}</a></h3><p style="margin-top:5px">${prose(s.d, s.n.split(' ')[0])}</p><p style="margin-top:5px"><b>${whereText(s)}</b></p></div>`).join('')}</div>${one && C[0].x ? doubles(C[0]) : ''}</div>`;
 }
 const some = t => { const a = D.tips(t); return a.length <= 2 ? a.map(briefN).join(', ') : `${briefN(a[0])} and ${a.length - 1} more`; };
 function side(L, chars) {
@@ -594,8 +594,24 @@ function voice(s) {
 }
 function facts(s) {
   const def = DB.chars[s.g].chars, one = (q, a, c) => { const f = () => Cite.body(c, null, [s.n], q); return `<div ${c ? Cite.card(f) : ''}><dt>${esc(q)}</dt><dd>${esc(a)}${c && Cite.proof(s.n, c).length ? ` ${Cite.mark(f, 1)}` : ''}</dd></div>`; };
-  return `<dl class="facts">${one('Size', sizeText(s))}${Object.entries(s.t).filter(([c]) => def[c] && c !== 'hab' && c !== 'venom').map(([c, v]) => one(def[c].q.replace(/ \(.*\)/, ''), c === 'rows' ? v.join('/') : v.map(x => K.label(def[c], x)).join(' or '), c)).join('')}${s.t.hab ? one('Habitat', s.t.hab.map(x => def.hab.states[x]).join(', '), 'hab') : ''}</dl>`;
+  return `<dl class="facts">${one('Size', sizeText(s))}${Object.entries(s.t).filter(([c]) => def[c] && !def[c].genus && c !== 'hab' && c !== 'venom').map(([c, v]) => one(def[c].q.replace(/ \(.*\)/, ''), c === 'rows' ? v.join('/') : v.map(x => K.label(def[c], x)).join(' or '), c)).join('')}${s.t.hab ? one('Habitat', s.t.hab.map(x => def.hab.states[x]).join(', '), 'hab') : ''}</dl>`;
 }
+/** What sets a species apart inside its genus. */
+function marks(s) {
+  const def = DB.chars[s.g].chars, L = Object.keys(s.t).filter(c => def[c]?.genus), N = DB.notes.filter(n => n.sp.includes(s.n)); if (!L.length && !N.length) return '';
+  const row = c => { const f = () => Cite.body(c, null, [s.n], def[c].q); return `<div ${Cite.card(f)}><dt>${esc(def[c].q)}</dt><dd>${esc(s.t[c].map(x => def[c].states[x]).join(' or '))} ${Cite.mark(f, 1)}</dd></div>`; };
+  return `<div class="sec"><h2>Within <i>${esc(s.n.split(' ')[0])}</i></h2>${L.length ? `<dl class="facts">${L.map(row).join('')}</dl>` : ''}${twins([s], 1)}</div>`;
+}
+/** Groups no outward feature separates, with the page that says so. */
+const twins = (C, min = 2) => DB.notes.filter(n => C.filter(s => n.sp.includes(s.n)).length >= min).map(n => `<p class="twin"><b>${n.sp.map(x => esc(DB.by.get(x).c)).join(', ')}:</b> ${esc(n.t)} <span class="soft">${n.p[0] === 'e' ? 'Powell and others 2016' : 'Stebbins and McGinnis 2018'}, page ${n.p.slice(1)}.</span></p>`).join('');
+/** Every feature in the key for these species, searchable. */
+function all(L, chars) {
+  const F = Object.entries(chars).filter(([c, d]) => c !== 'dist' && !d.free && L.some(s => s.t[c])).map(([c, d]) => { const m = new Map(); for (const s of L) for (const v of s.t[c] || []) if (d.states?.[v]) m.set(v, [...m.get(v) || [], s]); return { c, d, m }; }).filter(x => x.m.size);
+  const text = ({ d, m }) => [d.q, d.genus || '', ...[...m].map(([v, b]) => `${d.states[v]} ${b.map(s => `${s.c} ${s.n}`).join(' ')}`)].join(' ').toLowerCase();
+  const line = (c, d) => ([v, b]) => `<div><dt>${esc(d.states[v])} ${srcMark(src(c, v, b, d.states[v]), proven(c, v, b))}</dt><dd>${b.map(s => `<a href="${link(s.n)}">${brief(s)}</a>`).join(', ')}</dd></div>`;
+  return `<label class="ff"><span class="soft">${F.length} features of ${L.length} species</span><input type="search" data-ff placeholder="Belly, throat, glass lizard" aria-label="Search features"></label>${F.map(x => `<details class="fx" data-t="${esc(text(x))}"><summary>${x.d.genus ? `<span><i>${esc(x.d.genus)}:</i> ${esc(x.d.q)}</span>` : esc(x.d.q)}</summary><dl>${[...x.m].map(line(x.c, x.d)).join('')}</dl></details>`).join('')}<p class="soft" data-fn hidden>No feature matches.</p>`;
+}
+const wireAll = () => { const q = $('[data-ff]', V.key); if (q) q.oninput = () => { const w = q.value.toLowerCase().split(' ').filter(Boolean); let n = 0; for (const d of $$('.fx', V.key)) { d.hidden = !w.every(x => d.dataset.t.includes(x)); n += !d.hidden; } $('[data-fn]', V.key).hidden = n > 0; }; };
 function belly(s) {
   const u = DB.under[s.n]; if (!u) return ''; const t = s.g === 'turtle' ? 'Plastron' : 'Belly', z = zput([{ src: u.f, big: u.url, cap: `<b>${t}</b>. ${full(s)}, photo ${esc(u.by)}, ${u.lic}` }]);
   return `<figure class="under"><button class="pic" data-z="${z}:0" aria-label="Magnify: ${t.toLowerCase()}"><img src="${u.f}" alt="${t} of ${esc(s.c)}"><span class="mag">${icon('find')}</span></button><figcaption><b>${t}.</b> Photo <a href="https://www.inaturalist.org/${u.obs ? `observations/${u.obs}` : `photos/${u.id}`}" target="_blank" rel="noopener">${esc(u.by)}</a>, ${u.lic}</figcaption></figure>`;
@@ -639,7 +655,7 @@ async function species(id) {
   const P = DB.photos.p[n] || {}, kinds = [['a', 'Adults'], ['j', 'Young'], ['l', s.g === 'frog' ? 'Tadpoles' : 'Larvae'], ['e', 'Eggs']].filter(([k]) => P[k]?.length), has = drawn(n);
   V.sp.innerHTML = `<div class="bar">${back}<button class="btn" data-pick="${esc(n)}" aria-pressed="${S.sel.has(n)}">${S.sel.has(n) ? 'Picked' : 'Pick'}</button></div><div class="body"><div id="slides">${show(s, 24, kinds[0]?.[0] || 'a')}</div><div class="pad">${kinds.length > 1 ? `<div class="kinds">${kinds.map(([k, t], i) => `<button class="chip" data-kind="${k}" aria-pressed="${!i}">${t} (${P[k].length})</button>`).join('')}</div>` : ''}
 <div class="names"><h1>${esc(s.c)}${s.al ? INV : ''}</h1><p class="sci">(${esc(s.n)})</p><p class="soft">${esc(s.a)}. ${esc(s.f)}${s.t.venom ? '. <b>Venomous</b>' : ''}</p></div><p class="lead">${prose(s.d, s.n.split(' ')[0])}</p>${S.res ? `<p class="flag"><b>${esc(S.loc.label)}:</b> ${whereText(s)}</p>` : ''}<div id="lifehere">${Life.form(n, lifeLoc(), icon)}</div>
-<div class="duo"><div><div class="sec"><h2>How to identify it</h2>${belly(s)}${facts(s)}<p class="soft small" style="margin-top:12px">${cited(s, 'd') ? `Summary at the top from ${cited(s, 'd')}. The table was compiled for this app. Use it as a guide.` : 'Compiled for this app. Use it as a guide.'}</p></div>${s.x ? doubles(s) : ''}${similar(s)}</div>
+<div class="duo"><div><div class="sec"><h2>How to identify it</h2>${belly(s)}${marks(s)}${facts(s)}<p class="soft small" style="margin-top:12px">${cited(s, 'd') ? `Summary at the top from ${cited(s, 'd')}. The table was compiled for this app. Use it as a guide.` : 'Compiled for this app. Use it as a guide.'}</p></div>${s.x ? doubles(s) : ''}${similar(s)}</div>
 <div><div class="sec"><h2>Range</h2>${has ? mini(n, 'wide') : ''}<p class="soft small" style="margin-top:8px">${srcText(s)}</p></div>${protection(s)}${voice(s)}<div class="sec"><h2>${s.g === 'frog' ? 'Eggs and tadpoles' : s.g === 'salamander' ? 'Eggs and larvae' : 'Eggs and young'}</h2>${young(s)}</div>${kin(s)}</div></div>
 <div id="lit" class="txt"></div><div class="sec txt" id="bg"></div><div class="sec"><h2>Name and sources</h2><p>Named by ${esc(s.a)}. Names follow the SSAR checklist. Accounts: ${Cite.accounts(s)}.</p>${s.ref?.length ? `<ul class="ref">${s.ref.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><div class="sec txt" id="arts"></div></div></div>`;
   literature(s, id); V.sp.scrollTop = 0; if (has) base().then(() => minis(V.sp));

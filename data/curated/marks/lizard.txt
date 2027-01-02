@@ -1,0 +1,314 @@
+# One genus at a time: "[genus] id weight question", then "answer: species". Page is that of each species' account, or @book+page.
+# "! species: text" = a pair no outward feature separates.
+[Ophisaurus] mid 5 Dark stripe down the middle of the back?
+Clear stripe or row of dashes: attenuatus
+Weak stripe or dashes: mimicus compressus
+No clear stripe: ventralis
+[Ophisaurus] low 5 Dark stripes below the side groove and under the tail?
+Yes, pale in old adults: attenuatus
+No: ventralis compressus
+[Ophisaurus] above 4 Dark stripes above the side groove?
+1 solid stripe on scale rows 3 and 4: compressus
+3 or 4 stripes or rows of spots: mimicus
+[Ophisaurus] brk 2 Tail breaks easily?
+Yes: attenuatus mimicus ventralis @e255
+No, it has no break points: compressus
+[Ophisaurus] gro 2 Scales along the side groove?
+97 or fewer: compressus mimicus
+98 or more: attenuatus ventralis
+[Anolis] bel 3 Belly scales? (hand lens)
+Ridged (keeled): carolinensis porcatus sagrei
+Smooth: chlorocyanus cristatellus cybotes distichus equestris garmani @e280
+[Anolis] tail 3 Tail shape in cross-section?
+Round: carolinensis porcatus chlorocyanus cybotes
+Flattened from side to side: sagrei cristatellus
+[Anolis] dew 4 Color of the male's throat fan?
+Pink, sometimes pale gray to purple: carolinensis porcatus
+Pale in front, dark purple to black behind: chlorocyanus
+Lemon yellow with an orange center: garmani
+Yellow: distichus cybotes
+Olive to mustard: cristatellus
+Very large, pink: equestris
+Orange-red with a pale edge: sagrei
+[Anolis] casq 4 Head with a raised bony helmet?
+Yes: equestris garmani
+No: carolinensis porcatus chlorocyanus sagrei cristatellus cybotes distichus @e280
+[Anolis] line 5 White or yellow line on the shoulder and under the eye?
+Yes: equestris
+No: garmani @e281
+! carolinensis porcatus: No outward feature is reliable. They need a DNA test. @e279
+[Plestiodon] row 3 Which scale row, counted from the middle of the back, holds the upper light stripe?
+Rows 2 and 3: skiltonianus
+Row 3: multivirgatus
+Rows 3 and 4: anthracinus fasciatus laticeps
+Row 4: callicephalus fasciatus laticeps septentrionalis
+Rows 4 and 5: septentrionalis inexpectatus
+Row 5: inexpectatus
+[Plestiodon] sub 5 Middle row of scales under the original tail?
+Wider than the rows beside it: fasciatus laticeps
+About the same width: inexpectatus
+[Plestiodon] lip 4 Upper lip scales in front of the lip scale that reaches the eye?
+4: fasciatus laticeps
+5: laticeps
+[Plestiodon] mid 4 Scale rows around the middle of the body?
+26 to 30: fasciatus
+30 to 32: laticeps
+[Plestiodon] chin 3 Scales behind the chin tip scale (postmentals)?
+1: anthracinus
+2: septentrionalis obsoletus fasciatus inexpectatus laticeps @e305
+[Plestiodon] obl 5 Scale rows on the sides?
+Slanting: obsoletus
+Level: multivirgatus skiltonianus gilberti callicephalus @w315
+[Plestiodon] ext 4 How far back do the light stripes run?
+Onto the tail: anthracinus septentrionalis skiltonianus
+End on the body: tetragrammus
+[Plestiodon] hl 4 Light lines on top of the head?
+2 lines, lost in old adults: fasciatus inexpectatus laticeps @e305
+Y-shaped mark: callicephalus
+None: anthracinus
+[Plestiodon] wide 4 Dark side stripe?
+More than 2 scales wide: anthracinus
+2 scales wide at most: septentrionalis
+[Plestiodon] yng 2 Head of a young skink?
+Black with white and orange spots: obsoletus
+Orange, black body: tetragrammus
+Light lines: fasciatus inexpectatus laticeps
+[Plestiodon] ulip 2 Usual number of upper lip scales?
+7: skiltonianus
+8: gilberti
+[Hemidactylus] pad 4 Pad under the fourth toe?
+Runs the full length of the toe: frenatus turcicus @e263
+Stops short of the tip: mabouia @e263
+[Hemidactylus] tub 4 Bumps on the back?
+Large, in 14 to 16 rows: turcicus @e263
+Ridged, in 16 to 20 rows: parvimaculatus
+Scattered: mabouia frenatus
+Small, in rows along the upper sides: garnotii
+None, smooth: platyurus
+[Hemidactylus] tail 4 Original tail?
+Ringed with enlarged spines: frenatus
+Flattened, spines only along the edges: garnotii
+Clearly flattened: platyurus
+[Hemidactylus] fold 5 Webbed toes and a skin fold along each side?
+Yes: platyurus
+No: frenatus turcicus mabouia garnotii parvimaculatus @e264
+[Tarentola] spot 5 White spots on the shoulders?
+4, edged with dark: annularis
+None: mauritanica
+[Tarentola] gap 3 Small scales between the large bumps on the back?
+4 or 5: mauritanica
+6 or 7: annularis
+[Sphaerodactylus] rows 3 Scales around the middle of the body?
+41 to 48: notatus
+57 to 73: argus
+[Sphaerodactylus] scal 4 Scales on the back? (hand lens)
+Ridged (keeled): notatus argus
+Grainy: elegans
+[Sphaerodactylus] hl 4 Lines or stripes on the head?
+Dark stripes: notatus
+Light lines: argus elegans
+[Coleonyx] tub 5 Enlarged bumps among the tiny scales?
+Scattered over the back: reticulatus
+Small, sooty, on the upper sides and neck: switaki
+None: brevis variegatus
+[Coleonyx] pore 4 Male: pores in front of the vent?
+6 to 10 in an unbroken row: variegatus @w258
+3 to 6, broken at the middle: brevis @w260
+[Ctenosaura] crest 5 Crest along the back?
+Usually runs on to the tail: similis
+Gap of 5 to 10 or more scale rows before the tail: pectinata
+[Ctenosaura] ring 4 Small scale rows between the spiny tail rings?
+2: similis
+3: pectinata
+[Holbrookia] und 5 Underside of the tail?
+Round dark spots: lacerata subcaudalis
+No marks: maculata propinqua @e288
+[Holbrookia] tlen 4 Original tail?
+Longer than the head and body: propinqua
+Short: maculata @w274
+[Holbrookia] blot 4 Dark marks on top of the tail?
+All the way to the tip: elegans @w275
+Only halfway: maculata @w274
+[Holbrookia] blue 3 Male: 2 dark bars behind the armpit?
+Often in a blue patch: maculata
+No blue around them: propinqua
+[Urosaurus] back 5 Large scales down the middle of the back?
+Wide unbroken band: graciosus @w238
+Band broken by small scales in the middle: ornatus @w238
+Scales grow slowly toward the middle: microscutatus @w238
+[Crotaphytus] net 5 Pattern on the back?
+Net of light lines with black spots: reticulatus
+Wide bands, gray and orange or pink: bicinctores
+Thin, well-spaced whitish bars: vestigium
+Round whitish spots, large on the back: nebrius
+Many small light spots: collaris
+[Crotaphytus] gap 4 Rear black collar on top of the neck?
+Wide gap or no collar: vestigium
+Small gap or none: bicinctores nebrius
+[Crotaphytus] tail 3 Tail?
+Flattened, with a pale stripe on top: bicinctores vestigium
+Rounded, no stripe: nebrius collaris @w270
+[Crotaphytus] mth 3 Throat lining?
+Usually black: collaris @w267
+Pale: bicinctores vestigium
+[Phrynosoma] horn 5 Horns at the back of the head?
+2 in the middle much longer than the rest: cornutum
+2 longest, their bases apart: blainvillii
+4 large, their bases touching: solare
+4 short and spiky, about equal: modestum @w308
+Long and slender: mcallii
+Short: platyrhinos goodei
+Short stubs: hernandesi ornatissimum
+Tiny nubs: douglasii
+[Phrynosoma] frg 5 Rows of pointed fringe scales along each side?
+2: cornutum blainvillii mcallii
+1: hernandesi ornatissimum douglasii platyrhinos goodei solare
+None: modestum
+[Phrynosoma] notch 4 Deep notch between the horns at the back of the head?
+Yes: hernandesi ornatissimum @w306
+No: douglasii
+[Phrynosoma] face 5 Dark stripes fanning out from the eye?
+Yes: cornutum @w302
+No: blainvillii
+[Phrynosoma] mid 5 Stripe down the middle of the back?
+Dark: mcallii
+Light: cornutum @w302
+[Phrynosoma] thr 3 Enlarged pointed scales on each side of the throat?
+2 or 3 rows: blainvillii
+1 row: cornutum platyrhinos goodei @w302
+None: hernandesi ornatissimum @w306
+! platyrhinos goodei: No outward feature is consistent. Range is the only sure way. @w305
+! hernandesi ornatissimum: 1 species until recently. The guides give no feature that separates them. @e290
+[Sceloporus] thi 4 Scales on the back of the thigh?
+Small and grainy: arenicolus graciosus
+Large, ridged or pointed: consobrinus cowlesi olivaceus undulatus occidentalis becki @e295
+[Sceloporus] neck 5 Dark mark on the neck?
+Wide dark band with a white edge: cyanogenys poinsettii jarrovii
+Dark wedge on each side: bimaculosus magister clarkii orcutti
+No band or wedge: occidentalis becki @w283
+[Sceloporus] tip 4 Tail bands?
+Bold, above all near the tip: poinsettii
+Faint at the tip: cyanogenys
+[Sceloporus] nape 4 Light spots on the nape and back?
+Yes: cyanogenys
+No: poinsettii @e295
+[Sceloporus] wri 5 Dark bands on the wrists and forearms?
+Yes: clarkii @w285
+No: magister @w283
+[Sceloporus] ear 3 Pointed scales in front of the ear opening?
+Usually 3: clarkii
+5 to 7: magister
+[Sceloporus] spin 4 Scales on the back?
+Rounded behind, weakly ridged: orcutti
+Long sharp points: magister clarkii
+[Sceloporus] cnt 4 Scales from the back of the head to the base of the tail?
+33 or fewer: olivaceus
+35 or more: consobrinus @e293
+50 or more: grammicus @e296
+[Sceloporus] thrb 4 Male: blue on the throat?
+1 large patch, sometimes partly split: occidentalis becki
+2 small, far apart: undulatus virgatus tristichus cowlesi @w289
+None or flecks: arenicolus graciosus
+[Sceloporus] bel 4 Male: belly?
+Plain white or cream: virgatus
+Blue, edged with black: occidentalis undulatus consobrinus
+Narrow pale blue, no black edge: olivaceus
+[Sceloporus] stri 4 Distinct dark brown stripe on each upper side?
+Yes: woodi @e298
+No: undulatus @e298
+[Sceloporus] sid 5 Scale rows on the sides?
+Level with those on the back: slevini
+Slanting upward: virgatus graciosus cowlesi tristichus @w281
+[Sceloporus] gran 5 Scales on the sides of the body?
+Grainy: merriami
+Large and ridged: poinsettii olivaceus bimaculosus @e296
+[Sceloporus] pock 5 Skin pocket behind the thigh?
+Yes: marmoratus @e293
+No: consobrinus cowlesi @e293
+! undulatus consobrinus cowlesi: Eastern and Southwestern Fence Lizards can't be told from nearby Prairie Lizards by look. Use range. @e298
+[Aspidoscelis] dots 5 Pale spots in the dark bands between the stripes?
+Yes: exsanguis gularis burti sonorae scalaris neomexicanus
+No: arizonae uniparens velox sexlineatus hyperythrus
+[Aspidoscelis] tail 4 Adult tail color?
+Blue: arizonae velox
+Green to blue-green: uniparens neomexicanus
+Brown or gray: sexlineatus scalaris
+Pink to red-brown: gularis
+Dull orange-tan: sonorae
+Brown with a green tinge: exsanguis
+[Aspidoscelis] arm 4 Scales on the back of the forearm?
+Enlarged: exsanguis gularis uniparens velox burti scalaris
+Small, or only slightly larger: arizonae neomexicanus sexlineatus marmoratus tigris tesselatus
+[Aspidoscelis] gul 4 Scales in front of the throat fold?
+Clearly enlarged: exsanguis gularis uniparens velox burti scalaris sexlineatus tesselatus neotesselatus
+Small, or only slightly larger: arizonae neomexicanus marmoratus tigris
+[Aspidoscelis] vent 4 Large scales in front of the vent?
+3, rounded: uniparens arizonae @w328
+More than 3, angular: velox
+[Aspidoscelis] wavy 4 Stripe down the middle of the back?
+Wavy, forks on the neck: neomexicanus @w326
+Very narrow: laredoensis scalaris
+Wide, often split in 2: gularis
+Faint or absent: exsanguis uniparens velox
+[Aspidoscelis] front 5 Scale behind the frontal plate on top of the head (frontoparietal)?
+1: hyperythrus
+2: tigris @w324
+[Aspidoscelis] thro 4 Male: throat and chest?
+Orange: hyperythrus
+Pink to orange chin, blue chest: gularis
+Blue: arizonae sexlineatus
+[Aspidoscelis] gra 2 Small scales around the middle of the body?
+Fewer than 75: arizonae uniparens velox exsanguis neomexicanus
+75 to 84: velox exsanguis neomexicanus sonorae gularis scalaris
+85 or more: burti gularis scalaris exsanguis velox neomexicanus
+[Aspidoscelis] sl 5 Short dark stripe on the side of the tail, running back from the leg?
+Yes: sexlineatus
+No: gularis @e315
+[Xantusia] bro 5 Scales above the eye?
+2 rows: riversiana
+1 row: vigilis henshawi sierrae arizonae bezyi gracilis wigginsi @w314
+[Xantusia] spot 4 Dark marks on the back?
+Large dark spots: henshawi
+Small, even, round spots: gracilis
+Coarse spots, often 5 or more scales each: arizonae
+Joined into a dark net: sierrae
+Fine specks: vigilis wigginsi
+Blotches on yellow-olive: bezyi
+[Xantusia] und 4 Black specks on the belly?
+Yes: henshawi
+Almost none: gracilis
+[Xantusia] brow 2 Rows of square scales across the belly?
+12: vigilis
+14: henshawi
+16: riversiana
+[Uma] thr 5 Dark marks on the throat?
+Crescents: scoparia
+Slanting lines: notata rufopunctata inornata
+[Uma] bel 5 Black spot on each side of the belly?
+Large and clear: notata rufopunctata scoparia
+Missing, or only 1 small dot or cluster: inornata
+[Uma] oce 4 Eyespots over the shoulders?
+Form broken lines: notata rufopunctata
+Do not form lines: scoparia
+[Gambelia] snt 4 Snout?
+Blunt: sila
+Long: wislizenii copeii @w272
+[Elgaria] eye 5 Eye color?
+Dark, at least around the pupil: coerulea
+Pale yellow: multicarinata panamintina
+Orange or pink: kingii
+[Elgaria] bel 4 Dark lines on the belly?
+Between the scale rows: coerulea
+Down the middle of the scale rows: multicarinata panamintina
+Scattered spots and bars: kingii
+[Elgaria] rows 3 Scale rows across the back?
+16: coerulea
+14: multicarinata panamintina kingii
+[Elgaria] ban 3 Dark bands from the head to the thighs?
+9 to 13: multicarinata
+8 to 11: kingii
+7 or 8: panamintina
+Too irregular to count: coerulea
+[Elgaria] jaw 4 Black and white spots on the upper jaw?
+Yes: kingii
+No: panamintina

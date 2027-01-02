@@ -29,7 +29,7 @@ const PART = { salamander: { gill: 'Gills', feet: 'Feet', groove: 'Nostril', jaw
 export const part = (g, ch) => PART[g]?.[ch] || DB.chars[g].chars[ch].q.replace(/\?.*/, '');
 /** "Frosted Flatwoods Salamander Belly". The form is added when one species has several. */
 export const wanted = (s, ch, st) => `${s.c} ${part(s.g, ch)}${st && st !== '_' && s.t[ch]?.length > 1 ? `, ${DB.chars[s.g].chars[ch].states[st].toLowerCase()}` : ''}`;
-const asked = s => Object.entries(DB.chars[s.g].chars).filter(([ch, d]) => d.w && !d.soft && !d.free && s.t[ch]);
+const asked = s => Object.entries(DB.chars[s.g].chars).filter(([ch, d]) => d.w && !d.soft && !d.free && !d.genus && s.t[ch]);
 /** Every species and feature with no photo, by feature. Rows with a photo added on this phone stay, so it can be changed. */
 export function needs(L) {
   const m = new Map(); for (const s of L) for (const [ch, d] of asked(s)) for (const st of s.t[ch]) { const k = `${s.g} ${ch}`, own = MINE.has(id(s.n, ch, st)); if (!own && photo(s, ch, st)) continue; if (!m.has(k)) m.set(k, { k, g: s.g, ch, def: d, rows: [], left: 0 }); const q = m.get(k); q.rows.push({ s, st, own }); q.left += !own; }

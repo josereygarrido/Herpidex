@@ -59,3 +59,9 @@ test('every checked photo belongs to its species, shows an answer that species h
   }
   assert.ok(n > 2500, String(n));
 });
+test('features inside a genus', () => {
+  const C = DB.chars.lizard.chars, O = DB.sp.filter(s => s.n.startsWith('Ophisaurus ')), ids = Object.keys(C).filter(c => C[c].genus === 'Ophisaurus');
+  for (const a of O) for (const b of O) if (a !== b) assert.ok(ids.filter(c => a.t[c] && b.t[c] && !a.t[c].some(x => b.t[c].includes(x))).length >= 2, `${a.n} ${b.n}`);
+  assert.ok(K.fits(C['Ophisaurus.mid'], O, 'Ophisaurus.mid')); assert.ok(!K.fits(C['Ophisaurus.mid'], [...O, DB.by.get('Anolis sagrei')], 'Ophisaurus.mid'));
+  for (const s of DB.sp) for (const c of Object.keys(s.t)) if (DB.chars[s.g].chars[c]?.genus) { assert.equal(DB.chars[s.g].chars[c].genus, s.n.split(' ')[0]); const e = DB.cite.sp[s.n][c]; assert.ok(e.length && e.every(x => /page \d+/.test(DB.cite.src[x[1]][2])), s.n + c); }
+});
