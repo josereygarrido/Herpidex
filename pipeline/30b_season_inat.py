@@ -3,6 +3,7 @@ States are the 8 with the most record cells, the 3 farthest south and the 2 fart
 import json, sys, time, urllib.request, urllib.error, urllib.parse, collections
 from packs import *
 API = 'https://api.inaturalist.org/v1/'; P = ROOT/'data/raw/season.json'; UA = {'User-Agent': 'species-guide-builder/1.0 (automated)'}
+def save(O): T = P.with_suffix('.tmp'); T.write_text(json.dumps(O, separators=(',', ':'))); T.replace(P)
 def ask(u):
     for i in range(8):
         time.sleep(1)
@@ -48,7 +49,7 @@ def main():
                 if p != 'US' and k not in r.get('US', {}): continue
                 y = year(t, PL[p], q)
                 if sum(y) >= 15: r[p][k] = y
-        O['sp'][n] = r; json.dump(O, open(P, 'w'), separators=(',', ':')); print(n, len(r), round(time.time()-t0), flush=True)
+        O['sp'][n] = r; save(O); print(n, len(r), round(time.time()-t0), flush=True)
     print('done', len(O['sp']))
 def fill():
     """Second pass: every other state with 5 or more record cells, all stages together."""
@@ -57,6 +58,6 @@ def fill():
         if n in done or n not in NJ['at']: continue
         for p, v in states(n, G, U, NJ, NB).most_common():
             if v >= 5 and p not in O['sp'][n] and sum(y := year(O['inat'][n], PL[p])) >= 30: O['sp'][n][p] = {'all': y}
-        O['filled'].append(n); json.dump(O, open(P, 'w'), separators=(',', ':')); print(n, len(O['sp'][n]), round(time.time()-t0), flush=True)
+        O['filled'].append(n); save(O); print(n, len(O['sp'][n]), round(time.time()-t0), flush=True)
     print('filled')
 if __name__ == '__main__': main() if len(sys.argv) < 2 else fill()
