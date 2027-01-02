@@ -1,0 +1,65 @@
+# See lizard.txt for the format.
+[Graptemys] eye 5 Light mark behind and between the eyes?
+V on top of the head, with 3 crescents behind the eye: caglei
+Blotch between the eyes, separate from those behind: ernsti
+Blotch between the eyes, joined by thin lines to those behind: gibbonsi pearlensis
+Wide light areas, broadly joined: pulchra
+Narrow, angled or J-shaped: nigrinoda
+Bold blotch running into the neck stripes: ouachitensis sabinensis
+[Graptemys] nose 4 3-pronged yellow mark on the snout?
+Yes: ernsti pearlensis gibbonsi
+[Graptemys] ring 5 Yellow in the large side scutes?
+Solid patches: flavimaculata
+Wide rings: oculifera
+Narrow rings: nigrinoda
+[Graptemys] knob 5 Ridge down the shell?
+Black rounded knobs: nigrinoda
+Low black knobs: ouachitensis
+Flattened knobs, highest in the middle: ernsti gibbonsi pearlensis
+[Graptemys] nst 4 Neck stripes that reach the eye?
+1 to 6: ouachitensis
+5 to 9: sabinensis
+2 wide ones: flavimaculata oculifera
+[Graptemys] mid 4 Black stripe down the shell?
+Usually unbroken: pearlensis
+Often broken: gibbonsi ernsti
+[Graptemys] chin 4 Chin?
+Cream band with a dark edge: caglei
+Light bar running back from the tip: pulchra
+Curved yellow bar: flavimaculata nigrinoda oculifera
+Light spots: ouachitensis
+[Gopherus] hd 4 Front of the head from above?
+Wedge-shaped: berlandieri
+Rounded: polyphemus
+[Gopherus] hi 5 Shell length against its height?
+Less than 2 times: berlandieri
+At least 2 times: polyphemus
+[Gopherus] gul 3 Front tips of the lower shell (gular shields)?
+Longer: agassizii @w211
+Shorter: morafkai @w211
+! agassizii morafkai: Nearly identical. Use range. @w211
+[Sternotherus] keel 4 Shell seen from behind?
+Steep sides like a tent, strong ridge: carinatus
+Flat, round edges: depressus
+1 ridge: peltifer @e228
+[Sternotherus] hd 5 Head and neck?
+Dark stripes on the sides: peltifer @e228
+Dark net: depressus
+Dark spots, streaks or blotches: carinatus
+Light stripes: odoratus @e188
+[Sternotherus] bar 4 Fleshy points (barbels)?
+Chin only: carinatus depressus minor peltifer intermedius @e228
+[Sternotherus] gul 4 Single small plate at the front of the lower shell (gular)?
+Usually missing: carinatus
+Present: depressus minor peltifer intermedius @e228
+[Kinosternon] mar 5 Edge scutes at the back of the shell?
+9th and 10th raised: flavescens
+Only the 10th raised: hirtipes
+[Kinosternon] str 5 Light stripes?
+3 on the shell, 2 on each side of the head: baurii
+2 on the head, plain shell: hippocrepis
+[Kinosternon] thr 4 Chin and throat?
+Plain yellowish: flavescens
+Mottled, with nipple-like points: sonoriense @w192
+[Kinosternon] lobe 3 Back lobe of the lower shell?
+Short, often shorter than the front lobe: steindachneri

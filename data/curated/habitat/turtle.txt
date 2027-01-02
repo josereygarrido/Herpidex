@@ -1,0 +1,70 @@
+# Species: adults | N: nests
+Caretta caretta: Warm shelf seas, bays and river mouths | N: open sandy beaches
+Chelonia mydas: Shallow seagrass and algae beds, open sea when young | N: open sandy beaches
+Eretmochelys imbricata: Coral reefs, rocky shallows and seagrass | N: sandy beaches
+Lepidochelys kempii: Shallow crab-rich coast and estuary water | N: Gulf beaches
+Lepidochelys olivacea: Warm coast and open sea | N: upper beaches
+Dermochelys coriacea: Open ocean, near the shelf edge | N: sloping sandy beaches
+Chelydra serpentina: Any fresh water with a soft bed and plants | N: open soil near water
+Macrochelys suwanniensis: Deep, quiet rivers and lakes, Suwannee system
+Macrochelys temminckii: Deep, slow rivers, oxbows and bayous
+Actinemys marmorata: Ponds, rivers and marshes with basking spots | N: sunny upland soil
+Actinemys pallida: Ponds, streams and ditches in woodland and grassland
+Chrysemys dorsalis: Quiet, clear, weedy water with a soft bed
+Chrysemys picta: Shallow, slow, weedy water with basking logs | N: soft open soil
+Clemmys guttata: Small clean marshes, bogs and wet woods
+Deirochelys reticularia: Shallow, weedy, still ponds and cypress swamps | N: open soil near water
+Emydoidea blandingii: Weedy marshes, ponds and sloughs | N: open sandy soil
+Glyptemys insculpta: Clear woodland streams, and fields and woods in summer | N: sandy stream banks
+Glyptemys muhlenbergii: Spring-fed mucky meadows, fens and bogs | N: sedge tussocks
+Graptemys barbouri: Clear limestone rivers with snags and mollusks | N: sand at the water's edge
+Graptemys caglei: Shallow rivers with gravel bars and pools
+Graptemys ernsti: Medium to large rivers with snags and mollusks | N: sandbars
+Graptemys flavimaculata: Sandy rivers with tangled snags, Pascagoula system | N: sandbars
+Graptemys geographica: Slow rivers and lakes with mud beds and logs
+Graptemys gibbonsi: Medium to large rivers with mollusks and logs | N: sandbars
+Graptemys nigrinoda: Rivers with sand or clay beds and logs | N: sandbars
+Graptemys oculifera: Flowing rivers with logs and sun, Pearl system | N: sandbars
+Graptemys ouachitensis: Rivers and impoundments with logs | N: sandbars
+Graptemys pearlensis: Medium to large rivers with mollusks, Pearl system | N: sandbars
+Graptemys pseudogeographica: Rivers, sloughs and lakes with plants | N: sandbars and islands
+Graptemys pulchra: Rivers and large creeks with deep pools and snails | N: sandbars
+Graptemys sabinensis: Rivers, oxbows and swamps with logs
+Graptemys versa: Flowing rivers with plants and logs
+Malaclemys terrapin: Salt marsh, tidal creeks and estuaries | N: sand above high tide
+Pseudemys alabamensis: Quiet, weedy backwaters of upper Mobile Bay | N: sandy banks
+Pseudemys concinna: Flowing rivers with plants and basking spots | N: sandy soil near water
+Pseudemys floridana: Large weedy ponds, lakes and slow rivers | N: soft open soil
+Pseudemys gorzugi: Deep, clear pools of desert rivers
+Pseudemys nelsoni: Ponds, lakes, canals and marshes with water plants
+Pseudemys peninsularis: Lakes, springs, sloughs and wet prairies
+Pseudemys rubriventris: Large, deep, weedy rivers and ponds | N: open soil near water
+Pseudemys texana: Hill Country rivers and ponds with plants | N: soil near water
+Terrapene carolina: Moist woods, fields and edges
+Terrapene ornata: Prairie, pasture and sandhills
+Terrapene triunguis: Woods, thickets and nearby prairie
+Trachemys gaigeae: Rio Grande pools, ponds and stock tanks | N: level sandy ground
+Trachemys scripta: Quiet, weedy water with logs | N: soft open soil
+Trachemys venusta: Ponds, canals and marshes
+Kinosternon baurii: Cypress swamps, ponds, ditches and wet meadows
+Kinosternon flavescens: Quiet water over mud or sand in grassland | N: sandy soil
+Kinosternon hippocrepis: Shallow ditches, marshes and bayous
+Kinosternon hirtipes: Ponds and stream pools, Alamito Creek, Texas
+Kinosternon sonoriense: Streams, springs and pools in woodland and desert
+Kinosternon steindachneri: Shallow, weedy ponds, marshes and ditches
+Kinosternon stejnegeri: Ponds and tanks in dry grassland
+Kinosternon subrubrum: Shallow, weedy, still water and wet meadows | N: open soft soil
+Sternotherus carinatus: Slow rivers, streams and swamps
+Sternotherus depressus: Clear, rocky streams with mollusks, upper Black Warrior River
+Sternotherus intermedius: Rivers, creeks and spring runs
+Sternotherus minor: Rivers, springs and creeks
+Sternotherus odoratus: Almost any slow, soft-bottomed fresh water | N: soil near water
+Sternotherus peltifer: Springs, streams and rivers
+Gopherus agassizii: Creosote flats and washes, Mohave and Colorado deserts, in burrows
+Gopherus berlandieri: Thornscrub and cactus on sandy soil | N: soil under bushes
+Gopherus flavomarginatus: Tobosa grassland, in burrows
+Gopherus morafkai: Rocky slopes of palo verde and saguaro
+Gopherus polyphemus: Longleaf sandhills, scrub and dunes, in burrows | N: burrow aprons
+Apalone ferox: Ponds, lakes, canals and marshes | N: sunny sand
+Apalone mutica: Large rivers with sand or mud beds | N: open sandbars
+Apalone spinifera: Rivers, lakes and ponds with sand or mud banks | N: open sand and gravel

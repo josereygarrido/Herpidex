@@ -1,0 +1,202 @@
+# See lizard.txt for the format.
+[Tantilla] cap 4 Dark cap on the head?
+Short, straight behind, 1 to 3 scales past the head plates: hobartsmithi atriceps
+Long, rounded or pointed behind: nigriceps
+Barely darker than the body, hollowed behind: gracilis
+Cap, pale band, then a black collar 3 to 5 scales wide: coronata
+Joined to the neck, 3 to 8 scales past the head plates: oolitica relicta
+Black hood, or a band 3½ to 4½ scales wide: cucullata
+[Tantilla] col 5 Pale collar behind the cap?
+White, edged with black, crossing the tips of the head plates: wilcoxi
+Faint line: hobartsmithi atriceps
+None: nigriceps gracilis
+[Tantilla] lab 5 Upper lip scales?
+6: gracilis
+7: hobartsmithi atriceps nigriceps
+[Tantilla] chin 4 First lower lip scales meet under the chin? (hand lens)
+Usually: atriceps nigriceps
+Usually not: hobartsmithi
+[Tantilla] bel 3 Belly?
+White, sometimes tinged pink or yellow: coronata cucullata
+Pink to red along the middle: nigriceps
+Reddish orange, pink or red: hobartsmithi atriceps gracilis
+! oolitica relicta: Very similar outside. Rim Rock Crowned Snake lives only in extreme south Florida. @e399
+[Thamnophis] row 5 Which scale rows, counted up from the belly, hold the side stripe?
+Rows 2 and 3: brachystoma cyrtopsis elegans sirtalis atratus couchii gigas hammondii ordinoides
+Row 3, with parts of 2 and 4, on the neck: butleri
+Row 3 near the head, rows 2 and 3 farther back: marcianus
+Rows 3 and 4: proximus saurita radix eques
+[Thamnophis] tail 4 Tail?
+Long and slender, just under 1 third of the total: proximus saurita
+Under 1 fourth of the total: radix @e428
+[Thamnophis] par 5 Pale spots on top of the head?
+Large and touching: proximus
+Faint or none, not touching: saurita
+[Thamnophis] head 4 Head?
+No wider than the neck: brachystoma
+Slightly wider than the neck: butleri
+[Thamnophis] srow 3 Scale rows around the middle of the body?
+17: brachystoma
+19: butleri cyrtopsis eques
+21: elegans marcianus radix eques
+21 or 23: gigas
+[Thamnophis] cres 4 Pale crescent behind the mouth?
+Yes: marcianus eques
+None: rufipunctatus gigas @w416
+[Thamnophis] back 4 Stripe down the back?
+Ragged edges: marcianus
+None, or only a trace on the neck: hammondii rufipunctatus couchii
+Clear: elegans radix sirtalis cyrtopsis
+[Thamnophis] neck 4 Large black blotches on the sides of the neck?
+Yes: cyrtopsis marcianus eques
+[Thamnophis] sut 3 Black bars on the lips?
+Yes: radix rufipunctatus eques
+No: saurita
+[Sonora] snt 4 Snout?
+Flat or nearly flat: occipitalis annulata @w358
+Rounded: palarostris @w358
+[Sonora] band 3 Black bands on the body?
+Usually 21 or more: occipitalis annulata @w358
+Fewer than 21: palarostris @w358
+! episcopa semiannulata taylori: The guides treat these as 1 variable species. Use range. @e394
+[Lampropeltis] bel 3 Belly?
+Rings usually cross it: elapsoides
+Mostly black: annulata
+Black and white checks, or nearly plain in the middle: gentilis
+[Lampropeltis] rows 5 Scale rows around the middle of the body?
+19: elapsoides
+21 or more: annulata gentilis triangulum
+[Lampropeltis] chn 4 Pattern on a dark kingsnake?
+Narrow light crossbands like a chain: getula
+A light dot on most scales: holbrooki
+Nearly plain black or faint chain: nigra
+Plain black, no bands: nigrita
+21 to 44 wide white bands, or 1 light back stripe: californiae @w406
+Light brown, 22 to 54 wide bands: floridana @e379
+[Lampropeltis] snt 4 Snout of a red, black and white snake?
+Red: elapsoides
+White or pale yellow: pyromelana knoblochi
+Black, sometimes flecked: annulata gentilis
+! pyromelana knoblochi: The guide treats these as 1 species. Use range. @w408
+! calligaster rhombomaculata occipitolineata: The guide treats these as 1 species. Blotch counts overlap. Use range. @e376
+[Crotalus] tail 4 Tail?
+Wide, sharp black and white rings of similar width: atrox ruber
+Black rings much narrower than the white: scutulatus
+Black: molossus ornatus
+Rings faint: tigris
+Rings only near the base: willardi
+[Crotalus] eye 5 Light line behind the eye?
+Meets the mouth in front of the jaw corner: atrox
+Passes above and past the jaw corner: scutulatus viridis
+[Crotalus] sup 5 Scale above the eye?
+Raised like a horn: cerastes
+Pitted, furrowed or ragged: stephensi
+[Crotalus] pren 4 Small scales between the snout tip and the nostril plates? (photo only)
+Usually present: pyrrhus
+Absent: stephensi
+[Crotalus] sno 4 Snout?
+Ridged, sometimes with a white line down the tip: willardi
+Light vertical lines: adamanteus
+[Crotalus] bac 4 Back?
+Diamonds outlined in cream or yellow: adamanteus
+Diamonds with blurred edges, dusty look: atrox
+Diamonds with few or no dark specks, reddish: ruber
+Plain-colored diamonds with a whitish edge: scutulatus
+Narrow, widely spaced bars: lepidus
+2 rows of spots: pricei
+V-shaped crossbands: horridus
+Bands built of dark dots: tigris pyrrhus
+[Crotalus] rat 3 First rattle segment next to the tail?
+1 color: atrox
+Lower half paler: scutulatus
+[Sistrurus] bel 4 Belly?
+Black with light marks: catenatus
+Light with dark marks: tergeminus
+[Sistrurus] tal 5 Tail and rattle?
+Very thin tail, tiny rattle: miliarius
+Thicker tail, clear rattle: catenatus tergeminus @e443
+[Trimorphodon] sad 5 Dark blotches on the body?
+17 to 24: vilkinsonii
+Up to 31: lambda @w360
+Up to 48: lyrophanes @w360
+[Opheodrys] sc 5 Scales?
+Ridged (keeled): aestivus carinatus
+Smooth: vernalis
+[Heterodon] tai 5 Underside of the tail against the belly?
+Clearly lighter: platirhinos @e408
+About the same: simus
+Mostly black, with the belly: nasicus kennerlyi @e408
+[Heterodon] azy 5 Small scales behind the snout scale?
+2 to 6: kennerlyi
+9 or more: nasicus
+[Heterodon] snu 3 Snout?
+Sharply upturned: simus nasicus kennerlyi
+[Hypsiglena] nec 3 Neck marks?
+1 dark blotch or joined marks: ochrorhyncha @w360
+! chlorophaea jani ochrorhyncha: Best told apart by range. @w450
+[Storeria] srow 5 Scale rows around the middle of the body?
+17: dekayi
+15: victa
+[Storeria] nape 4 Nape?
+3 pale spots: occipitomaculata
+Wide light band across the head: victa
+Dark streaks on the sides of the head: dekayi
+[Storeria] bel 4 Belly?
+Red to orange: occipitomaculata
+Pale with a double row of black dots at the sides: victa
+Pale, small dots at the edges: dekayi
+[Micrurus] ring 5 Black ring on the neck?
+Does not touch the large head plates: fulvius
+Reaches the back of the head plates: tener
+[Micrurus] red 3 Black in the red rings?
+Often gathered into 2 large spots: fulvius
+Scattered dots and spots: tener
+[Phyllorhynchus] sad 5 Back?
+Large dark brown saddles: browni @w362
+Blotches or spots: decurtatus
+[Pantherophis] spear 5 Arrow-shaped mark between the eyes?
+Yes: guttatus slowinskii emoryi
+None: alleghaniensis obsoletus bairdi vulpinus ramspotti
+[Pantherophis] blo 3 Blotches on the body?
+Red to reddish brown, edged in black: guttatus
+Dark red, maroon or brown: slowinskii
+Dark gray, brown or olive brown: emoryi
+Chocolate to black on yellowish: vulpinus ramspotti
+None, 4 vague brown stripes: bairdi
+[Pantherophis] bel 3 Belly?
+Yellowish, bold black checks: vulpinus ramspotti
+Whitish, black checks: guttatus slowinskii
+Dark blotches in the middle, or dark flecks: alleghaniensis obsoletus
+! alleghaniensis obsoletus: Color overlaps fully. Use range. @e388
+! vulpinus ramspotti: Blotches average 43 in Eastern and 37 in Western. Use range. @e388
+[Salvadora] chin 5 Scales between the back pair of chin plates?
+2 or 3: deserticola
+None or 1: grahamiae lineata
+[Salvadora] line 5 Thin dark line on the side?
+On row 4: deserticola
+On row 3, or none: grahamiae lineata
+[Agkistrodon] ban 4 Crossbands?
+Narrow on the back, wide on the sides: contortrix
+Same width all the way: laticinctus
+[Agkistrodon] chk 4 Dark cheek stripe?
+Clear, with light lines above and below: conanti
+Faint or none: piscivorus
+[Masticophis] str 5 Stripes on the sides?
+1 cream to orange stripe on each side: lateralis
+2 on each side, 1 at the belly edge: schotti
+2 or 3 on each side: bilineatus @w354
+None: flagellum piceus fuliginosus
+White, often broken into patches: taeniatus
+[Masticophis] und 4 Underside of the tail?
+Yellow: bilineatus @w354
+Pink or red: lateralis schotti taeniatus
+[Masticophis] frow 4 Scale rows near the neck?
+15: schotti taeniatus
+17: flagellum
+[Pituophis] blo 5 Blotches?
+Dark and run together in front, clear and russet near the tail: ruthveni
+41 or more, clear: catenifer
+28 to 42: ruthveni
+[Pituophis] face 4 Dark band from the eye to the jaw corner?
+Usually: catenifer
+Head spotted with dark brown: ruthveni

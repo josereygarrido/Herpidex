@@ -12,8 +12,13 @@ const C = {
   'Ozarks, MO': [36.98, -91.02, ['Cryptobranchus alleganiensis', 'Eurycea longicauda'], ['Desmognathus fuscus']],
 };
 const near = (la, lo, miles = 10) => new Map(D.speciesInMask(D.circle(la, lo, miles * 1.609), true).map(s => [s.n, s.st]));
+test('sea turtles and terrapins only on the coast', () => {
+  const sea = ['Caretta caretta', 'Chelonia mydas', 'Lepidochelys kempii', 'Dermochelys coriacea', 'Malaclemys terrapin'];
+  for (const [la, lo] of [[31.8469, -81.5959], [26.013, -80.3137]]) { const m = near(la, lo); assert.deepEqual(sea.filter(n => m.has(n)), [], `${la}`); }
+  for (const [la, lo] of [[31.99, -80.85], [26.01, -80.12]]) { const m = near(la, lo); assert.deepEqual(sea.filter(n => !m.has(n)), [], `${la}`); }
+});
 test('Pembroke Pines, FL: every turtle with a population within 10 miles', () => {
-  const m = near(26.013, -80.3137), native = ['Pseudemys nelsoni', 'Pseudemys peninsularis', 'Pseudemys floridana', 'Apalone ferox', 'Gopherus polyphemus', 'Terrapene carolina', 'Chelydra serpentina', 'Deirochelys reticularia', 'Malaclemys terrapin', 'Kinosternon baurii', 'Kinosternon steindachneri', 'Sternotherus odoratus', 'Caretta caretta', 'Chelonia mydas', 'Dermochelys coriacea', 'Eretmochelys imbricata', 'Lepidochelys kempii'], brought = ['Trachemys scripta', 'Trachemys venusta', 'Apalone spinifera', 'Chrysemys picta', 'Graptemys pseudogeographica'];
+  const m = near(26.013, -80.3137), native = ['Pseudemys nelsoni', 'Pseudemys peninsularis', 'Pseudemys floridana', 'Apalone ferox', 'Gopherus polyphemus', 'Terrapene carolina', 'Chelydra serpentina', 'Deirochelys reticularia', 'Kinosternon baurii', 'Kinosternon steindachneri', 'Sternotherus odoratus'], brought = ['Trachemys scripta', 'Trachemys venusta', 'Apalone spinifera', 'Chrysemys picta', 'Graptemys pseudogeographica'];
   assert.deepEqual(native.filter(n => !m.has(n) || m.get(n) === 3), []); assert.deepEqual(brought.filter(n => m.get(n) !== 3), []);
   for (const n of ['Iguana iguana', 'Python bivittatus', 'Osteopilus septentrionalis', 'Rhinella marina', 'Anolis sagrei', 'Agama picticauda']) assert.equal(m.get(n), 3, n);
   for (const n of ['Rhinella horribilis', 'Phrynosoma cornutum', 'Lampropeltis californiae']) assert.ok(!m.has(n), n);

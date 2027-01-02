@@ -94,6 +94,14 @@
 ]
 ],
 [
+"Anaxyrus baxteri",
+"vent",
+[
+"spot",
+"dark"
+]
+],
+[
 "Anaxyrus canorus",
 "dors",
 [
@@ -232,6 +240,14 @@
 ],
 [
 "Anniella grinnelli",
+"belly",
+[
+"plain",
+"grey"
+]
+],
+[
+"Anniella grinnelli",
 "dcol",
 [
 "grey"
@@ -267,6 +283,14 @@
 [
 "plain",
 "bands"
+]
+],
+[
+"Anolis sagrei",
+"patt",
+[
+"diamond",
+"stripe"
 ]
 ],
 [
@@ -348,7 +372,8 @@
 [
 "bars",
 "spots",
-"net"
+"net",
+"stripe"
 ]
 ],
 [
@@ -547,7 +572,8 @@
 "Crotalus ornatus",
 "patt",
 [
-"bands"
+"bands",
+"blotch"
 ]
 ],
 [
@@ -1665,6 +1691,14 @@
 ]
 ],
 [
+"Lampropeltis holbrooki",
+"patt",
+[
+"flecks",
+"bands"
+]
+],
+[
 "Lampropeltis knoblochi",
 "belly",
 [
@@ -1683,6 +1717,16 @@
 "rows",
 [
 "23-25"
+]
+],
+[
+"Lampropeltis meansi",
+"patt",
+[
+"bands",
+"flecks",
+"stripe",
+"plain"
 ]
 ],
 [
@@ -1739,6 +1783,14 @@
 "belly",
 [
 "blk"
+]
+],
+[
+"Lampropeltis splendida",
+"patt",
+[
+"flecks",
+"blotch"
 ]
 ],
 [
@@ -1881,7 +1933,8 @@
 "Lithobates sevosus",
 "vent",
 [
-"spot"
+"spot",
+"dark"
 ]
 ],
 [
@@ -2031,6 +2084,14 @@
 "rows",
 [
 "27"
+]
+],
+[
+"Nerodia sipedon",
+"patt",
+[
+"bands",
+"blotch"
 ]
 ],
 [
@@ -2220,6 +2281,14 @@
 "build",
 [
 "slim"
+]
+],
+[
+"Plethodon dorsalis",
+"vent",
+[
+"mott",
+"orange"
 ]
 ],
 [
@@ -2506,10 +2575,26 @@
 ]
 ],
 [
+"Plethodon ventralis",
+"vent",
+[
+"mott",
+"orange"
+]
+],
+[
 "Plethodon yonahlossee",
 "build",
 [
 "slim"
+]
+],
+[
+"Podarcis siculus",
+"patt",
+[
+"net",
+"stripe"
 ]
 ],
 [
@@ -2686,6 +2771,14 @@
 ]
 ],
 [
+"Regina septemvittata",
+"belly",
+[
+"stripe",
+"yel"
+]
+],
+[
 "Rena segrega",
 "dcol",
 [
@@ -2815,6 +2908,14 @@
 ]
 ],
 [
+"Sceloporus marmoratus",
+"belly",
+[
+"blue",
+"pink"
+]
+],
+[
 "Sceloporus merriami",
 "fold",
 [
@@ -2890,6 +2991,15 @@
 ]
 ],
 [
+"Sonora episcopa",
+"patt",
+[
+"bands",
+"stripe",
+"plain"
+]
+],
+[
 "Sphaerodactylus elegans",
 "patt",
 [
@@ -2956,6 +3066,14 @@
 [
 "stripe",
 "spots"
+]
+],
+[
+"Storeria dekayi",
+"patt",
+[
+"spots",
+"stripe"
 ]
 ],
 [

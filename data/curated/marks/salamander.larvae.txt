@@ -1,0 +1,76 @@
+# Larvae. Shown in the catalogue and on species pages, never asked about an adult.
+[Necturus] latoe 0 How many toes are on each hind foot? (larvae)
+4: alabamensis beyeri lewisi maculosus punctatus @HAND125
+[Necturus] lanes 0 What pattern does a larva have?
+Dark stripe down the back with a pale stripe on each side: alabamensis maculosus @HAND65
+Striped: lewisi @HAND66
+No stripes, spotted: beyeri @HAND65
+Plain gray to black, sometimes brown with small spots: punctatus @HAND66
+[Hemidactylium] lahem 0 What does a larva look like?
+4 hind toes, top fin runs onto the back when young, dashes along the sides: scutatum @HAND122
+Blunt nose from above: scutatum @LARV15
+[Notophthalmus] lanot 0 Is there a dark line through a larva's eye?
+Yes: meridionalis perstriatus viridescens @HAND132
+[Notophthalmus] lanob 0 What is a newt larva's body like?
+5 hind toes, no costal grooves, fin nearly to the front legs: perstriatus viridescens @LARV16
+Sharp nose from above: perstriatus viridescens @LARV17
+[Notophthalmus] laney 0 How big is a larva's eye, against the gap from nostril to eye?
+Equal: perstriatus @HAND73
+Smaller: viridescens @HAND73
+[Notophthalmus] lantl 0 What marks are on a larva's tail?
+Dusky spots: perstriatus @HAND73
+Tiny dark dots: viridescens @HAND73
+[Ambystoma] lacos 0 How many costal grooves does a larva have?
+10 to 11: talpoideum @HAND79
+11 to 13: maculatum @HAND88
+11 to 14: opacum @HAND90
+12 to 13: tigrinum @HAND80
+12 to 13: jeffersonianum laterale @HAND79
+13: mabeei @HAND79
+13 to 14: bishopi cingulatum @HAND82
+14 to 15: barbouri @HAND81
+14 to 15: texanum @HAND93
+15 to 16: annulatum @HAND80
+[Ambystoma] lastr 0 Does a larva have stripes?
+Bold even-edged stripes along the sides: bishopi cingulatum @HAND82
+Side and belly stripes, with a banded tail top: talpoideum @HAND92
+Side stripe with ragged edges: jeffersonianum laterale @HAND79
+1 pale side stripe, usually: mabeei @HAND79
+1 pale side stripe: annulatum @HAND80
+No stripe, evenly pale or dark: maculatum @HAND79
+No stripe, plain gray to black or mottled: tigrinum @HAND80
+Stripe, or rows of spots that look like it: opacum @LARV23
+[Ambystoma] latip 0 What shape are a larva's toes?
+Flat and pointed, with side flaps: tigrinum @HAND80
+Flat and pointed, with side flaps: mavortium @HAND70
+Round: maculatum opacum talpoideum jeffersonianum laterale @HAND79
+[Ambystoma] lathr 0 What color is a larva's throat?
+White: jeffersonianum laterale mabeei maculatum @HAND79
+White: tigrinum @HAND80
+Lightly and evenly pigmented: opacum @HAND79
+Pigmented: talpoideum @HAND79
+[Desmognathus] laspo 0 How many pairs of pale spots run down a larva's back, between the legs?
+2 to 7, usually 4 to 5: ochrophaeus @HAND74
+4 to 5: monticola @HAND104
+4 to 5: santeetlah @HAND107
+4 to 6: abditus carolinensis imitator ocoee orestes @HAND105
+5 to 7: apalachicolae @HAND75
+5 to 8: conanti fuscus planiceps @HAND103
+5 to 8: welteri @HAND75
+6 to 8: amphileucus folkertsi gvnigeusgwotli kanawha mavrokoilius @HAND106
+7 to 9: auriculatus @HAND101
+11 to 13, counting the tail base: brimleyorum @HAND102
+[Desmognathus] lapor 0 Are there white dots on the side pores of a small larva?
+Yes: amphileucus folkertsi gvnigeusgwotli kanawha mavrokoilius @HAND106
+[Desmognathus] latoeb 0 Are a larva's toe tips black and hardened?
+Yes: amphileucus gvnigeusgwotli kanawha mavrokoilius @LARV33
+No: abditus apalachicolae carolinensis imitator ochrophaeus ocoee orestes @HAND105
+[Eurycea] laeth 0 What color is a larva's throat?
+White: aquatica bislineata @HAND76
+Lightly pigmented at the front: longicauda @HAND77
+Well pigmented: lucifuga @HAND112
+[Eurycea] laebe 0 How far down does a larva's side color reach?
+Onto the belly, below the legs: lucifuga @HAND112
+Not below the legs: longicauda @HAND77
+[Eurycea] laesi 0 Are a larva's sides heavily mottled?
+Yes: longicauda @LARV45

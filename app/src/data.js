@@ -1,5 +1,6 @@
 // Loads the packed data and answers "what is here?" without a network connection.
 const RES = 0.01, TOP = 49.5, LEFT = -124.9; // area rasters
+import { load as facts } from './facts.js';
 export const DB = {};
 const get = async (f, t = 'json') => { const r = await fetch(`data/${f}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return t === 'json' ? r.json() : new Uint8Array(await r.arrayBuffer()); };
 export const lazy = {};
@@ -21,7 +22,18 @@ export async function load() {
   const [sp, tree, rj, rb, ej, eb, cj, cb, hj, hb, places, parcas] = await Promise.all([get('species.json'), get('tree.json'), get('ranges.json'), get('ranges.bin', 'b'), get('eco.json'), get('eco.bin', 'b'), get('county.json'), get('county.bin', 'b'), get('huc12.json'), get('huc12.bin', 'b'), get('places.json'), get('parcas.json')]);
   DB.chars = sp.chars; DB.sp = sp.sp; DB.by = new Map(sp.sp.map(s => [s.n, s])); DB.tree = tree; DB.grid = rj; DB.ranges = unpackRanges(rj, rb);
   DB.eco = { ...ej, b: eb }; DB.county = { ...cj, b: cb }; DB.huc = { ...hj, b: hb, delta: true }; DB.places = places; DB.parcas = parcas; DB.tip = new Map(); tree.forEach((n, i) => n[3] && DB.tip.set(n[3], i));
-  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.shows = await get('shows.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} }));
+  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.shows = await get('shows.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} })); addMarks(DB, await get('marks.json').catch(() => null)); await facts(get);
+}
+
+/** "e255" or "BLAK16": a work and its printed page, as a reference. */
+export const pageRef = (W, p) => { const [, k, n] = p.match(/^(\D+)(\d+)$/), w = W[k]; return [w[0], w[1], w[2] + (+n ? `, ${k === 'LARV' ? 'slide' : 'page'} ${n}` : ''), w[3] ? `https://doi.org/${w[3]}` : '']; };
+/** Features that only separate members of one genus join the key as characters of that genus, each with its page. */
+export function addMarks(db, M) {
+  db.notes = M?.notes || []; db.subs = M?.subs || {}; db.works = M?.works || {}; for (const s of db.sp) if (s.sub) s.sub = s.sub.filter((x, i, a) => a.findIndex(y => y[1] === x[1]) === i); if (!M) return; const at = new Map(), page = p => { if (!at.has(p)) at.set(p, db.cite.src.push(pageRef(M.works, p)) - 1); return at.get(p); };
+  for (const m of M.marks) {
+    db.chars[m.g].chars[m.id] = { q: m.q, w: m.w, states: m.states, genus: m.genus };
+    for (const [n, v] of Object.entries(m.sp)) { const s = db.by.get(n); if (!s) continue; s.t[m.id] = v; (db.cite.sp[n] ??= {})[m.id] = v.map(x => [x, page(m.src[n][x]), '', 0]); }
+  }
 }
 
 /* ---- area rasters ---- */

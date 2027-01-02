@@ -1,0 +1,251 @@
+# See lizard.txt for the format.
+[Plethodon] cg 4 Side grooves between the front and hind legs (costal grooves)?
+14 to 16: albagula chattahoochee chlorobryonis cylindraceus glutinosus grobmani kiamichi kisatchie mississippi ocmulgee savannah sequoyah variolatus aureolus caddoensis cheoah fourchensis jordani kentucki larselli ouachitae petraeus teyahalee vandykei welleri yonahlossee dunni meridianus metcalfi montanus
+17 to 19: petraeus welleri angusticlavius nettingi punctatus shenandoah websteri neomexicanus stormi elongatus cinereus sherando serratus richmondi electromorphus
+20 or more: elongatus cinereus sherando serratus hoffmani virginia richmondi electromorphus
+[Plethodon] red 5 Red on the cheeks or legs?
+Red or pink cheeks: jordani
+Red on top of the legs: shermani cheoah @e79
+Small red spots on the legs: teyahalee
+None: aureolus kentucki montanus @e75
+[Plethodon] chin 4 Chin color?
+Light, paler than the belly: kentucki ouachitae fourchensis teyahalee montanus aureolus caddoensis meridianus
+Dark: glutinosus albagula @e86
+[Plethodon] bel 3 Belly?
+Salt and pepper: cinereus sherando @e79
+Plain dark: nettingi hubrichti richmondi electromorphus
+Dark with some white mottling: hoffmani virginia
+Light, mottled black and red: websteri angusticlavius
+Red to orange or salmon pink: larselli
+[Plethodon] edge 3 Edges of the back stripe?
+Straight: cinereus sherando vehiculum vandykei elongatus
+Saw-toothed: serratus
+Wavy or scalloped, widest at the tail base: dorsalis ventralis angusticlavius websteri
+Scalloped and narrow: idahoensis
+[Plethodon] tip 4 Does the back stripe reach the tail tip?
+Yes: vehiculum
+No: dunni
+[Plethodon] thr 3 Throat?
+Yellow: idahoensis vandykei larselli
+Pinkish gray: punctatus
+Mostly white: hoffmani virginia
+[Plethodon] bra 3 Brassy flecks on the back?
+Many: aureolus hubrichti welleri nettingi
+Few or none: kentucki jordani shermani punctatus @e77
+[Plethodon] che 5 Chestnut or red-brown on the back?
+Wide chestnut stripe from neck to tail: yonahlossee
+Red-brown on the head, back and tail base: petraeus
+Chestnut mixed with white specks: ouachitae
+None, 2 uneven rows of large whitish spots: fourchensis
+None, many small whitish spots: caddoensis
+[Plethodon] web 4 Hind toes?
+Widened tips, 1 long toe on each foot: petraeus
+Strongly webbed: punctatus
+Little webbing: glutinosus cylindraceus @e88
+[Plethodon] gap 3 Skin folds between the toes of legs pressed to the side?
+1 to 5: sherando
+6 to 10: cinereus
+! albagula chattahoochee chlorobryonis cylindraceus glutinosus grobmani kiamichi kisatchie mississippi ocmulgee savannah sequoyah variolatus: Slimy salamanders are best named by range. @e82
+! meridianus metcalfi montanus: Nearly impossible to tell apart. Use range. @e75
+! richmondi electromorphus: Groove counts overlap. Use range. @e81
+! hoffmani virginia: No steady outward difference. They interbreed in places. @e84
+! dorsalis ventralis: Both vary too much to separate by look. Use range. @e80
+[Desmognathus] tail 4 Tail shape?
+Round, no keel: abditus aeneus carolinensis ochrophaeus orestes organi wrighti imitator apalachicolae ocoee
+Keeled or knife-edged on top: amphileucus gvnigeusgwotli kanawha mavrokoilius folkertsi auriculatus brimleyorum conanti fuscus marmoratus monticola planiceps santeetlah welteri
+[Desmognathus] bel 4 Adult belly?
+Black: amphileucus gvnigeusgwotli kanawha mavrokoilius folkertsi
+Black or very dark with white dots: auriculatus
+Even gray: carolinensis imitator ocoee orestes marmoratus
+Pinkish, unmarked: organi wrighti
+Pinkish white to yellow, almost unmarked: brimleyorum
+Whitish with fine gray or brown stippling: welteri
+Light, mottled: conanti santeetlah
+White or thinly smudged: apalachicolae
+[Desmognathus] chk 5 Cheek patch of yellow, orange or red?
+Yes: imitator
+No: ocoee carolinensis orestes santeetlah @e46
+[Desmognathus] head 4 Top of the head and snout?
+Rough: wrighti organi
+Smooth: aeneus
+[Desmognathus] gold 3 Gold flecks on the belly? (hand lens)
+In an oval from the front legs to the vent: wrighti
+Scattered or none: organi
+[Desmognathus] male 3 Gland under the male's chin?
+U-shaped: wrighti organi
+Kidney-shaped: aeneus
+[Desmognathus] spo 3 Paired spots on the back?
+10 to 14 pairs, faint and round: apalachicolae
+8 pairs, reddish or yellow: abditus
+6 to 8 pairs, golden to red: conanti
+4 to 6 pale spots, often joined: ocoee
+[Desmognathus] toe 4 Toe tips?
+Dark and hard: welteri amphileucus gvnigeusgwotli kanawha mavrokoilius @e52
+[Desmognathus] tl 2 Tail length?
+Slightly more than half the total: carolinensis orestes apalachicolae
+About half: ocoee ochrophaeus abditus aeneus
+Less than half: wrighti organi folkertsi marmoratus conanti fuscus
+[Desmognathus] wed 5 Head and inner nostrils?
+Flat wedge, inner nostrils thin slits: marmoratus
+Inner nostrils round and easy to see: amphileucus gvnigeusgwotli kanawha mavrokoilius @e47
+! amphileucus gvnigeusgwotli kanawha mavrokoilius: The guide treats these as 1 species. Use range. @e50
+! carolinensis orestes: Essentially impossible to tell apart without range or DNA. @e49
+! fuscus planiceps: Identical outside. Only the teeth differ. Use range. @e50
+[Eurycea] cg 4 Side grooves between the front and hind legs (costal grooves)?
+11 or 12: rathbuni robusta waterlooensis tridentifera
+13 or 14: aquatica cirrigera junaluska guttolineata longicauda sosorum latitans naufragia tonkawae troglodytes lucifuga pterophila
+15 to 17: bislineata chamberlaini chisholmensis nana naufragia neotenes pterophila tonkawae latitans lucifuga sosorum spelaea
+15 to 17: quadridigitata @DWRF35
+13 or 14: quadridigitata @DWRF35
+18 or more: multiplicata subfluvicola spelaea
+[Eurycea] bel 4 Belly?
+Yellow, unmarked: aquatica bislineata longicauda multiplicata
+Gray or silvery with dark marks: tynerensis
+Cream to dull yellow with greenish gray mottling: guttolineata
+See-through: subfluvicola wallacei
+Whitish: chisholmensis naufragia tonkawae neotenes latitans sosorum troglodytes
+[Eurycea] tl 3 Tail length?
+About half the total: aquatica junaluska
+55 to 60 percent of the total: bislineata lucifuga
+Often 2/3 of the total: guttolineata longicauda
+[Eurycea] line 4 Dark lines on the back?
+3 dark stripes: guttolineata
+Scattered black spots, bars on the sides of the tail: longicauda
+2 lines that run most of the tail: bislineata cirrigera
+2 lines that break up halfway down the tail: wilderae @e54
+Small spots forming broken wavy lines: junaluska
+[Eurycea] eyes 5 Eyes of a gilled cave or spring form?
+Dark spots under the skin: rathbuni robusta waterlooensis tridentifera wallacei
+Small but open: nana sosorum neotenes naufragia tonkawae
+[Eurycea] hdw 4 Head seen from above?
+Almost as wide at the eyespots as anywhere: rathbuni
+Clearly narrower at the eyespots: robusta
+[Eurycea] limb 4 Legs pressed to the side?
+Overlap by 5 to 9 folds: rathbuni
+Overlap by 1 fold: robusta tridentifera
+1 to 3 folds apart: waterlooensis tridentifera
+[Eurycea] ros 3 Light areas around the pale back spots?
+Round or starburst: naufragia
+Square or oblong: tonkawae
+[Eurycea] stp 3 Stripe along the top of the tail?
+Golden yellow: chisholmensis naufragia
+Orange-yellow: tonkawae sosorum
+Dull orange: pterophila
+! neotenes latitans pterophila troglodytes: Best told apart by place and DNA. @e63
+! bislineata cirrigera wilderae: Groove count and tail lines help, but range is the best guide. @e53
+[Batrachoseps] cg 3 Side grooves between the front and hind legs (costal grooves)?
+16 or 17: campi robustus wrighti altasierrae bramei minor relictus gregarius major
+18 or 19: campi bramei minor altasierrae relictus gregarius attenuatus diabolicus gabrieli incognitus kawia luciae nigriventris pacificus regius stebbinsi major gavilanensis
+20 or more: simatus altasierrae relictus attenuatus diabolicus incognitus kawia nigriventris pacificus gavilanensis
+[Batrachoseps] gap 4 Skin folds between the toes of legs pressed to the side?
+2 to 7: campi robustus wrighti gabrieli minor stebbinsi
+7 to 10: simatus luciae incognitus kawia regius relictus pacificus
+More than 10: attenuatus nigriventris gavilanensis
+[Batrachoseps] bel 5 Belly?
+Black with large white blotches: wrighti
+Dark with fine white specks: attenuatus nigriventris
+Light gray, weakly speckled: major
+[Batrachoseps] tail 3 Tail length against the body?
+Shorter than the body: campi stebbinsi
+About 1½ times: simatus gavilanensis attenuatus
+Up to 2 times: nigriventris attenuatus luciae
+[Batrachoseps] back 3 Back?
+Coppery or orange stripe or patches on black: gabrieli
+Gray blotches or gray tinge on brown: campi
+Mottled rust, bronze and gray: robustus
+Dark with a metallic look: bramei
+[Batrachoseps] chin 4 Male: gland under the chin?
+Yes: gregarius
+No: diabolicus relictus kawia regius @w105
+! relictus altasierrae kawia regius: Range or DNA is usually needed. @w111
+[Aneides] toe 4 Toe tips?
+Square: aeneus vagrans lugubris
+Rounded: flavipunctatus hardii
+[Aneides] gap 3 Skin folds between the toes of legs pressed to the side?
+Toes overlap, or 1 fold apart: lugubris vagrans
+2 to 5 folds apart: hardii flavipunctatus
+[Hydromantes] eye 4 Body and toes?
+Flat body, short blunt webbed toes: platycephalus
+Less flat, toes less webbed: shastae @w115
+Long legs, toes and tail, larger eyes: brunus
+[Hydromantes] bel 5 Belly?
+White blotches on the chest and belly: shastae
+Dusky, flecked with white: platycephalus
+Pale, underside of tail yellowish: brunus
+[Ambystoma] fw 4 Belly?
+Separate pearl gray spots on black: bishopi
+Salt and pepper: cingulatum
+! bishopi cingulatum: Patterns overlap. Range is the best guide. @e32
+! barbouri texanum: They look alike. Streams and single eggs point to Streamside Salamander. @e31
+[Eurycea] cgw 3 Side grooves of a yellow salamander with 2 dark lines?
+15 or 16: bislineata
+14: cirrigera
+14 to 16: wilderae @e60
+[Necturus] bel 5 Middle of the belly?
+White or bluish white, no spots: alabamensis punctatus
+Grayish white tinged with pink, no spots: louisianensis
+Large, few dark spots: maculosus @e95
+Many small dark spots: beyeri @e95
+Dull brown or slate with dark spots: lewisi @e96
+[Necturus] bk 4 Back?
+Tan spots joined in a net, with dark spots: beyeri
+Broad pale stripe on each side of a darker middle: louisianensis
+Rusty brown with clear dark spots: lewisi
+Scattered blue-black spots: maculosus
+Plain dark, few small pale spots at most: punctatus
+[Siren] cg 5 Side grooves from the front legs to the vent?
+31 to 35: intermedia
+36 to 40: lacertina
+[Siren] fle 3 Greenish or yellowish flecks on the sides and belly?
+Yes: lacertina
+Few or none: intermedia
+[Pseudobranchus] str 3 Dark stripe down the back?
+Holds 3 narrow light stripes, often vague: axanthus
+Stripes sharp, with wide buff to orange-brown side stripes: striatus
+! axanthus striatus: Chromosome count is the sure test: 32 in Southern, 24 in Northern. @e101
+[Pseudotriton] iris 5 Eye color?
+Brown: montanus
+Yellowish: ruber
+[Pseudotriton] snt 4 Snout?
+Blunt and round: montanus
+Somewhat pointed: ruber
+[Pseudotriton] spo 3 Back spots?
+Round, few, well apart: montanus
+Uneven, many: ruber
+[Amphiuma] toe 5 Toes on each leg?
+1: pholeter
+2: means
+3: tridactylum
+[Amphiuma] bel 4 Belly against the back?
+Light gray, sharp contrast: tridactylum
+Dark, no sharp change: means pholeter
+[Dicamptodon] mar 4 Marbling on the back?
+Coarse: ensatus
+Fine: tenebrosus aterrimus
+[Dicamptodon] thr 5 Dark marks under the throat and legs?
+Yes: ensatus
+Usually none: tenebrosus
+[Rhyacotriton] edg 5 Line between the dark back and the yellow belly?
+Sharp and wavy: olympicus
+Fairly straight: cascadae kezeri
+No line, dark marks run on to the belly: variegatus
+[Rhyacotriton] spo 5 Dark spots on the back?
+Few or none: kezeri olympicus
+Heavy: cascadae variegatus
+[Taricha] lid 5 Lower eyelid and the skin under the eye?
+Dark: granulosa
+Pale: torosa sierrae
+[Taricha] eye 4 Eyes seen from above?
+Inside the outline of the head: granulosa
+Reach the outline or stick out: torosa sierrae
+[Taricha] iris 5 Eye color?
+Dark: rivularis
+Yellow or silvery: granulosa
+[Taricha] tee 3 Teeth in the roof of the mouth?
+V-shaped: granulosa
+Y-shaped: torosa sierrae
+! torosa sierrae: The guide gives no outward difference. Use range. @w81
+[Notophthalmus] str 5 Stripes along the back?
+Red, unbroken on the body: perstriatus
+Red, broken at least once, or only red spots: viridescens
+Wavy yellowish, no red: meridionalis

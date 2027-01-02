@@ -1,0 +1,172 @@
+Elgaria coerulea: Openings and edges of cool conifer forest
+Elgaria kingii: Oak and pine canyons, streamsides and talus
+Elgaria multicarinata: Grassland, chaparral and oak woodland
+Elgaria panamintina: Desert canyon springs and talus, 2,500 to 7,500 ft (760 to 2,300 m)
+Gerrhonotus infernalis: Rocky oak canyons and hillsides
+Ophisaurus attenuatus: Dry grassland, savanna and open woods
+Ophisaurus compressus: Coastal dunes, scrub and dry flatwoods
+Ophisaurus mimicus: Grassy longleaf flatwoods and savanna
+Ophisaurus ventralis: Wet meadows, maritime forest and flatwoods
+Anniella alexanderae: Loose sandy soil under dry scrub
+Anniella campi: Damp soil by desert canyon springs
+Anniella grinnelli: Sandy soil of the southern San Joaquin Valley
+Anniella pulchra: Loose sand under oaks, chaparral and dune plants
+Anniella stebbinsi: Coastal dunes, sandy washes and fans
+Anolis carolinensis: Trees and shrubs in woods, edges and yards
+Anolis allisoni: Palms, trees and fences
+Anolis chlorocyanus: High trunks and crowns in moist places
+Anolis garmani: Large shade trees
+Anolis porcatus: Trees, shrubs and fences in yards
+Anolis distichus: Smooth tree trunks in yards and hammocks
+Anolis cristatellus: Sunny trunks, walls and fence posts
+Anolis cybotes: Low trunks and fence posts in wooded yards
+Anolis equestris: High in large shade trees
+Anolis sagrei: Low sunny trunks, ground and walls
+Crotaphytus bicinctores: Dry rocky slopes with few plants
+Crotaphytus collaris: Open rocky slopes, glades and canyons
+Crotaphytus nebrius: Rocky low desert mountains
+Crotaphytus reticulatus: Thornscrub on rolling gravel and caliche
+Crotaphytus vestigium: Rocky desert hills and canyons
+Gambelia copeii: Open desert flats and chaparral clearings
+Gambelia sila: Open alkali flats and grassland, San Joaquin Valley
+Gambelia wislizenii: Desert flats with scattered shrubs and burrows
+Coleonyx brevis: Limestone desert hills and canyons
+Coleonyx reticulatus: Limestone canyons, Big Bend
+Coleonyx switaki: Large rocks in desert foothills
+Coleonyx variegatus: Rocky and sandy desert scrub
+Heloderma suspectum: Rocky desert scrub and washes, in burrows
+Dipsosaurus dorsalis: Creosote flats with sandy hummocks
+Sauromalus ater: Boulders and lava in creosote desert, in crevices
+Callisaurus draconoides: Open sandy washes and desert pavement
+Cophosaurus texanus: Rocky streambeds and gravelly desert
+Holbrookia elegans: Desert slopes and oak grassland
+Holbrookia lacerata: Dark-soil flats with mesquite and prickly pear
+Holbrookia maculata: Sandy prairie, washes and dunes with few plants
+Holbrookia propinqua: Coastal dunes and inland sand
+Holbrookia subcaudalis: Dark-soil flats with mesquite and prickly pear
+Petrosaurus mearnsi: Large boulders in shaded desert canyons
+Phrynosoma blainvillii: Sandy openings in scrub and grassland with ants
+Phrynosoma cornutum: Open dry ground with scattered brush and ants
+Phrynosoma douglasii: Sagebrush, bunchgrass and open pine
+Phrynosoma goodei: Sandy Sonoran desert flats
+Phrynosoma hernandesi: Open shrubland to mountain pine forest
+Phrynosoma mcallii: Fine windblown sand flats
+Phrynosoma modestum: Gravelly desert scrub and grassland
+Phrynosoma ornatissimum: Shortgrass prairie to wooded slopes
+Phrynosoma platyrhinos: Sandy desert shrubland and washes
+Phrynosoma solare: Rocky saguaro and creosote slopes
+Sceloporus arenicolus: Shinnery oak dunes, in blowouts
+Sceloporus becki: Rocks, logs and walls, Channel Islands
+Sceloporus bimaculosus: Mesquite and creosote thickets
+Sceloporus clarkii: Trees in oak-pine and streamside woodland
+Sceloporus consobrinus: Prairie, dunes and rocky open ground
+Sceloporus cowlesi: Open brushy or rocky ground, White Sands too
+Sceloporus cyanogenys: Boulders, bluffs and bridges
+Sceloporus graciosus: Sagebrush and open pinyon-juniper and pine
+Sceloporus grammicus: Large mesquite trees
+Sceloporus jarrovii: Mountain cliffs and rocky oak-pine canyons
+Sceloporus magister: Desert shrubs, yuccas and rodent nests
+Sceloporus marmoratus: Thornscrub, mesquite and fences
+Sceloporus merriami: Steep canyon walls
+Sceloporus occidentalis: Rocks, logs and fences in many open habitats
+Sceloporus olivaceus: Mesquite, oaks and fences
+Sceloporus orcutti: Granite boulders in chaparral and oaks
+Sceloporus poinsettii: Large cracked boulders and canyon walls
+Sceloporus slevini: Dense bunchgrass in sunny pine woodland
+Sceloporus tristichus: Open woodland, shrubs and rock
+Sceloporus undulatus: Trunks, logs and fences in open woods
+Sceloporus virgatus: Shaded pine-oak canyons, near the ground
+Sceloporus woodi: Open sand in Florida scrub
+Uma inornata: Windblown dunes, Coachella Valley
+Uma notata: Windblown dunes and sandy flats
+Uma rufopunctata: Windblown dunes and sandy flats
+Uma scoparia: Windblown dunes, Mohave Desert
+Uma thurmanae: Mohawk Dunes, Arizona
+Urosaurus graciosus: Branches of desert shrubs and trees on sand
+Urosaurus microscutatus: Rocky oak, sycamore and chaparral slopes
+Urosaurus ornatus: Trees and rocks, desert to mountain forest
+Uta stansburiana: Open dry ground with scattered shrubs and rocks
+Phyllodactylus nocticolus: Cracks in desert boulders
+Rhineura floridana: Underground in dry sandy hammocks and scrub
+Plestiodon anthracinus: Humid woods with litter and rocks near springs
+Plestiodon callicephalus: Rocky pine-oak canyons
+Plestiodon egregius: Loose sand in scrub, sandhills and dunes
+Plestiodon fasciatus: Humid woods with logs and stumps
+Plestiodon gilberti: Grassland to pine forest, near rocks and streams
+Plestiodon inexpectatus: Drier pine woods, scrub and hammocks
+Plestiodon laticeps: Woods and edges, often in large trees
+Plestiodon multivirgatus: Sandhills, prairie and open mountain slopes
+Plestiodon obsoletus: Rocky prairie and canyon bottoms
+Plestiodon reynoldsi: Loose sand under rosemary scrub, in the sand
+Plestiodon septentrionalis: Sandy grassland, barrens and stream banks
+Plestiodon skiltonianus: Grassland, chaparral and open woods under rocks
+Plestiodon tetragrammus: Brushland and streamside woods
+Scincella lateralis: Leaf litter of woods and edges
+Sphaerodactylus notatus: Dry hammock litter and yards
+Sphaerodactylus elegans: Buildings and palms
+Sphaerodactylus argus: Buildings, debris and litter
+Aspidoscelis arizonae: Grassland and grassy desert scrub
+Aspidoscelis burti: Brushy canyons and streambeds
+Aspidoscelis exsanguis: Oak-pine canyons and desert grassland
+Aspidoscelis gularis: Brushy river bottoms, prairie and washes
+Aspidoscelis hyperythrus: Open coastal sage scrub on coarse soil
+Aspidoscelis laredoensis: Weedy, sparse mesquite near streambeds
+Aspidoscelis marmoratus: Sandy creosote and mesquite flats
+Aspidoscelis neavesi: Captive lines, 1 animal of this parentage found wild
+Aspidoscelis neomexicanus: Disturbed Rio Grande floodplain and sandy scrub
+Aspidoscelis neotesselatus: Grassy canyons and juniper slopes
+Aspidoscelis priscillae: Captive lines, no wild population known
+Aspidoscelis scalaris: Rocky desert foothills and canyons
+Aspidoscelis sexlineatus: Open sandy ground, sandhills and dunes
+Aspidoscelis sonorae: Oak woodland and oak grassland
+Aspidoscelis tesselatus: Open canyon slopes, bluffs and flats
+Aspidoscelis tigris: Open desert and dry shrubland
+Aspidoscelis townsendae: Captive lines, no wild population known
+Aspidoscelis uniparens: Desert grassland, overgrazed too
+Aspidoscelis velox: Pinyon-juniper, oak and open pine
+Aspidoscelis motaguae: Canal banks, fields and road edges
+Xantusia arizonae: Under granite flakes on rocky slopes
+Xantusia bezyi: Under granite flakes on rocky slopes
+Xantusia gracilis: Sandstone crevices, Truckhaven Rocks
+Xantusia henshawi: Under flakes of large granite boulders
+Xantusia riversiana: Boxthorn, cactus and rocks on the Channel Islands
+Xantusia sierrae: Rock outcrops around Granite Station
+Xantusia vigilis: Fallen Joshua trees, yuccas and agaves
+Xantusia wigginsi: Dead yuccas, agaves and ground cover
+Agama picticauda: Buildings, rock piles and trees in towns
+Chamaeleo calyptratus: Trees in vacant lots and neighborhoods
+Furcifer oustaleti: Orchards and disturbed edges
+Basiliscus vittatus: Canal banks and open edges near water
+Cyrtopodion scabrum: Dockside walls and rock piles
+Gekko gecko: Large trees and buildings
+Gekko badenii: Buildings and debris
+Hemidactylus frenatus: Walls near lights
+Hemidactylus garnotii: Walls, fences and tree trunks
+Hemidactylus mabouia: Buildings, debris and tree bark
+Hemidactylus parvimaculatus: Buildings
+Hemidactylus platyurus: Buildings
+Hemidactylus turcicus: Walls near lights, and rock cracks
+Lepidodactylus lugubris: Buildings and palms
+Phelsuma grandis: Palms, trees and buildings
+Ctenosaura similis: Rock piles, walls and tree hollows in open sandy places
+Ctenosaura pectinata: Open rocky ground with holes, and rock piles
+Iguana iguana: Trees and mangroves by canals
+Podarcis muralis: Stone walls, rock piles and limestone outcrops
+Podarcis siculus: Grassy fields, gardens, parks and walls
+Leiocephalus carinatus: Dry coastal rubble, rocks and debris
+Leiocephalus schreibersii: Dry open yards and shrubs
+Tarentola mauritanica: Walls, fences and buildings
+Tarentola annularis: Buildings near lights
+Gonatodes albogularis: Old buildings and low tree trunks
+Ameiva ameiva: Dry open grass, in burrows
+Ameiva praesignis: Open grass and parks
+Cnemidophorus lemniscatus: Vacant lots, road and rail edges
+Salvator merianae: Dry upland scrub and disturbed ground
+Tupinambis teguixin: Disturbed woods and open ground
+Varanus niloticus: Canal banks
+Leiolepis belliana: Lawns and gardens, in burrows
+Leiolepis rubritaeniata: Lawns and gardens, in burrows
+Chalcides ocellatus: Planters, block walls and shrubs
+Eutropis multifasciata: Sunny openings in landscaping
+Trachylepis quinquetaeniata: Concrete slabs, curbs and trees
+Lacerta bilineata: Yards and rubble piles near buildings

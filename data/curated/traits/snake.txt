@@ -3,10 +3,10 @@
 bottae;30-80;rows=32-53;Northern rubber boa. Rubbery loose skin, tail blunt like a second head, tiny eyes. Includes southern rubber boa populations.
 @Lichanura;scale=smooth anal=1 pupil=vert head=same patt=stripe belly=mott dcol=grey pit=n hab=rock;Live-bearing, 1-12 young.;Young paler with sharper stripes.
 orcutti;50-110;cx=rosy;Northern three-lined boa. Stripes orange to brown, often with ragged edges. S California and W Arizona.
-trivirgata;50-90;cx=rosy;Rosy boa. Three sharp dark brown stripes on cream. SW Arizona and extreme S San Diego County.
+trivirgata;50-90;cx=rosy;Rosy boa. 3 sharp dark brown stripes on cream. SW Arizona and extreme S San Diego County.
 @Arizona;scale=smooth anal=1 pupil=vert head=same/wide patt=blotch belly=plain dcol=pale pit=n hab=sand;3-24 eggs.;Same as adult.
 elegans;65-140;rows=29-35 cx=glossy;Eastern glossy. Shiny, bleached tan with many blotches, longer tail, 2 preocular scales in eastern forms. Plains to W Texas.
-occidentalis;65-130;rows=27-31 cx=glossy;Western glossy. Shorter tail, one preocular. California, Arizona, Nevada.
+occidentalis;65-130;rows=27-31 cx=glossy;Western glossy. Shorter tail, 1 preocular. California, Arizona, Nevada.
 @Bogertophis;scale=weak anal=2 pupil=round head=wide patt=plain belly=plain dcol=yellow pit=n hab=rock;2-11 eggs.;Same as adult.
 rosaliae;85-150;rows=33-34;Baja California rat snake. Plain olive to reddish, row of small scales below a large eye. S Imperial County.
 subocularis;85-165;rows=31-35 patt=H;Trans-Pecos rat snake. Yellow-tan with black H marks, huge eyes with row of small scales beneath.
@@ -29,7 +29,7 @@ quadrangulare;15-30;anal=1 rows=17 snout=up dcol=pale;Thornscrub hook-nosed. Bla
 alterna;60-140;rows=23-27 head=wide dcol=grey hab=rock;Gray-banded. Grey with black-edged bands, orange or not, big eyes. Trans-Pecos.
 annulata;45-100;patt=ring3 cx=milk;Mexican milksnake. Broad red rings, black snout, black belly. S Texas.
 californiae;75-150;rows=23-25 patt=bands/stripe cx=king;California king. Dark brown or black with white bands (or stripe), pale on snout.
-calligaster;75-140;rows=25-27 patt=blotch dcol=brown hab=open cx=pking;Prairie king. About 60 brown blotches on grey-tan, two rows of side spots; belly with square marks.
+calligaster;75-140;rows=25-27 patt=blotch dcol=brown hab=open cx=pking;Prairie king. About 60 brown blotches on grey-tan, 2 rows of side spots; belly with square marks.
 elapsoides;35-70;rows=17-19 patt=ring3 cx=milk;Scarlet king. Red snout, rings circle the body, red touches black. Southeast.
 extenuata;35-65;rows=19 patt=blotch dcol=grey hab=sand;Short-tailed king. Pencil-thin, 50-80 blotches split by orange patches. Central Florida sandhills.
 floridana;90-150;rows=23 patt=bands/flecks dcol=yellow cx=king;Florida king. Yellow-flecked with over 50 faint bands. S Florida.
@@ -48,7 +48,7 @@ splendida;75-130;rows=23-25 patt=flecks cx=king;Desert king. Black blotches on b
 triangulum;60-130;rows=21 patt=blotch dcol=grey cx=milk;Eastern milk. Grey-tan with red-brown black-edged saddles, Y or V at the neck, checkered belly.
 zonata;50-110;patt=ring3 cx=mtking;California mountain king. Black snout, red touching black. N California and the Sierra Nevada.
 @Masticophis;scale=smooth anal=2 pupil=round head=wide patt=stripe belly=pink dcol=grey pit=n hab=open;3-20 grainy eggs.;Often banded in front (coachwhips).
-bilineatus;75-170;rows=17;Sonoran whipsnake. Two or three pale side stripes fading by mid-body, yellow under the tail.
+bilineatus;75-170;rows=17;Sonoran whipsnake. 2 or 3 pale side stripes fading by mid-body, yellow under the tail.
 flagellum;90-260;rows=17 patt=plain dcol=brown cx=coach;Coachwhip. Dark head fading to a tan tail that looks braided. Southeast and Plains.
 fuliginosus;90-180;rows=17 patt=plain dcol=black cx=coach;Baja California coachwhip. Dark or yellowish grey with zigzag bands. S San Diego County.
 lateralis;75-150;rows=17 dcol=black;Striped racer. Single clean yellow stripe on each side, coral under the tail. California.
@@ -63,11 +63,11 @@ vernalis;30-65;rows=15 scale=smooth hab=open;Smooth green. Smooth scales, plain 
 microphthalmus;90-190;rows=17 snout=point;Thornscrub vine snake. Extremely thin, long pointed snout, dark eye line. Santa Cruz County, Arizona.
 @Pantherophis;scale=weak anal=2 pupil=round head=wide patt=blotch belly=check dcol=brown pit=n hab=forest;5-30 eggs in rotting wood or litter.;Strongly blotched on grey.
 alleghaniensis;100-215;rows=25-27 patt=plain/blotch dcol=black/grey cx=ratsn;Central (Eastern) rat snake. Black in the north, grey blotched in the south. Appalachians to the Gulf.
-bairdi;70-155;rows=27 patt=stripe dcol=grey hab=rock;Baird's. Grey-orange with four faint dark stripes. W Texas canyons.
+bairdi;70-155;rows=27 patt=stripe dcol=grey hab=rock;Baird's. Grey-orange with 4 faint dark stripes. W Texas canyons.
 emoryi;60-150;rows=27-29 dcol=grey cx=cornsn;Great Plains rat snake. Grey with brown blotches, spear point between the eyes, striped tail underside.
 guttatus;60-180;rows=27-29 dcol=orange cx=cornsn;Corn. Orange with black-edged red blotches, spear point between the eyes, piano-key belly.
 obsoletus;100-215;rows=27 patt=plain/blotch dcol=black cx=ratsn;Western rat snake. Black or blotched. W of the Mississippi.
-quadrivittatus;100-210;rows=25-27 patt=stripe/plain dcol=yellow/black cx=ratsn;Eastern (yellow) rat snake. Four dark stripes on yellow, olive or orange. Atlantic coast and Florida.
+quadrivittatus;100-210;rows=25-27 patt=stripe/plain dcol=yellow/black cx=ratsn;Eastern (yellow) rat snake. 4 dark stripes on yellow, olive or orange. Atlantic coast and Florida.
 ramspotti;90-140;rows=25 dcol=yellow cx=foxsn;Western fox. Yellowish with 32-52 chocolate blotches, copper head. W of the Mississippi.
 slowinskii;60-140;rows=27-29 dcol=brown cx=cornsn;Slowinski's corn. Dull brown-grey with chocolate blotches. W Louisiana, E Texas.
 vulpinus;90-170;rows=25 dcol=yellow cx=foxsn;Eastern fox. Bold dark blotches on yellow, reddish head. Great Lakes E of the Mississippi.
@@ -75,13 +75,13 @@ vulpinus;90-170;rows=25 dcol=yellow cx=foxsn;Eastern fox. Bold dark blotches on 
 browni;30-50;rows=19;Saddled leaf-nosed. Fewer than 17 large brown saddles; big patch-like nose scale. S Arizona.
 decurtatus;30-50;rows=19;Spotted leaf-nosed. More than 17 small blotches; patch-like nose scale.
 @Pituophis;scale=keeled anal=1 pupil=round head=same patt=blotch belly=spot dcol=yellow pit=n hab=open;2-24 large eggs.;Same as adult.
-catenifer;90-230;rows=27-37;Gopher snake (bullsnake). Four prefrontal scales, dark bar between and below the eyes, loud hiss.
+catenifer;90-230;rows=27-37;Gopher snake (bullsnake). 4 prefrontal scales, dark bar between and below the eyes, loud hiss.
 melanoleucus;120-230;rows=27-33 dcol=pale;Eastern pine. White to tan with dark blotches (black in the west Gulf form), pointed snout.
 ruthveni;90-160;rows=28-33;Louisiana pine. Only 28-42 blotches, very different front to back. W Louisiana, E Texas.
 @Rhinocheilus;scale=smooth anal=1 pupil=round head=same patt=bands belly=plain dcol=red pit=n hab=open;4-11 eggs.;Less red.
 lecontei;50-105;rows=23;Long-nosed. Black saddles with cream flecks, red between, long pointed snout, mostly undivided scales under the tail.
 @Salvadora;scale=smooth anal=2 pupil=round head=same/wide patt=stripe belly=plain dcol=grey pit=n hab=open;4-12 eggs.;Same as adult.
-deserticola;55-110;rows=17 cx=patch;Big Bend patch-nosed. Thin dark line on 4th row, one upper lip scale reaching the eye, orange-tinged belly.
+deserticola;55-110;rows=17 cx=patch;Big Bend patch-nosed. Thin dark line on 4th row, 1 upper lip scale reaching the eye, orange-tinged belly.
 grahamiae;55-110;rows=17;Eastern (mountain) patch-nosed. Pale wide back stripe with dark edges, chin shields touching or nearly.
 hexalepis;50-115;rows=17 cx=patch;Western patch-nosed. Large curled nose scale, usually no upper lip scale touching the eye.
 lineata;65-120;rows=17;Texas patch-nosed. Extra thin dark line low on each side. Central and S Texas.
@@ -112,19 +112,19 @@ lambda;45-110;rows=21-24 cx=lyre;Sonoran lyre. V or lyre on a broad head, 21-34 
 lyrophanes;45-110;rows=21-24 cx=lyre;California lyre. 28-43 blotches. S California.
 vilkinsonii;45-105;rows=21-23 cx=lyre;Texas lyre. Faint lyre, 17-24 widely spaced saddles. W Texas, S New Mexico.
 @Agkistrodon;scale=keeled anal=1 pupil=vert head=tri patt=bands belly=mott dcol=brown pit=y venom=y hab=forest;Live-bearing, 3-15 young.;Bright yellow or green tail tip.
-conanti;75-180;rows=25 dcol=black/brown hab=swamp cx=cotton;Florida cottonmouth. Dark cheek stripe edged in white, two dark lines at the snout tip. White mouth lining.
+conanti;75-180;rows=25 dcol=black/brown hab=swamp cx=cotton;Florida cottonmouth. Dark cheek stripe edged in white, 2 dark lines at the snout tip. White mouth lining.
 contortrix;60-130;rows=23 cx=copper;Eastern copperhead. Coppery head, hourglass bands narrow at the backbone, wide on sides.
 laticinctus;55-95;rows=23 cx=copper;Broad-banded copperhead. Bands almost as wide on the back as on the sides. Texas, Oklahoma, Kansas.
 piscivorus;75-185;rows=25 dcol=black/brown hab=swamp cx=cotton;Northern cottonmouth. Heavy, flat-topped head with ridge over the eye, white mouth lining, swims with body high.
 @Crotalus;scale=keeled anal=1 pupil=vert head=tri patt=blotch belly=mott dcol=brown pit=y rattle=y venom=y hab=rock;Live-bearing, 3-20 young.;Single button; brighter tail.
-adamanteus;85-240;rows=27-31 patt=diamond hab=forest;Eastern diamond-backed. Large diamonds edged in cream, two pale face stripes, vertical lines on snout.
+adamanteus;85-240;rows=27-31 patt=diamond hab=forest;Eastern diamond-backed. Large diamonds edged in cream, 2 pale face stripes, vertical lines on snout.
 atrox;75-210;rows=25-27 patt=diamond dcol=grey hab=open;Western diamond-backed. Black and white tail rings about equal, pale stripe from eye meets the mouth in front of the corner.
 cerastes;43-80;rows=21-23 dcol=pale hab=sand;Sidewinder. Horn above each eye; moves sideways on sand.
 cerberus;75-120;rows=25 dcol=black cx=westrat;Arizona black. Dark brown to black with thin pale bars. Central Arizona mountains.
 horridus;90-180;rows=23-25 patt=bands dcol=yellow/black hab=forest;Timber. Black chevron bands on yellow, grey or pink, velvety black tail; may be all black.
 lepidus;40-80;rows=23 patt=bands dcol=grey;Rock. Pale grey, green or pink with widely spaced dark bands, dusty look.
 molossus;75-130;rows=27 patt=blotch dcol=yellow cx=blacktail;Western black-tailed. Black tail, black snout mask, olive-yellow, blotches with pale scales inside. Arizona, W New Mexico.
-oreganus;60-160;rows=25 cx=westrat;Western. Dark hexagon blotches, uniform rings on tail not black and white; more than two internasals. Pacific states and Great Basin.
+oreganus;60-160;rows=25 cx=westrat;Western. Dark hexagon blotches, uniform rings on tail not black and white; more than 2 internasals. Pacific states and Great Basin.
 ornatus;75-125;rows=27 cx=blacktail;Eastern black-tailed. Front blotches with open pale centres, black tail. W Texas, E New Mexico.
 pricei;40-65;rows=21 patt=spots;Twin-spotted. Paired brown spots down a grey-brown back. High mountains, SE Arizona.
 pyrrhus;60-125;rows=25 patt=bands dcol=pale cx=speckled;Southwestern speckled. Rostral split from prenasals by small scales; salt-and-pepper, colour of local rock.
@@ -135,8 +135,8 @@ tigris;60-90;rows=23 patt=bands dcol=grey;Tiger. Very small head, large rattle, 
 viridis;80-145;rows=25-27 dcol=green hab=open cx=westrat;Prairie. Oval pale-edged blotches on greenish-tan, last tail rings darker, pale eye stripe behind the mouth corner.
 willardi;38-65;rows=25-27 patt=bands dcol=red;Ridge-nosed. Upturned ridge around the snout, white face stripes. Sky islands, Arizona and New Mexico.
 @Sistrurus;scale=keeled anal=1 pupil=vert head=tri patt=blotch belly=dark dcol=grey pit=y rattle=y venom=y hab=open;Live-bearing, 2-20 young.;Yellow tail tip.
-catenatus;45-100;rows=25 hab=swamp cx=massa;Eastern massasauga. Nine large plates on the head, dark belly, close blotches. Great Lakes and Midwest wetlands.
-miliarius;38-80;rows=21-25;Pygmy. Tiny rattle like an insect buzz, often a rusty back stripe, nine large head plates.
+catenatus;45-100;rows=25 hab=swamp cx=massa;Eastern massasauga. 9 large plates on the head, dark belly, close blotches. Great Lakes and Midwest wetlands.
+miliarius;38-80;rows=21-25;Pygmy. Tiny rattle like an insect buzz, often a rusty back stripe, 9 large head plates.
 tergeminus;40-85;rows=23-25 belly=pale cx=massa;Western massasauga. Paler with light belly. Prairie, Missouri to Arizona.
 @Carphophis;scale=smooth anal=2 pupil=round head=same patt=plain belly=pink dcol=brown pit=n hab=forest;1-12 eggs.;Darker above, brighter below.
 amoenus;19-33;rows=13;Eastern worm. Brown above, pink belly to the 1st or 2nd scale row, pointed tail spine.
@@ -150,7 +150,7 @@ tenuis;20-45;rows=15 cx=sharpt;Common sharp-tailed. Black and white bar on each 
 punctatus;25-85;rows=15-17;Ring-necked. Slate with yellow-orange neck ring (missing in some deserts), bright yellow to red belly.
 @Farancia;scale=smooth anal=2 pupil=round head=same patt=bars belly=red dcol=black pit=n hab=swamp;Up to 100 eggs, guarded.;Same as adult.
 abacura;100-205;rows=19;Mud snake. Glossy black with red or pink triangles reaching up the sides; tail spine.
-erytrogramma;90-165;rows=19 patt=stripe;Rainbow. Three red stripes on glossy blue-black, yellow lips.
+erytrogramma;90-165;rows=19 patt=stripe;Rainbow. 3 red stripes on glossy blue-black, yellow lips.
 @Heterodon;scale=keeled anal=2 pupil=round head=same patt=blotch belly=mott dcol=brown pit=n snout=up hab=sand;4-60 eggs.;Same as adult.
 kennerlyi;40-85;rows=23 belly=blk cx=whog;Mexican hog-nosed. Black belly, 0-6 small scales behind the rostral. SW New Mexico, SE Arizona, S Texas.
 nasicus;40-90;rows=23 belly=blk cx=whog;Plains hog-nosed. Sharply upturned snout, black belly and tail underside, 9 or more small scales behind the rostral.
@@ -172,33 +172,33 @@ tener;50-120;rows=15 cx=coral;Texas coral. Venomous. Red touches yellow with mor
 @Hydrophis;scale=smooth anal=2 pupil=round head=same patt=stripe belly=yel dcol=black pit=n venom=y hab=sea aq=1;Live-bearing.;Same as adult.
 platurus;50-90;rows=49-67;Yellow-bellied sea snake. Venomous. Paddle tail, black over yellow. Rare stranding.
 @Rena;scale=smooth anal=1 pupil=eyeless head=same patt=plain belly=pink dcol=pink pit=n hab=sand;2-8 thin eggs.;Same as adult.
-dulcis;13-27;rows=14 cx=blind;Texas threadsnake. Three small scales between the eye plates; worm-like and shiny.
-humilis;18-40;rows=14 cx=blind;Western threadsnake. One scale between the eye plates, purplish to pink. California, Nevada, W Arizona.
-segrega;18-40;rows=14 cx=blind;Trans-Pecos threadsnake. One scale between the eye plates. SE Arizona to W Texas.
+dulcis;13-27;rows=14 cx=blind;Texas threadsnake. 3 small scales between the eye plates; worm-like and shiny.
+humilis;18-40;rows=14 cx=blind;Western threadsnake. 1 scale between the eye plates, purplish to pink. California, Nevada, W Arizona.
+segrega;18-40;rows=14 cx=blind;Trans-Pecos threadsnake. 1 scale between the eye plates. SE Arizona to W Texas.
 @Clonophis;scale=keeled anal=2 pupil=round head=same patt=spots belly=red dcol=brown pit=n hab=swamp;Live-bearing, 4-15 young.;Darker than adult.
-kirtlandii;35-60;rows=19;Kirtland's. Brick-red belly with a row of black dots along each edge, four rows of dark round spots.
+kirtlandii;35-60;rows=19;Kirtland's. Brick-red belly with a row of black dots along each edge, 4 rows of dark round spots.
 @Liodytes;scale=smooth anal=2 pupil=round head=same patt=stripe belly=yel dcol=brown pit=n hab=swamp;Live-bearing, 6-14 young.;Same as adult.
-alleni;33-65;rows=19;Striped swamp (crayfish). Shiny brown, broad yellow side stripe, plain yellow belly, one internasal scale. Florida.
-rigida;36-80;rows=19 scale=keeled belly=spot;Glossy swamp (crayfish). Two rows of black half-moons down the belly, glossy.
+alleni;33-65;rows=19;Striped swamp (crayfish). Shiny brown, broad yellow side stripe, plain yellow belly, 1 internasal scale. Florida.
+rigida;36-80;rows=19 scale=keeled belly=spot;Glossy swamp (crayfish). 2 rows of black half-moons down the belly, glossy.
 @Nerodia;scale=keeled anal=2 pupil=round head=wide patt=bands belly=spot dcol=brown pit=n hab=pond;Live-bearing, 10-60 young.;Bolder pattern than adult.
 clarkii;38-90;rows=21 patt=stripe/bands hab=saltmarsh;Saltmarsh. Striped or banded; belly dark with a pale mid-row of spots. Coast.
 cyclopion;75-125;rows=27-31 patt=plain belly=dark dcol=green cx=greenw;Mississippi green. Row of small scales between eye and lip; brown belly with pale half-moons.
 erythrogaster;75-155;rows=23-25 patt=plain belly=red/yel;Plain-bellied. Plain grey-brown back, unmarked red, orange or yellow belly.
 fasciata;55-150;rows=23-25 belly=blot;Southern (banded). Dark stripe from eye to jaw, full crossbands all the way, square belly marks.
 floridana;75-185;rows=27-31 patt=plain belly=plain dcol=green cx=greenw;Florida green. Row of small scales between eye and lip; plain pale belly.
-harteri;50-90;rows=21-23 patt=spots belly=pink hab=river cx=brazos;Brazos. Four rows of round spots, pink-orange belly with dots along edges. Brazos River, Texas.
+harteri;50-90;rows=21-23 patt=spots belly=pink hab=river cx=brazos;Brazos. 4 rows of round spots, pink-orange belly with dots along edges. Brazos River, Texas.
 paucimaculata;45-85;rows=21 patt=spots belly=pink hab=river cx=brazos;Concho. Like Brazos with belly dots faint or missing. Concho and Colorado rivers, Texas.
 rhombifer;75-170;rows=25-31 patt=net;Diamond-backed. Dark chain-like net; adult males with bumps on the chin.
 sipedon;55-140;rows=21-25;Common. Crossbands in front, alternating blotches behind; no eye-jaw stripe; red-brown half-moons on belly.
 taxispilota;75-175;rows=27-33 patt=blotch;Brown. About 25 square, separate dark back blotches, narrow neck, big head.
 @Regina;scale=keeled anal=2 pupil=round head=same patt=stripe belly=yel dcol=brown pit=n hab=stream;Live-bearing, 5-20 young.;Same as adult.
-grahamii;45-115;rows=19 hab=pond;Graham's crayfish. Broad yellow side stripe on rows 1-3, plain yellow belly or one row of dots.
-septemvittata;38-90;rows=19 belly=stripe;Queen. Yellow belly with four dark stripes, yellow side stripe on rows 1-2.
+grahamii;45-115;rows=19 hab=pond;Graham's crayfish. Broad yellow side stripe on rows 1-3, plain yellow belly or 1 row of dots.
+septemvittata;38-90;rows=19 belly=stripe/yel;Queen. Yellow belly with 4 dark stripes, yellow side stripe on rows 1-2.
 @Seminatrix;scale=smooth anal=2 pupil=round head=same patt=plain belly=red dcol=black pit=n hab=swamp aq=1;Live-bearing, 2-14 young.;Same as adult.
 pygaea;25-55;rows=17;Black swamp. Shiny black, plain red belly with black tabs along the edges.
 @Storeria;scale=keeled anal=2 pupil=round head=same patt=spots belly=plain dcol=brown pit=n hab=forest;Live-bearing, 3-30 young.;Pale collar in young.
-dekayi;23-50;rows=17 cx=brown;Dekay's brown. Two rows of dark spots along a pale back stripe, dark downward bar on side of head, no loreal.
-occipitomaculata;20-40;rows=15 belly=red patt=stripe;Red-bellied. Red-orange belly, three pale spots on the nape.
+dekayi;23-50;rows=17 cx=brown;Dekay's brown. 2 rows of dark spots along a pale back stripe, dark downward bar on side of head, no loreal.
+occipitomaculata;20-40;rows=15 belly=red patt=stripe;Red-bellied. Red-orange belly, 3 pale spots on the nape.
 victa;23-48;rows=15 cx=brown;Florida brown. Broad pale band across the head, 15 rows. Peninsular Florida.
 @Thamnophis;scale=keeled anal=1 pupil=round head=same/wide patt=stripe belly=plain dcol=black pit=n hab=pond;Live-bearing, 5-40 young.;Same as adult.
 atratus;45-100;rows=17-21 hab=stream cx=westgarter;Aquatic. Yellow-orange mid-stripe or weak, pale throat, narrow snout. Coastal California and Oregon.
@@ -209,7 +209,7 @@ cyrtopsis;40-110;rows=19 hab=stream;Black-necked. Large black neck blotches spli
 elegans;45-105;rows=19-21 cx=westgarter;Terrestrial. Internasals wider than long; usually 8 upper lip scales; varied stripes, red flecks on the coast.
 eques;45-110;rows=19-21;Mexican. Side stripe on rows 3 and 4 in front, paired black head blotches. Central and SE Arizona.
 gigas;90-160;rows=21-23 dcol=olive;Giant. Largest garter; dull, checkered, small head with 8 upper lip scales. Central Valley, California.
-hammondii;60-100;rows=19-21 dcol=olive hab=stream;Two-striped. No mid-stripe beyond the neck; two pale side stripes or four rows of spots. S California coast.
+hammondii;60-100;rows=19-21 dcol=olive hab=stream;Two-striped. No mid-stripe beyond the neck; 2 pale side stripes or 4 rows of spots. S California coast.
 marcianus;45-105;rows=21 dcol=brown;Checkered. Checkerboard of black squares, side stripe on row 3 only near the head, pale half-moon behind the mouth.
 ordinoides;35-95;rows=17;Northwestern. Usually 7 upper and 8-9 lower lip scales; mid-stripe red, orange, yellow, blue or absent.
 proximus;50-120;rows=19 cx=ribbon;Western ribbon. Very slim, large touching pale spots on the parietals, side stripe on rows 3 and 4, unmarked lips.
@@ -218,10 +218,10 @@ rufipunctatus;45-85;rows=21 patt=spots dcol=brown hab=stream;Narrow-headed. Long
 saurita;45-100;rows=19 cx=ribbon;Eastern ribbon. Very slim, tail a third of the length, parietal spots faint or absent, brown lower side band.
 sirtalis;45-130;rows=19;Common garter. Side stripe on rows 2 and 3, usually 7 upper lip scales; red marks in many regions.
 @Tropidoclonion;scale=keeled anal=1 pupil=round head=same patt=stripe belly=spot dcol=brown pit=n hab=open;Live-bearing, 2-17 young.;Same as adult.
-lineatum;20-50;rows=19;Lined. Two rows of black half-moons down the belly, single anal scale, pale stripes.
+lineatum;20-50;rows=19;Lined. 2 rows of black half-moons down the belly, single anal scale, pale stripes.
 @Virginia;scale=weak anal=2 pupil=round head=same patt=plain belly=plain dcol=brown pit=n hab=forest;Live-bearing, 2-12 young.;Pale band on the head in striatula.
-striatula;18-32;rows=17 scale=keeled;Rough earthsnake. Pointed snout, one internasal, 5 upper lip scales, keeled.
-valeriae;18-39;rows=15-17;Smooth earthsnake. Horizontal loreal touching the eye, two internasals, 6 upper lip scales.
+striatula;18-32;rows=17 scale=keeled;Rough earthsnake. Pointed snout, 1 internasal, 5 upper lip scales, keeled.
+valeriae;18-39;rows=15-17;Smooth earthsnake. Horizontal loreal touching the eye, 2 internasals, 6 upper lip scales.
 @Python;scale=smooth anal=1 pupil=vert head=wide patt=blotch belly=plain dcol=brown pit=y hab=swamp;20-80 eggs, coiled around by the female.;Same as adult.
 bivittatus;180-500;rows=60-75;Burmese python, introduced. Huge, giraffe-like brown blotches, arrowhead mark on the head. S Florida.
 sebae;200-500;belly=mott;Northern African rock python, introduced. Like the Burmese python with blotches that are uneven and often joined, and a peppered belly. W of Miami.

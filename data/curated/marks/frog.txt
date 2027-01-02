@@ -1,0 +1,187 @@
+# See lizard.txt for the format.
+[Pseudacris] bar 4 Pattern on the back?
+2 curved marks like backward parentheses: brachyphona
+Dark X: crucifer
+3 dark stripes, often broken into spots: feriarum fouquettei nigrita
+3 broad dark stripes: kalmi maculata triseriata
+Green spots with black edges: clarkii
+[Pseudacris] lip 5 White line on the upper lip?
+Yes: brachyphona brimleyi clarkii feriarum fouquettei kalmi maculata triseriata
+Yes, broken by black in the Florida peninsula: nigrita
+No: ocularis crucifer
+Thin dark lines: illinoensis streckeri
+[Pseudacris] tri 3 Dark triangle between the eyes?
+Yes: brachyphona clarkii ornata
+No: brimleyi
+[Pseudacris] leg 5 Marks on the hind legs?
+Lengthwise bars or stripes: brimleyi
+Crossbands: ocularis crucifer feriarum @e138
+[Pseudacris] chest 4 Chest?
+Dark spots: brimleyi
+Dark stippling: feriarum
+No spots: ocularis
+[Pseudacris] tib 3 Shin length?
+About half the body: feriarum
+Less than half the body: maculata
+[Pseudacris] con 4 Back stripes?
+Darker than the side stripes, strong contrast: nigrita
+Lighter than the side stripes: feriarum brimleyi
+[Pseudacris] eye 5 Dark spot below the eye?
+Almost always: streckeri illinoensis
+No: clarkii ornata @e139
+[Pseudacris] gro 4 Yellow in the groin?
+Yes: ornata
+[Pseudacris] mask 3 Dark eye stripe?
+Yes: regilla sierra hypochondriaca
+Usually none: cadaverina @w161
+! regilla sierra hypochondriaca: The guide treats these as 1 frog. Use range. @w161
+! feriarum fouquettei: Essentially impossible to tell apart. Use range. @e141
+! streckeri illinoensis: The guide gives 1 account for both. Use range. @e142
+[Lithobates] tym 4 Pale spot in the middle of the eardrum?
+Almost always: blairi
+Usually: sphenocephalus
+Usually none: pipiens
+Sometimes: berlandieri
+[Lithobates] sno 4 Dark spot on top of the snout?
+Usually: pipiens blairi
+Usually none: sphenocephalus berlandieri yavapaiensis onca
+[Lithobates] rid 5 Ridges along the back?
+Unbroken to the groin: pipiens sphenocephalus kauffeldi
+Broken and set inward near the groin: blairi berlandieri chiricahuensis yavapaiensis
+Stop 2 thirds of the way back: clamitans
+Short of the groin, pale: okaloosae
+None on the body, they curve around the eardrum: catesbeianus grylio heckscheri virgatipes
+[Lithobates] lip 4 Light line on the upper lip?
+Clear to the snout: blairi pipiens sphenocephalus palustris
+Fades in front of the eye: berlandieri chiricahuensis yavapaiensis
+[Lithobates] edge 3 Pale edges around the back spots?
+Yes: pipiens areolatus
+No: blairi sphenocephalus
+[Lithobates] thi 5 Back of the thigh?
+Light marks on a dark field: kauffeldi
+Dark marks on a light field (Northeast): sphenocephalus @e155
+Dark net: berlandieri yavapaiensis
+Small pale bumps on dark, salt and pepper: chiricahuensis
+Rows of light spots or lines: grylio
+Bright yellow or orange: palustris
+[Lithobates] sq 5 Shape of the back spots?
+Square, in 2 rows: palustris
+Round or oval: pipiens sphenocephalus blairi berlandieri kauffeldi @e156
+[Lithobates] web 5 Webbing on the longest hind toe?
+Almost to the tip: grylio
+Tip well beyond the web: catesbeianus virgatipes @e152
+At least 1 joint free: heckscheri
+To the last joint: septentrionalis
+Much reduced: okaloosae
+[Lithobates] bel 4 Belly?
+Whitish, unmarked: areolatus
+Heavily spotted from the chin to the middle: sevosus
+Mottled, or spots only on the chin and throat: capito
+Dark gray with light spots and wavy lines: heckscheri
+Whitish, often mottled gray: catesbeianus
+White to pale yellow: grylio
+[Lithobates] lsp 5 Light spots on the lips?
+Large and clear: heckscheri
+None: catesbeianus grylio @e155
+[Lithobates] wart 4 Skin on the back?
+Warty: capito sevosus
+Fairly smooth: areolatus
+[Lithobates] drum 4 Middle of the eardrum?
+Raised: clamitans
+Flat: okaloosae @e156
+[Lithobates] str 5 Light stripes along the body?
+4: virgatipes
+None: catesbeianus grylio heckscheri @e152
+! kauffeldi sphenocephalus: Nearly the same. The back of the thigh and the call are the best guides. @e155
+[Rana] mask 4 Dark mask with a pale jaw stripe?
+Yes, sometimes faint: pretiosa luteiventris draytonii
+None: boylii muscosa sierrae
+[Rana] spc 4 Centers of the dark back spots?
+Usually pale: draytonii pretiosa luteiventris cascadae
+Not pale: aurora
+[Rana] leg 4 Color under the hind legs?
+Red: aurora draytonii
+Yellow: boylii muscosa sierrae cascadae
+Reddish to salmon, as if painted on: pretiosa
+Orange, salmon or reddish: luteiventris
+[Rana] groin 5 Groin?
+Coarse black, gray, red and yellow mottling: draytonii
+Bright yellow with dark mottling: cascadae
+Unmottled or faint: pretiosa
+[Rana] heel 4 Hind leg stretched forward: how far does the heel reach?
+To the nostril or past it: aurora draytonii
+Seldom to the nostril: pretiosa sierrae
+[Rana] eye 3 Eyes?
+Turned slightly upward: pretiosa luteiventris
+[Rana] snt 5 Pale triangle on the snout?
+Yes: boylii
+[Rana] fle 3 Small black flecks between the back spots?
+Many: aurora
+Few or none: cascadae
+! pretiosa luteiventris: Differences are not well studied. Use range. @w172
+! muscosa sierrae: Best told apart by range. Leg length helps. @w176
+[Dryophytes] eyp 5 Pale patch with a dark edge below the eye?
+Yes: arenicolor avivoca chrysoscelis versicolor
+No: femoralis squirellus cinereus andersonii gratiosus @e135
+[Dryophytes] thi 5 Hidden part of the thigh?
+Rows of small yellow, orange or white spots: femoralis
+Yellowish orange: chrysoscelis versicolor
+Greenish to yellowish white: avivoca
+Yellow-orange with green body: andersonii
+No light spots: squirellus @e135
+[Dryophytes] str 5 Stripe along the side?
+Wide lavender brown with a white edge: andersonii
+White or cream: cinereus
+Dark, breaking into spots toward the back: wrightorum
+Light upper lip line that breaks up on the side: gratiosus
+[Dryophytes] skin 3 Skin on the back?
+Smooth: cinereus squirellus
+Somewhat rough: gratiosus avivoca chrysoscelis versicolor
+! chrysoscelis versicolor: Look the same. The speed of the trill, with the temperature, or the chromosome count separates them. @e133
+[Acris] snt 4 Snout?
+Blunt: blanchardi crepitans
+Pointed: gryllus
+[Acris] thi 5 Dark stripes on the back of the thigh?
+Ragged, blending into dark skin near the vent: blanchardi crepitans
+Clean narrow upper stripe: gryllus
+[Acris] leg 5 Hind leg stretched forward: how far does the heel reach?
+Past the snout: gryllus
+[Acris] wart 4 Warts beside the vent?
+Prominent: blanchardi crepitans
+Weak or absent: gryllus
+! blanchardi crepitans: Essentially identical. Use range. @e130
+[Anaxyrus] wart 4 Warts in each large dark spot?
+1 or 2: americanus terrestris
+1 to 3: hemiophrys
+3 or more: fowleri
+1 to several: woodhousii
+Many: cognatus
+[Anaxyrus] crest 4 Ridges between and behind the eyes?
+High, with a knob at the back: terrestris
+Meet in a lump on the snout: cognatus hemiophrys
+Weak or absent: boreas californicus punctatus speciosus debilis quercicus
+Thick behind the eyes: houstonensis
+[Anaxyrus] gla 4 Gland behind the eye (parotoid)?
+Round, no bigger than the eye: punctatus
+Kidney-shaped, apart from the ridge or joined by a spur: americanus
+Oval, touching the ridge: fowleri woodhousii
+Far apart, spreading outward: cognatus
+Long, running on to the body: debilis
+Large and flat, less than 1 gland width apart: canorus
+[Anaxyrus] shin 4 Warts on the shin?
+Larger than those on the thigh: americanus @e116
+No larger than those on the thigh: fowleri woodhousii
+[Anaxyrus] chest 3 Chest?
+Usually spotted: americanus
+Plain, or few spots: fowleri woodhousii
+[Anaxyrus] mid 3 Light line down the back?
+Clear: boreas quercicus nelsoni exsul
+None: speciosus
+[Anaxyrus] net 5 Green pattern?
+Black net around large yellow-green ovals: retiformis
+Small scattered black dots: debilis
+[Spea] spd 4 Digging spade on the hind foot?
+Wedge-shaped: bombifrons hammondii intermontana multiplicata @e114
+[Spea] boss 5 Lump between the eyes?
+Yes: bombifrons intermontana
+No: hammondii multiplicata

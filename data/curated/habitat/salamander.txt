@@ -1,0 +1,229 @@
+# Core habitat by life stage, in our own words, from each species' NatureServe Explorer account unless a page follows.  Species: adults | L: larvae, E: eggs, N: nests
+Ambystoma annulatum: Burrows in hardwood forest | L: fishless ponds and temporary pools
+Ambystoma barbouri: Burrows in rolling limestone hardwoods | L: small headwater streams
+Ambystoma bishopi: Burrows in wiregrass longleaf flatwoods | L: seasonal flatwoods ponds
+Ambystoma californiense: Squirrel and gopher burrows in grassland and savanna | L: winter rain pools and stock ponds
+Ambystoma cingulatum: Burrows in wiregrass longleaf flatwoods | L: seasonal flatwoods ponds
+Ambystoma gracile: Underground in moist forest and openings | L: ponds and lakes
+Ambystoma jeffersonianum: Burrows and logs in shaded hardwood forest | L: forest ponds and vernal pools
+Ambystoma laterale: Lowland swamp forest and sandy uplands | L: shallow forest ponds and pools
+Ambystoma mabeei: Low wet pine savanna and swamp woods | L: acidic, fishless ponds
+Ambystoma macrodactylum: Sagebrush to subalpine meadow, underground | L: ponds, lakes and quiet pools
+Ambystoma maculatum: Underground in hardwood and mixed forest | L: vernal pools and swamps
+Ambystoma mavortium: Burrows in grassland to mountain forest | L: ponds, lakes and stock tanks
+Ambystoma opacum: Hardwood forest, drier slopes too | E: dry beds of vernal pools, flooded later
+Ambystoma talpoideum: Burrows in flatwoods and bottomland forest | L: shallow ponds and flooded hollows
+Ambystoma texanum: Floodplain forest, prairie and farmland, underground | L: temporary pools, ditches and slow streams
+Ambystoma tigrinum: Burrows in woods and fields with loose soil | L: ponds without fish
+Dicamptodon aterrimus: Humid forest by mountain streams | L: cold streams and lakes
+Dicamptodon copei: Steep, rocky, cold streams in conifer forest | L: the same streams
+Dicamptodon ensatus: Humid coast forest near streams | L: clear, cold headwater streams
+Dicamptodon tenebrosus: Moist conifer forest near streams | L: clear, cold, oxygen-rich streams
+Amphiuma means: Swamps, ditches and muddy lakes with soft beds | E: damp hollows at the water's edge
+Amphiuma pholeter: Deep liquid muck of blackwater and spring-run swamps
+Amphiuma tridactylum: Wooded swamps, bayous and crayfish burrows | E: under logs near water
+Cryptobranchus alleganiensis: Clear, cool, rocky rivers with large flat rocks | E: under flat rocks in the river
+Aneides aeneus: Damp crevices in shaded cliffs, and trees in cove forest | E: rock crevices
+Aneides caryaensis: Damp crevices in shaded cliffs, Hickory Nut Gorge, and trees | E: rock crevices
+Aneides ferreus: Logs, bark and talus in moist conifer forest
+Aneides flavipunctatus: Moist woodland, grassland and mossy rockslides
+Aneides hardii: Rotten logs and talus in high spruce-fir forest | E: hollows in Douglas-fir logs
+Aneides iecanus: Conifer forest beside shaded streams
+Aneides klamathensis: Open rock talus
+Aneides lugubris: Coast live oak and foothill oak woodland, also in trees | E: hollow trees and logs
+Aneides niger: Edges of fast streams and wet rocky seeps
+Aneides vagrans: Large rotten logs and bark in moist conifer forest | E: log and rock cavities
+Batrachoseps altasierrae: High mixed conifer forest, southern Sierra
+Batrachoseps attenuatus: Litter and logs in grassland, oak woodland and redwoods | E: logs, litter and soil
+Batrachoseps bramei: North-facing talus with chaparral and gray pine
+Batrachoseps campi: Desert springs and seeps with streamside plants
+Batrachoseps diabolicus: Brushy edges of foothill chaparral
+Batrachoseps gabrieli: Shaded talus under canyon live oak and bigcone fir
+Batrachoseps gavilanensis: Redwoods to oak savanna and chaparral
+Batrachoseps gregarius: Foothill grassland and oaks to conifer forest
+Batrachoseps incognitus: Pine forest to open oak and sycamore woodland
+Batrachoseps kawia: Shaded oak and alder canyons to mixed conifers
+Batrachoseps luciae: Redwood and mixed evergreen forest
+Batrachoseps major: Chaparral, coast live oak, washes and gardens | E: on land
+Batrachoseps minor: Shaded oak and laurel canyons with deep litter
+Batrachoseps nigriventris: Oak woodland, streamsides and grassland
+Batrachoseps pacificus: Island oak woodland, chaparral and grassland
+Batrachoseps regius: Shaded north slopes of oak, buckeye and laurel
+Batrachoseps relictus: Springs and seeps in high pine and fir forest, often in water
+Batrachoseps robustus: Small springs and creeks in dry wooded mountains
+Batrachoseps simatus: Canyon streams and north slopes with oak, pine and willow
+Batrachoseps stebbinsi: Moist talus and oak woodland on north slopes
+Batrachoseps wakei: A narrow coastal terrace at 65 to 200 ft (20 to 61 m)
+Batrachoseps wrighti: Decayed logs in moist, older Douglas-fir forest
+Desmognathus abditus: Small streams and wet rock faces, Cumberland Plateau
+Desmognathus adatsihi: Mountain seeps, headwaters and wet rock faces
+Desmognathus aeneus: Leaf litter beside seeps in hardwood forest | E: under moss near seeps
+Desmognathus amphileucus: Swift, rocky mountain streams | E: under rocks in the stream
+Desmognathus anicetus: Under rocks and logs along small ravine streams
+Desmognathus apalachicolae: Seepage streams in steep forested ravines | L: shallow trickling seeps
+Desmognathus aureatus: Rocky riffles of fast mountain streams, in water
+Desmognathus auriculatus: Mucky swamps, springs and cypress heads | E: logs and moss near water
+Desmognathus bairdi: Ravine streams of the Piedmont and Sandhills
+Desmognathus balsameus: Forest seeps and wet rock faces above 3,280 ft (1,000 m)
+Desmognathus brimleyorum: Rocky, gravelly streams | L: shallow gravel and seeps
+Desmognathus campi: Ravine streams with steady flow and gravel beds
+Desmognathus carolinensis: Seeps and streams, and the forest floor higher up | E: wet crevices and moss
+Desmognathus catahoula: Bayheads, seeps and small streams below bluffs
+Desmognathus cheaha: Rocky streams, sandy banks and leaf packs
+Desmognathus conanti: Mucky floodplains, sloughs and small streams | E: moss, logs and banks near water
+Desmognathus folkertsi: Small mountain streams
+Desmognathus fuscus: Rocky woodland streams, seeps and springs | E: under moss and rocks near water
+Desmognathus gvnigeusgwotli: Mountain streams, in water or at the edge
+Desmognathus imitator: Seeps, small streams and the floor of spruce-fir and hardwood forest
+Desmognathus intermedius: Rocky riffles of small, fast mountain streams, in water
+Desmognathus kanawha: Mountain streams and banks, under rocks and leaf packs
+Desmognathus lycos: Creeks, streams and swamps, under rocks and logs
+Desmognathus marmoratus: Rocky riffles of fast mountain streams, in water
+Desmognathus mavrokoilius: Rocky mountain headwater streams
+Desmognathus monticola: Rocky brooks and seeps in shaded hardwood ravines | E: under rocks and leaves in water
+Desmognathus ochrophaeus: Seeps and streams, and the forest floor higher up | E: wet crevices, logs and moss
+Desmognathus ocoee: Small streams, seeps and wet rock faces, forest floor higher up | E: wet crevices, logs and moss
+Desmognathus orestes: Seeps and streams, and the forest floor higher up | E: wet crevices, logs and moss
+Desmognathus organi: Spruce-fir and high hardwood forest floor, seeps in winter | E: under rocks in spring seeps
+Desmognathus pascagoula: Leafy muck of floodplain seeps and pools
+Desmognathus perlapsus: Mountain headwaters, seeps and wet rock faces
+Desmognathus planiceps: Rocky woodland streams, seeps and springs
+Desmognathus santeetlah: Mossy, mucky headwater seeps | E: under moss near water
+Desmognathus tilleyi: Wet banks of small mountain streams
+Desmognathus valentinei: Muddy bottomland swamps and sloughs
+Desmognathus valtos: Low mucky swamps, in stick piles and debris
+Desmognathus welteri: Mountain brooks and spring runs | L: smaller seeps
+Desmognathus wrighti: Spruce-fir forest floor, fewer in hardwoods | E: under rocks in spring seeps
+Ensatina eschscholtzii: Logs in conifer forest, redwoods, oak woodland and chaparral | E: underground or in rotten logs
+Eurycea aquatica: Wooded springs and spring runs, in water plants
+Eurycea arenicola: Small streams and seeps of the Sandhills
+Eurycea bislineata: Rocky brooks, springs and seeps, woods in wet weather | E: under rocks in water
+Eurycea braggi: Caves with running water | L: cave and surface spring runs
+Eurycea chamberlaini: Seeps near streams and ponds
+Eurycea chisholmensis: Spring outflows, under rocks and gravel, in water
+Eurycea cirrigera: Brooks, springs and floodplain forest | E: under rocks and logs in flowing water
+Eurycea guttolineata: Floodplain forest, ditches and damp streamsides | E: underground springs and pools
+Eurycea hillisi: Bay swamps, beaver pond edges and sphagnum seeps | L: slow water nearby
+Eurycea junaluska: Under rocks in and along mountain streams
+Eurycea latitans: Springs and cave water
+Eurycea longicauda: Streamsides, spring runs, cave mouths and mines | E: underground springs and pools
+Eurycea lucifuga: Limestone caves and nearby rocky springs and woods | L: cave pools and streams
+Eurycea multiplicata: Cave springs and cold clear streams | E: under rocks in springs
+Eurycea nana: Algae and plants in limestone springs, in water
+Eurycea naufragia: Springs and caves around Georgetown, Texas
+Eurycea neotenes: Springs
+Eurycea nerea: Caves with running water, Salem Plateau | L: cave and surface spring runs
+Eurycea paludicola: Steephead ravines, sphagnum and first-order seeps
+Eurycea pterophila: Springs and cave water
+Eurycea quadridigitata: Swampy flats, pine savanna pond edges and bottomlands | E: pond edges and seeps
+Eurycea rathbuni: Flooded caverns
+Eurycea robusta: Flooded caverns
+Eurycea sosorum: 1 group of large springs in Austin, in water
+Eurycea spelaea: Caves | L: cave and surface spring runs
+Eurycea sphagnicola: Deep sphagnum in steephead seeps
+Eurycea subfluvicola: Gravel beds of streams that often flow underground
+Eurycea tonkawae: Springs, and some caves
+Eurycea tridentifera: Cave water
+Eurycea troglodytes: Springs and underground stream pools
+Eurycea tynerensis: Small, clear, spring-fed gravel streams
+Eurycea wallacei: Flooded limestone caves
+Eurycea waterlooensis: Edwards Aquifer, rarely at spring outlets
+Eurycea wilderae: Rocky brooks, springs and seeps, woods in wet weather | E: under rocks in water
+Gyrinophilus gulolineatus: Cave streams
+Gyrinophilus palleucus: Cave streams and pools
+Gyrinophilus porphyriticus: Cold clear springs, small streams, caves and seeps | E: under rocks in running water
+Gyrinophilus subterraneus: 1 cave stream and its mud banks
+Hemidactylium scutatum: Mossy swamps, bogs and wet woods | E: moss over pools
+Hydromantes brunus: Mossy limestone and talus in chaparral and gray pine-oak
+Hydromantes platycephalus: Granite talus and fissures by snowmelt seeps
+Hydromantes samweli: Limestone cliffs, caves and mixed forest floor
+Hydromantes shastae: Limestone outcrops and caves
+Hydromantes wintu: Limestone cliffs, caves and mixed forest floor
+Phaeognathus hubrichti: Burrows in shaded hardwood ravine slopes | E: inside burrows
+Plethodon ainsworthi: Spring-head litter, known from 2 animals
+Plethodon albagula: Damp ravines and wooded hillsides | E: underground or under rotten logs
+Plethodon amplus: Moist mountain hardwood forest, under logs and mossy rocks
+Plethodon angusticlavius: Moist rocky ravines, caves and wooded slopes | E: underground crevices
+Plethodon asupak: Old rainforest near streams, rocky slopes
+Plethodon aureolus: Mountain and valley woods, second growth too
+Plethodon caddoensis: North-facing talus in mature moist forest | E: deep rock and old mines
+Plethodon chattahoochee: Woods, in rotting logs, litter and under rocks | E: rotting logs and crevices
+Plethodon cheoah: Moist mountain hardwood forest, under logs and mossy rocks
+Plethodon chlorobryonis: Woods, in rotting logs, litter and under rocks | E: rotting logs and crevices
+Plethodon cinereus: Damp forest floor, in logs and litter | E: hollows in logs and under rocks
+Plethodon cylindraceus: Forest floor, in logs, litter and under rocks
+Plethodon dixi: Upland forest rock crevices and cave twilight zones | E: damp logs, moss and crevices
+Plethodon dorsalis: Moist rocky ravines, caves and wooded slopes
+Plethodon dunni: Wet rocky seeps, shaded streamsides and mossy talus | E: moist crevices on land
+Plethodon electromorphus: Moist wooded ravine slopes and talus | E: under rocks and underground
+Plethodon elongatus: Moist talus in redwood and Douglas-fir forest
+Plethodon fourchensis: Moist, shaded hardwood and pine forest, high ridges
+Plethodon glutinosus: Wooded slopes, ravines and cave entrances | E: rotting logs and crevices
+Plethodon grobmani: Woods, in rotting logs, litter and under rocks | E: rotting logs and crevices
+Plethodon hoffmani: Mature hardwood forest on well-drained ridges
+Plethodon hubrichti: Mature hardwoods on north slopes and coves
+Plethodon idahoensis: Seeps, streamside talus and shaded north slopes
+Plethodon jacksoni: Limestone sinkholes, in rocks and deep litter
+Plethodon jordani: Dense moist forest with mossy logs and rock slabs | E: probably underground
+Plethodon kentucki: Wooded slopes and ravines, in rocks and logs | E: rotting logs and crevices
+Plethodon kiamichi: High north-facing oak-hickory slopes
+Plethodon kisatchie: Hardwood forest, under logs and in burrows | E: probably in logs
+Plethodon larselli: Steep talus and gravelly forest slopes
+Plethodon meridianus: Moist mountain hardwood forest, under logs and mossy rocks
+Plethodon metcalfi: Moist mountain forest, under logs and mossy rocks
+Plethodon mississippi: Woods, in rotting logs, litter and under rocks | E: rotting logs and crevices
+Plethodon montanus: Moist mountain forest, under logs and mossy rocks
+Plethodon neomexicanus: Mixed conifer forest with rotted logs and talus
+Plethodon nettingi: Red spruce and yellow birch forest with moss and logs | E: in rotting logs and under rocks
+Plethodon ocmulgee: Wooded ravines, hillsides and stream edges
+Plethodon ouachitae: North-facing sandstone talus in moist oak-hickory forest
+Plethodon pauleyi: Shale and sandstone outcrops of the Cumberland Plateau
+Plethodon petraeus: Limestone crevices, outcrops and cave mouths in hardwoods
+Plethodon punctatus: High rocky hardwood forest with pine and hemlock
+Plethodon richmondi: Moist wooded slopes and talus | E: under rocks and underground
+Plethodon savannah: Woods, in rotting logs, litter and under rocks | E: rotting logs and crevices
+Plethodon sequoyah: Moist woods and ravines, under rocks and logs
+Plethodon serratus: Forest floor, under rocks, logs and moss | E: moss, rotten logs and under rocks
+Plethodon shenandoah: North-facing talus on the highest Shenandoah peaks
+Plethodon sherando: Forest and talus at 1,900 to 3,580 ft (579 to 1,091 m)
+Plethodon shermani: Moist mountain forest, under logs and mossy rocks
+Plethodon stormi: Deep talus in mature, dense forest | E: probably inside talus
+Plethodon teyahalee: Mature birch, beech and hemlock forest
+Plethodon vandykei: Seeps, splash zones and shaded talus
+Plethodon variolatus: Woods, in rotting logs, litter and under rocks | E: rotting logs and crevices
+Plethodon vehiculum: Damp conifer forest, talus and ravines | E: moist hollows on land
+Plethodon ventralis: Moist rocky ravines, caves and wooded slopes
+Plethodon virginia: Spruce-fir and hardwood forest, and boulder fields | E: in conifer logs and under moss
+Plethodon websteri: Moist mixed forest by rocky streams
+Plethodon wehrlei: Upland forest rock crevices and cave twilight zones | E: damp logs, moss and crevices
+Plethodon welleri: High spruce-fir and birch forest, boulder fields | E: in conifer logs and under moss
+Plethodon yonahlossee: Mossy rockslides and windfalls in hardwood forest
+Pseudotriton montanus: Muddy springs, slow floodplain streams and beaver ponds | L: the same mud
+Pseudotriton ruber: Cold clear springs and rocky streams | L: still pools
+Stereochilus marginatus: Cypress-gum swamps, canals and slow streams | E: logs and plants near water
+Urspelerpes brucei: Headwaters in steep, mature hardwood ravines
+Necturus alabamensis: Medium to large streams with logs and ledges
+Necturus beyeri: Sandy spring-fed streams
+Necturus lewisi: Clean, well-oxygenated streams with leaf beds | E: under rocks in the stream
+Necturus louisianensis: Permanent rivers, streams, lakes and ponds
+Necturus maculosus: Permanent rivers, streams, lakes and ponds
+Necturus moleri: Leaf packs in cool, clear permanent streams
+Necturus punctatus: Slow sandy or muddy streams with leaf litter | E: probably under objects in water
+Rhyacotriton cascadae: Cold seeps, waterfalls and headwaters in conifer forest | L: under stones in shaded streams
+Rhyacotriton kezeri: Cold headwaters and seeps in coast forest | L: under stones in shaded streams
+Rhyacotriton olympicus: Cold headwaters and seeps in coast forest | L: under stones in shaded streams
+Rhyacotriton variegatus: Cold, steep headwaters in conifer forest | L: under stones in shaded streams
+Notophthalmus meridionalis: Ponds, ditches and quiet stream pools with plants | L: the same water
+Notophthalmus perstriatus: Dry sandhill, scrub and flatwoods | L: isolated seasonal ponds
+Notophthalmus viridescens: Ponds and lakes, the red eft in moist woods | L: fishless ponds and quiet pools
+Taricha granulosa: Woods and open valleys, some stay in water | L: lakes, ponds and slow streams
+Taricha rivularis: Redwood and coast woodland | L: clean rocky streams
+Taricha sierrae: Foothill grassland, woodland and forest | L: streams, ponds and reservoirs
+Taricha torosa: Coast grassland, woodland and forest | L: ponds, reservoirs and slow streams
+Pseudobranchus axanthus: Open marshes, prairie ponds and water hyacinth mats | E: on water plants
+Pseudobranchus striatus: Cypress and gum ponds in acid flatwoods
+Siren intermedia: Shallow, warm, weedy water | E: pockets in the bottom mud
+Siren lacertina: Shallow, muddy, weedy water | E: on the bottom
+Siren nettingi: Swamps, sloughs, ponds and ditches
+Siren reticulata: Weedy marshes, bay swamps and blackwater streams
+Siren sphagnicola: Mucky seeps, sphagnum bogs and steephead streams

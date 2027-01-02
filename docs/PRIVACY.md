@@ -1,6 +1,6 @@
 # Herpidex privacy policy
 
-Last changed December 31, 2026.
+Last changed January 2, 2027.
 
 The published policy is at https://josereygarrido.netlify.app/privacy/. This copy says the same about the app, and both change together.
 
@@ -11,7 +11,7 @@ Your life list, picks, places, editor notes, screenshots, voice recordings and a
 
 Herpidex uses your location when you ask for the species where you are, and the microphone when you record a note. Android asks for your permission first.
 
-When you email or save your notes, the location stored inside added photos is left out unless you tick the box that keeps it. The notes go to the address you enter.
+Photos you add are saved without the camera's hidden data (EXIF). If you tick the box that keeps the location, only the location goes back in. Your notes go to the address in the box, which starts as the developer's. You can change it before sending.
 
 ## Backup with Google (optional)
 In versions that offer it, if you tap "Sign in with Google", Herpidex saves a copy in a hidden folder of your own Google Drive. The copy holds:
