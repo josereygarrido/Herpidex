@@ -31,7 +31,7 @@ def one(r):
     i = np.flatnonzero(hit); np.savez_compressed(str(P)+'.tmp.npz', i=i.astype(np.int32), km2=(hit[i]*4*px/1e6).astype(np.float32), vals=json.dumps(vals)); os.replace(str(P)+'.tmp.npz', P); return f'{len(i)} cells {vals}'
 if __name__ == '__main__':
     R = [r for r in csv.DictReader(open(sys.argv[1], encoding='latin1')) if r['GAP_code'][0] in 'ar' and r['GAP_code'].endswith('x')]; want = set(sys.argv[2:]); R = [r for r in R if not want or r['GAP_code'] in want]; t0 = time.time()
-    with cf.ProcessPoolExecutor(6) as ex:
+    with cf.ProcessPoolExecutor(16) as ex:
         F = {ex.submit(one, r): r for r in R}
         for n, f in enumerate(cf.as_completed(F)):
             try: m = f.result()

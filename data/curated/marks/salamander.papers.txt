@@ -1,0 +1,160 @@
+# Features from papers. Own words. @CODE12 = printed page 12 of that work. Weight 0 = shown in the catalogue and on species pages, never asked in the key,
+# because the paper says only some animals show it or the answers overlap.
+[Desmognathus] pbel 3 What does the belly of a half-grown juvenile look like?
+Patchy black and white, darkest along the sides: amphileucus @BELY483
+Even gray to black with no patches: folkertsi @BELY484
+Pale with light mottling along the sides: aureatus @BELY485
+[Desmognathus] pbelad 0 What does a large adult's belly look like?
+Solid jet black: amphileucus @BLAK16
+Solid black: folkertsi @BELY484
+Grayish salt-and-pepper: gvnigeusgwotli @BLAK22
+Lighter mottled gray salt-and-pepper: mavrokoilius @BLAK30
+Pale, mottled along the sides, never solid dark: aureatus @BELY485
+! gvnigeusgwotli kanawha mavrokoilius: No outside feature reliably separates these from other black-bellied species. Use the place. @BLAK22
+[Desmognathus] pbelsz 0 How long, snout to vent, is an animal whose belly is already solid black?
+About 40 to 45 mm: folkertsi @BLAK18
+Over 60 mm: amphileucus @BLAK16
+[Desmognathus] pmax 0 How long is the biggest adult, snout to vent?
+Up to about 120 mm: amphileucus @BLAK13
+Up to about 100 mm: gvnigeusgwotli @BLAK13
+Up to 89 mm: folkertsi @BLAK13
+Up to 83 mm: mavrokoilius @BLAK13
+Up to 82 mm: kanawha @BLAK13
+[Desmognathus] pmet 0 How long, snout to vent, is a larva turning into a juvenile?
+34 to 37 mm: folkertsi @LIFE4
+36 to 56 mm: amphileucus @LIFE4
+38 to 47 mm: mavrokoilius @LIFE4
+33 to 48 mm: kanawha @LIFE4
+[Desmognathus] pbak 0 What pattern is on an adult's back?
+Rich chocolate brown, plain or broken, in some: amphileucus @BLAK13
+Paired blotches with grainy flecks, in some: folkertsi @BLAK13
+Brown back set off from olive-green sides, in some: gvnigeusgwotli @BLAK13
+Clear paired round reddish blotches, in some: kanawha @BLAK13
+Grainy, with no clear pattern, in some: mavrokoilius @BLAK13
+[Desmognathus] ptig 0 Are there black, brown and yellow "tiger stripe" marks on lips and limbs?
+Yes, in some: gvnigeusgwotli @BLAK13
+[Desmognathus] predt 4 Does a subadult have a red stripe on the tail?
+Yes: amphileucus @BLAK16
+No: folkertsi @BLAK18
+[Desmognathus] pnar 2 What shape are the internal nostrils, in the roof of the mouth?
+Round: amphileucus folkertsi gvnigeusgwotli kanawha mavrokoilius @BLAK14
+Slits: aureatus intermedius marmoratus @BLAK14
+[Desmognathus] pshvom 0 Are there teeth on the vomers (front roof of the mouth) in adults?
+None in either sex: aureatus @SHOV273
+Present in both sexes: intermedius @SHOV275
+None in males, few in females: marmoratus @SHOV271
+[Desmognathus] pshbak 4 What pattern is on a shovel-nosed adult's back?
+Paired golden blotches: aureatus @SHOV273
+Scattered and indistinct: intermedius @SHOV275
+Indistinct, marks without light centers: marmoratus @SHOV271
+[Desmognathus] pshbel 3 What color is a shovel-nosed adult's belly?
+Pale or mottled: aureatus @SHOV273
+Dark or gray: marmoratus @SHOV271
+[Desmognathus] pshbod 2 How are a shovel-nosed adult's head and trunk built?
+Longer head than marmoratus, shorter trunk than intermedius: aureatus @SHOV273
+Longest trunk: intermedius @SHOV275
+Shortest head: marmoratus @SHOV271
+[Desmognathus] pmdtail 3 Does the top of the tail have a keel?
+No, round: adatsihi @OCOE219
+No, round: balsameus @OCOE226
+Yes: santeetlah @OCOE219
+Weak, near the tip: ocoee @OCOE230
+No, round: abditus @OCOE230
+No, round: perlapsus @OCOE226
+Weak, near the tip: perlapsus @OCOE226
+[Desmognathus] pmdtoe 0 Are the toe tips hardened?
+Yes: ocoee @OCOE230
+No: abditus @OCOE230
+[Desmognathus] pmdstr 0 What does the stripe down the back look like?
+Very straight, solid, plain brown or yellow, in many: adatsihi @OCOE219
+Solid with wavy edges: balsameus @OCOE226
+Usually no solid stripe: ocoee @OCOE230
+[Desmognathus] pmdall 0 Is the whole animal bright red or bright yellow?
+Yes, rarely: adatsihi @OCOE234
+[Desmognathus] pmdchk 0 Are there red, orange or yellow cheek patches?
+Yes, in some: imitator ocoee perlapsus @OCOE230
+No, when the animal has gone dark: adatsihi @OCOE219
+[Desmognathus] pmdleg 0 Are there red, orange or yellow patches on the legs?
+Yes, in some: ocoee @OCOE231
+[Desmognathus] pswbak 5 What is the main color of the back?
+Greenish gray with an orange wash: valtos @SWMP590
+Black or dark gray: auriculatus @SWMP589
+[Desmognathus] pswbel 3 What does the belly look like?
+Grainy and colorful with pale flecks: valtos @SWMP590
+Black with small white specks: auriculatus @SWMP589
+[Desmognathus] pswpor 4 How clear are the pale round spots ("portholes") along the sides?
+Sharp and white, up to 3 rows: auriculatus @SWMP589
+Weaker, whitish to orange or reddish: valtos @SWMP590
+Jagged edges, always whitish: pascagoula @PASC67
+Round, up to 3 rows, sometimes reddish: valentinei @PASC67
+Lost among heavy pale flecking, Gulf Coastal Plain animals: conanti @PASC65
+[Desmognathus] pswkel 3 How strongly keeled is the tail?
+Heavily: auriculatus @SWMP589
+Less, but flattened at the tip: valtos @SWMP590
+Fin-like: pascagoula @PASC67
+Slender and little flattened, Gulf Coastal Plain animals: conanti @PASC65
+[Desmognathus] pswtst 0 What color is the stripe along the top of the tail?
+Yellowish or orange with fuzzy edges: valtos @SWMP590
+[Desmognathus] pswpoc 4 What is the stripe from eye to jaw like?
+Bright orange or yellow-orange: pascagoula @PASC67
+Muted: valentinei @PASC74
+Whitish and indistinct, Gulf Coastal Plain animals: conanti @PASC65
+[Desmognathus] pswsno 3 What shape is the snout?
+Blunt and rounded: pascagoula @PASC67
+Long and pointed, "duck-billed", Gulf Coastal Plain animals: conanti @PASC65
+! pascagoula valentinei conanti: Small ones are hard to tell apart by color. @PASC66
+[Desmognathus] psellar 0 How many pairs of pale spots run down the back of a larva or juvenile?
+6 to 7: cheaha @SEAL20
+5, rarely 4 or 6: monticola @SEAL20
+[Desmognathus] pselbak 0 What marks are on an adult's back?
+Short dark wavy "worm" marks, in many: monticola @SEAL20
+Plain, or few dark spots: cheaha @SEAL22
+[Desmognathus] pselbel 3 What does the belly look like?
+Brown branching pigment spreading in from the edges, adults from the Piedmont, Ridge and Valley and Talladega Uplands: cheaha @SEAL21
+Plain, Southeastern Plains animals: cheaha @SEAL22
+Clean, juveniles and young adults: monticola @SEAL20
+[Eurycea] pdwtoe 3 How many toes are on each hind foot?
+4: chamberlaini hillisi paludicola quadridigitata sphagnicola @DWRF43
+[Eurycea] pdwcos 0 How many costal grooves?
+15 to 16: chamberlaini @DWRF30
+14 to 17: quadridigitata @DWRF35
+14 to 17: paludicola @DWRF37
+14: hillisi @DWRF40
+12 to 14: sphagnicola @DWRF44
+[Eurycea] pdwtail 3 What shape is the tail base in cross-section?
+Flattened side to side: chamberlaini @DWRF30
+Squarish, usually keeled: quadridigitata @DWRF35
+Squarish, usually keeled: paludicola @DWRF37
+Round, no keel: hillisi @DWRF40
+Squarish at the base then round, no keel: sphagnicola @DWRF44
+[Eurycea] pdweye 2 How does the eye compare with the distance from eye to snout tip?
+About equal: sphagnicola @DWRF43
+About 4/5 as long: chamberlaini @DWRF43
+[Eurycea] pdwsid 4 What is the dark stripe along the side like?
+Thin with crisp edges: paludicola @DWRF38
+Broader with softer edges: quadridigitata @DWRF38
+Chocolate brown, uneven edges, widest on the rear body and tail: hillisi @DWRF41
+[Eurycea] pdwmid 3 Is there a bright silvery line down the middle of the belly?
+Often: quadridigitata @DWRF35
+Usually not: paludicola @DWRF38
+Sometimes: hillisi @DWRF41
+[Eurycea] pdwfin 0 Where does a larva's upper tail fin start?
+Above the vent: sphagnicola @DWRF44
+Ahead of the hind legs: chamberlaini quadridigitata @DWRF44
+[Eurycea] pdwvom 1 Does the row of teeth in the roof of the mouth bend sharply?
+Yes: quadridigitata @DWRF30
+No: chamberlaini @DWRF30
+[Eurycea] ptwdot 4 Is there a row of pale circles under the side stripe? (adults, northeast Georgia)
+Yes: cirrigera @TWOL165
+No: wilderae @TWOL165
+[Eurycea] ptwtai 4 What does the side stripe do on the tail? (adults, northeast Georgia)
+Runs unbroken to the tip: cirrigera @TWOL165
+Breaks into a row of dots on the rear part: wilderae @TWOL165
+[Eurycea] ptwcol 0 Which is the brighter animal where both occur? (adults, northeast Georgia)
+Brighter: wilderae @TWOL165
+[Plethodon] pain 3 How are the limbs and body built?
+Shorter limbs, slimmer body for its head width: ainsworthi @AINS138
+Longer limbs, stouter body: mississippi @AINS138
+! albagula aureolus chattahoochee chlorobryonis cylindraceus glutinosus grobmani kentucki kiamichi kisatchie mississippi ocmulgee savannah sequoyah teyahalee variolatus: Close to impossible to tell apart by eye. Use the place. @SLIM145
+[Batrachoseps] phab 4 Where is it found?
+In or at the edge of seeps and flowing water, often under water: relictus @RELI36

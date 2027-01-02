@@ -1,0 +1,114 @@
+Anaxyrus americanus: Forest to prairie and yards with moist soil | L: shallow ponds and pools
+Anaxyrus baxteri: Floodplains of the Laramie rivers | L: shallow pond edges
+Anaxyrus boreas: Desert springs to mountain meadows, near water | L: shallow ponds and slow stream pools
+Anaxyrus californicus: Sandy washes and stream terraces with willow and oak | L: shallow quiet stream pools
+Anaxyrus canorus: Moist mountain meadows, in burrows | L: shallow snowmelt pools
+Anaxyrus cognatus: Grassland, desert scrub and farmland | L: rain pools and flooded fields
+Anaxyrus debilis: Dry plains and desert grassland, in burrows | L: rain pools
+Anaxyrus exsul: Desert spring marshes, Deep Springs Valley | L: shallow marsh water
+Anaxyrus fowleri: Sandy woods, river valleys and farmland | L: shallow ponds and pools
+Anaxyrus hemiophrys: Prairie and aspen parkland near water | L: shallow lakes, ponds and ditches
+Anaxyrus houstonensis: Deep sand under loblolly pine and mixed woods | L: seasonal pools and ditches
+Anaxyrus microscaphus: Rocky and willow-lined streams | L: shallow, quiet stream water
+Anaxyrus monfontanus: Hot Creek Canyon spring marsh in sagebrush
+Anaxyrus nelsoni: Spring runs of Oasis Valley | L: open spring water
+Anaxyrus nevadensis: Spring marsh, Railroad Valley
+Anaxyrus punctatus: Rocky desert canyons and gullies | L: rain and spring pools
+Anaxyrus quercicus: Sandy pine flatwoods and oak scrub | L: rain pools, ditches and cypress ponds
+Anaxyrus retiformis: Creosote and mesquite grassland | L: grassy rain pools and washes
+Anaxyrus speciosus: Sandy grassland, mesquite and cropland | L: rain pools and ditches
+Anaxyrus terrestris: Sandy woods, fields and yards | L: ponds and flooded hollows
+Anaxyrus williamsi: Spring-fed marsh, Dixie Valley
+Anaxyrus woodhousii: River valleys, grassland and farmland with deep soil | L: marshes, rain pools and ponds
+Incilius alvarius: Mesquite and creosote flats to oak canyons | L: ponds and slow streams
+Incilius nebulifer: Coastal prairie, beaches and towns | L: pools and ditches
+Rhinella horribilis: Open ground, yards and fields near people
+Rhinella marina: Open ground, yards and cane fields near people
+Craugastor augusti: Limestone crevices in dry scrub and open woods | E: moist ground under rocks and in caves
+Eleutherodactylus campi: Shaded thickets, palm groves and lawns | E: moist spots on land
+Eleutherodactylus guttilatus: Pine-oak canyons, springs and caves | E: moist spots on land
+Eleutherodactylus marnockii: Limestone cliffs and crevices | E: moist spots on land
+Eleutherodactylus coqui: Greenhouses, gardens and moist broadleaf woods | E: curled leaves and sheltered nooks
+Eleutherodactylus planirostris: Gardens, nurseries, woods and tortoise burrows | E: moist spots on land
+Acris blanchardi: Sunny edges of marshes, ponds and slow streams | L: the same shallows
+Acris crepitans: Sunny edges of marshes, ponds and slow streams | L: the same shallows
+Acris gryllus: Grassy edges of swamps, ponds and bogs | L: the same shallows
+Dryophytes andersonii: Pine barrens and seepage bogs | L: acid bog pools and cedar swamps
+Dryophytes arenicolor: Rocky canyons near water | L: canyon stream pools
+Dryophytes avivoca: Tupelo and cypress swamps, high in trees | L: swamp pools
+Dryophytes chrysoscelis: Woods and wood edges, in trees | L: fishless woodland ponds
+Dryophytes cinereus: Marsh, swamp and lake edges with floating plants | L: still, long-lasting water
+Dryophytes femoralis: Longleaf flatwoods and sandhills | L: ditches and seasonal ponds
+Dryophytes gratiosus: Sandy pine savanna and low wet woods | L: seasonal ponds and bays
+Dryophytes squirellus: Open woods, towns and low cover | L: rain-filled ditches and flatwoods ponds
+Dryophytes versicolor: Woods, in trees and shrubs | L: shallow woodland ponds
+Dryophytes wrightorum: Wet meadows in high pine and oak forest | L: seasonal meadow pools
+Pseudacris brachyphona: Hilly hardwood forest | L: woodland pools and ditches
+Pseudacris brimleyi: Low hardwoods and swamp edges by rivers | L: flooded ditches and shallow ponds
+Pseudacris cadaverina: Shaded rocky canyons | L: quiet stream pools
+Pseudacris clarkii: Prairie, pasture and wood edges | L: rain pools, ponds and ditches
+Pseudacris collinsorum: Dry pine and hardwood forest | L: shallow ponds near woods
+Pseudacris crucifer: Moist woods, on the floor and low shrubs | L: seasonal and permanent ponds
+Pseudacris feriarum: Moist woods, meadows and bottomland | L: shallow ponds and flooded woods
+Pseudacris fouquettei: Woods, fields and marshes | L: shallow rain pools and ditches
+Pseudacris hypochondriaca: Grassland, chaparral, oases and farmland | L: ponds, marshes and slow streams
+Pseudacris illinoensis: Burrows in sand prairie and old fields | L: seasonal ponds and ditches
+Pseudacris kalmi: Grassy floodplains and wet woods | L: seasonal pools and ditches
+Pseudacris maculata: Meadows and marshes near quiet water | L: marshes, snowmelt and rain pools
+Pseudacris nigrita: Pine flatwoods and sandhills | L: grassy pools and ditches
+Pseudacris ocularis: Sedges and grass in flatwoods bogs and ponds | L: grassy rain pools
+Pseudacris ornata: Burrows in sandhills and flatwoods | L: winter rain ponds and cypress ponds
+Pseudacris regilla: Grassland to forest and farmland | L: shallow, quiet water
+Pseudacris sierra: Grassland to forest and farmland | L: shallow, quiet water
+Pseudacris streckeri: Sand prairie, moist woods and fields, in burrows | L: flooded fields and ditches
+Pseudacris triseriata: Damp meadows, marshes and wood edges | L: rain-flooded meadows and ditches
+Smilisca baudinii: Resaca woods, thornscrub and gardens | L: ponds
+Smilisca fodiens: Burrows in mesquite grassland | L: summer rain pools
+Ascaphus montanus: Cold, fast mountain streams in forest | L: the same streams, on rocks
+Ascaphus truei: Cold, fast mountain streams in older forest | L: the same streams, on rocks
+Leptodactylus fragilis: Wet pasture, ditches and lawns | E: foam nests by pools
+Gastrophryne carolinensis: Under cover on sandy or loamy soil | L: rain pools, ditches and ponds
+Gastrophryne mazatlanensis: Desert scrub, grassland and streamsides | L: rain pools
+Gastrophryne olivacea: Mesquite, grassland and rocky hills | L: rain pools
+Hypopachus variolosus: Moist burrows and litter in thornscrub | L: rain pools
+Lithobates areolatus: Prairie and wet meadow, in crayfish burrows | L: fishless ponds and flooded fields
+Lithobates berlandieri: Streams, springs and stock ponds in dry country | L: stream pools and ponds
+Lithobates blairi: Prairie streams, ponds and ditches
+Lithobates capito: Longleaf sandhills, in gopher tortoise burrows | L: seasonal, fishless ponds
+Lithobates catesbeianus: Permanent ponds, lakes and slow rivers with plants | L: permanent water
+Lithobates chiricahuensis: Cienegas, springs and stock tanks | L: lasting pools
+Lithobates clamitans: Any lasting pond, stream or swamp | L: shallow still or slow water
+Lithobates fisheri: Springs and their grassy edges
+Lithobates grylio: Permanent water with lilies and floating plants | L: the same water
+Lithobates heckscheri: River swamps and wooded pond edges | L: permanent swamp water
+Lithobates kauffeldi: Large open marshes and wet meadows with clear water
+Lithobates okaloosae: Acid seepage bogs and boggy streams | L: pools in the same bogs
+Lithobates onca: Desert springs and spring streams | L: clear pools with plants
+Lithobates palustris: Cool wooded streams, ponds and caves | L: woodland and bog ponds
+Lithobates pipiens: Wet meadows, marshes and slow streams | L: sunny, shallow still water
+Lithobates septentrionalis: Cold northern lakes and ponds with lilies | L: the same water
+Lithobates sevosus: Longleaf pine uplands, in burrows and stump holes | L: isolated seasonal ponds
+Lithobates sphenocephalus: Almost any fresh or slightly brackish water | L: still, shallow water
+Lithobates sylvaticus: Moist woods, logs and litter | L: vernal pools
+Lithobates tarahumarae: Rocky streams in oak canyons | L: lasting plunge pools
+Lithobates virgatipes: Sphagnum bogs and tea-colored water | L: the same pools
+Lithobates yavapaiensis: Desert streams, canyon pools and ponds | L: quiet pools
+Rana aurora: Damp woods and meadows near still water | L: ponds and marshes
+Rana boylii: Partly shaded rocky streams | L: quiet stream edges on cobble
+Rana cascadae: High wet meadows, ponds and bogs | L: shallow alpine ponds
+Rana draytonii: Ponds, marshes and stream pools, burrows in summer | L: ponds and quiet pools
+Rana luteiventris: Sedge edges of cold lakes, ponds and streams | L: shallow quiet water
+Rana muscosa: Rocky mountain streams and lakes in the sun | L: lasting pools
+Rana pretiosa: Large sunny marshes with warm shallows | L: seasonally flooded shallows
+Rana sierrae: High Sierra lakes, streams and meadows | L: lakes that last several years
+Rhinophrynus dorsalis: Underground in lowland thornscrub | L: pools after heavy rain
+Scaphiopus couchii: Underground in desert scrub and short grass | L: pools after heavy rain
+Scaphiopus holbrookii: Underground in sandy woods and fields | L: pools after heavy rain
+Scaphiopus hurterii: Underground in sandy savanna and mesquite | L: pools after heavy rain
+Spea bombifrons: Underground in loose soil of plains and grassland | L: pools after heavy rain
+Spea hammondii: Underground in grassland, chaparral and oaks | L: vernal pools and slow streams
+Spea intermontana: Underground in sagebrush and pinyon-juniper | L: rain and flood pools
+Spea multiplicata: Underground in desert grassland and shrubland | L: pools after heavy rain
+Osteopilus septentrionalis: Yards, buildings and woods, in moist nooks
+Xenopus laevis: Ponds, canals and slow streams, in water | L: the same water
+Xenopus tropicalis: Suburban ponds, in water | L: the same water

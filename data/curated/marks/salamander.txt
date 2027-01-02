@@ -94,18 +94,20 @@ Inner nostrils round and easy to see: amphileucus gvnigeusgwotli kanawha mavroko
 [Eurycea] cg 4 Side grooves between the front and hind legs (costal grooves)?
 11 or 12: rathbuni robusta waterlooensis tridentifera
 13 or 14: aquatica cirrigera junaluska guttolineata longicauda sosorum latitans naufragia tonkawae troglodytes lucifuga pterophila
-15 to 17: bislineata chamberlaini chisholmensis nana naufragia neotenes pterophila tonkawae latitans lucifuga sosorum quadridigitata spelaea
-18 or more: multiplicata subfluvicola quadridigitata spelaea
+15 to 17: bislineata chamberlaini chisholmensis nana naufragia neotenes pterophila tonkawae latitans lucifuga sosorum spelaea
+15 to 17: quadridigitata @DWRF35
+13 or 14: quadridigitata @DWRF35
+18 or more: multiplicata subfluvicola spelaea
 [Eurycea] bel 4 Belly?
-Yellow, unmarked: aquatica bislineata chamberlaini longicauda multiplicata
-Gray or silvery with dark marks: quadridigitata tynerensis
+Yellow, unmarked: aquatica bislineata longicauda multiplicata
+Gray or silvery with dark marks: tynerensis
 Cream to dull yellow with greenish gray mottling: guttolineata
 See-through: subfluvicola wallacei
 Whitish: chisholmensis naufragia tonkawae neotenes latitans sosorum troglodytes
 [Eurycea] tl 3 Tail length?
 About half the total: aquatica junaluska
 55 to 60 percent of the total: bislineata lucifuga
-Often 2 thirds of the total: guttolineata longicauda
+Often 2/3 of the total: guttolineata longicauda
 [Eurycea] line 4 Dark lines on the back?
 3 dark stripes: guttolineata
 Scattered black spots, bars on the sides of the tail: longicauda

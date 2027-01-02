@@ -13,8 +13,8 @@
     "q": "How many legs and hind toes?",
     "w": 5,
     "states": {
-     "5": "Four legs, 5 hind toes",
-     "4": "Four legs, 4 hind toes",
+     "5": "4 legs, 5 hind toes",
+     "4": "4 legs, 4 hind toes",
      "tiny": "Eel body, 4 minute legs",
      "3fr": "Front legs only, 3 toes",
      "4fr": "Front legs only, 4 toes"
@@ -293,8 +293,8 @@
     "w": 4,
     "states": {
      "0": "No hinge",
-     "1": "One hinge",
-     "2": "Two hinges"
+     "1": "1 hinge",
+     "2": "2 hinges"
     }
    },
    "keel": {
@@ -302,10 +302,10 @@
     "w": 3,
     "states": {
      "0": "Smooth, no keel",
-     "1": "One keel",
-     "3": "Three keels",
+     "1": "1 keel",
+     "3": "3 keels",
      "knob": "Knobs along the keel",
-     "5+": "Seven long ridges"
+     "5+": "7 long ridges"
     }
    },
    "head": {
@@ -408,7 +408,7 @@
     "q": "Legs?",
     "w": 5,
     "states": {
-     "4": "Four legs",
+     "4": "4 legs",
      "0": "Legless"
     }
    },
@@ -460,8 +460,8 @@
     "w": 4,
     "states": {
      "none": "No collar",
-     "1": "One collar",
-     "2": "Two collars",
+     "1": "1 collar",
+     "2": "2 collars",
      "wedge": "Black shoulder wedge"
     }
    },
@@ -471,7 +471,7 @@
     "states": {
      "plain": "Plain",
      "blue": "Blue patches",
-     "bars": "Two short side bars",
+     "bars": "2 short side bars",
      "spot": "Black side spot",
      "darkline": "Dark lines on scale edges",
      "midline": "Dark lines through scale centers",
@@ -606,7 +606,7 @@
      "plain": "Plain",
      "stripe": "Lengthwise stripes",
      "bands": "Crossbands",
-     "ring3": "Rings of three colors",
+     "ring3": "Rings of 3 colors",
      "blotch": "Blotches or saddles",
      "diamond": "Diamonds",
      "spots": "Small spots",

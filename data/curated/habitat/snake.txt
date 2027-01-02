@@ -1,0 +1,180 @@
+# Species: adults
+Charina bottae: Cool moist woods, meadows and streamsides, under logs
+Lichanura orcutti: Rocky chaparral and desert foothills
+Lichanura trivirgata: Rocky desert slopes and canyons
+Arizona elegans: Sandy desert, grassland and sandhills
+Arizona occidentalis: Sandy desert, chaparral and open flats
+Bogertophis rosaliae: Rocky desert arroyos near springs and palms
+Bogertophis subocularis: Dry rocky Chihuahuan Desert slopes
+Cemophora coccinea: Sandy pine and hardwood woods, in loose soil
+Cemophora lineri: Loose coastal sand with oak, mesquite and prickly pear
+Coluber constrictor: Fields, prairie, brush and open woods
+Drymarchon couperi: Longleaf sandhills, flatwoods and hammocks, tortoise burrows in winter
+Drymarchon melanurus: Thornscrub and streamside woods near water
+Drymobius margaritiferus: Dense thickets and palm groves near water
+Ficimia streckeri: Thornbrush near water, in loose soil
+Gyalopion canum: Grassy foothills and mesquite desert
+Gyalopion quadrangulare: Mesquite grassland and canyon bottoms
+Lampropeltis alterna: Dry limestone hills, ledges and road cuts
+Lampropeltis annulata: Coastal dunes, dry brush and farmland
+Lampropeltis californiae: Desert to woodland, marsh edges and farms
+Lampropeltis calligaster: Prairie, pasture and open woods
+Lampropeltis elapsoides: Pine flatwoods, under bark and in stumps
+Lampropeltis extenuata: Dry sandhills and scrub, in the sand
+Lampropeltis floridana: Wet prairie, canal banks and sugarcane
+Lampropeltis gentilis: Prairie, rocky slopes and open woods
+Lampropeltis getula: Woods, fields and swamp edges, often near water
+Lampropeltis holbrooki: Swamps, river bottoms, fields and woods
+Lampropeltis knoblochi: Rocky mountain canyons near streams
+Lampropeltis meansi: Flatwoods, wet prairie and titi swamp edges
+Lampropeltis multifasciata: Conifer and oak woods, chaparral and talus
+Lampropeltis nigra: Dry rocky hills, open woods and stream valleys
+Lampropeltis nigrita: Desert, chaparral, farmland and river bottoms
+Lampropeltis occipitolineata: Dry prairie and open flatwoods, south Florida
+Lampropeltis pyromelana: Rocky mountain canyons near streams
+Lampropeltis rhombomaculata: Fields, pasture and open woods, in the soil
+Lampropeltis splendida: Desert grassland and brush, often near water
+Lampropeltis triangulum: Woods, fields and barns, under cover
+Lampropeltis zonata: Moist open conifer and oak woods, talus
+Masticophis bilineatus: Saguaro foothills to pine-oak canyons
+Masticophis flagellum: Open prairie, sandhills, desert and dry woods
+Masticophis fuliginosus: Desert scrub, dry woods and farmland
+Masticophis lateralis: Chaparral and brushy rocky canyons
+Masticophis piceus: Open desert and dry grassland
+Masticophis schotti: Thornscrub, grassland and dry woods
+Masticophis taeniatus: Sagebrush, pinyon-juniper and rocky canyons
+Opheodrys aestivus: Vines and shrubs over water and wood edges
+Opheodrys carinatus: Vines and shrubs over water
+Opheodrys vernalis: Moist meadows, grassy marsh and open woods
+Oxybelis microphthalmus: Brushy canyon slopes near the Mexican border
+Pantherophis alleghaniensis: Woods, swamps, farm edges and barns
+Pantherophis bairdi: Rocky wooded canyons, west and central Texas
+Pantherophis emoryi: Rocky hillsides, river bottoms and farm buildings
+Pantherophis guttatus: Pine woods, old fields, barns and hammocks
+Pantherophis obsoletus: Woods, swamps, rocky hills and barns
+Pantherophis quadrivittatus: Live oak hammocks, swamps and farmland
+Pantherophis ramspotti: Prairie, farmland and open woods
+Pantherophis slowinskii: Pine-oak woods, fields and barns
+Pantherophis vulpinus: Prairie, marsh, farmland and open woods
+Phyllorhynchus browni: Rocky or sandy saguaro and mesquite desert
+Phyllorhynchus decurtatus: Sandy or gravelly creosote flats
+Pituophis catenifer: Grassland, desert, farms and open woods
+Pituophis melanoleucus: Dry sandy pine and oak woods, in burrows
+Pituophis ruthveni: Sandy longleaf savanna, in gopher burrows
+Rhinocheilus lecontei: Desert, dry prairie and brush, in loose soil
+Salvadora deserticola: Creosote and mesquite desert
+Salvadora grahamiae: Rocky canyons, plateaus and open mountain woods
+Salvadora hexalepis: Open desert, sandy or rocky
+Salvadora lineata: Prairie, dry brush and rocky foothills
+Senticolis triaspis: Wooded rocky canyons near streams
+Sonora annulata: Dunes, sandy flats and washes, in the sand
+Sonora cincta: Sandy creosote, mesquite and saguaro desert
+Sonora episcopa: Rocky hillsides and prairie with some moisture
+Sonora occipitalis: Dunes, sandy flats and washes, in the sand
+Sonora palarostris: Gravelly saguaro and palo verde desert
+Sonora semiannulata: Loose soil on rocky hills, river bottoms and desert
+Sonora taylori: Brushland and prairie with loose soil
+Tantilla atriceps: Thornbrush and grassland
+Tantilla coronata: Dry woods with logs, stumps and rocks
+Tantilla cucullata: Rocky canyons and juniper grassland
+Tantilla gracilis: Rocky prairie and dry woods, under stones
+Tantilla hobartsmithi: Canyons, grassland and desert near moisture
+Tantilla nigriceps: Plains grassland and brush, under stones
+Tantilla oolitica: Pine rockland and hammocks, Miami and the Keys
+Tantilla planiceps: Chaparral, coastal scrub and oak woods
+Tantilla relicta: Sandhills, scrub and hammocks, in the sand
+Tantilla wilcoxi: Shaded rocky canyons and grassy slopes
+Tantilla yaquia: Canyon leaf litter and rocks near the border
+Trimorphodon lambda: Rocky desert canyons and slopes, in crevices
+Trimorphodon lyrophanes: Rocky canyons and chaparral slopes, in crevices
+Trimorphodon vilkinsonii: Dry rocky mountains and canyons, in crevices
+Agkistrodon conanti: Swamps, ponds, ditches and streams
+Agkistrodon contortrix: Rocky wooded hills and floodplains
+Agkistrodon laticinctus: Wooded hills, rock outcrops and streamsides
+Agkistrodon piscivorus: Swamps, sloughs, ponds and streams
+Crotalus adamanteus: Dry pine flatwoods, sandhills and coastal scrub
+Crotalus atrox: Dry plains, brush and rocky hills
+Crotalus cerastes: Windblown sand and desert flats
+Crotalus cerberus: Rocky slopes, desert edge to conifer woods
+Crotalus horridus: Hardwood forest with rocky ledges, lowland canebrakes in the South
+Crotalus lepidus: Talus, rimrock and limestone outcrops
+Crotalus molossus: Rocky slopes, cliffs and canyons
+Crotalus oreganus: Rocky grassland, brush and open woods
+Crotalus ornatus: Rock piles, wooded canyons and cliffs
+Crotalus pricei: Sunny talus in high pine-oak forest
+Crotalus pyrrhus: Rocky desert mountains
+Crotalus ruber: Rocky chaparral, coastal scrub and desert slopes
+Crotalus scutulatus: Open desert flats and grassland
+Crotalus stephensi: Rocky desert canyons and foothills
+Crotalus tigris: Rocky saguaro foothills and canyons
+Crotalus viridis: Prairie, often near rocky dens and prairie dog towns
+Crotalus willardi: Pine-oak canyons of the sky islands
+Sistrurus catenatus: Fens, wet meadows and wet prairie, crayfish burrows in winter
+Sistrurus miliarius: Flatwoods, wet prairie and sandhills
+Sistrurus tergeminus: Grassland, marsh edges and rocky prairie
+Carphophis amoenus: Moist woods, under logs and in soil
+Carphophis vermis: Moist rocky wooded hillsides
+Coniophanes imperialis: Loose soil under debris, lower Rio Grande
+Contia longicauda: Shaded Douglas-fir and redwood forest
+Contia tenuis: Moist pasture, oak woods and forest edge
+Diadophis punctatus: Moist woods and streamsides, under cover
+Farancia abacura: Mud and plants of swamps, ponds and slow streams
+Farancia erytrogramma: Rivers, springs, swamps and tidal marsh
+Heterodon kennerlyi: Mesquite grassland and sandy or gravelly prairie
+Heterodon nasicus: Sandy or gravelly prairie
+Heterodon platirhinos: Sandy fields, open woods and dunes
+Heterodon simus: Dry sandhills, dunes and flatwoods
+Hypsiglena chlorophaea: Dry rocky slopes and canyons
+Hypsiglena jani: Dry rocky slopes, canyons and plains
+Hypsiglena ochrorhyncha: Dry rocky slopes, canyons and chaparral
+Leptodeira septentrionalis: Dry thornscrub near water
+Rhadinaea flavilata: Damp pine flatwoods, in logs and under litter
+Micruroides euryxanthus: Rocky or gravelly desert and washes
+Micrurus fulvius: Sandy pine and oak woods, scrub and hammocks
+Micrurus tener: Woods, thornscrub and streamside brush
+Hydrophis platurus: Open ocean, rarely washed ashore
+Rena dulcis: Damp soil in prairie and brush, under stones
+Rena humilis: Loose damp soil in desert washes and canyons
+Rena segrega: Damp soil in grassland and rocky desert, under stones
+Clonophis kirtlandii: Wet prairie, fens and damp vacant lots, crayfish burrows
+Liodytes alleni: Dense plants in shallow marsh and canals
+Liodytes rigida: Swamps, marshes and slow mucky water
+Nerodia clarkii: Salt marsh and mangroves
+Nerodia cyclopion: Bayous, swamps and weedy ponds
+Nerodia erythrogaster: Swamps, oxbows and lasting ponds
+Nerodia fasciata: Weedy ponds, marshes and slow streams
+Nerodia floridana: Weedy marshes, ponds and slow water
+Nerodia harteri: Fast rocky riffles, upper Brazos River
+Nerodia paucimaculata: Fast rocky riffles, Concho and Colorado rivers
+Nerodia rhombifer: Lakes, rivers, ponds and swamps
+Nerodia sipedon: Streams, lakes, ponds and marshes
+Nerodia taxispilota: Large rivers and lakes with overhanging branches
+Regina grahamii: Slow water with crayfish, marshes and ditches
+Regina septemvittata: Clear flowing streams with crayfish and flat rocks
+Seminatrix pygaea: Weedy cypress ponds, marshes and ditches
+Storeria dekayi: Moist woods, fields, marshes and cities
+Storeria occipitomaculata: Moist woods, bog edges and meadows
+Storeria victa: Marsh edges, swamps and damp hammocks
+Thamnophis atratus: Rocky streams, ponds and their banks
+Thamnophis brachystoma: Old fields and meadows near water
+Thamnophis butleri: Wet meadows, marsh edges and vacant lots
+Thamnophis couchii: Rocky streams and meadow ponds
+Thamnophis cyrtopsis: Canyon streams and springs, desert to pine-oak
+Thamnophis elegans: Meadows, streams and open forest
+Thamnophis eques: Ponds, cienegas and streams with thick plants
+Thamnophis gigas: Tule marshes, sloughs and rice canals, Central Valley
+Thamnophis hammondii: Lasting streams with rocks and willows
+Thamnophis marcianus: Springs, streams and ditches in dry country
+Thamnophis ordinoides: Meadows and forest clearings
+Thamnophis proximus: Shrubby edges of ponds, streams and marshes
+Thamnophis radix: Prairie ponds, sloughs and marshes
+Thamnophis rufipunctatus: Clear rocky mountain streams
+Thamnophis saurita: Marshes, bogs and brushy pond edges
+Thamnophis sirtalis: Wet meadows, marshes, woods and yards
+Tropidoclonion lineatum: Prairie hillsides and city lots, under cover
+Virginia striatula: Dry open woods and glades, under rocks and logs
+Virginia valeriae: Hardwood and pine woods, under cover
+Python bivittatus: Everglades marsh, mangrove edge and canal banks
+Python sebae: Canals, farmland and wetlands west of Miami
+Boa constrictor: Hammocks and pine rockland, Miami
+Indotyphlops braminus: Loose damp soil of gardens

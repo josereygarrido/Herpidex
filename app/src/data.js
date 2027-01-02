@@ -24,9 +24,11 @@ export async function load() {
   DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.shows = await get('shows.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} })); addMarks(DB, await get('marks.json').catch(() => null));
 }
 
+/** "e255" or "BLAK16": a work and its printed page, as a reference. */
+export const pageRef = (W, p) => { const [, k, n] = p.match(/^(\D+)(\d+)$/), w = W[k]; return [w[0], w[1], `${w[2]}, page ${n}`, w[3] ? `https://doi.org/${w[3]}` : '']; };
 /** Features that only separate members of one genus join the key as characters of that genus, each with its page. */
 export function addMarks(db, M) {
-  db.notes = M?.notes || []; db.subs = M?.subs || {}; db.works = M?.works || {}; for (const s of db.sp) if (s.sub) s.sub = s.sub.filter((x, i, a) => a.findIndex(y => y[1] === x[1]) === i); if (!M) return; const at = new Map(), W = M.works, page = p => { if (!at.has(p)) { const w = W[p[0]]; at.set(p, db.cite.src.push([w[0], w[1], `${w[2]}, page ${p.slice(1)}`, '']) - 1); } return at.get(p); };
+  db.notes = M?.notes || []; db.subs = M?.subs || {}; db.works = M?.works || {}; for (const s of db.sp) if (s.sub) s.sub = s.sub.filter((x, i, a) => a.findIndex(y => y[1] === x[1]) === i); if (!M) return; const at = new Map(), page = p => { if (!at.has(p)) at.set(p, db.cite.src.push(pageRef(M.works, p)) - 1); return at.get(p); };
   for (const m of M.marks) {
     db.chars[m.g].chars[m.id] = { q: m.q, w: m.w, states: m.states, genus: m.genus };
     for (const [n, v] of Object.entries(m.sp)) { const s = db.by.get(n); if (!s) continue; s.t[m.id] = v; (db.cite.sp[n] ??= {})[m.id] = v.map(x => [x, page(m.src[n][x]), '', 0]); }
