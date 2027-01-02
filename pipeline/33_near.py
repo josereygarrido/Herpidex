@@ -27,8 +27,9 @@ def main():
             for la, lo, t, c, yr in json.loads(p.read_text()):
                 if t == 'spec' or c >= 2: rec.append((la, lo, yr, 1 if t == 'obs' else 2, c))
         if not rec: cnt['none'] += 1; continue
+        unread = not (RAW/f'dated/{k}.json').exists() and n not in HID  # not checked yet, so keep it to counties
         g = grid_of(B, R['at'][n]) if n in R['at'] else None; far = edt(g == 0) * 5 if g is not None and g.any() else None
-        secret = any(f[0] in ('Endangered', 'Threatened') for f in ST.get(n, {}).get('f') or []) or HID.get(n, 0) > .5 or hid / max(tot, 1) > .5; best = {}
+        secret = any(f[0] in ('Endangered', 'Threatened') for f in ST.get(n, {}).get('f') or []) or unread or HID.get(n, 0) > .5 or hid / max(tot, 1) > .5; best = {}
         for la, lo, yr, kind, c in rec:
             i, j = int((N-la)/D), int((lo-W)/D)
             if not (0 <= i < NY and 0 <= j < NX) or far is not None and far[i, j] > 15: cnt['far'] += 1; continue

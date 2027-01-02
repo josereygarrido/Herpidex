@@ -46,5 +46,9 @@ if __name__ == '__main__':
         if c > .5 and not (RAW/f"{n.replace(' ', '_')}.json").exists():
             r = D.pages(b + '&coordinateUncertaintyInMeters=0,5000'); json.dump({'keys': K[n]['keys'], 'count': K[n]['count'], 'cut': 'placed within 5 km', 'rows': r}, open(RAW/f"{n.replace(' ', '_')}.json", 'w'), separators=(',', ':'))
         return round(c, 3)
-    for n in N: H[n] = wide(n)
-    json.dump(H, open(ROOT/'data/raw/hidden.json', 'w')); print('hidden', {n: c for n, c in H.items() if c > .5})
+    P = ROOT/'data/raw/hidden.json'; H = json.load(open(P)) if P.exists() else {}
+    for n in [n for n, v in K.items() if v['count'] and (O/f"{n.replace(' ', '_')}.json").exists() and n not in H]:
+        try: H[n] = wide(n)
+        except Exception as e: print('not read', n, repr(e)[:100], flush=True); continue
+        json.dump(H, open(P, 'w'))
+    print('hidden', {n: c for n, c in H.items() if c > .5})
