@@ -27,7 +27,7 @@ distichus;4-6;dcol=grey patt=bands;Bark anole. Small, flat to the trunk, banded 
 cristatellus;4-8;dcol=brown;Crested anole, introduced. Males with tail crest; green-yellow dewlap edged in orange. Miami.
 cybotes;5-8;dcol=brown;Large-headed anole, introduced. Big head, pale yellow dewlap. S Florida.
 equestris;10-19;;Knight anole, introduced. Giant, green, yellow bar at shoulder and lip, bony casque.
-sagrei;4-7;dcol=brown patt=diamond;Brown anole, introduced. Red-orange dewlap with pale edge; females with pale back stripe with scalloped edges.
+sagrei;4-7;dcol=brown patt=diamond/stripe;Brown anole, introduced. Red-orange dewlap with pale edge; females with pale back stripe with scalloped edges.
 @Crotaphytus;limb=4 scal=granular lid=y pads=n fold=y coll=2 belly=plain patt=spots dcol=green hab=rock;3-14 eggs in sandy burrows; females turn orange-barred.;Young strongly banded.
 bicinctores;8-11;dcol=brown patt=bands;Great Basin collared. Tail flattened side to side with pale stripe; brown with orange bands; front collar band complete at throat. 
 collaris;8-13;;Eastern collared. 2 black collars, black mouth lining, round tail, green to yellow-brown with white spots.
@@ -147,7 +147,7 @@ scalaris;7-11;patt=stripe/spots;Plateau spotted. Rusty hindquarters, plain bluis
 sexlineatus;5-9;;Six-lined racerunner. 6 pale stripes, no spots in the dark fields, greenish front. The only native whiptail in the East.
 sonorae;6-9;patt=stripe/spots cx=whipspot;Sonoran spotted. All-female. 6 stripes with small dull spots, orange-tan tail.
 tesselatus;7-11;patt=bars/net cx=whipcheck;Common checkered. All-female. Black checker bars on pale yellow, few chin marks.
-tigris;6-12;patt=net/bars cx=whiptig;Tiger. Vague stripes with dark bars or net, small scales in front of the gular fold, black-specked throat.
+tigris;6-12;patt=net/bars/stripe cx=whiptig;Tiger. Vague stripes with dark bars or net, small scales in front of the gular fold, black-specked throat.
 townsendae;7-10;cx=whiplab;Laboratory hybrid-origin. Not known in the wild.
 uniparens;5-9;cx=whipstripe;Desert grassland. All-female. 6 or 7 stripes, no spots, olive to blue-green tail.
 velox;6-9;cx=whipstripe;Plateau striped. All-female. 6 or 7 stripes, light blue tail. Colorado Plateau.

@@ -26,7 +26,7 @@ export async function load() {
 }
 
 /** "e255" or "BLAK16": a work and its printed page, as a reference. */
-export const pageRef = (W, p) => { const [, k, n] = p.match(/^(\D+)(\d+)$/), w = W[k]; return [w[0], w[1], w[2] + (+n ? `, page ${n}` : ''), w[3] ? `https://doi.org/${w[3]}` : '']; };
+export const pageRef = (W, p) => { const [, k, n] = p.match(/^(\D+)(\d+)$/), w = W[k]; return [w[0], w[1], w[2] + (+n ? `, ${k === 'LARV' ? 'slide' : 'page'} ${n}` : ''), w[3] ? `https://doi.org/${w[3]}` : '']; };
 /** Features that only separate members of one genus join the key as characters of that genus, each with its page. */
 export function addMarks(db, M) {
   db.notes = M?.notes || []; db.subs = M?.subs || {}; db.works = M?.works || {}; for (const s of db.sp) if (s.sub) s.sub = s.sub.filter((x, i, a) => a.findIndex(y => y[1] === x[1]) === i); if (!M) return; const at = new Map(), page = p => { if (!at.has(p)) at.set(p, db.cite.src.push(pageRef(M.works, p)) - 1); return at.get(p); };

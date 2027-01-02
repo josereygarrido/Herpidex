@@ -1,0 +1,74 @@
+# A self-published guide. Asked only after features with a reviewed source.
+[Desmognathus] kgjaw 2 Is the line of the mouth straight or crooked?
+Crooked: abditus carolinensis ochrophaeus orestes tilleyi @KEVG8
+Crooked: imitator @KEVG12
+[Desmognathus] kgtai 2 What is an adult's tail like in cross-section?
+Round: abditus carolinensis ochrophaeus orestes tilleyi @KEVG8
+Round: imitator @KEVG12
+Round: aeneus @KEVG14
+Keeled, spade-shaped: santeetlah @KEVG16
+Strongly keeled, triangular: cheaha monticola @KEVG18
+Keeled: brimleyorum @KEVG20
+Slightly keeled: planiceps @KEVG22
+Strongly keeled: welteri @KEVG24
+Strongly keeled: aureatus intermedius marmoratus @KEVG31
+Very slightly keeled: apalachicolae @KEVG35
+Strongly keeled: amphileucus gvnigeusgwotli kanawha mavrokoilius @KEVG26
+Strongly keeled: folkertsi @KEVG29
+[Desmognathus] kgbak 2 What pattern is on an adult's back?
+Herringbone, or often a plain stripe: wrighti @KEVG5
+Herringbone: organi @KEVG5
+Jagged zigzag or alternating diamonds: imitator @KEVG12
+Solid copper or bronze stripe, sometimes with chevrons: aeneus @KEVG14
+Alternating diamonds, with yellowish pale-flecked sides: santeetlah @KEVG16
+Black net pattern on tan to dark brown: cheaha monticola @KEVG18
+Alternating spots that fade with age: brimleyorum @KEVG20
+Reddish spots side by side inside a faint stripe: planiceps @KEVG22
+Reddish spots or a black net on tan to greenish brown: welteri @KEVG24
+Paired spots or diamonds, plain brown when old: apalachicolae @KEVG35
+[Desmognathus] kgbel 2 What does an adult's belly look like?
+Bright gold streak down the middle: organi wrighti @KEVG5
+Plain, with no gold: aeneus @KEVG14
+Salt-and-pepper: santeetlah @KEVG16
+Plain white: monticola @KEVG18
+Plain and pale: brimleyorum @KEVG20
+Salt-and-pepper: planiceps @KEVG22
+Salt-and-pepper, yellowish under the tail: welteri @KEVG24
+Plain, with brown or black mottling: apalachicolae @KEVG35
+Light with dark flecks: anicetus campi catahoula conanti @KEVG42
+Dark with light flecks: auriculatus valtos @KEVG42
+Dark with light flecks: pascagoula valentinei @KEVG44
+Pale, with a mottled gray wash: aureatus intermedius marmoratus @KEVG31
+[Desmognathus] kgtoe 2 What color are the toe tips?
+Light: santeetlah @KEVG16
+Dark and hardened: monticola cheaha @KEVG18
+Light: planiceps @KEVG22
+Dark and hardened: welteri @KEVG24
+Dark: aureatus intermedius marmoratus @KEVG31
+Dark and hardened: amphileucus gvnigeusgwotli kanawha mavrokoilius @KEVG26
+Dark: folkertsi @KEVG29
+Light: bairdi fuscus lycos @KEVG37
+Light: anicetus campi catahoula conanti @KEVG40
+[Desmognathus] kghea 2 What is the head like?
+Pale Y on the back of the head: aeneus @KEVG14
+Flat snout, sloping down from behind the eyes, subtle: planiceps @KEVG22
+Snout angled down behind the eyes, eyes look sunken: aureatus intermedius marmoratus @KEVG31
+Large and wide: welteri @KEVG24
+[Desmognathus] kgsid 2 Are there 2 rows of pale dots along each side?
+Yes: amphileucus gvnigeusgwotli kanawha mavrokoilius @KEVG26
+Yes: folkertsi @KEVG29
+No: apalachicolae @KEVG42
+[Desmognathus] kglen 2 How long is an adult, tail included?
+About 3 cm: organi wrighti @KEVG5
+About 3 cm: aeneus @KEVG14
+5 to 8 cm: abditus carolinensis ochrophaeus orestes tilleyi @KEVG8
+Up to about 9 cm: folkertsi @KEVG29
+Up to 12 cm: welteri @KEVG24
+Up to 20 cm: amphileucus gvnigeusgwotli kanawha mavrokoilius @KEVG26
+! organi wrighti: Look identical, on opposite sides of the French Broad River. @KEVG4
+! abditus carolinensis ochrophaeus orestes tilleyi: Next to impossible to tell apart where ranges meet. @KEVG8
+! adatsihi balsameus ocoee perlapsus: Range is the best way to tell them apart. @KEVG10
+! amphileucus gvnigeusgwotli kanawha mavrokoilius: Difficult to impossible by looks, so use range. @KEVG26
+! aureatus intermedius marmoratus: Very similar, so use range. @KEVG31
+! fuscus planiceps: Nearly identical, but not found together. @KEVG22
+! bairdi valtos: Nearly identical where both live in eastern North Carolina. @KEVG42

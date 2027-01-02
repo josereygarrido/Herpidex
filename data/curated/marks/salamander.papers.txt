@@ -217,22 +217,3 @@ Large, brighter, often without clear side stripes: junaluska @DISS12
 Slender and bright: wilderae @DISS11
 ! cirrigera wilderae: Larvae in their 1st year look the same where the 2 live together. @DISS35
 ! latitans neotenes pterophila: The authors report no body features that separate them. Use the place. @KARS0
-[Necturus] latoe 0 How many toes are on each hind foot? (larvae)
-4: alabamensis maculosus @LARV0
-[Hemidactylium] lahem 0 What does a larva look like?
-4 hind toes, top fin reaches mid-body, blunt nose from above: scutatum @LARV0
-[Notophthalmus] lanot 0 What does a larva look like?
-5 hind toes, dark stripe from snout through eye to gills, fin nearly to the front legs, no costal grooves, sharp nose from above: perstriatus viridescens @LARV0
-[Ambystoma] lacos 0 How many costal grooves does a larva have?
-Fewer than 13: maculatum opacum talpoideum tigrinum @LARV0
-More than 13: annulatum barbouri cingulatum @LARV0
-[Ambystoma] lastr 0 Does a larva have stripes, or rows of spots that look like stripes?
-Yes: opacum talpoideum @LARV0
-Yes, bold stripes: cingulatum @LARV0
-[Ambystoma] latip 0 What shape are a larva's toes?
-Pointed: tigrinum @LARV0
-Blunt: maculatum @LARV0
-[Desmognathus] laspo 0 How many pairs of pale spots run down the back? (larvae)
-4 to 5: monticola @LARV0
-4 to 6: ocoee @LARV0
-5 to 8: conanti fuscus @LARV0

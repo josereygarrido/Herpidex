@@ -193,7 +193,7 @@ sipedon;55-140;rows=21-25;Common. Crossbands in front, alternating blotches behi
 taxispilota;75-175;rows=27-33 patt=blotch;Brown. About 25 square, separate dark back blotches, narrow neck, big head.
 @Regina;scale=keeled anal=2 pupil=round head=same patt=stripe belly=yel dcol=brown pit=n hab=stream;Live-bearing, 5-20 young.;Same as adult.
 grahamii;45-115;rows=19 hab=pond;Graham's crayfish. Broad yellow side stripe on rows 1-3, plain yellow belly or 1 row of dots.
-septemvittata;38-90;rows=19 belly=stripe;Queen. Yellow belly with 4 dark stripes, yellow side stripe on rows 1-2.
+septemvittata;38-90;rows=19 belly=stripe/yel;Queen. Yellow belly with 4 dark stripes, yellow side stripe on rows 1-2.
 @Seminatrix;scale=smooth anal=2 pupil=round head=same patt=plain belly=red dcol=black pit=n hab=swamp aq=1;Live-bearing, 2-14 young.;Same as adult.
 pygaea;25-55;rows=17;Black swamp. Shiny black, plain red belly with black tabs along the edges.
 @Storeria;scale=keeled anal=2 pupil=round head=same patt=spots belly=plain dcol=brown pit=n hab=forest;Live-bearing, 3-30 young.;Pale collar in young.

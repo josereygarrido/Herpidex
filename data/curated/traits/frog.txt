@@ -1,7 +1,7 @@
 # Lines: @Genus ; traits ; eggs ; larvae     then     epithet ; body length cm ; traits ; diagnostic note   (call = voice)
 @Anaxyrus;skin=warty par=oval crest=weak pads=none fold=none pupil=horiz spade=small dors=blotch dcol=brown vent=pale hab=open;Long double or single strings of black eggs in jelly tubes, wound around plants or on the bottom.;Small, dark, bottom-living, often in dense schools; clear low fin, eyes on top of the head.
 americanus;5-11;par=kidney crest=strong vent=spot call="long musical trill, 6-30 seconds" cx=amtoad;Parotoid separate from the crest behind the eye or joined by a short spur; 1-2 large warts per dark spot; enlarged warts on shin; spotted chest.
-baxteri;5-7;crest=boss vent=spot call="harsh short trill";Wyoming. Small, crests fused into a raised boss, dark belly spots. Laramie Basin only.
+baxteri;5-7;crest=boss vent=spot/dark call="harsh short trill";Wyoming. Small, crests fused into a raised boss, dark belly spots. Laramie Basin only.
 boreas;5-13;crest=none dors=stripe vent=spot call="soft bird-like chirps, no loud call" cx=westtoad;Pale stripe down the back, oval parotoids, no crests.
 californicus;5-8;crest=weak dors=mottle dcol=olive vent=pale call="long musical trill, about 10 seconds";Arroyo. Pale V across the head, parotoids pale in front, no back stripe, clean belly.
 canorus;4-8;par=round crest=none dors=mottle/plain dcol=olive vent=pale call="mellow sustained trill";Yosemite. Males plain olive-yellow, females blotched black; big flat parotoids nearly touching. High Sierra.

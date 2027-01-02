@@ -168,7 +168,7 @@ chlorobryonis;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;Atlantic 
 cinereus;6-12;dors=stripe/plain dcol=red/grey vent=salt cx=redback;Red-backed. Straight-edged red stripe to the tail, or all grey (leadback). Salt-and-pepper belly, 18-20 costal grooves.
 cylindraceus;11-20;build=rob dors=spots dcol=black vent=dark cx=slimy;White-spotted slimy. Virginia and Carolina Piedmont and Blue Ridge. Pale throat, large white side spots.
 dixi;8-13;dors=flecks dcol=brown vent=grey cx=wehrlei;Dixie Caverns. Roanoke area caves, Virginia. Purplish with brassy and white flecks.
-dorsalis;6-11;dors=stripe dcol=red vent=mott cx=zigzag;N zigzag. Wavy-edged red stripe, orange in belly mottling. Indiana to N Alabama.
+dorsalis;6-11;dors=stripe dcol=red vent=mott/orange cx=zigzag;N zigzag. Wavy-edged red stripe, orange in belly mottling. Indiana to N Alabama.
 dunni;10-15;build=rob dors=stripe dcol=yellow vent=grey;Dunn's. Greenish-yellow stripe that stops short of the tail tip. Wet rocks, W Oregon.
 electromorphus;8-13;dors=plain dcol=grey vent=dark cx=ravine;N ravine. Worm-like, tiny legs, silvery flecks. Ohio, N Kentucky, W Pennsylvania.
 elongatus;9-15;dors=plain/stripe dcol=brown vent=grey;Del Norte. Long body, short legs, partly webbed toes, reddish stripe fading to dark.
@@ -207,7 +207,7 @@ teyahalee;12-21;build=rob dors=flecks dcol=black vent=grey cx=slimy;S Appalachia
 vandykei;8-12;dors=stripe dcol=yellow vent=dark;Van Dyke's. Yellow, tan or rose stripe, pale yellow throat, short toes. W Washington.
 variolatus;11-17;build=rob dors=spots dcol=black vent=dark cx=slimy;S Carolina slimy. Lower Coastal Plain of South Carolina.
 vehiculum;6-11;dors=stripe dcol=red vent=mott;W red-backed. Even-edged stripe of red, tan or yellow running to the tail tip; 16 costal grooves. Pacific Northwest.
-ventralis;6-11;dors=stripe/plain dcol=red vent=mott cx=zigzag;S zigzag. Wavy red stripe with orange in the belly. E Tennessee to Alabama and Mississippi.
+ventralis;6-11;dors=stripe/plain dcol=red vent=mott/orange cx=zigzag;S zigzag. Wavy red stripe with orange in the belly. E Tennessee to Alabama and Mississippi.
 virginia;8-13;dors=flecks dcol=black vent=dark;Shenandoah Mountain. Brassy flecks, longer and thinner than nettingi. Virginia and West Virginia border.
 websteri;6-9;dors=stripe/plain dcol=red vent=mott cx=zigzag;Webster's. Wavy red stripe. Scattered colonies, South Carolina to Mississippi and Louisiana.
 wehrlei;10-17;dors=flecks dcol=brown vent=grey cx=wehrlei;Wehrle's. Bluish-white side spots, webbed hind toes, white throat blotches; small red spots in the south.
