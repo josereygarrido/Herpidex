@@ -45,9 +45,11 @@ test('the table of missing photos lists each species and form once, and exports 
   const L = DB.sp.filter(s => s.n.startsWith('Desmognathus ')), Q = Pics.needs(L), k = Q.flatMap(q => q.rows.map(r => Pics.id(r.s.n, q.ch, r.st))); assert.ok(k.length > 50); assert.equal(new Set(k).size, k.length); assert.ok(Q.every(q => q.ch !== 'hab'));
   const [[name, csv]] = Pics.files(); assert.equal(name, 'pics-needed.csv'); assert.equal(csv.split('\r\n').length - 1, Pics.needs(DB.sp).reduce((t, q) => t + q.rows.length, 0));
 });
-test('a location inside a photo is noticed', () => {
-  const tiff = tag => [0x49, 0x49, 42, 0, 8, 0, 0, 0, 1, 0, tag & 255, tag >> 8, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0], jpg = t => Uint8Array.from([255, 216, 255, 225, 0, 30, 69, 120, 105, 102, 0, 0, ...t, 255, 218, 0, 0]); assert.ok(Pics.hasPlace(jpg(tiff(0x8825)))); assert.ok(!Pics.hasPlace(jpg(tiff(0x0112))));
+test('a photo keeps its place only through withPlace', () => {
+  const bare = Uint8Array.from([255, 216, 255, 219, 0, 4, 0, 0, 255, 218, 0, 0]); assert.equal(Pics.placeIn(bare), null);
+  for (const q of [{ lat: 35.0532, lng: -83.1971 }, { lat: -0.5, lng: 120.25 }]) { const r = Pics.placeIn(Pics.withPlace(bare, q)); assert.ok(Math.abs(r.lat - q.lat) < 1e-5 && Math.abs(r.lng - q.lng) < 1e-5, JSON.stringify(r)); }
 });
+test('a missing photo is named by species and part', () => { const s = DB.by.get('Ambystoma cingulatum'); assert.equal(Pics.wanted(s, 'vent', 'salt'), 'Frosted Flatwoods Salamander Belly'); for (const x of DB.sp) for (const [ch, d] of Object.entries(DB.chars[x.g].chars)) if (d.w && !d.soft) assert.ok(!/\?/.test(Pics.part(x.g, ch))); });
 
 test('every checked photo belongs to its species, shows an answer that species has, and is on the phone', async () => {
   const { access } = await import('node:fs/promises'); let n = 0;
