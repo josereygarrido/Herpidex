@@ -65,3 +65,7 @@ test('features inside a genus', () => {
   assert.ok(K.fits(C['Ophisaurus.mid'], O, 'Ophisaurus.mid')); assert.ok(!K.fits(C['Ophisaurus.mid'], [...O, DB.by.get('Anolis sagrei')], 'Ophisaurus.mid'));
   for (const s of DB.sp) for (const c of Object.keys(s.t)) if (DB.chars[s.g].chars[c]?.genus) { assert.equal(DB.chars[s.g].chars[c].genus, s.n.split(' ')[0]); const e = DB.cite.sp[s.n][c]; assert.ok(e.length && e.every(x => /page \d+/.test(DB.cite.src[x[1]][2])), s.n + c); }
 });
+test('subspecies', () => {
+  let n = 0; for (const [sp, x] of Object.entries(DB.subs)) { const s = DB.by.get(sp); for (const [e, [t, p]] of Object.entries(x.t)) { assert.ok(s.sub.some(y => y[0] === e), sp + e); assert.ok(t.length > 10 && /^[ew]\d+$/.test(p)); n++; } } assert.ok(n > 200, String(n));
+  for (const s of DB.sp) if (s.sub) assert.equal(new Set(s.sub.map(x => x[1])).size, s.sub.length, s.n);
+});

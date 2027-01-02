@@ -82,6 +82,7 @@ const index = () => IDX ??= [
   ...[[6, 7, 'I'], [4, 5, 'II'], [2, 3, 'III'], [0, 1, 'IV']].flatMap(([a, b, l]) => { const m = new Map(); for (const u of DB.eco.u) m.set(u[a], u[b]); return [...m].filter(x => x[1]).map(([c, n]) => ({ t: `${title(n)} (${c})`, s: `Ecoregion level ${l}`, w: .7, loc: { layer: 'eco', f: a, v: c, label: title(n) } })); }),
   ...[6, 8, 10].flatMap(k => Object.entries(DB.huc.n[k]).filter(x => x[1]).map(([v, n]) => ({ t: `${n} watershed`, s: `HUC ${v}`, w: .8 + k / 40, loc: { layer: 'huc', f: 'pre', v, label: `${n} watershed` } }))),
   ...DB.sp.flatMap(s => [s.c, s.n].map(k => ({ t: plain(s), s: 'Species', w: .6, sp: s.n, k: k.toLowerCase() }))),
+  ...DB.sp.flatMap(s => (s.sub || []).flatMap(([e, c]) => [c, `${s.n} ${e}`].map(k => ({ t: `${c} (${s.n} ${e})`, s: 'Subspecies', w: .65, sp: s.n, k: k.toLowerCase() })))),
 ].map(x => ({ ...x, k: x.k || x.t.toLowerCase() }));
 function search(q) {
   q = q.trim().toLowerCase(); if (q.length < 2) return [];
@@ -155,7 +156,7 @@ const INV = '<span class="inv" role="img" aria-label="Introduced">!</span>';
 const pickBtn = s => `<button class="pick" data-pick="${esc(s.n)}" aria-pressed="${S.sel.has(s.n)}" aria-label="Pick ${esc(s.c)}"><span>${icon('check')}</span></button>`;
 const pct = x => { const p = x * 100; return p >= 99.5 ? '100%' : p < 1 ? 'under 1%' : `${Math.round(p)}%`; };
 const status = s => S.scope === 'us' ? (s.st ? `At ${esc(S.loc.label)}` : '') : [s.st === 1 ? 'Possible' : s.st === 4 && s.r.k !== 'old' ? 'Record within 15 miles' : '', S.res.fall || !s.share ? '' : `Covers ${pct(s.share)} of this area`].filter(Boolean).join('. ');
-const row = s => `<li><a href="${link(s.n)}">${thumb(s)}<span class="nm"><b>${esc(s.c)}${alien(s) ? INV : ''}</b><i>(${esc(s.n)})</i>${status(s) ? `<small>${status(s)}</small>` : ''}</span></a>${callBtn(s)}${pickBtn(s)}</li>`;
+const row = s => `<li><a href="${link(s.n)}">${thumb(s)}<span class="nm"><b>${esc(s.c)}${alien(s) ? INV : ''}</b><i>(${esc(s.n)})${s.sub?.length > 1 ? `<span class="ssp">${s.sub.length} subspecies</span>` : ''}</i>${status(s) ? `<small>${status(s)}</small>` : ''}</span></a>${callBtn(s)}${pickBtn(s)}</li>`;
 function byPlace(L) {
   const { lat, lng, by } = S.res, m = new Map(); for (const s of L) if (s.x && s.st !== 1) { const k = s.g + s.x; if (!m.has(k)) m.set(k, []); m.get(k).push(s); }
   return [...m.values()].map(a => {
@@ -325,7 +326,7 @@ function whereText(s) { if (!S.res) return ''; const r = S.res.by.get(s.n); cons
 function end(C) {
   if (!C.length) return `<div class="end"><h2>No species fits all those answers</h2><p>Undo one answer above, or start over.</p></div>`;
   const one = C.length === 1, m = one ? null : D.mrca(C.map(s => s.n));
-  return `<div class="end"><h2>${one ? full(C[0]) : `${C.length} species left, too alike for this key`}</h2>${one ? '' : `<p style="margin-top:4px">They last shared an ancestor ${D.ageText(m)}.</p>${twins(C)}`}<div class="cards">${C.slice(0, 24).map(s => `<div class="card">${show(s, 5)}<h3><a href="${link(s.n)}">${full(s)}</a></h3><p style="margin-top:5px">${prose(s.d, s.n.split(' ')[0])}</p><p style="margin-top:5px"><b>${whereText(s)}</b></p></div>`).join('')}</div>${one && C[0].x ? doubles(C[0]) : ''}</div>`;
+  return `<div class="end"><h2>${one ? full(C[0]) : `${C.length} species left, too alike for this key`}</h2>${one ? '' : `<p style="margin-top:4px">They last shared an ancestor ${D.ageText(m)}.</p>${twins(C)}`}<div class="cards">${C.slice(0, 24).map(s => `<div class="card">${show(s, 5)}<h3><a href="${link(s.n)}">${full(s)}</a></h3><p style="margin-top:5px">${prose(s.d, s.n.split(' ')[0])}</p><p style="margin-top:5px"><b>${whereText(s)}</b></p></div>`).join('')}</div>${one ? subs(C[0]) : ''}${one && C[0].x ? doubles(C[0]) : ''}</div>`;
 }
 const some = t => { const a = D.tips(t); return a.length <= 2 ? a.map(briefN).join(', ') : `${briefN(a[0])} and ${a.length - 1} more`; };
 function side(L, chars) {
@@ -398,8 +399,9 @@ function tree() {
   if (W.length > 1) drawTree(W); else $('#tw').innerHTML = '<p class="pad" style="padding-block:20px">Pick one more species to see how the two are related.</p>';
 }
 /** What a tap on a species in the tree opens: where its place in the tree comes from. A 2nd tap opens its page. */
-const leafCard = s => { const T = DB.tree, i = DB.tip.get(s.n), p = T[i]?.[0] ?? -1, pl = Cite.placed(s.n); return `<p class="ct">${full(s)}</p><p>${esc(s.f)}${FAM[s.f] ? `, ${FAM[s.f].toLowerCase()}` : ''}. Genus <i>${esc(s.n.split(' ')[0])}</i>.</p>${p >= 0 ? `<p>Parted from its closest relatives: ${D.ageText({ i: p, age: T[p][1], flag: T[p][2], lo: T[p][4], hi: T[p][5] })}.</p>` : ''}${pl || `<p class="cites">${Cite.refLine(Cite.treeFor(s.g))}</p>`}<p><a class="btn sm" href="${link(s.n)}">Species page</a></p>`; };
+const leafCard = s => { const T = DB.tree, i = DB.tip.get(s.n), p = T[i]?.[0] ?? -1, pl = Cite.placed(s.n); return `<p class="ct">${full(s)}</p><p>${esc(s.f)}${FAM[s.f] ? `, ${FAM[s.f].toLowerCase()}` : ''}. Genus <i>${esc(s.n.split(' ')[0])}</i>.</p>${s.sub?.length ? `<p><b>Subspecies:</b> ${s.sub.map(([e, c]) => `${esc(c)} (<i>${esc(e)}</i>)`).join(', ')}.</p>` : ''}${p >= 0 ? `<p>Parted from its closest relatives: ${D.ageText({ i: p, age: T[p][1], flag: T[p][2], lo: T[p][4], hi: T[p][5] })}.</p>` : ''}${pl || `<p class="cites">${Cite.refLine(Cite.treeFor(s.g))}</p>`}<p><a class="btn sm" href="${link(s.n)}">Species page</a></p>`; };
 const wrap = c => { if (c.length < 24) return [c]; const m = c.length / 2, i = [...c].map((x, i) => x === ' ' ? i : -1).filter(i => i > 0).sort((a, b) => Math.abs(a - m) - Math.abs(b - m))[0]; return i ? [c.slice(0, i), c.slice(i + 1)] : [c]; };
+const ssp = s => s.sub?.length > 1 ? ` ${s.sub.length} ssp.` : '';
 function drawTree(W) {
   const box = $('#tw'), w = Math.max(320, Math.min(box.clientWidth || 360, 1060)), T = D.subtree(W.map(s => s.n)), wide = w > 640, lab = wide ? 420 : Math.min(190, w * .5), x1 = w - lab, x0 = 16, size = n => wide ? 30 : wrap(DB.by.get(n).c).length * 17 + 27, nodes = [], o = [], nd = []; let y = 40;
   const mx = Math.max(T.age, .5), X = a => x1 - Math.sqrt(a / mx) * (x1 - x0), j = (a, b) => (Math.sin(a * 12.9 + b * 78.2) * 43758.5 % 1) * 1.2;
@@ -409,7 +411,7 @@ function drawTree(W) {
   (function draw(t) {
     for (const k of t.kids) { o.push(`<path class="br ${t.flag ? 'un' : ''}" d="M${f1(t.x)} ${f1(t.y)}Q${f1(t.x + j(k.y, 1))} ${f1((t.y + k.y) / 2)} ${f1(t.x)} ${f1(k.y)}Q${f1((t.x + k.x) / 2)} ${f1(k.y + j(k.x, k.y))} ${f1(k.x)} ${f1(k.y)}"/>`); draw(k); }
     if (t.kids.length) { const i = nodes.push(t) - 1; nd.push(`<circle class="nd ${t.flag ? 'un' : ''}" cx="${f1(t.x)}" cy="${f1(t.y)}" r="6"/><circle class="hit" data-node="${i}" cx="${f1(t.x)}" cy="${f1(t.y)}" r="15" tabindex="0" role="button" aria-label="Joint of ${D.size(t)} species"/>`); return; }
-    const s = DB.by.get(t.name), L = wrap(s.c), x = x1 + 8, y0 = t.y - (L.length * 17) / 2 + 5; o.push(`<a href="${link(t.name)}" data-tap ${Cite.card(() => leafCard(s))} class="${S.sel.has(t.name) ? 'me' : ''}"><rect x="${x1}" y="${t.y - t.h / 2}" width="${lab}" height="${t.h}" fill="transparent"/>${wide ? `<text x="${x}" y="${t.y + 5}">${esc(s.c)} <tspan class="la">(${esc(s.n)})</tspan></text>` : `<text x="${x}" y="${y0}">${[...L, `(${short(s.n)})`].map((l, i, a) => `<tspan x="${x}" dy="${i ? 17 : 0}"${i === a.length - 1 ? ' class="la"' : ''}>${esc(l)}</tspan>`).join('')}</text>`}</a>`);
+    const s = DB.by.get(t.name), L = wrap(s.c), x = x1 + 8, y0 = t.y - (L.length * 17) / 2 + 5; o.push(`<a href="${link(t.name)}" data-tap ${Cite.card(() => leafCard(s))} class="${S.sel.has(t.name) ? 'me' : ''}"><rect x="${x1}" y="${t.y - t.h / 2}" width="${lab}" height="${t.h}" fill="transparent"/>${wide ? `<text x="${x}" y="${t.y + 5}">${esc(s.c)} <tspan class="la">(${esc(s.n)})${ssp(s)}</tspan></text>` : `<text x="${x}" y="${y0}">${[...L, `(${short(s.n)})${ssp(s)}`].map((l, i, a) => `<tspan x="${x}" dy="${i ? 17 : 0}"${i === a.length - 1 ? ' class="la"' : ''}>${esc(l)}</tspan>`).join('')}</text>`}</a>`);
   })(T);
   /* names of families and genera, beside the joint that holds exactly their species */
   const tag = (rank, of) => { const m = new Map(); for (const x of W) { const k = of(x); m.set(k, (m.get(k) || 0) + 1); } nodes.forEach(t => { const L = D.tips(t).map(x => of(DB.by.get(x))); if (L.every(x => x === L[0]) && m.get(L[0]) === L.length) { const left = t.x > 96; nd.push(`<text class="tg ${rank}" x="${f1(t.x + (left ? -9 : 10))}" y="${f1(t.y + (rank === 'fa' ? -8 : 15))}" text-anchor="${left ? 'end' : 'start'}">${esc(L[0])}</text>`); } }); };
@@ -612,6 +614,13 @@ function all(L, chars) {
   return `<label class="ff"><span class="soft">${F.length} features of ${L.length} species</span><input type="search" data-ff placeholder="Belly, throat, glass lizard" aria-label="Search features"></label>${F.map(x => `<details class="fx" data-t="${esc(text(x))}"><summary>${x.d.genus ? `<span><i>${esc(x.d.genus)}:</i> ${esc(x.d.q)}</span>` : esc(x.d.q)}</summary><dl>${[...x.m].map(line(x.c, x.d)).join('')}</dl></details>`).join('')}<p class="soft" data-fn hidden>No feature matches.</p>`;
 }
 const wireAll = () => { const q = $('[data-ff]', V.key); if (q) q.oninput = () => { const w = q.value.toLowerCase().split(' ').filter(Boolean); let n = 0; for (const d of $$('.fx', V.key)) { d.hidden = !w.every(x => d.dataset.t.includes(x)); n += !d.hidden; } $('[data-fn]', V.key).hidden = n > 0; }; };
+/** Subspecies by SSAR name, with what tells each apart where a field guide says so. */
+const pageOf = p => { const w = DB.works[p[0]]; return [w[0], w[1], `${w[2]}, page ${p.slice(1)}`, '']; };
+function subs(s, h = 'h2') {
+  if (!s.sub?.length) return ''; const K = DB.subs[s.n] || { t: {} }, short = s.n.replace(/^(\w)\w+ (\w)\w+/, '$1. $2.'), from = p => () => `<p class="cites">${Cite.refLine(pageOf(p))}</p>`;
+  const said = s.sub.filter(([e]) => K.t[e]).length;
+  return `<div class="sec subs"><${h}>${s.sub.length > 1 ? `${s.sub.length} subspecies` : 'Subspecies in the lower 48'}</${h}>${K.n ? `<p>${esc(K.n[0])} ${Cite.mark(from(K.n[1]), 1)}</p>` : ''}<ul>${s.sub.map(([e, c]) => `<li><b>${esc(c)}</b> (<i>${esc(short)} ${esc(e)}</i>)${K.t[e] ? `<br>${esc(K.t[e][0])} ${Cite.mark(from(K.t[e][1]), 1)}` : ''}</li>`).join('')}</ul>${s.sub.length > 1 && said < s.sub.length ? '<p class="soft small">Where no features are given, the field guides used here give none.</p>' : ''}</div>`;
+}
 function belly(s) {
   const u = DB.under[s.n]; if (!u) return ''; const t = s.g === 'turtle' ? 'Plastron' : 'Belly', z = zput([{ src: u.f, big: u.url, cap: `<b>${t}</b>. ${full(s)}, photo ${esc(u.by)}, ${u.lic}` }]);
   return `<figure class="under"><button class="pic" data-z="${z}:0" aria-label="Magnify: ${t.toLowerCase()}"><img src="${u.f}" alt="${t} of ${esc(s.c)}"><span class="mag">${icon('find')}</span></button><figcaption><b>${t}.</b> Photo <a href="https://www.inaturalist.org/${u.obs ? `observations/${u.obs}` : `photos/${u.id}`}" target="_blank" rel="noopener">${esc(u.by)}</a>, ${u.lic}</figcaption></figure>`;
@@ -655,7 +664,7 @@ async function species(id) {
   const P = DB.photos.p[n] || {}, kinds = [['a', 'Adults'], ['j', 'Young'], ['l', s.g === 'frog' ? 'Tadpoles' : 'Larvae'], ['e', 'Eggs']].filter(([k]) => P[k]?.length), has = drawn(n);
   V.sp.innerHTML = `<div class="bar">${back}<button class="btn" data-pick="${esc(n)}" aria-pressed="${S.sel.has(n)}">${S.sel.has(n) ? 'Picked' : 'Pick'}</button></div><div class="body"><div id="slides">${show(s, 24, kinds[0]?.[0] || 'a')}</div><div class="pad">${kinds.length > 1 ? `<div class="kinds">${kinds.map(([k, t], i) => `<button class="chip" data-kind="${k}" aria-pressed="${!i}">${t} (${P[k].length})</button>`).join('')}</div>` : ''}
 <div class="names"><h1>${esc(s.c)}${s.al ? INV : ''}</h1><p class="sci">(${esc(s.n)})</p><p class="soft">${esc(s.a)}. ${esc(s.f)}${s.t.venom ? '. <b>Venomous</b>' : ''}</p></div><p class="lead">${prose(s.d, s.n.split(' ')[0])}</p>${S.res ? `<p class="flag"><b>${esc(S.loc.label)}:</b> ${whereText(s)}</p>` : ''}<div id="lifehere">${Life.form(n, lifeLoc(), icon)}</div>
-<div class="duo"><div><div class="sec"><h2>How to identify it</h2>${belly(s)}${marks(s)}${facts(s)}<p class="soft small" style="margin-top:12px">${cited(s, 'd') ? `Summary at the top from ${cited(s, 'd')}. The table was compiled for this app. Use it as a guide.` : 'Compiled for this app. Use it as a guide.'}</p></div>${s.x ? doubles(s) : ''}${similar(s)}</div>
+<div class="duo"><div><div class="sec"><h2>How to identify it</h2>${belly(s)}${marks(s)}${facts(s)}<p class="soft small" style="margin-top:12px">${cited(s, 'd') ? `Summary at the top from ${cited(s, 'd')}. The table was compiled for this app. Use it as a guide.` : 'Compiled for this app. Use it as a guide.'}</p></div>${subs(s)}${s.x ? doubles(s) : ''}${similar(s)}</div>
 <div><div class="sec"><h2>Range</h2>${has ? mini(n, 'wide') : ''}<p class="soft small" style="margin-top:8px">${srcText(s)}</p></div>${protection(s)}${voice(s)}<div class="sec"><h2>${s.g === 'frog' ? 'Eggs and tadpoles' : s.g === 'salamander' ? 'Eggs and larvae' : 'Eggs and young'}</h2>${young(s)}</div>${kin(s)}</div></div>
 <div id="lit" class="txt"></div><div class="sec txt" id="bg"></div><div class="sec"><h2>Name and sources</h2><p>Named by ${esc(s.a)}. Names follow the SSAR checklist. Accounts: ${Cite.accounts(s)}.</p>${s.ref?.length ? `<ul class="ref">${s.ref.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><div class="sec txt" id="arts"></div></div></div>`;
   literature(s, id); V.sp.scrollTop = 0; if (has) base().then(() => minis(V.sp));

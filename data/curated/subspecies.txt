@@ -1,0 +1,321 @@
+# What the field guides give to tell subspecies apart, in our own words. [Species] default page, then "epithet @page: text".
+# "!" is a note on the whole set. Subspecies with no line are shown by name only. e = Powell and others 2016, w = Stebbins and McGinnis 2018.
+[Ambystoma macrodactylum] w69
+macrodactylum @w70: Gray, with a greenish to yellow back stripe that has blurry edges and fades on the head. Sides thick with small white flecks.
+columbianum @w71: Yellow to tan back stripe, usually whole on the body, wider than the gap between the nostrils and broken into blotches on the head.
+sigillatum @w71: Bright yellow back stripe with uneven edges, often broken into smooth blotches, narrower than the gap between the nostrils. Small yellow spots on the head.
+croceum @w71: Black, with the stripe broken into many orange or orange-yellow blotches and bars. Santa Cruz and Monterey counties, California.
+krausei @w71: Narrow yellow stripe with near parallel edges, unbroken onto the snout and widest behind the eyes. Large yellow patch on each eyelid.
+[Ambystoma mavortium] e34
+mavortium: Black or dark brown with yellow bars that are brightest on the sides and can run from belly to mid-back.
+diaboli: Olive to dark brown with scattered small dark spots on back and sides.
+melanostictum: Dull yellow areas with blurry borders, the dark color reduced to a net around them.
+[Cryptobranchus alleganiensis] e38
+alleganiensis: Small, vague spots on the back. Lower lip plain or lightly spotted.
+bishopi: Large dark blotches on the back. Lower lip heavily spotted with black.
+[Batrachoseps major] w106
+major: 17 to 21 costal grooves, 9 to 12 costal folds between the pressed limbs. Pale above, often rust on tail, snout and shoulders. Belly light gray.
+aridus @w107: 16 to 19 costal grooves, 3.5 to 6.5 folds between the pressed limbs. Silvery to brassy flecks above. Pinkish under the tail against a dark belly. East slope of the Santa Rosa Mountains, California.
+[Ensatina eschscholtzii] w90
+eschscholtzii @w91: Pinkish or reddish brown above, plain whitish below. Eyes dark brown to black.
+xanthoptica @w91: Orange-brown to dark brown above, orange below. Clear yellow patch in the eye.
+oregonensis @w92: Light brown above, often salt and pepper. Whitish to pale yellow-orange below with fine black specks.
+picta @w92: Small, about 2/3 the size of the others. Brown with black, yellow or orange blotches, or plain. Tail mottled black and yellow.
+platensis @w92: Gray to nearly black, usually with clear orange spots.
+croceater @w92: Blackish with large yellow, greenish yellow or cream blotches. Tehachapi Mountains to Mount Pinos, California.
+klauberi @w92: Blackish with large orange or pale salmon blotches.
+[Eurycea longicauda] e56
+longicauda: Side spots often join as broken dark lines. Back spots stay separate.
+melanopleura: Side spots merge into dark stripes that border a light back stripe with scattered spots.
+[Gyrinophilus porphyriticus] e69
+porphyriticus @e70: Light line from eye to nostril with gray below it. Salmon or yellowish brown back with a clouded look.
+danielsi @e70: White line from eye to nostril with a clear black or dark brown line below it. Reddish or salmon back with scattered black spots.
+dunni @e70: White line from eye to nostril with a clear dark line below it. Back thickly flecked with dark pigment. Belly salmon pink, usually plain.
+duryi @e70: Light line from eye to nostril with gray below it. Small black spots mostly along the sides. Belly plain except the lower lip.
+[Pseudotriton montanus] e70
+montanus: Red to chocolate back set off from lighter sides. Round black spots, well apart.
+diastictus @e72: Bright coral pink, red or brown with few black spots. Plain below.
+flavissimus @e72: Light brownish salmon with many small round spots. Plain salmon pink under head and body.
+floridanus @e72: Rusty back without dark dots. Sides buff and rust, sometimes with black streaks. Buffy below with small blackish spots.
+[Pseudotriton ruber] e72
+ruber: Red to red-orange with many uneven black spots. Black flecks on the edge of the chin. Old adults purplish brown.
+nitidus: No black on the outer half of the tail and little or none on the chin. Old adults stay bright.
+schencki: Broad, heavy black under the chin. Tail spotted almost to the tip.
+vioscai: Large blue-black blotches, often purplish overall. Many white flecks on snout and sides of head.
+[Notophthalmus viridescens] e99
+viridescens: Up to 21 red spots with black rims at every life stage. Yellow belly with small black spots.
+dorsalis: Red stripes with black borders, broken at least 1 or 2 times on head and body.
+louisianensis: Usually no red spots. Dark back sharply set off from the yellow belly.
+piaropicola: Olive, dark brown or almost black. Belly peppered with black.
+[Pseudobranchus axanthus] e100
+axanthus: Blunt snout. Light stripes with vague edges, a muddy look.
+belli: Small and slender. Broad dark back stripe holds 3 narrow light stripes. Sharp side stripes, gray belly.
+[Pseudobranchus striatus] e101
+striatus: Short and stocky. Dark back stripe with 1 vague light midline, bordered by broad yellow stripes. Dark belly heavily mottled with yellow.
+lustricolus: Stout, blunt snout. 3 narrow light stripes in the dark back stripe. 2 sharp side stripes, the upper orange-brown, the lower silvery white.
+spheniscus: Narrow, wedge-shaped snout. 3 vague light lines in the dark back stripe. 2 bright tan or yellow side stripes.
+[Anaxyrus americanus] e116
+charlesmithi @e118: Smaller, often reddish. Back spots small, each with 1 wart, or none. Belly plain or faintly spotted.
+[Anaxyrus debilis] e119
+! The 2 may only be ends of a gradient.
+debilis: Bright green with separate black spots. Flat, broad warts on the parotoid glands. Shrill trill of 5 to 6 seconds.
+insidior @e120: Pale green with black spots joined by black lines. Black-tipped warts on the parotoid glands. Cricketlike trill of 3 to 7 seconds.
+[Anaxyrus woodhousii] e123
+woodhousii @e124: Light back line often reaches the snout. Belly usually plain white or yellowish, sometimes a dark chest spot.
+australis @e124: Light back line usually stops before the snout. Heavy dark marks on the chest.
+[Lithobates areolatus] e148
+areolatus @e149: Smaller, to 3 5/8 in (9.2 cm). Skin smooth or nearly so. Low ridges along the back.
+circulosus @e149: Short, broad head. Rougher skin and higher ridges along the back.
+[Chrysemys picta] e198
+picta: Large shell scutes in straight rows across the back, with light bands across the shell. Plastron plain yellow or lightly spotted.
+bellii: Scutes alternate. Large dark figure on the plastron that spreads along the seams. Little red on the edge of the shell.
+marginata: Scutes alternate. Dark oval plastron blotch, half the plastron width or less.
+[Deirochelys reticularia] e199
+reticularia @e200: Narrow greenish or brownish net on a dull shell.
+chrysea @e200: Bold, broad orange or yellow net. Shell rim edged with orange. Plastron plain orange or bright yellow.
+miaria @e200: Broad net only slightly lighter than the shell. Dark marks along the plastron seams. Adult neck plain below.
+[Graptemys pseudogeographica] e207
+! The Mississippi Map Turtle is sometimes treated as a species.
+pseudogeographica @e208: Narrow yellow lines behind the eye. Usually 4 to 7 neck stripes reach the eye.
+kohnii @e208: Crescent behind the eye keeps the neck stripes from reaching it.
+[Malaclemys terrapin] e210
+terrapin: Shell wedge-shaped from above, widest at the rear. Boldly ringed on light gray or brown, or plain dark.
+centrata: Shell sides closer to parallel than in the Northern. Plastron sides curve inward at the rear.
+tequesta: Dark or horn-colored shell without rings, scute centers only slightly lighter.
+rhizophorarum: Neck spots fused into bold streaks. Bulbous bumps on the keel. Striped rear thighs.
+macrospilota: Orange or yellow centers on the large scutes. Bumps on the keel.
+pileata: Very dark shell and skin. Upturned orange or yellow shell edge. Most males have a black mustache.
+[Trachemys scripta] e217
+scripta @e218: Yellow blotch behind the eye. Clear vertical yellow bands on the shell.
+elegans @e218: Broad red stripe behind the eye in most, sometimes yellow.
+troostii @e219: Narrow yellow stripe behind the eye. Few, wide stripes on legs, neck and head.
+[Apalone spinifera] e232
+! Probably a complex of species that the named subspecies may not match.
+spinifera: 1 dark line along the shell edge. Light head lines usually stay apart. Males have dark rings or spots.
+aspera @e233: 2 or more dark lines along the rear shell edge. Light head lines usually join.
+emoryi @e233: White spots only on the rear third of the shell. Pale rim 4 to 5 times wider at the rear than at the sides.
+guadalupensis @e233: Small white spots over most of the shell, often ringed with black.
+pallida @e233: White spots without black rings, mostly on the rear half of the shell.
+[Elgaria coerulea] w342
+coerulea @w343: Large dark blotches or uneven bands on the back. Scales of back and sides heavily keeled.
+shastensis @w343: 16 rows of back scales. Smooth scales on the temple.
+palmeri @w343: 16 rows of back scales. Keeled scales on the temple.
+[Elgaria multicarinata] w340
+multicarinata @w342: Red blotches on the back. Top of the head often mottled.
+webbii @w342: Larger, with stronger keels. Upper temple scales strongly keeled.
+[Ophisaurus attenuatus] e255
+attenuatus: Whole tail less than 2.4 times the head and body length.
+longicaudus: Whole tail 2.4 or more times the head and body length.
+[Coleonyx variegatus] w258
+variegatus @w259: Dark bands with light centers, or spots in their place. Faint or no light collar. Spotted head.
+abbotti @w259: Dark bands of even color. Clear, narrow light collar. Adult head plain.
+[Cophosaurus texanus] e287
+! Both need more study.
+texanus: Blue around the dark crescents on the flanks. Usually 27 or fewer femoral pores.
+scitulus @e288: Blue or green around the crescents. Males orange or pink in front, green behind. Usually 28 or more femoral pores.
+[Holbrookia maculata] e288
+maculata @e289: Light stripes reach the tail and groin. Back blotches usually separate.
+flavilenta @e289: Males heavily speckled on the back. Light stripes often only on the neck.
+perspicua @e289: Back blotches usually joined in broad rows. No speckles. May not differ from the Great Plains form.
+[Sceloporus graciosus] w289
+graciosus @w294: 42 to 53 scales from the head to the rear of the thighs. Clear light and dark stripes on the upper sides.
+gracilis @w294: 50 to 68 scales. Fainter stripes. Whitish skin between the male's blue throat and belly patches.
+vandenburgianus @w294: 48 to 66 scales. The male's blue belly patches nearly meet or join, often reaching the throat.
+[Sceloporus merriami] e296
+merriami: Pale, back spots faint or absent. Usually 58 or more back scales.
+annulatus: Clear dark back spots. Usually 52 or fewer back scales. Bold belly marks in males.
+longipunctatus @e297: Comma-shaped back spots with the tails pointing out.
+[Urosaurus ornatus] e299
+ornatus: Inner row of large back scales about 2 times the size of the outer row.
+schmidti: Inner row of large back scales less than 2 times the size of the outer row.
+[Plestiodon anthracinus] e305
+anthracinus @e306: Whole light stripe through the rear lip scales. Usually 25 or fewer scale rows. Young striped, blue tail.
+pluvialis @e306: Rear lip scales pale with dark edges, a spotted look. 26 or more scale rows. Young black and mostly plain, blue tail.
+[Plestiodon egregius] e306
+! Some of these may not deserve recognition.
+egregius: Red or brownish red tail for life. Light stripes keep the same width. Usually 22 or more scale rows.
+insularis @e307: Faint light stripes. 21 or fewer scale rows. Hatchlings almost all black.
+lividus @e307: Blue tail when young, kept by some adults, salmon in others. Stripes widen toward the rear.
+onocrepis @e307: Red, orange, yellow, pinkish, brown or lavender tail. Stripes widen toward the rear.
+similis @e307: 6 upper lip scales (usually 7 in the others). 21 or fewer scale rows. Red, orange or reddish brown tail.
+[Plestiodon gilberti] w320
+gilberti @w321: Young with a blue tail. Usually 2 pairs of nuchal scales.
+rubricaudatus @w322: Young with a pink tail, blue in some desert mountains. Loses its stripes early, females most of all.
+[Plestiodon multivirgatus] e310
+multivirgatus: Clear light stripe down the middle of the back with a straight dark stripe on each side. Sandhills and prairie below 5,500 ft (1,680 m).
+epipleurotus: Striped or plain. In striped adults the middle stripe fades and the dark stripes turn narrow and zigzag.
+[Plestiodon tetragrammus] e312
+tetragrammus: Light stripes end at the groin. Broad black bands on the sides.
+brevilineatus: Light stripes end at the shoulders.
+[Aspidoscelis burti] w325
+! Both have been proposed as species.
+xanthonotus @w326: Reddish brown to orange back that stops sharply along the sides. Dark grayish green to bluish neck, legs and feet.
+stictogrammus @w326: Much larger. Red, when present, mostly on head and neck. Young have an orange to reddish tail.
+[Aspidoscelis marmoratus] e316
+marmoratus @e317: Adults more netted than striped.
+reticuloriens @e317: Adults more striped than netted, plain in some areas.
+[Aspidoscelis sexlineatus] e319
+sexlineatus @e320: 6 light stripes. 89 to 110 granules around the body.
+stephensae @e320: 6 light stripes, yellow face and neck. 69 to 99 granules around the body.
+viridis @e320: 7 light stripes, bright green in front. 62 to 91 granules around the body.
+[Aspidoscelis tigris] w334
+tigris @w335: 4 light stripes that fade with age. Dark upright bars on the sides.
+mundus @w335: Usually 8 light stripes and large dark marks, no clear bars on the sides. Pale throat with black spots.
+stejnegeri @w335: Like the California form with weaker side stripes and often larger throat spots.
+punctilinealis @w335: Usually 4 clear stripes and a fainter 1 on each side. Large adults can have an all black throat and chest.
+septentrionalis @w336: Yellow stripes, the dark ones usually ending before the hind legs. Small black spots on the throat.
+[Arizona elegans] e366
+elegans: More than 50 body blotches. 29 or more scale rows. 211 or fewer belly scales in males, 220 or fewer in females.
+arenicola: 50 or fewer body blotches. 29 or more scale rows. 212 or more belly scales in males, 221 or more in females.
+philipi: 62 or more body blotches. 27 scale rows.
+[Cemophora coccinea] e367
+coccinea: 7 upper lip scales. First black blotch 1 to 4 scales behind the large head scales.
+copei: Usually 6 upper lip scales. First black blotch touches the large head scales.
+[Coluber constrictor] e369
+! Probably a complex of species that the named subspecies do not match.
+constrictor: Plain black above and below, usually some white on the chin. Brown or dark amber eyes.
+anthicus @e370: Black, bluish or olive with scattered white, yellow, buff or pale blue scales.
+etheridgei @e370: Light tan with a varied number of pale spots.
+flaviventris @e370: Plain brown, gray, olive, green or blue, yellowish belly. Usually 7 upper lip scales.
+foxii @e370: Blue to greenish or grayish blue, head often darker. Plain white chin and throat, bluish belly.
+helvigularis @e370: Black above and below except a light tan or brown chin and lips.
+latrunculus @e370: Slate gray, grayish blue belly, black mask behind the eye.
+mormon @w389: Usually 8 upper lip scales and 85 or more scales under the tail.
+oaxaca @e370: Green or greenish gray, plain yellow to yellow-green belly. Usually 8 upper lip scales.
+paludicola @e370: Pale bluish, greenish or brownish gray, whitish belly. Usually red eyes.
+priapus @e370: Like the Northern, told by the male's hemipenes. In Florida more white on the chin and often red or orange eyes.
+[Masticophis flagellum] e370
+! Probably a complex of species that the named subspecies do not match.
+flagellum: Usually black or dark brown in front fading to light brown behind. The dark part can cover just the head or most of the body.
+testaceus: 1 color, light yellow-brown to dark brown or reddish, or with dark crossbands.
+lineatulus @w391: Tan or light gray, each front scale with a lengthwise streak. Salmon pink below toward the tail.
+[Masticophis lateralis] w392
+lateralis @w393: Cream or yellow stripes, 2 half scale rows wide.
+euryxanthus @w393: Orange stripes and orange front belly. Stripes 1 full and 2 half scale rows wide.
+[Masticophis piceus] w387
+piceus @w391: Reddish or pinkish with wide dark or pink neck bands. A black phase is common around Tucson.
+ruddocki @w391: Light yellow, olive brown or reddish with few or no neck bands.
+cingulum @w391: Wide dark red or reddish brown bands split by narrow light pink ones, or plain pink, brown, tan or black.
+[Masticophis schotti] e371
+schotti @e372: Strong light stripes. Reddish orange sides of the neck. Pink or salmon under the tail.
+ruthveni @e372: Only traces of light stripes. Orange dots on the throat. Bright red under the tail.
+[Masticophis taeniatus] e372
+taeniatus: 2 strong white side stripes, the upper split by a black line.
+girardi: Side stripes reduced to white patches, strongest on the neck.
+[Pituophis catenifer] w402
+sayi @w401: Narrow snout scale, much higher than wide and raised. 33 to 66 body blotches. Nape heavily spotted with black.
+affinis @w401: 34 to 63 brown or rusty saddles, separate in front and darker toward the rear. Tan or yellow nape with small black spots.
+deserticola @w401: 43 to 71 blotches, black in front and joined on the neck, leaving pale blotches between.
+catenifer @w401: 47 to 90 square blotches, side blotches cut to streaks in front. Dark brown nape.
+annectens: 65 to 106 rounded blotches, more or less joined on the neck. Nape often dull orange.
+pumilus: Dwarf form, olive, 64 to 82 small blotches, 27 to 29 scale rows. Santa Cruz and Santa Rosa islands, California.
+[Salvadora hexalepis] w395
+hexalepis: 1 upper lip scale reaches the eye. Gray head. Middle stripe 3 scale rows wide.
+virgultea @w396: Brown head. Middle stripe 1 full and 2 half scale rows wide.
+mojavensis @w396: Upper lip scales usually stop short of the eye. Stripes sometimes vague or crossed by bars.
+[Sonora annulata] w437
+annulata @w438: Usually black bands, fewer than 45 on the body, with narrow red bands between.
+klauberi @w439: Black or brown second bands between the main bands.
+[Tantilla relicta] e399
+relicta @e400: Usually a light band between the black cap and the collar, often cut at the midline. Pointed head.
+neilli @e400: Black of head and neck joined, reaching 3 to 8 scales behind the large head scales. Rounded head.
+pamlica @e400: Light band and light areas on snout, temples and lips. Collar about 3 scales wide. Pointed head.
+[Crotalus cerastes] w463
+cerastes @w464: Brown base segment on the adult rattle. Usually 21 scale rows.
+cercobombus @w464: Black base segment on the adult rattle. Usually 21 scale rows.
+laterorepens @w464: Black base segment on the adult rattle. Usually 23 scale rows.
+[Crotalus lepidus] e441
+lepidus: Heavy dark dusting between the bars. Clear dark stripe from eye to jaw.
+klauberi: Widely spaced dark bars on greenish or bluish gray, little dark between. Eye stripe vague or absent.
+[Crotalus oreganus] w465
+abyssus @w466: Red or salmon with oval blotches only slightly darker. Grand Canyon, Arizona.
+concolor @w466: Cream, yellowish or tan with faint or no blotches. Seldom over 24 in (61 cm). Colorado and Green river basins.
+helleri @w467: Dark, angular, light-edged blotches. Last dark tail ring blurry and about 2 times wider than the rest.
+oreganus @w467: Like the Southern Pacific but usually darker. Clear dark tail rings of even width.
+lutosus @w467: Buff, pale yellow, gray or tan with brown to blackish blotches about as wide as the gaps.
+[Crotalus willardi] w470
+willardi: White upright line on the snout and chin scales. Brown back, few dark spots on the head. Southeast Arizona.
+obscurus @w471: No white line on the snout. Gray or brown with many dark spots on the head. Peloncillo and Animas mountains, New Mexico.
+[Sistrurus miliarius] e443
+miliarius @e444: Brown, light gray or reddish with 1 or 2 rows of clear dark side spots. Cream belly with moderate flecks.
+barbouri @e444: Dark dusting can hide the pattern. Usually 3 rows of side spots. Belly heavily blotched with dark.
+streckeri @e444: Pale grayish brown. Back spots often short crossbars. 1 or 2 rows of side spots.
+[Sistrurus tergeminus] e444
+tergeminus @e445: Dark brown blotches in strong contrast with gray. Light belly with dark marks.
+edwardsii @e445: Brown blotches on light gray. Belly nearly white, plain or almost so.
+[Carphophis amoenus] e401
+amoenus: 2 prefrontal and 2 internasal scales on the snout.
+helenae: Each prefrontal scale joined with its internasal.
+[Diadophis punctatus] e403
+! Almost certainly a complex that the named subspecies may not match.
+punctatus @e404: Neck ring usually broken on top. 1 row of large black half-moons down the belly.
+acricus @e404: Almost no neck ring. Pale grayish brown head. 15 scale rows.
+arnyi @e404: Dark head color reaches around the jaw corner. Many uneven belly spots, red toward the tail.
+edwardsii @e404: Whole golden ring. Plain yellow belly, or a row of small black dots.
+regalis @e404: Usually no neck ring. Plain greenish, brownish or slate gray. Yellow belly with uneven black spots, orange-red at the tail.
+stictogenys @e405: Narrow ring, often broken. Belly spots usually in pairs down the middle.
+[Farancia abacura] e405
+abacura: 53 or more triangular red bars on the sides of the body.
+reinwardtii: 52 or fewer red bars with rounded tops.
+[Farancia erytrogramma] e406
+seminola: Mostly black belly, with the black spreading onto the lower back scales.
+[Liodytes rigida] e414
+rigida: Narrow dusky stripes along the sides of the throat. Usually 54 or fewer scales under the tail in females, 62 or fewer in males.
+deltae: 1 scale in front of the eye on at least 1 side (2 on both sides in the others).
+sinicola: No pattern on the sides of the throat. Usually 55 or more scales under the tail in females, 63 or more in males.
+[Nerodia clarkii] e414
+clarkii @e415: 2 dark and 2 tan or yellowish stripes on each side. Brown belly with a middle row of large pale spots.
+compressicauda @e415: Greenish with dark spots or bands, or nearly black, straw, red or orange-red.
+taeniata @e415: Striped in front, dark blotches behind. Middle row of broad pale yellow belly spots.
+[Nerodia fasciata] e417
+fasciata @e418: Many red, brown or black crossbands. Square spots along the sides of the belly.
+confluens @e418: 11 to 17 uneven dark bands split by yellow, often running together.
+pictiventris @e418: Dark side spots between the bands. Wavy red or black belly marks.
+[Nerodia sipedon] e420
+sipedon @e421: Usually 30 or more dark markings from neck to vent, 1 scale row apart or less. Belly half-moons to the tail tip.
+insularum @e421: Pale gray with a faint or no pattern. White or yellowish belly. Lake Erie.
+pleuralis @e421: Usually 30 or fewer dark markings, more than 1 scale row apart. Belly marks tend to be paired.
+williamengelsi @e421: Very dark, often nearly black. Black belly half-moons.
+[Seminatrix pygaea] e413
+pygaea: Belly plain red or a pair of black bars on the base of each scale. 118 to 124 belly scales.
+cyclas: Short black triangles on the front edge of the belly scales. 117 or fewer belly scales.
+paludis: Pair of black bars on each belly scale. 127 or more belly scales.
+[Thamnophis atratus] w425
+atratus @w427: Dark brown with 2 rows of dark spots, or nearly black. Nearly black iris. Throat whitish to lemon yellow.
+hydrophilus @w427: Gray or olive gray with 2 rows of dark spots, brown, or nearly black. Plain light belly, pinkish toward the tail. Rocky, swift streams.
+[Thamnophis cyrtopsis] e427
+cyrtopsis: Large black neck blotches split by a back stripe, orange in front and dull yellow behind.
+ocellatus: Dark side spots cut into the light side stripes and make them wavy.
+[Thamnophis elegans] w421
+! Lineages do not match the named subspecies.
+elegans: Clear stripes on velvety black to dark gray-brown. No red. Pale belly, few marks.
+terrestris: Bright yellow back stripe. Red or orange flecks usually on belly and sides.
+[Thamnophis proximus] e428
+proximus: Black back, narrow orange stripe.
+diabolicus: Olive gray to olive brown, orange stripe. Brown stripes along the belly edge.
+orarius: Olive brown, broad gold stripe.
+rubrilineatus: Olive brown to olive gray, red stripe, sometimes orange on the neck.
+[Thamnophis saurita] e430
+saurita: 3 bright stripes, normally yellow, on a dark back.
+nitae @e431: Black or dark brown with narrow sky blue or bluish white side stripes.
+sackenii @e431: Tan or brown, pattern often obscure. Back stripe weak, sometimes only on the neck.
+septentrionalis @e431: Smaller and darker. Yellow back stripe often partly hidden by brown.
+[Thamnophis sirtalis] e431
+! Probably a complex with lineages that do not match the named subspecies.
+sirtalis @e432: Usually no red skin between the scales.
+annectens @e432: Usually a broad orange back stripe. Side stripe on scale row 3 and parts of rows 2 and 4 in front.
+dorsalis @e433: Often greenish, strong stripes, little red between scales. Bluish or brownish belly.
+pallidulus @e433: Back stripe absent or only in front. Brown or olive with a checkered pattern.
+parietalis @e433: Red or orange bars on olive, brown or black sides.
+semifasciatus @e433: Side stripes cut in front by black upright bars.
+similis @e433: Black or dark brown with sky blue or bluish white side stripes.
+concinnus @w419: Black, reaching the belly, with large red side blotches. Top of the head usually reddish.
+pickeringii @w419: Dark, top of the head too. Back stripe mostly 1 scale row wide.
+fitchi @w419: Broad back stripe with even edges. Dark top of the head. 1 row of red spots on the sides.
+tetrataenia @w419: Wide greenish yellow back stripe, black edge, then a broad red stripe and a black stripe. Greenish blue belly, red head. San Francisco Peninsula.
+infernalis @w419: Darker than the Red-sided, with narrower greenish yellow stripes.
+[Virginia valeriae] e412
+! The Mountain Earthsnake might be a species.
+valeriae: Gray or light brownish gray. 15 scale rows, mostly smooth.
+elegans: Reddish to grayish brown. 17 scale rows, weakly keeled.
+pulchra: Reddish brown to dark gray. 15 scale rows in front, 17 from midbody.

@@ -21,8 +21,18 @@ for f in sorted((ROOT/'data/curated/marks').glob('*.txt')):
         if note: notes.append({'sp': names, 't': v.strip(), 'p': page}); continue
         st = str(len(cur['states'])); cur['states'][st] = k.strip()
         for n in names: cur['sp'].setdefault(n, []).append(st); cur['src'].setdefault(n, {})[st] = page or PG.get(n)
+subs, cur = {}, None
+for i, l in enumerate(open(ROOT/'data/curated/subspecies.txt'), 1):
+    l = l.strip()
+    if not l or l[0] == '#': continue
+    if NUM.search(l): bad.append(f'subspecies.txt:{i} number word: {l}')
+    if m := re.match(r'\[(\w+ \w+)\] ([ew]\d+)$', l): cur, pg = m[1], m[2]; subs[cur] = {'t': {}}; have = {x[0] for x in N.get(cur, {}).get('sub', [])}; continue
+    if l[0] == '!': subs[cur]['n'] = [l[1:].strip(), pg]; continue
+    m = re.match(r'(\w+)(?: @([ew]\d+))?: (.+)$', l)
+    if not m or m[1] not in have: bad.append(f'subspecies.txt:{i} {cur}: {l[:40]}'); continue
+    subs[cur]['t'][m[1]] = [m[3], m[2] or pg]
 dup = [x for x, c in collections.Counter(m['id'] for m in out).items() if c > 1]
 if bad or dup: print(*bad, *dup, sep='\n'); sys.exit(1)
 W = json.load(open(ROOT/'data/curated/guides.json'))['works']
-json.dump({'works': W, 'marks': out, 'notes': notes}, open(ROOT/'app/public/data/marks.json', 'w'), separators=(',', ':'), ensure_ascii=False)
-print(len(out), 'features,', sum(len(m['sp']) for m in out), 'species entries,', len({n for m in out for n in m['sp']}), 'species,', len(notes), 'notes')
+json.dump({'works': W, 'marks': out, 'notes': notes, 'subs': subs}, open(ROOT/'app/public/data/marks.json', 'w'), separators=(',', ':'), ensure_ascii=False)
+print(len(out), 'features,', sum(len(m['sp']) for m in out), 'species entries,', len({n for m in out for n in m['sp']}), 'species,', len(notes), 'notes,', sum(len(x['t']) for x in subs.values()), 'subspecies described')

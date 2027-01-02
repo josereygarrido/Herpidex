@@ -26,7 +26,7 @@ export async function load() {
 
 /** Features that only separate members of one genus join the key as characters of that genus, each with its page. */
 export function addMarks(db, M) {
-  db.notes = M?.notes || []; if (!M) return; const at = new Map(), W = M.works, page = p => { if (!at.has(p)) { const w = W[p[0]]; at.set(p, db.cite.src.push([w[0], w[1], `${w[2]}, page ${p.slice(1)}`, '']) - 1); } return at.get(p); };
+  db.notes = M?.notes || []; db.subs = M?.subs || {}; db.works = M?.works || {}; for (const s of db.sp) if (s.sub) s.sub = s.sub.filter((x, i, a) => a.findIndex(y => y[1] === x[1]) === i); if (!M) return; const at = new Map(), W = M.works, page = p => { if (!at.has(p)) { const w = W[p[0]]; at.set(p, db.cite.src.push([w[0], w[1], `${w[2]}, page ${p.slice(1)}`, '']) - 1); } return at.get(p); };
   for (const m of M.marks) {
     db.chars[m.g].chars[m.id] = { q: m.q, w: m.w, states: m.states, genus: m.genus };
     for (const [n, v] of Object.entries(m.sp)) { const s = db.by.get(n); if (!s) continue; s.t[m.id] = v; (db.cite.sp[n] ??= {})[m.id] = v.map(x => [x, page(m.src[n][x]), '', 0]); }
