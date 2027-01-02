@@ -41,3 +41,9 @@ test('every range is published, named, and not from iNaturalist', () => {
   assert.deepEqual(bad, []);
 });
 test('a map older than a split never counts as the species’ own', () => { for (const s of DB.sp) if (s.r.k === 'old') { const a = DB.ranges.get(s.n); for (let i = 2; i < a.length; i += 3) assert.ok(a[i] !== 2, s.n); assert.ok(s.r.o, s.n); } });
+test('public land near a point', async () => {
+  const at = async (la, ln) => new Map((await D.landsNear(la, ln)).map(x => [x.kind, x.list])), has = (L, re, mi) => L?.some(x => re.test(x.name) && x.km * .6214 <= mi);
+  const h = await at(35.05, -83.2); assert.ok(has(h.get('National forests, by ranger district'), /^Nantahala Ranger District/, 2)); assert.ok(has(h.get('National parks'), /Blue Ridge Parkway/, 24)); assert.ok(has(h.get('State wildlife areas'), /Warwoman/, 10));
+  const g = await at(31.8469, -81.5959); assert.ok(has(g.get('Military land, permission needed'), /^Fort Stewart/, 2)); assert.ok(has(g.get('State wildlife areas'), /Richmond Hill/, 18));
+  const t = await at(32.22, -110.97); assert.equal(D.compass(t.get('National parks').find(x => /Saguaro/.test(x.name)).b), 'west');
+});
