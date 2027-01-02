@@ -96,7 +96,7 @@ USGS range maps are lists of whole 12-digit watersheds, so a sea turtle's map re
 
 - Sea turtles, the terrapin, the saltmarsh snake and the American crocodile keep only cells with mapped habitat (1 square km, 5 for sea turtles) or an accurate record.
 - For other species, a mapped cell more than 10 km from any mapped habitat and 15 km from any record becomes "Possible". It is still listed, because the habitat maps use 2001 land cover and miss small pools, seeps and burrows.
-- As of 2027-01-02, 415 species are compared. 263 more have a habitat map that is not read yet, and 84 have none. `data/derived/range_check.json` lists the ones compared.
+- As of 2027-01-02, 416 species are compared. 262 more have a habitat map that is not read yet, and 84 have none. `data/derived/range_check.json` lists the ones compared.
 - Parts of an old map that a paper gives to another species are no longer listed. Each has its source in the script.
 
 `data/derived/range_check.json` lists the species compared so far, with the number of cells mapped and changed.
