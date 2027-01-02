@@ -1,5 +1,6 @@
 // Loads the packed data and answers "what is here?" without a network connection.
 const RES = 0.01, TOP = 49.5, LEFT = -124.9; // area rasters
+import HANDS from './hands.json' with { type: 'json' };
 import { load as facts } from './facts.js';
 export const DB = {};
 const get = async (f, t = 'json') => { const r = await fetch(`data/${f}`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return t === 'json' ? r.json() : new Uint8Array(await r.arrayBuffer()); };
@@ -22,7 +23,7 @@ export async function load() {
   const [sp, tree, rj, rb, ej, eb, cj, cb, hj, hb, places, parcas] = await Promise.all([get('species.json'), get('tree.json'), get('ranges.json'), get('ranges.bin', 'b'), get('eco.json'), get('eco.bin', 'b'), get('county.json'), get('county.bin', 'b'), get('huc12.json'), get('huc12.bin', 'b'), get('places.json'), get('parcas.json')]);
   DB.chars = sp.chars; DB.sp = sp.sp; DB.by = new Map(sp.sp.map(s => [s.n, s])); DB.tree = tree; DB.grid = rj; DB.ranges = unpackRanges(rj, rb);
   DB.eco = { ...ej, b: eb }; DB.county = { ...cj, b: cb }; DB.huc = { ...hj, b: hb, delta: true }; DB.places = places; DB.parcas = parcas; DB.tip = new Map(); tree.forEach((n, i) => n[3] && DB.tip.set(n[3], i));
-  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.shows = await get('shows.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} })); addMarks(DB, await get('marks.json').catch(() => null)); await facts(get);
+  DB.photos = await get('photos.json').catch(() => ({ c: [], p: {} })); DB.features = await get('features.json').catch(() => ({})); DB.under = await get('under.json').catch(() => ({})); DB.shows = await get('shows.json').catch(() => ({})); DB.calls = await get('calls.json').catch(() => ({})); DB.status = await get('status.json').catch(() => null); DB.cite = await get('evidence.json').catch(() => ({ src: [], sp: {} })); addMarks(DB, await get('marks.json').catch(() => null)); for (const k of HANDS) { const [g, c] = k.includes(':') ? k.split(':') : [null, k]; for (const x of g ? [DB.chars[g]] : Object.values(DB.chars)) if (x.chars[c]) x.chars[c].hand = 1; } await facts(get);
 }
 
 /** "e255" or "BLAK16": a work and its printed page, as a reference. */
@@ -88,6 +89,8 @@ export function windowOf(L, r0, c0, h, w, step) {
 export const GEO = { RES, TOP, LEFT };
 /** Species recorded or mapped in one range cell, out of `names`. */
 export function speciesInCell(names, i) { return names.filter(n => { const a = DB.ranges.get(n); if (!a) return false; const s = statusAt(a, i); return s && s !== 5; }); }
+/** Do 2 ranges share at least 3 mapped cells? */
+export function meet(a, b) { let i = 0, j = 0, n = 0; while (i < a.length && j < b.length) { const lo = Math.max(a[i], b[j]), ea = a[i] + a[i + 1], eb = b[j] + b[j + 1], hi = Math.min(ea, eb); if (hi > lo && a[i + 2] !== 5 && b[j + 2] !== 5 && (n += hi - lo) >= 3) return true; if (ea < eb) i += 3; else j += 3; } return false; }
 /** Every range cell that a circle around a point touches. */
 export function circle(lat, lng, km) {
   const { nx, ny, d, w, n } = DB.grid, mask = new Uint8Array(nx * ny), ky = 110.95, kx = 111.32 * Math.cos(lat * RAD), dr = Math.ceil(km / ky / d) + 1, dc = Math.ceil(km / kx / d) + 1, r0 = Math.floor((n - lat) / d), c0 = Math.floor((lng - w) / d);
@@ -132,6 +135,19 @@ export function parcaAt(lat, lng) {
     for (const R of poly) for (let i = 1; i < R.length; i++) { const ax = (R[i - 1][0] - lng) * kx, ay = (R[i - 1][1] - lat) * ky, dx = (R[i][0] - lng) * kx - ax, dy = (R[i][1] - lat) * ky - ay, L = dx * dx + dy * dy, t = L ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / L)) : 0, x = ax + t * dx, y = ay + t * dy, km = Math.hypot(x, y); if (km < best.km) best = { p, km, b: bearing(x, y) }; }
   }
   return { inside, near: best };
+}
+
+let LANDS;
+/** Public and protected land near a point: for each kind of owner the places within `km`, nearest first, or the single nearest one within 100 miles. Each place is stored as the 0.01-degree cells it touches, so a distance is good to about half a mile. */
+export async function landsNear(lat, lng, km = 48.3) {
+  LANDS ??= Promise.all([get('lands.json'), get('lands.bin', 'b')]).catch(e => { LANDS = null; throw e; }); const [J, B] = await LANDS, NC = J.nc, kx = 111.32 * Math.cos(lat * RAD), fc = (lng - LEFT) / RES - .5, G = J.g.map(() => []); let p = 0;
+  const v = () => { let r = 0, s = 0, x; do { x = B[p++]; r += (x & 127) * 2 ** s; s += 7; } while (x > 127); return r; };
+  for (const [name, g, access] of J.u) {
+    let n = v(), q = 0, best = 161 * 161, bx = 0, by = 0, hit = false;
+    while (n--) { q += v(); const len = v(), r = Math.floor(q / NC), dy = (TOP - (r + .5) * RES - lat) * 110.95; if (dy * dy >= best) continue; const c = q - r * NC, dx = (LEFT + (Math.min(c + len - 1, Math.max(c, fc)) + .5) * RES - lng) * kx, d = dx * dx + dy * dy; if (d < best) { best = d; bx = dx; by = dy; hit = true; } }
+    if (hit) G[g].push({ name, access, km: Math.sqrt(best), b: bearing(bx, by) });
+  }
+  return G.map((L, i) => { L.sort((a, b) => a.km - b.km); const near = L.filter(x => x.km <= km); return { kind: J.g[i], list: near.length ? near : L.slice(0, 1) }; }).filter(x => x.list.length);
 }
 
 /* ---- tree ---- */

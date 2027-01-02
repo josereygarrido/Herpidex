@@ -77,3 +77,9 @@ test('short facts at a place', () => {
   const a = F.now('Lithobates sylvaticus', 'VT', 3); assert.equal(a.word, 'high'); assert.equal(F.now('Lithobates sylvaticus', 'VT', 0).word, 'near 0');
 });
 test('every habitat note is short and has a source', () => { for (const [n, h] of Object.entries(DB.hab.sp)) if (h.a) { assert.ok(h.u || h.s, n); assert.ok(h.a[0].length <= 72, n); } });
+test('the key starts with what can be seen without handling', () => {
+  for (const [g, ch] of [['snake', 'belly'], ['frog', 'vent'], ['turtle', 'plas'], ['salamander', 'vent']]) assert.equal(DB.chars[g].chars[ch].hand, 1);
+  let seen = 0; for (const [la, ln] of [[35.05, -83.2], [31.85, -81.6], [32.22, -110.97], [44.9, -68.7]]) for (const g of ['salamander', 'frog', 'snake', 'lizard', 'turtle']) { const L = D.speciesAt(la, ln).map(x => DB.by.get(x.n)).filter(s => s.g === g); if (L.length < 4) continue; const Q = K.rank(DB.chars[g].chars, L); if (!Q.some(q => q.look)) continue; seen++; assert.ok(!Q[0].def.hand, `${g} at ${la}: ${Q[0].def.q}`); }
+  assert.ok(seen > 10);
+});
+test('ranges that meet', () => { const r = n => DB.ranges.get(n); assert.ok(D.meet(r('Ambystoma opacum'), r('Ambystoma maculatum'))); assert.ok(!D.meet(r('Ambystoma opacum'), r('Taricha torosa'))); });

@@ -41,6 +41,7 @@
 | Subspecies | `data/curated/subspecies.txt`, from the 2 Peterson guides, by printed page | Reworded |
 | Names compared | Amphibian Species of the World, AmphibiaWeb, Reptile Database through GBIF and Catalogue of Life | Differences only, each linked |
 | Family characters | AmphibiaWeb family accounts | CC BY-NC 4.0; short quotes with a link |
+| Public and protected land | USGS PAD-US 4.1, 2024, [doi 10.5066/P96WBCHS](https://doi.org/10.5066/P96WBCHS); USDA Forest Service ranger districts and surface ownership, 2025. Read from the Boettiger Lab copies on source.coop | Public domain. `pipeline/36_lands.py` packs each place as the 0.01-degree cells it touches, so distances are good to about half a mile. Left out: easements, tribal land, closed local sites, tracts named for private people, city sites under 40 acres, other local and trust sites under 10 acres |
 | Satellite and topographic basemaps | USGS The National Map, fetched live | Public domain |
 | Street basemap, address and landmark search | OpenStreetMap tiles and Nominatim, fetched live when asked | © OpenStreetMap contributors, ODbL |
 | Fonts | Londrina Solid, Alegreya Sans | SIL Open Font License |
