@@ -39,3 +39,12 @@ if __name__ == '__main__':
             except Exception as e: m = 'FAILED ' + repr(e)[:160]
             if i % 20 == 0 or 'FAIL' in str(m): print(i, F[f], m, round(time.time() - t0), flush=True)
     print('done', len(N), round(time.time() - t0))
+    # Species whose places iNaturalist mostly hides: the tiles would show made-up spots, so read only the exactly placed records.
+    import importlib.util as iu; m = iu.spec_from_file_location('dated', ROOT/'pipeline/28_dated.py'); D = iu.module_from_spec(m); m.loader.exec_module(D); H = {}
+    def wide(n):
+        b = D.API + '&'.join(D.LOW + [f'taxonKey={x}' for x in K[n]['keys']]); c = D.ask(b + '&coordinateUncertaintyInMeters=5001,*&limit=0')['count'] / K[n]['count']
+        if c > .5 and not (RAW/f"{n.replace(' ', '_')}.json").exists():
+            r = D.pages(b + '&coordinateUncertaintyInMeters=0,5000'); json.dump({'keys': K[n]['keys'], 'count': K[n]['count'], 'cut': 'placed within 5 km', 'rows': r}, open(RAW/f"{n.replace(' ', '_')}.json", 'w'), separators=(',', ':'))
+        return round(c, 3)
+    for n in N: H[n] = wide(n)
+    json.dump(H, open(ROOT/'data/raw/hidden.json', 'w')); print('hidden', {n: c for n, c in H.items() if c > .5})

@@ -158,3 +158,81 @@ Longer limbs, stouter body: mississippi @AINS138
 ! albagula aureolus chattahoochee chlorobryonis cylindraceus glutinosus grobmani kentucki kiamichi kisatchie mississippi ocmulgee savannah sequoyah teyahalee variolatus: Close to impossible to tell apart by eye. Use the place. @SLIM145
 [Batrachoseps] phab 4 Where is it found?
 In or at the edge of seeps and flowing water, often under water: relictus @RELI36
+[Desmognathus] dutail 3 What shape is the adult's tail?
+Round: anicetus @DUSK481
+Round: tilleyi @DUSK486
+Round: campi @DUSK477
+Strongly keeled: catahoula @DUSK478
+Strongly keeled: bairdi @DUSK494
+Strongly keeled: lycos @DUSK489
+Partly or weakly keeled: fuscus @DUSK473
+Partly or weakly keeled: campi @DUSK477
+Partly or weakly keeled: conanti @DUSK467
+[Desmognathus] dubak 3 What pattern is on an adult's back?
+Mostly plain brown, pattern faded: catahoula @DUSK478
+1 even stripe, brownish or yellowish: bairdi @DUSK494
+Straight stripe or orange-brown wash, clearly set off from the sides: lycos @DUSK473
+Wavy or broken stripe, drabber with age: fuscus @DUSK473
+6 to 8 pairs of blotches, often diamond-shaped: campi @DUSK477
+6 to 8 pairs of blotches, often diamond-shaped: anicetus @DUSK482
+Faint blotches or uneven lines, often bright: tilleyi @DUSK481
+[Desmognathus] dubel 2 What does an adult's belly look like?
+Whitish or cream, fine dark specks mostly at the edges: lycos @DUSK489
+Grainy, with yellowish, whitish and bluish flecks: fuscus @DUSK473
+Pale cream with faint whitish specks: catahoula @DUSK478
+Yellowish and whitish flecks on a darker ground: bairdi @DUSK494
+Mixed light and dark flecks: campi @DUSK477
+[Desmognathus] duside 2 How do the back and sides meet in an adult?
+Sharp change, dark back and paler frosted sides: anicetus @DUSK482
+Clear separation: lycos @DUSK489
+Gradual or little change: campi @DUSK482
+Gradual or little change: fuscus @DUSK473
+[Desmognathus] dupor 3 Are there pale round spots high on the sides?
+Yes, in many adults: bairdi @DUSK494
+No, whitish or bluish specks: conanti @DUSK467
+[Desmognathus] dutoe 2 Are the toe tips hard and dark?
+No: conanti @DUSK467
+No: fuscus @DUSK473
+Yes: kanawha mavrokoilius monticola welteri @DUSK473
+Yes: cheaha @SEAL22
+[Desmognathus] dulen 0 How long is the biggest adult measured, snout to vent?
+74 mm: lycos @DUSK489
+72 mm: fuscus @DUSK473
+65 mm: conanti @DUSK467
+64 mm: catahoula @DUSK478
+57 mm: campi @DUSK477
+55 mm: bairdi @DUSK493
+52 mm: tilleyi @DUSK486
+51 mm: anicetus @DUSK481
+! carolinensis tilleyi: Few outside features separate them reliably. Use the place. @DUSK486
+! anicetus balsameus campi perlapsus santeetlah: Mountain campi can have a rounder tail and be hard to tell from these. @DUSK477
+! cheaha conanti monticola pascagoula valentinei: Hard to separate from conanti where they meet. @DUSK467
+[Eurycea] twmal 2 What is a breeding male's head like?
+Long fleshy points below the nostrils, slim jaws: cirrigera @DISS46
+Swollen jaw muscles, points short or missing: aquatica bislineata junaluska @DISS46
+Either type, both in the same species: wilderae @DISS46
+[Eurycea] twbod 3 How is an adult built and colored?
+Large and stout: aquatica @DISS12
+Large, brighter, often without clear side stripes: junaluska @DISS12
+Slender and bright: wilderae @DISS11
+! cirrigera wilderae: Larvae in their 1st year look the same where the 2 live together. @DISS35
+! latitans neotenes pterophila: The authors report no body features that separate them. Use the place. @KARS0
+[Necturus] latoe 0 How many toes are on each hind foot? (larvae)
+4: alabamensis maculosus @LARV0
+[Hemidactylium] lahem 0 What does a larva look like?
+4 hind toes, top fin reaches mid-body, blunt nose from above: scutatum @LARV0
+[Notophthalmus] lanot 0 What does a larva look like?
+5 hind toes, dark stripe from snout through eye to gills, fin nearly to the front legs, no costal grooves, sharp nose from above: perstriatus viridescens @LARV0
+[Ambystoma] lacos 0 How many costal grooves does a larva have?
+Fewer than 13: maculatum opacum talpoideum tigrinum @LARV0
+More than 13: annulatum barbouri cingulatum @LARV0
+[Ambystoma] lastr 0 Does a larva have stripes, or rows of spots that look like stripes?
+Yes: opacum talpoideum @LARV0
+Yes, bold stripes: cingulatum @LARV0
+[Ambystoma] latip 0 What shape are a larva's toes?
+Pointed: tigrinum @LARV0
+Blunt: maculatum @LARV0
+[Desmognathus] laspo 0 How many pairs of pale spots run down the back? (larvae)
+4 to 5: monticola @LARV0
+4 to 6: ocoee @LARV0
+5 to 8: conanti fuscus @LARV0

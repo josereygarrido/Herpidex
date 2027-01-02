@@ -109,7 +109,7 @@ aquatica;8-13;dors=stripe dcol=brown vent=yel hab=spring build=rob;Dark, chunky 
 arenicola;5-9;dors=stripe dcol=orange vent=yel cx=twolined;Sandhills of North Carolina. Small, orange to red-brown, weak side stripes with dark flecks.
 bislineata;6-12;dors=stripe dcol=yellow vent=yel cx=twolined;2 dark side lines breaking up behind the hips; 15-16 costal grooves. North of about central Virginia and Ohio.
 braggi;7-13;feet=5 dors=plain dcol=pale vent=pale hab=cave cx=grotto;Grotto type: pale, reduced eyes as adult. Arkansas (southern Ozarks). Larvae pigmented with eyes.
-chamberlaini;5-9;feet=4 dors=stripe dcol=yellow vent=yel hab=swamp cx=dwarf;Dwarf: 4 hind toes. Plain bright yellow belly, bronze back. Seepages, Carolinas to Alabama.
+chamberlaini;5-9;feet=4 dors=stripe dcol=yellow vent=yel hab=swamp cx=dwarf;Dwarf: 4 hind toes. Plain bright yellow belly, bronze back. Seepages, North and South Carolina.
 chisholmensis;3-5;gill=y aq=1 dors=mottle dcol=yellow vent=pale hab=spring cx=txspring;Salado Springs, Bell County. Gilled for life; large head, reduced eyes.
 cirrigera;6-11;dors=stripe dcol=yellow vent=yel cx=twolined;2 dark side lines run well down the tail; 14 costal grooves; males often have cirri. South of central Virginia and Ohio.
 guttolineata;10-20;dors=stripe dcol=yellow vent=mott;3 dark stripes on tan-yellow, very long tail, belly mottled greenish grey.

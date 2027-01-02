@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFile } from 'node:fs/promises';
 globalThis.fetch = async f => { try { const b = await readFile(new URL('../public/' + f, import.meta.url)); return { ok: true, json: async () => JSON.parse(b), arrayBuffer: async () => b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) }; } catch { return { ok: false, status: 404 }; } };
-const D = await import('../src/data.js'), K = await import('../src/key.js'), G = await import('../src/geo.js'), Pics = await import('../src/pics.js'); await D.load(); const { DB } = D;
+const D = await import('../src/data.js'), K = await import('../src/key.js'), G = await import('../src/geo.js'), Pics = await import('../src/pics.js'); await D.load(); const F = await import('../src/facts.js'); const { DB } = D;
 const here = (la, ln, re) => D.speciesAt(la, ln).filter(s => s.st === 2 && re.test(s.n)).map(s => s.n.split(' ')[1]).sort();
 test('Desmognathus by place', () => {
   const m = new Map(D.speciesAt(36.1, -81.82).map(q => [q.n, q.st])); assert.equal(m.get('Desmognathus lycos'), 4); assert.ok(m.has('Desmognathus orestes')); // published specimen nearby; mapped only before a split
@@ -63,9 +63,17 @@ test('features inside a genus', () => {
   const C = DB.chars.lizard.chars, O = DB.sp.filter(s => s.n.startsWith('Ophisaurus ')), ids = Object.keys(C).filter(c => C[c].genus === 'Ophisaurus');
   for (const a of O) for (const b of O) if (a !== b) assert.ok(ids.filter(c => a.t[c] && b.t[c] && !a.t[c].some(x => b.t[c].includes(x))).length >= 2, `${a.n} ${b.n}`);
   assert.ok(K.fits(C['Ophisaurus.mid'], O, 'Ophisaurus.mid')); assert.ok(!K.fits(C['Ophisaurus.mid'], [...O, DB.by.get('Anolis sagrei')], 'Ophisaurus.mid'));
-  for (const s of DB.sp) for (const c of Object.keys(s.t)) if (DB.chars[s.g].chars[c]?.genus) { assert.equal(DB.chars[s.g].chars[c].genus, s.n.split(' ')[0]); const e = DB.cite.sp[s.n][c]; assert.ok(e.length && e.every(x => /page \d+/.test(DB.cite.src[x[1]][2])), s.n + c); }
+  for (const s of DB.sp) for (const c of Object.keys(s.t)) if (DB.chars[s.g].chars[c]?.genus) { assert.equal(DB.chars[s.g].chars[c].genus, s.n.split(' ')[0]); const e = DB.cite.sp[s.n][c]; assert.ok(e.length && e.every(x => /page \d+|^Slide deck/.test(DB.cite.src[x[1]][2])), s.n + c); }
 });
 test('subspecies', () => {
   let n = 0; for (const [sp, x] of Object.entries(DB.subs)) { const s = DB.by.get(sp); for (const [e, [t, p]] of Object.entries(x.t)) { assert.ok(s.sub.some(y => y[0] === e), sp + e); assert.ok(t.length > 10 && /^[ew]\d+$/.test(p)); n++; } } assert.ok(n > 200, String(n));
   for (const s of DB.sp) if (s.sub) assert.equal(new Set(s.sub.map(x => x[1])).size, s.sub.length, s.n);
 });
+
+test('short facts at a place', () => {
+  const r = F.record('Coluber constrictor', 31.8469, -81.5959); assert.ok(r.km < 41 && r.yr >= 2000, JSON.stringify(r));
+  const p = F.record('Glyptemys muhlenbergii', 35.4, -82.5, null, D.unitNear(DB.county, 35.4, -82.5)); assert.ok('co' in p && p.km == null, 'hidden species are packed by county only');
+  assert.equal(F.position('Coluber constrictor', 33, -84), 'core'); assert.equal(F.position('Coluber constrictor', 10, -84), null);
+  const a = F.now('Lithobates sylvaticus', 'VT', 3); assert.equal(a.word, 'high'); assert.equal(F.now('Lithobates sylvaticus', 'VT', 0).word, 'near 0');
+});
+test('every habitat note is short and has a source', () => { for (const [n, h] of Object.entries(DB.hab.sp)) if (h.a) { assert.ok(h.u || h.s, n); assert.ok(h.a[0].length <= 72, n); } });

@@ -10,12 +10,12 @@ s = util.spec_from_file_location('rec', ROOT/'pipeline/21_records.py'); rec = ut
 RAW = ROOT/'data/raw/dated'; RAW.mkdir(parents=True, exist_ok=True); API = 'https://api.gbif.org/v1/occurrence/search?'
 LOW = ['country=US', 'hasCoordinate=true', 'hasGeospatialIssue=false', 'occurrenceStatus=PRESENT', 'decimalLatitude=24.3,49.5', 'decimalLongitude=-125,-66.8']
 def ask(u):
-    for i in range(8):
+    for i in range(20):
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers={**UA, 'Accept-Encoding': 'gzip'}), timeout=90) as r:
                 b = r.read(); import gzip; return json.loads(gzip.decompress(b) if r.headers.get('Content-Encoding') == 'gzip' else b)
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504): time.sleep(min(90, 3 * 2 ** i)); continue
+            if e.code in (429, 500, 502, 503, 504): time.sleep(float(e.headers.get('Retry-After') or min(90, 3 * 2 ** i)) + i); continue
             raise
         except (OSError, ValueError): time.sleep(2 * 2 ** i)
     raise LookupError(u)

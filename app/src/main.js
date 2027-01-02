@@ -4,6 +4,7 @@ import * as K from './key.js';
 import * as G from './geo.js';
 import * as Cite from './cite.js';
 import * as Y from './layers.js';
+import * as F from './facts.js';
 import * as Life from './life.js';
 import * as Notes from './notes.js';
 import * as Pics from './pics.js';
@@ -154,8 +155,24 @@ const listed = () => S.scope === 'us' ? DB.sp.filter(wanted).map(s => ({ ...s, s
 const FAM = { Ambystomatidae: 'Mole salamanders', Amphiumidae: 'Amphiumas', Cryptobranchidae: 'Hellbenders', Plethodontidae: 'Lungless salamanders', Proteidae: 'Mudpuppies and waterdogs', Rhyacotritonidae: 'Torrent salamanders', Salamandridae: 'Newts', Sirenidae: 'Sirens', Bufonidae: 'True toads', Hylidae: 'Treefrogs', Ranidae: 'True frogs', Scaphiopodidae: 'Spadefoots', Microhylidae: 'Narrow-mouthed toads', Leiopelmatidae: 'Tailed frogs', Pipidae: 'Tongueless frogs', Rhinophrynidae: 'Burrowing toads', Craugastoridae: 'Barking frogs', Eleutherodactylidae: 'Rain frogs', Leptodactylidae: 'White-lipped frogs', Emydidae: 'Pond turtles', Kinosternidae: 'Mud and musk turtles', Cheloniidae: 'Sea turtles', Dermochelyidae: 'Leatherback', Testudinidae: 'Tortoises', Chelydridae: 'Snapping turtles', Trionychidae: 'Softshells', Alligatoridae: 'Alligators and caimans', Crocodylidae: 'Crocodiles', Phrynosomatidae: 'Spiny, horned and sand lizards', Teiidae: 'Whiptails and tegus', Scincidae: 'Skinks', Gekkonidae: 'Geckos', Anolidae: 'Anoles', Anguidae: 'Alligator and glass lizards', Crotaphytidae: 'Collared and leopard lizards', Xantusiidae: 'Night lizards', Anniellidae: 'Legless lizards', Iguanidae: 'Iguanas and chuckwallas', Eublepharidae: 'Eyelid geckos', Sphaerodactylidae: 'Dwarf geckos', Phyllodactylidae: 'Leaf-toed geckos', Agamidae: 'Agamas', Lacertidae: 'Wall lizards', Chamaeleonidae: 'Chameleons', Leiocephalidae: 'Curly-tailed lizards', Helodermatidae: 'Gila monster', Rhineuridae: 'Worm lizards', Corytophanidae: 'Basilisks', Varanidae: 'Monitors', Colubridae: 'Colubrids', Natricidae: 'Water and garter snakes', Dipsadidae: 'Rear-fanged snakes', Crotalidae: 'Pitvipers', Boidae: 'Boas', Pythonidae: 'Pythons', Elapidae: 'Coralsnakes', Hydrophiidae: 'Sea snakes', Leptotyphlopidae: 'Threadsnakes', Typhlopidae: 'Blindsnakes', Typhlonectidae: 'Aquatic caecilians' };
 const INV = '<span class="inv" role="img" aria-label="Introduced">!</span>';
 const pickBtn = s => `<button class="pick" data-pick="${esc(s.n)}" aria-pressed="${S.sel.has(s.n)}" aria-label="Pick ${esc(s.c)}"><span>${icon('check')}</span></button>`;
-const pct = x => { const p = x * 100; return p >= 99.5 ? '100%' : p < 1 ? 'under 1%' : `${Math.round(p)}%`; };
-const status = s => S.scope === 'us' ? (s.st ? `At ${esc(S.loc.label)}` : '') : [s.st === 1 ? 'Possible' : s.st === 4 && s.r.k !== 'old' ? 'Record within 15 miles' : '', S.res.fall || !s.share ? '' : `Covers ${pct(s.share)} of this area`].filter(Boolean).join('. ');
+const stateAt = () => DB.county.u[D.unitNear(DB.county, S.res.lat, S.res.lng)]?.[2];
+const POS = { core: 'Core range', edge: 'Range edge', cut: 'Cut-off population', small: 'Small range' };
+const habitat = s => { const h = DB.hab.sp[s.n]?.a; return h ? [esc(h[0]), ...h.slice(1).map(([k, t]) => `${k === 'Larvae' && s.g === 'frog' ? 'Tadpoles' : k}: ${esc(t)}`)].join('. ') : ''; };
+/** The facts behind the 2 short lines of a species: place in its range, nearest record, and reports this month. */
+function facing(s) {
+  const { lat, lng, area } = S.res, u = D.unitNear(DB.county, lat, lng), m = new Date().getMonth(), st = S.res.by.get(s.n)?.st;
+  return { st, m, pos: st === 2 || st === 3 ? F.position(s.n, lat, lng) : null, rec: F.record(s.n, lat, lng, area?.mask, u), act: F.now(s.n, DB.county.u[u]?.[2], m), u };
+}
+const close = r => r.km < 5 ? 'within 3 mi' : `${Math.round(r.km * .6214)} mi`;
+const recText = r => !r || r.co === -1 ? '' : r.co != null ? `Recorded in this county${r.yr ? `, ${r.yr}` : ''}` : r.here ? `Recorded here${r.yr ? `, ${r.yr}` : ''}` : `Record ${close(r)}${r.yr ? `, ${r.yr}` : ''}`;
+const sources = s => () => {
+  const f = facing(s), h = DB.hab.sp[s.n] || {}, N = DB.near, r = f.rec, { lat, lng } = S.res, box = `POLYGON((${[[-.2, -.2], [.2, -.2], [.2, .2], [-.2, .2], [-.2, -.2]].map(([a, b]) => `${(lng + a).toFixed(2)} ${(lat + b).toFixed(2)}`).join(',')}))`, li = (t, x) => `<li><b>${t}:</b> ${x}</li>`, k = N?.key?.[s.n];
+  return `<p class="ct">${full(s)}</p><ul>${h.a ? li('Habitat', `${h.s ? out(h.s[1], esc(h.s[0])) : out('https://explorer.natureserve.org' + h.u, 'NatureServe Explorer account')}, in our words${h.g ? `. USGS models its habitat from ${h.g.length} land cover ${h.g.length === 1 ? 'type' : 'types'} (${out('https://doi.org/' + h.d, 'habitat map')})` : ''}`) : ''}${f.pos ? li('Place in range', `worked out from the range map (${srcText(s).replace(/\.$/, '')}). Edge means near the limit on land; coasts and borders do not count. After ${out('https://doi.org/10.1038/47487', 'Channell and Lomolino 2000')}`) : ''}${recText(r) ? li('Nearest record', `the nearest since 2000, or an older one if none is within 25 miles: ${F.KIND[r.kind]}${r.yr ? `, ${r.yr}` : ''}${k ? `. ${out(`https://www.gbif.org/occurrence/search?country=US&taxon_key=${k}${r.co != null ? '' : `&geometry=${encodeURIComponent(box)}`}`, 'Records in GBIF')}` : ''}${r.co != null ? '. Shown by county to protect it' : ''}`) : ''}${f.act ? li(F.MONTHS[f.m], `reports are ${f.act.word} for the year ${f.act.st === 'US' ? 'across its US range' : `in ${esc(ST[f.act.st] || f.act.st)}`}, from ${f.act.n.toLocaleString('en-US')} ${out('https://www.gbif.org/dataset/50c9509d-22c7-4a22-a47d-8c48425ef4a7', 'iNaturalist observations')}, allowing for how many people were out`) : ''}</ul>`;
+};
+const status = s => {
+  if (!S.res) return habitat(s); const f = facing(s), L = [S.scope === 'us' ? (f.st ? `At ${esc(S.loc.label)}` : '') : f.st === 1 ? 'Possible' : f.st === 4 ? s.r.k === 'old' ? 'Possible' : 'Beyond its map' : '', POS[f.pos], S.scope === 'us' && !f.st ? '' : recText(f.rec), f.act && (S.scope !== 'us' || f.st) ? `${F.MONTHS[f.m].slice(0, 3)} ${f.act.word}` : ''].filter(Boolean);
+  return `${habitat(s)}${L.length ? `<span class="now">${L.join(' · ')} <span class="srcs" role="button" tabindex="0" data-tap ${Cite.card(sources(s))} aria-label="Sources">i</span></span>` : ''}`;
+};
 const row = s => `<li><a href="${link(s.n)}">${thumb(s)}<span class="nm"><b>${esc(s.c)}${alien(s) ? INV : ''}</b><i>(${esc(s.n)})${s.sub?.length > 1 ? `<span class="ssp">${s.sub.length} subspecies</span>` : ''}</i>${status(s) ? `<small>${status(s)}</small>` : ''}</span></a>${callBtn(s)}${pickBtn(s)}</li>`;
 function byPlace(L) {
   const { lat, lng, by } = S.res, m = new Map(); for (const s of L) if (s.x && s.st !== 1) { const k = s.g + s.x; if (!m.has(k)) m.set(k, []); m.get(k).push(s); }
@@ -659,13 +676,59 @@ function protection(s) {
   const every = Object.keys({ ...x.s, ...x.w }).sort();
   return `<div class="sec"><h2>Conservation status</h2><dl class="stat">${st && (x.s?.[st] || st in (x.w || {}) || D1?.law?.[st]?.sp[s.n] || S.res.by.has(s.n)) ? one(esc(ST[st] || st), sr(st), [law(st) || 'State legal category: source not added yet', plan(st)].filter(Boolean).join('. ')) : ''}${one('Federal (ESA)', listed1.length ? [...new Set(listed1.map(f => f[0]))].join(', ') + (listed1.every(f => f[1]) ? ' (subspecies)' : '') : x.f ? esc(x.f[0][0]) : 'Not listed', fed.join('<br>'))}${one('IUCN Red List', x.i ? `${IU[x.i] || ''} (${esc(x.i)})` : 'No category found', ext(`https://www.iucnredlist.org/search?query=${encodeURIComponent(s.n)}&searchType=species`, 'Red List page'))}${one('Global rank', x.g ? `${esc(x.g)}, ${rankText(x.g)}` : 'Unranked', [x.gy ? `Reviewed ${x.gy}` : '', x.nr ? `United States ${esc(x.nr)}` : ''].filter(Boolean).join('. '))}</dl>${every.length ? `<details><summary>All states (${every.length})</summary><ul class="ref states">${every.map(q => `<li><b>${esc(ST[q] || q)}</b> ${[law(q), sr(q), plan(q)].filter(Boolean).join('. ')}</li>`).join('')}</ul></details>` : ''}<p class="cites">Ranks and IUCN category: ${ext('https://explorer.natureserve.org' + (x.u || ''), 'NatureServe Explorer')}, CC BY 4.0${x.as ? `, as <i>${esc(x.as)}</i>` : ''}. Federal: ${ext('https://ecos.fws.gov/ecp/', 'USFWS ECOS')}. Action plans: ${ext('https://doi.org/10.5066/P9OLCQR1', 'USGS SGCN database')}. ${D1 ? `Read ${esc(D1.date)}.` : ''}</p></div>`;
 }
+/* ---------- when it is seen: reports by month, life stage and state ---------- */
+const LAT = { ME: 45, VT: 44, NH: 43.7, WA: 47.4, MT: 47, ND: 47.5, MN: 46, MI: 44.3, WI: 44.5, OR: 44, ID: 44.4, SD: 44.4, WY: 43, NY: 43, MA: 42.3, CT: 41.6, RI: 41.6, IA: 42, NE: 41.5, PA: 41, OH: 40.3, IN: 40, IL: 40, NJ: 40, UT: 39.3, NV: 39.3, CO: 39, KS: 38.5, MO: 38.4, WV: 38.6, MD: 39, DE: 39, DC: 38.9, VA: 37.5, KY: 37.5, CA: 37, TN: 35.8, NC: 35.5, OK: 35.5, AR: 34.8, NM: 34.4, AZ: 34.3, SC: 33.9, GA: 32.7, AL: 32.8, MS: 32.7, LA: 31, TX: 31.5, FL: 28.5 };
+const STAGES = s => [['adult', 'Adults and young'], ['larva', s.g === 'frog' ? 'Tadpoles' : 'Larvae'], ['egg', 'Eggs'], ['sound', 'Calls recorded']], HUE = ['a', 'b', 'c'];
+const placeName = k => k === 'US' ? 'All states' : ST[k] || k;
+/** Opening choice: the searched state, then the states farthest north and south with 100 reports or more. */
+function startPlaces(s) {
+  const P = F.places(s.n), by = P.sort((a, b) => LAT[b] - LAT[a]), many = by.filter(k => F.year(s.n, k).n >= 100), E = many.length > 1 ? many : by, here = S.res && stateAt();
+  const L = [...new Set([P.includes(here) ? here : null, E[0], E.at(-1)].filter(Boolean))];
+  return L.length ? L : F.year(s.n, 'US') ? ['US'] : [];
+}
+function graph(s, [stage, title], on) {
+  const L = on.map((k, i) => k && { k, i, y: F.year(s.n, k, stage) }).filter(x => x?.y); if (!L.length) return '';
+  const X = i => 8 + i * 29, Y = v => 92 - v * 80, line = y => y.r.map((v, j) => `${j ? 'L' : 'M'}${X(j)} ${Y(v).toFixed(1)}`).join('');
+  return `<figure class="gr" data-stage="${stage}"><figcaption>${title}</figcaption><svg viewBox="0 0 336 116" role="img" aria-label="${title}: ${L.map(({ k, y }) => `${placeName(k)} highest in ${F.MONTHS[y.r.indexOf(1)]}`).join(', ')}"><path class="ax" d="M8 12H327M8 52H327"/><path class="ba" d="M8 92H327"/>${F.MONTHS.map((m, i) => `<text x="${X(i)}" y="109">${m[0]}</text>`).join('')}<path class="cur" d="M0 8V92" hidden/>${L.map(({ i, y }) => `<path class="l ${HUE[i]}" d="${line(y)}"/>`).join('')}${L.map(({ i, y }) => `<circle class="${HUE[i]}" cx="${X(y.r.indexOf(1))}" cy="${Y(1)}" r="4.500"/>`).join('')}</svg></figure>`;
+}
+function graphs(s, on) {
+  const all = [...F.places(s.n).sort((a, b) => LAT[b] - LAT[a]), ...(F.year(s.n, 'US') ? ['US'] : [])], drawn1 = STAGES(s).map(g => [g, graph(s, g, on)]).filter(x => x[1]), used = on.map((k, i) => k && [k, i]).filter(Boolean);
+  const miss = STAGES(s).slice(1).filter(([k]) => (k !== 'sound' || s.g === 'frog') && (k !== 'larva' || ['frog', 'salamander'].includes(s.g)) && !drawn1.some(([g]) => g[0] === k)).map(x => x[1].toLowerCase()), even = used.some(([k]) => drawn1.some(([g]) => F.year(s.n, k, g[0])?.even));
+  const rows = drawn1.flatMap(([[g, t]]) => used.map(([k]) => { const y = F.year(s.n, k, g); return y ? `<tr><th>${t}, ${esc(placeName(k))}</th>${y.c.map(v => `<td>${v}</td>`).join('')}</tr>` : ''; })).join('');
+  const inat = out('https://www.inaturalist.org/observations?quality_grade=research&taxon_name=' + encodeURIComponent(s.n), 'iNaturalist observations');
+  return `<div class="key3">${used.map(([k, i]) => `<span><i class="${HUE[i]}"></i>${esc(placeName(k))}</span>`).join('')}</div><div class="grs">${drawn1.map(x => x[1]).join('')}</div><p class="tip3" role="status">Tap a graph to read a month.</p>
+<details><summary>Choose states (up to 3)</summary><div class="chips">${all.map(k => `<button class="chip" data-gst="${k}" aria-pressed="${on.includes(k)}">${esc(placeName(k))}</button>`).join('')}</div></details>
+<details><summary>Show the numbers</summary><div class="wide3"><table class="need"><tr><th></th>${F.MONTHS.map(m => `<th>${m.slice(0, 3)}</th>`).join('')}</tr>${rows}</table></div></details>
+<p class="soft small">Each line is a share of its own best month, so heights cannot be compared between places. Counts are research-grade ${inat}, divided by all iNaturalist observations in that state and month, after ${out('https://doi.org/10.1890/07-2153.1', 'Phillips and others 2009')}. They show when people report it, which is close to, but not the same as, the chance of finding it.${even ? ' Lines with under 200 reports are smoothed over 3 months.' : ''}${miss.length ? ` Too few dated reports for ${miss.join(' or ')}.` : ''}</p>`;
+}
+function seenWhen(s) {
+  const on = startPlaces(s);
+  return `<div class="sec" id="when"><h2>When it is seen</h2>${on.length ? `<div data-when="${esc(s.n)}" data-on="${on.join(',')}">${graphs(s, on)}</div>` : '<p class="soft">Fewer than 30 dated public reports, too few to draw.</p>'}</div>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-gst]'); if (!b) return;
+  const w = b.closest('[data-when]'), on = w.dataset.on.split(','), k = b.dataset.gst, i = on.indexOf(k);
+  if (i >= 0) { if (on.filter(Boolean).length < 2) return; on[i] = ''; } else { const f = [0, 1, 2].find(j => !on[j]); if (f == null) return say('Turn off 1 state first'); on[f] = k; }
+  w.dataset.on = on.join(','); w.innerHTML = graphs(DB.by.get(w.dataset.when), on); const d = $(`[data-gst="${k}"]`, w); d.closest('details').open = true; d.focus();
+});
+for (const ev of ['pointermove', 'pointerdown']) document.addEventListener(ev, e => {
+  const g = e.target.closest?.('.gr'); if (!g) return;
+  const w = g.closest('[data-when]'), r = $('svg', g).getBoundingClientRect(), m = Math.max(0, Math.min(11, Math.round(((e.clientX - r.left) / r.width * 336 - 8) / 29))), n = w.dataset.when;
+  $$('.cur', w).forEach(c => { const me = c.closest('.gr') === g; c.toggleAttribute('hidden', !me); if (me) c.setAttribute('d', `M${8 + m * 29} 8V92`); });
+  const vals = w.dataset.on.split(',').filter(Boolean).map(k => [k, F.year(n, k, g.dataset.stage)]).filter(x => x[1]);
+  $('.tip3', w).innerHTML = `<b>${F.MONTHS[m]}</b>, ${esc($('figcaption', g).textContent.toLowerCase())}: ${vals.map(([k, y]) => `${esc(placeName(k))} ${Math.round(y.r[m] * 100)}% of its best month (${y.c[m].toLocaleString('en-US')} ${y.c[m] === 1 ? 'report' : 'reports'})`).join('; ')}`;
+});
+function habSec(s) {
+  const h = DB.hab.sp[s.n]; if (!h?.a) return '';
+  return `<div class="sec"><h2>Core habitat</h2><p>${habitat(s)}.</p>${h.g ? `<details><summary>${h.g.length} land cover ${h.g.length === 1 ? 'type' : 'types'} in its USGS habitat map</summary><p>${h.g.map(i => esc(DB.hab.types[i])).join('. ')}.</p></details>` : ''}<p class="soft small">${h.s ? out(h.s[1], esc(h.s[0])) : out('https://explorer.natureserve.org' + h.u, 'NatureServe Explorer account')}, in our words${h.g ? `. Land cover: ${out('https://doi.org/' + h.d, 'USGS Gap Analysis Project habitat map')}, 30 m, from 2001 land cover, so small pools, seeps and burrows are missed` : ''}.</p></div>`;
+}
 async function species(id) {
   const n = id.replace('_', ' '), s = DB.by.get(n), back = `<button class="btn" data-back>${icon('back')} Back</button>`; if (!s) { V.sp.innerHTML = `<div class="bar">${back}</div>${nothing('show')}`; return; }
   const P = DB.photos.p[n] || {}, kinds = [['a', 'Adults'], ['j', 'Young'], ['l', s.g === 'frog' ? 'Tadpoles' : 'Larvae'], ['e', 'Eggs']].filter(([k]) => P[k]?.length), has = drawn(n);
   V.sp.innerHTML = `<div class="bar">${back}<button class="btn" data-pick="${esc(n)}" aria-pressed="${S.sel.has(n)}">${S.sel.has(n) ? 'Picked' : 'Pick'}</button></div><div class="body"><div id="slides">${show(s, 24, kinds[0]?.[0] || 'a')}</div><div class="pad">${kinds.length > 1 ? `<div class="kinds">${kinds.map(([k, t], i) => `<button class="chip" data-kind="${k}" aria-pressed="${!i}">${t} (${P[k].length})</button>`).join('')}</div>` : ''}
 <div class="names"><h1>${esc(s.c)}${s.al ? INV : ''}</h1><p class="sci">(${esc(s.n)})</p><p class="soft">${esc(s.a)}. ${esc(s.f)}${s.t.venom ? '. <b>Venomous</b>' : ''}</p></div><p class="lead">${prose(s.d, s.n.split(' ')[0])}</p>${S.res ? `<p class="flag"><b>${esc(S.loc.label)}:</b> ${whereText(s)}</p>` : ''}<div id="lifehere">${Life.form(n, lifeLoc(), icon)}</div>
 <div class="duo"><div><div class="sec"><h2>How to identify it</h2>${belly(s)}${marks(s)}${facts(s)}<p class="soft small" style="margin-top:12px">${cited(s, 'd') ? `Summary at the top from ${cited(s, 'd')}. The table was compiled for this app. Use it as a guide.` : 'Compiled for this app. Use it as a guide.'}</p></div>${subs(s)}${s.x ? doubles(s) : ''}${similar(s)}</div>
-<div><div class="sec"><h2>Range</h2>${has ? mini(n, 'wide') : ''}<p class="soft small" style="margin-top:8px">${srcText(s)}</p></div>${protection(s)}${voice(s)}<div class="sec"><h2>${s.g === 'frog' ? 'Eggs and tadpoles' : s.g === 'salamander' ? 'Eggs and larvae' : 'Eggs and young'}</h2>${young(s)}</div>${kin(s)}</div></div>
+<div><div class="sec"><h2>Range</h2>${has ? mini(n, 'wide') : ''}<p class="soft small" style="margin-top:8px">${srcText(s)}</p></div>${seenWhen(s)}${habSec(s)}${protection(s)}${voice(s)}<div class="sec"><h2>${s.g === 'frog' ? 'Eggs and tadpoles' : s.g === 'salamander' ? 'Eggs and larvae' : 'Eggs and young'}</h2>${young(s)}</div>${kin(s)}</div></div>
 <div id="lit" class="txt"></div><div class="sec txt" id="bg"></div><div class="sec"><h2>Name and sources</h2><p>Named by ${esc(s.a)}. Names follow the SSAR checklist. Accounts: ${Cite.accounts(s)}.</p>${s.ref?.length ? `<ul class="ref">${s.ref.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}</div><div class="sec txt" id="arts"></div></div></div>`;
   literature(s, id); V.sp.scrollTop = 0; if (has) base().then(() => minis(V.sp));
   Life.resume($('#lifehere'), n);
